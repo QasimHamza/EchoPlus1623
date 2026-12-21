@@ -1,0 +1,28 @@
+{
+  "id": "rad-cxr-essentials",
+  "subject": "radiology",
+  "subtopic": "Chest Radiology",
+  "title": "Chest X-Ray Spotters",
+  "description": "Pneumothorax, pleural effusion, silhouette sign, and mediastinal widening.",
+  "tags": [
+    "CXR",
+    "Imaging"
+  ],
+  "version": "1.1.4",
+  "updatedAt": "2026-12-17T14:00:00Z",
+  "questions": [
+    {
+      "id": "ra-ch-001",
+      "stem": "On a frontal chest radiograph, obliteration of the right heart border with preservation of the right hemidiaphragm localizes consolidation to which lobe?",
+      "choices": [
+        "Right upper lobe",
+        "Right middle lobe",
+        "Right lower lobe",
+        "Lingula",
+        "Left lower lobe"
+      ],
+      "answer": 1,
+      "explanation": "By the silhouette sign, the right middle lobe lies directly adjacent to the right heart border; consolidation there obscures the right cardiac silhouette."
+    }
+  ]
+}

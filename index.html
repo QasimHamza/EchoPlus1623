@@ -1,0 +1,1261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>MedHub — Auto-Updating Medical MCQ Bank</title>
+  <style>
+    /* ==========================================================================
+       1. DESIGN SYSTEM & THEME VARIABLES
+       ========================================================================== */
+    :root {
+      --bg-page: #FAF9F6;
+      --bg-card: #FFFFFF;
+      --bg-subtle: #F5F4F0;
+      --bg-hover: #F2F0EB;
+      --bg-active-nav: #FEF4E4;
+
+      --border-light: #EAEAEA;
+      --border-medium: #DFDDD6;
+      --shadow-sm: 0 1px 2px rgba(24, 24, 27, 0.04);
+      --shadow-md: 0 4px 12px rgba(24, 24, 27, 0.06);
+      --shadow-lg: 0 12px 32px rgba(24, 24, 27, 0.10);
+
+      --text-primary: #1A1A1A;
+      --text-secondary: #6B6B6B;
+      --text-muted: #9A9A9A;
+
+      --accent-amber: #F5A623;
+      --accent-amber-hover: #E09416;
+      --accent-amber-soft: #FEF4E4;
+      --accent-amber-text: #B87208;
+      --accent-mint: #6EC1A3;
+      --accent-mint-soft: #E8F7F1;
+      --accent-mint-text: #27785B;
+      --accent-red: #D9534F;
+      --accent-red-soft: #FCECE8;
+      --accent-red-text: #B84228;
+
+      --badge-added-bg: #E8F7F1;   --badge-added-text: #27785B;
+      --badge-revised-bg: #FEF4E4; --badge-revised-text: #B87208;
+      --badge-fixed-bg: #FCECE8;   --badge-fixed-text: #B84228;
+      --badge-system-bg: #F0F0EE;  --badge-system-text: #555555;
+
+      --sidebar-width: 260px;
+      --mobile-bottomnav-height: 64px;
+      --radius-sm: 8px;
+      --radius-md: 12px;
+      --radius-lg: 16px;
+      --radius-pill: 999px;
+      --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { font-family: var(--font-sans); background: var(--bg-page); color: var(--text-primary); -webkit-font-smoothing: antialiased; }
+    body { min-height: 100vh; line-height: 1.5; overflow-x: hidden; }
+    button, input, select, textarea { font-family: inherit; color: inherit; }
+
+    /* ==========================================================================
+       2. APP SHELL (DESKTOP/IPAD SIDEBAR + MOBILE TOP/BOTTOM NAV)
+       ========================================================================== */
+    .app-shell { display: flex; min-height: 100vh; }
+
+    .sidebar {
+      position: fixed; top: 0; left: 0; bottom: 0; width: var(--sidebar-width);
+      background: var(--bg-card); border-right: 1px solid var(--border-light);
+      display: flex; flex-direction: column; padding: 20px 16px; z-index: 40;
+      transition: transform 0.25s ease;
+    }
+
+    .brand-block { display: flex; align-items: center; gap: 12px; padding: 4px 6px 18px; cursor: pointer; }
+    .brand-icon { width: 38px; height: 38px; border-radius: 10px; background: var(--accent-amber-soft); display: grid; place-items: center; flex-shrink: 0; }
+    .brand-text h1 { font-size: 15px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.2; }
+    .brand-text span { font-size: 11.5px; color: var(--text-secondary); display: block; }
+
+    .search-trigger {
+      display: flex; align-items: center; gap: 8px; width: 100%; padding: 9px 12px;
+      background: var(--bg-page); border: 1px solid var(--border-light); border-radius: var(--radius-sm);
+      color: var(--text-muted); font-size: 13px; cursor: pointer; margin-bottom: 18px;
+    }
+    .search-trigger:hover { border-color: var(--border-medium); background: var(--bg-subtle); }
+    .search-trigger span { flex: 1; text-align: left; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .kbd-hint { font-size: 11px; font-weight: 600; color: var(--text-muted); background: var(--bg-card); border: 1px solid var(--border-light); border-radius: 5px; padding: 1px 5px; }
+
+    .sidebar-nav { display: flex; flex-direction: column; gap: 4px; flex: 1; overflow-y: auto; }
+    .nav-item {
+      display: flex; align-items: center; gap: 11px; padding: 10px 12px; border-radius: var(--radius-sm);
+      font-size: 13.5px; font-weight: 500; color: var(--text-secondary); background: transparent;
+      border: none; cursor: pointer; width: 100%; text-align: left; position: relative;
+    }
+    .nav-item:hover { background: var(--bg-subtle); color: var(--text-primary); }
+    .nav-item.active { background: var(--bg-active-nav); color: var(--text-primary); font-weight: 600; }
+    .nav-item.active svg { color: var(--accent-amber); }
+    .nav-item svg { width: 18px; height: 18px; flex-shrink: 0; color: var(--text-secondary); }
+
+    .unread-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent-amber); margin-left: auto; display: none; }
+    .unread-dot.visible { display: inline-block; }
+
+    .sidebar-footer { margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--border-light); }
+    .profile-card { display: flex; align-items: center; gap: 10px; padding: 8px; border-radius: var(--radius-sm); cursor: pointer; }
+    .profile-card:hover { background: var(--bg-subtle); }
+    .avatar {
+      width: 34px; height: 34px; border-radius: 50%; background: linear-gradient(135deg, #F5A623, #6EC1A3);
+      color: #fff; font-size: 13px; font-weight: 700; display: grid; place-items: center; flex-shrink: 0;
+    }
+    .profile-name { font-size: 13px; font-weight: 600; }
+    .profile-sync { font-size: 11px; color: var(--text-secondary); display: flex; align-items: center; gap: 4px; }
+
+    .mobile-topbar {
+      display: none; position: sticky; top: 0; z-index: 30;
+      background: rgba(250, 249, 246, 0.94); backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-light); padding: 10px 16px; flex-direction: column; gap: 10px;
+    }
+    .mobile-topbar-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+    .icon-btn { width: 36px; height: 36px; border-radius: var(--radius-sm); border: none; background: transparent; display: grid; place-items: center; cursor: pointer; }
+    .sidebar-backdrop { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.35); z-index: 35; }
+    .sidebar-backdrop.open { display: block; }
+
+    .main-content { flex: 1; margin-left: var(--sidebar-width); padding: 28px 36px 56px; max-width: 1380px; width: 100%; }
+
+    .mobile-bottom-nav {
+      display: none; position: fixed; bottom: 0; left: 0; right: 0; height: var(--mobile-bottomnav-height);
+      background: var(--bg-card); border-top: 1px solid var(--border-light); z-index: 35; padding-bottom: env(safe-area-inset-bottom);
+    }
+    .mobile-bottom-nav-inner { display: grid; grid-template-columns: repeat(5, 1fr); height: 100%; }
+    .bottom-nav-btn {
+      display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px;
+      background: none; border: none; font-size: 11px; font-weight: 500; color: var(--text-secondary); cursor: pointer; position: relative;
+    }
+    .bottom-nav-btn.active { color: var(--accent-amber-text); font-weight: 600; }
+    .bottom-nav-btn.active::before { content: ""; position: absolute; top: 0; left: 20%; right: 20%; height: 3px; background: var(--accent-amber); border-radius: 0 0 4px 4px; }
+    .bottom-nav-btn.active svg { color: var(--accent-amber); }
+    .bottom-nav-btn svg { width: 20px; height: 20px; }
+    .bottom-nav-dot { position: absolute; top: 9px; right: calc(50% - 14px); width: 7px; height: 7px; border-radius: 50%; background: var(--accent-amber); display: none; }
+    .bottom-nav-dot.visible { display: block; }
+
+    /* ==========================================================================
+       3. SHARED COMPONENTS
+       ========================================================================== */
+    .card { background: var(--bg-card); border: 1px solid var(--border-light); border-radius: var(--radius-md); box-shadow: var(--shadow-sm); }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 10px 16px; border-radius: var(--radius-sm); font-size: 13.5px; font-weight: 600;
+      cursor: pointer; border: 1px solid transparent; transition: all 0.15s; white-space: nowrap;
+    }
+    .btn-primary { background: var(--accent-amber); color: #1A1A1A; }
+    .btn-primary:hover { background: var(--accent-amber-hover); }
+    .btn-secondary { background: var(--bg-card); border-color: var(--border-light); color: var(--text-primary); }
+    .btn-secondary:hover { background: var(--bg-subtle); border-color: var(--border-medium); }
+    .btn-sm { padding: 6px 12px; font-size: 12.5px; }
+    .btn-danger { background: var(--accent-red-soft); color: var(--accent-red-text); border-color: #F6D5CC; }
+
+    .section-header { display: flex; align-items: center; justify-content: space-between; margin: 26px 0 12px; gap: 12px; }
+    .section-title { font-size: 15.5px; font-weight: 600; letter-spacing: -0.01em; }
+
+    .update-banner {
+      display: none; align-items: center; justify-content: space-between; gap: 14px;
+      padding: 12px 16px; margin-bottom: 20px; background: var(--accent-amber-soft);
+      border: 1px solid #F7D8A0; border-radius: var(--radius-md); font-size: 13.5px;
+    }
+    .update-banner.visible { display: flex; }
+    .update-banner-left { display: flex; align-items: center; gap: 10px; min-width: 0; }
+    .update-banner-pill { background: var(--accent-amber); color: #1A1A1A; font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: var(--radius-pill); text-transform: uppercase; flex-shrink: 0; }
+    .update-banner-actions { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+
+    .page-header { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 6px; }
+    .page-title { font-size: 24px; font-weight: 700; letter-spacing: -0.025em; line-height: 1.25; }
+    .page-subtitle { font-size: 13.5px; color: var(--text-secondary); margin-top: 4px; }
+    .header-actions { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+
+    .breadcrumbs { display: flex; align-items: center; flex-wrap: wrap; gap: 6px; font-size: 13px; color: var(--text-secondary); margin-bottom: 14px; }
+    .breadcrumb-link { cursor: pointer; }
+    .breadcrumb-link:hover { color: var(--text-primary); text-decoration: underline; }
+    .breadcrumb-current { color: var(--text-primary); font-weight: 600; }
+
+    /* ==========================================================================
+       4. TRACKERS, UPDATES & SUBJECT GRID
+       ========================================================================== */
+    .trackers-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+    .tracker-card { padding: 18px 20px; display: flex; flex-direction: column; justify-content: space-between; gap: 12px; cursor: pointer; transition: 0.15s; }
+    .tracker-card:hover { border-color: var(--border-medium); box-shadow: var(--shadow-md); }
+    .tracker-top { display: flex; align-items: center; justify-content: space-between; font-size: 13px; font-weight: 600; }
+    .tracker-body { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+    .goal-ring-wrap { display: flex; align-items: center; gap: 16px; }
+    .goal-ring-svg { width: 58px; height: 58px; transform: rotate(-90deg); flex-shrink: 0; }
+    .goal-stat-main { font-size: 16px; font-weight: 700; }
+    .goal-stat-sub { font-size: 12.5px; color: var(--text-secondary); }
+    .accuracy-main { font-size: 22px; font-weight: 700; }
+    .accuracy-main span { font-size: 13px; font-weight: 500; color: var(--text-secondary); margin-left: 4px; }
+    .sparkline-svg { width: 110px; height: 44px; flex-shrink: 0; }
+
+    .updates-card { overflow: hidden; }
+    .updates-card-header { display: flex; align-items: center; justify-content: space-between; padding: 14px 18px; border-bottom: 1px solid var(--border-light); gap: 10px; }
+    .updates-card-header h3 { font-size: 14px; font-weight: 600; }
+    .version-pill { display: inline-flex; align-items: center; gap: 5px; font-size: 12px; font-weight: 600; color: var(--accent-amber-text); background: var(--accent-amber-soft); padding: 3px 9px; border-radius: var(--radius-pill); }
+    .update-row { display: grid; grid-template-columns: 78px 1fr auto; align-items: center; gap: 12px; padding: 11px 18px; border-bottom: 1px solid var(--border-light); font-size: 13.5px; cursor: pointer; }
+    .update-row:hover { background: var(--bg-page); }
+    .update-row:last-of-type { border-bottom: none; }
+    .status-badge { display: inline-flex; font-size: 10.5px; font-weight: 700; padding: 3px 8px; border-radius: 6px; text-transform: uppercase; width: fit-content; }
+    .badge-ADDED { background: var(--badge-added-bg); color: var(--badge-added-text); }
+    .badge-REVISED { background: var(--badge-revised-bg); color: var(--badge-revised-text); }
+    .badge-FIXED { background: var(--badge-fixed-bg); color: var(--badge-fixed-text); }
+    .badge-SYSTEM { background: var(--badge-system-bg); color: var(--badge-system-text); }
+    .update-title { font-weight: 500; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .update-meta { font-size: 12px; color: var(--text-muted); white-space: nowrap; display: flex; gap: 10px; }
+    .updates-footer { padding: 11px 18px; border-top: 1px solid var(--border-light); font-size: 13px; color: var(--text-secondary); cursor: pointer; width: 100%; background: transparent; border-left: none; border-right: none; border-bottom: none; text-align: left; }
+    .updates-footer:hover { color: var(--text-primary); background: var(--bg-page); }
+
+    .subjects-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+    .subject-card { padding: 18px; display: flex; flex-direction: column; gap: 14px; cursor: pointer; transition: 0.15s; }
+    .subject-card:hover { transform: translateY(-2px); border-color: var(--border-medium); box-shadow: var(--shadow-md); }
+    .subject-card-top { display: flex; align-items: center; gap: 13px; }
+    .subject-icon-box { width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center; flex-shrink: 0; }
+    .subject-icon-box svg { width: 22px; height: 22px; }
+    .subject-info { min-width: 0; flex: 1; }
+    .subject-name { font-size: 15px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .subject-meta { font-size: 12.5px; color: var(--text-secondary); }
+    .progress-bar-track { width: 100%; height: 6px; background: var(--bg-subtle); border-radius: var(--radius-pill); overflow: hidden; }
+    .progress-bar-fill { height: 100%; background: var(--accent-mint); border-radius: var(--radius-pill); transition: width 0.35s ease; }
+    .subject-card-bottom { display: flex; align-items: center; justify-content: space-between; font-size: 12.5px; color: var(--text-secondary); }
+    .resume-chip { font-size: 11.5px; font-weight: 600; color: var(--text-primary); background: var(--bg-card); border: 1px solid var(--border-light); padding: 3px 10px; border-radius: 6px; }
+
+    /* ==========================================================================
+       5. SUBTOPICS, FILES & BUILT-IN MCQ PLAYER
+       ========================================================================== */
+    .filter-bar { display: flex; gap: 10px; margin: 16px 0; flex-wrap: wrap; }
+    .inline-search { flex: 1; min-width: 220px; padding: 10px 14px; border-radius: var(--radius-sm); border: 1px solid var(--border-light); background: var(--bg-card); font-size: 13.5px; outline: none; }
+    .inline-search:focus { border-color: var(--accent-amber); }
+    .subtopics-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 14px; }
+    .subtopic-card { padding: 16px 18px; display: flex; flex-direction: column; gap: 10px; cursor: pointer; transition: 0.15s; }
+    .subtopic-card:hover { border-color: var(--accent-amber); box-shadow: var(--shadow-md); }
+    .subtopic-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; }
+    .subtopic-title { font-size: 15px; font-weight: 600; }
+    .file-count-pill { font-size: 11.5px; font-weight: 600; background: var(--bg-subtle); color: var(--text-secondary); padding: 2px 8px; border-radius: var(--radius-pill); white-space: nowrap; }
+    .file-list { display: flex; flex-direction: column; gap: 12px; }
+    .file-card { padding: 16px 20px; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+    .file-card-left { display: flex; align-items: center; gap: 14px; min-width: 0; flex: 1; }
+    .file-icon { width: 40px; height: 40px; border-radius: 10px; background: var(--accent-amber-soft); color: var(--accent-amber-text); display: grid; place-items: center; flex-shrink: 0; }
+    .file-title { font-size: 15px; font-weight: 600; }
+    .file-meta { font-size: 12.5px; color: var(--text-secondary); display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-top: 2px; }
+    .tag-pill { font-size: 11px; background: var(--bg-subtle); color: var(--text-secondary); padding: 2px 7px; border-radius: 5px; }
+
+    /* MCQ Player */
+    .player-shell { display: grid; grid-template-columns: 1fr 240px; gap: 18px; align-items: start; margin-top: 14px; }
+    .q-card { padding: 24px; display: flex; flex-direction: column; gap: 18px; }
+    .q-topbar { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; border-bottom: 1px solid var(--border-light); padding-bottom: 12px; }
+    .q-stem { font-size: 16px; line-height: 1.65; color: var(--text-primary); }
+    .choices-list { display: flex; flex-direction: column; gap: 10px; }
+    .choice-btn {
+      display: flex; align-items: flex-start; gap: 12px; padding: 13px 16px; border-radius: var(--radius-sm);
+      border: 1px solid var(--border-light); background: var(--bg-card); text-align: left; font-size: 14.5px;
+      cursor: pointer; transition: 0.15s;
+    }
+    .choice-btn:hover:not(:disabled) { border-color: var(--accent-amber); background: var(--bg-page); }
+    .choice-btn.correct { border-color: var(--accent-mint); background: var(--accent-mint-soft); color: #164A37; font-weight: 600; }
+    .choice-btn.wrong { border-color: var(--accent-red); background: var(--accent-red-soft); color: var(--accent-red-text); }
+    .choice-letter { width: 24px; height: 24px; border-radius: 6px; background: var(--bg-subtle); display: grid; place-items: center; font-size: 12px; font-weight: 700; flex-shrink: 0; }
+    .explanation-box { padding: 16px; border-radius: var(--radius-sm); background: var(--bg-subtle); border-left: 4px solid var(--accent-mint); font-size: 14px; line-height: 1.6; }
+    .note-box { width: 100%; min-height: 68px; padding: 10px 12px; border-radius: var(--radius-sm); border: 1px solid var(--border-light); background: var(--bg-page); font-size: 13.5px; resize: vertical; }
+    .q-nav-panel { padding: 16px; display: flex; flex-direction: column; gap: 12px; position: sticky; top: 20px; }
+    .q-nav-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
+    .q-pill {
+      height: 34px; border-radius: 7px; border: 1px solid var(--border-light); background: var(--bg-card);
+      font-size: 12.5px; font-weight: 600; cursor: pointer; position: relative;
+    }
+    .q-pill.current { border-color: var(--accent-amber); box-shadow: 0 0 0 2px var(--accent-amber-soft); }
+    .q-pill.is-correct { background: var(--accent-mint-soft); border-color: var(--accent-mint); color: var(--accent-mint-text); }
+    .q-pill.is-wrong { background: var(--accent-red-soft); border-color: var(--accent-red); color: var(--accent-red-text); }
+    .q-pill.is-flagged::after { content: ""; position: absolute; top: 3px; right: 3px; width: 6px; height: 6px; border-radius: 50%; background: var(--accent-amber); }
+    .flag-btn.flagged { background: var(--accent-amber-soft); border-color: var(--accent-amber); color: var(--accent-amber-text); }
+
+    /* ==========================================================================
+       6. MODALS & SETTINGS
+       ========================================================================== */
+    .modal-overlay { display: none; position: fixed; inset: 0; background: rgba(20,20,20,0.42); backdrop-filter: blur(4px); z-index: 100; align-items: flex-start; justify-content: center; padding: 8vh 16px 24px; }
+    .modal-overlay.open { display: flex; }
+    .modal-box { width: 100%; max-width: 580px; background: var(--bg-card); border-radius: var(--radius-lg); border: 1px solid var(--border-light); box-shadow: var(--shadow-lg); overflow: hidden; }
+    .search-modal-input-wrap { display: flex; align-items: center; gap: 10px; padding: 14px 18px; border-bottom: 1px solid var(--border-light); }
+    .search-modal-input { flex: 1; border: none; outline: none; font-size: 15px; background: transparent; }
+    .search-results { max-height: 55vh; overflow-y: auto; padding: 8px; }
+    .search-result-item { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 12px; border-radius: var(--radius-sm); cursor: pointer; }
+    .search-result-item:hover { background: var(--bg-subtle); }
+    .modal-body { padding: 20px; display: flex; flex-direction: column; gap: 14px; }
+    .form-group { display: flex; flex-direction: column; gap: 6px; }
+    .form-group label { font-size: 13px; font-weight: 600; }
+    .form-control { padding: 10px 12px; border-radius: var(--radius-sm); border: 1px solid var(--border-light); background: var(--bg-page); font-size: 14px; }
+    .settings-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; margin-top: 16px; }
+    .panel-card { padding: 20px; display: flex; flex-direction: column; gap: 14px; }
+    .empty-state { text-align: center; padding: 42px 20px; color: var(--text-secondary); }
+
+    @media (max-width: 1023px) {
+      .sidebar { transform: translateX(-100%); }
+      .sidebar.open { transform: translateX(0); }
+      .mobile-topbar { display: flex; }
+      .main-content { margin-left: 0; padding: 20px 20px 88px; }
+      .subjects-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .player-shell { grid-template-columns: 1fr; }
+      .q-nav-panel { position: static; }
+    }
+
+    @media (max-width: 767px) {
+      .main-content { padding: 16px 14px 86px; }
+      .page-title { font-size: 21px; }
+      .header-actions { width: 100%; }
+      .header-actions .btn { flex: 1; font-size: 13px; padding: 10px 12px; }
+      .trackers-grid { gap: 10px; }
+      .tracker-card { padding: 14px; }
+      .goal-ring-svg { width: 44px; height: 44px; }
+      .goal-stat-main { font-size: 14px; }
+      .accuracy-main { font-size: 18px; }
+      .sparkline-svg { width: 68px; height: 32px; }
+      .update-row { grid-template-columns: 68px 1fr; gap: 8px; padding: 10px 14px; }
+      .update-meta { grid-column: 2; font-size: 11.5px; }
+      .subjects-grid { grid-template-columns: 1fr; gap: 12px; }
+      .mobile-bottom-nav { display: block; }
+      .update-banner { flex-direction: column; align-items: flex-start; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Mobile Top Header -->
+  <header class="mobile-topbar">
+    <div class="mobile-topbar-row">
+      <button class="icon-btn" id="mobileMenuBtn" aria-label="Open menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+      <div class="brand-block" style="padding:0;" onclick="navigateTo('dashboard')">
+        <div class="brand-icon" style="width:32px;height:32px;">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F5A623" stroke-width="2.2"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+        </div>
+        <div class="brand-text"><h1 id="mobileBrandTitle">MEDHUB</h1><span id="mobileBrandSub">MCQ Bank & Study Engine</span></div>
+      </div>
+      <div class="avatar" id="mobileAvatar" onclick="navigateTo('settings')">DR</div>
+    </div>
+    <button class="search-trigger" style="margin-bottom:0;" onclick="openSearchModal()">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+      <span>Search subjects, subtopics, JSON banks...</span>
+      <span class="kbd-hint">⌘K</span>
+    </button>
+  </header>
+
+  <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+
+  <div class="app-shell">
+    <!-- Fixed Sidebar -->
+    <aside class="sidebar" id="sidebar">
+      <div class="brand-block" onclick="navigateTo('dashboard')">
+        <div class="brand-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F5A623" stroke-width="2.2"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+        </div>
+        <div class="brand-text"><h1 id="sidebarBrandTitle">MEDHUB</h1><span id="sidebarBrandSub">MCQ Bank & Study Engine</span></div>
+      </div>
+
+      <button class="search-trigger" onclick="openSearchModal()">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <span>Search subjects, tags, MCQs...</span>
+        <span class="kbd-hint">⌘K</span>
+      </button>
+
+      <nav class="sidebar-nav">
+        <button class="nav-item active" data-view="dashboard" onclick="navigateTo('dashboard')">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg>
+          Dashboard
+        </button>
+        <button class="nav-item" data-view="trackers" onclick="navigateTo('trackers')">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+          Trackers & Analytics
+        </button>
+        <button class="nav-item" data-view="subjects" onclick="navigateTo('subjects')">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+          Subject Banks
+        </button>
+        <button class="nav-item" data-view="updates" onclick="navigateTo('updates')">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg>
+          Recent File Updates
+          <span class="unread-dot" id="sidebarUpdatesDot"></span>
+        </button>
+        <button class="nav-item" data-view="flagged" onclick="navigateTo('flagged')">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+          Flagged & Bookmarks
+        </button>
+        <button class="nav-item" data-view="mocks" onclick="navigateTo('mocks')">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+          Mock Exams
+        </button>
+        <button class="nav-item" data-view="settings" onclick="navigateTo('settings')">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+          Settings
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="profile-card" onclick="navigateTo('settings')">
+          <div class="avatar" id="sidebarAvatar">DR</div>
+          <div>
+            <div class="profile-name" id="sidebarProfileName">Doctor</div>
+            <div class="profile-sync" id="sidebarSyncText">Auto-Sync Active</div>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main View Root -->
+    <main class="main-content">
+      <div class="update-banner" id="newFileBanner">
+        <div class="update-banner-left">
+          <span class="update-banner-pill">New Files Added</span>
+          <span id="newFileBannerText"></span>
+        </div>
+        <div class="update-banner-actions">
+          <button class="btn btn-primary btn-sm" id="bannerOpenBtn">Open Now</button>
+          <button class="btn btn-secondary btn-sm" onclick="dismissUpdateBanner()">Dismiss</button>
+        </div>
+      </div>
+      <div id="viewRoot"></div>
+    </main>
+  </div>
+
+  <!-- Mobile Bottom Navigation -->
+  <nav class="mobile-bottom-nav">
+    <div class="mobile-bottom-nav-inner">
+      <button class="bottom-nav-btn active" data-view="dashboard" onclick="navigateTo('dashboard')">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg><span>Dashboard</span>
+      </button>
+      <button class="bottom-nav-btn" data-view="subjects" onclick="navigateTo('subjects')">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg><span>Subjects</span>
+      </button>
+      <button class="bottom-nav-btn" data-view="trackers" onclick="navigateTo('trackers')">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg><span>Trackers</span>
+      </button>
+      <button class="bottom-nav-btn" data-view="updates" onclick="navigateTo('updates')">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/></svg>
+        <span class="bottom-nav-dot" id="mobileUpdatesDot"></span><span>Updates</span>
+      </button>
+      <button class="bottom-nav-btn" data-view="settings" onclick="navigateTo('settings')">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Profile</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Search Modal -->
+  <div class="modal-overlay" id="searchModal" onclick="if(event.target===this) closeSearchModal()">
+    <div class="modal-box">
+      <div class="search-modal-input-wrap">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#9A9A9A" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input type="text" class="search-modal-input" id="globalSearchInput" placeholder="Search subjects, subtopics, JSON banks, tags..." oninput="renderSearchResults(this.value)" />
+        <button class="btn btn-secondary btn-sm" onclick="closeSearchModal()">ESC</button>
+      </div>
+      <div class="search-results" id="searchResultsList"></div>
+    </div>
+  </div>
+
+  <!-- Custom Session / Mock Builder Modal -->
+  <div class="modal-overlay" id="customSessionModal" onclick="if(event.target===this) closeCustomSessionModal()">
+    <div class="modal-box">
+      <div class="updates-card-header">
+        <h3>Create Custom MCQ Session</h3>
+        <button class="btn btn-secondary btn-sm" onclick="closeCustomSessionModal()">Close</button>
+      </div>
+      <div class="modal-body">
+        <div class="form-group">
+          <label for="csSubject">Subject Scope</label>
+          <select id="csSubject" class="form-control"></select>
+        </div>
+        <div class="form-group">
+          <label for="csFilter">Question Filter</label>
+          <select id="csFilter" class="form-control">
+            <option value="all">All Questions</option>
+            <option value="undone">Undone Questions Only</option>
+            <option value="flagged">Flagged Questions Only</option>
+            <option value="incorrect">Previously Incorrect Only</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="csMode">Mode</label>
+          <select id="csMode" class="form-control">
+            <option value="tutor">Tutor Mode (Instant Explanations)</option>
+            <option value="exam">Exam Mode (Submit to Reveal)</option>
+          </select>
+        </div>
+        <button class="btn btn-primary" onclick="launchCustomSession()">Launch Live Session →</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    /* ==========================================================================
+       1. SUBJECT METADATA & CONFIG (You never need to edit counts here!)
+       ========================================================================== */
+    const APP_CONFIG = {
+      siteName: "MEDHUB",
+      siteSubtitle: "Auto-Updating MCQ Engine",
+      manifestUrl: "./data/manifest.json",
+      storageKey: "medhub_json_engine_v1",
+      defaultUserName: "Doctor",
+      defaultDailyGoal: 50
+    };
+
+    const SUBJECT_META = {
+      "pediatrics": {
+        name: "Pediatrics", iconBg: "#FEF4E4", iconColor: "#D98A12",
+        iconSvg: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M9 10h.01"/><path d="M15 10h.01"/><path d="M9.5 15a3.5 3.5 0 0 0 5 0"/></svg>`
+      },
+      "internal-medicine": {
+        name: "Internal Medicine", iconBg: "#E8F7F1", iconColor: "#27785B",
+        iconSvg: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4.8 2.3A.3.3 0 1 0 5 2H4a2 2 0 0 0-2 2v5a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6V4a2 2 0 0 0-2-2h-1"/><path d="M8 15v1a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6v-4"/><circle cx="20" cy="10" r="2"/></svg>`
+      },
+      "gynecology": {
+        name: "Gynecology", iconBg: "#FCECF1", iconColor: "#C2416B",
+        iconSvg: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="9" r="5"/><path d="M12 14v8"/><path d="M9 19h6"/></svg>`
+      },
+      "orthopedics": {
+        name: "Orthopedics", iconBg: "#EEF2FA", iconColor: "#3D5EA8",
+        iconSvg: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 10c.7-.7 1.69 0 2.5 0a2.5 2.5 0 1 0 0-5 .5.5 0 0 1-.5-.5 2.5 2.5 0 1 0-5 0c0 .81.7 1.8 0 2.5l-7 7c-.7.7-1.69 0-2.5 0a2.5 2.5 0 0 0 0 5c.28 0 .5.22.5.5a2.5 2.5 0 1 0 5 0c0-.81-.7-1.8 0-2.5Z"/></svg>`
+      },
+      "radiology": {
+        name: "Radiology", iconBg: "#F1EEFA", iconColor: "#6B4BB3",
+        iconSvg: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M12 7v10"/><path d="M8 10h8"/><path d="M8 14h8"/></svg>`
+      },
+      "ophthalmology": {
+        name: "Ophthalmology", iconBg: "#EAF5FA", iconColor: "#1D7FA3",
+        iconSvg: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>`
+      }
+    };
+
+    /* Offline fallback if opened directly via file:// without a web server */
+    const FALLBACK_MANIFEST = {"generatedAt": "2026-12-21T10:00:00Z", "version": "v1.2.0", "banks": [{"id": "ped-anemia-thalassemia", "subject": "pediatrics", "subtopic": "Pediatric Hematology", "title": "Anemia & Thalassemia MCQs", "description": "Iron deficiency, beta-thalassemia major/minor, G6PD, and sickle cell crises.", "tags": ["High-Yield", "RBC", "Hematology"], "version": "1.2.0", "updatedAt": "2026-12-21T10:00:00Z", "questionCount": 3, "path": "./data/pediatrics/anemia-thalassemia.json"}, {"id": "im-cardiology-acs", "subject": "internal-medicine", "subtopic": "Cardiology", "title": "ACS, Heart Failure & ECG MCQs", "description": "STEMI/NSTEMI management, heart failure pharmacology, and arrhythmias.", "tags": ["ECG", "High-Yield", "Cardiology"], "version": "1.1.9", "updatedAt": "2026-12-20T15:30:00Z", "questionCount": 2, "path": "./data/internal-medicine/acs-hf.json"}, {"id": "gyn-pcos-aub", "subject": "gynecology", "subtopic": "Reproductive Endocrinology", "title": "PCOS, Amenorrhea & AUB", "description": "Rotterdam criteria, primary/secondary amenorrhea workup, and PALM-COEIN.", "tags": ["PCOS", "AUB"], "version": "1.1.5", "updatedAt": "2026-12-19T09:00:00Z", "questionCount": 1, "path": "./data/gynecology/pcos-aub.json"}, {"id": "ortho-upper-limb", "subject": "orthopedics", "subtopic": "Fractures & Trauma", "title": "Upper Limb & Nerve Injuries", "description": "Humeral shaft fractures, supracondylar fractures, Colles/Smith, and scaphoid.", "tags": ["Trauma", "Nerves"], "version": "1.1.8", "updatedAt": "2026-12-18T12:00:00Z", "questionCount": 1, "path": "./data/orthopedics/upper-limb.json"}, {"id": "rad-cxr-essentials", "subject": "radiology", "subtopic": "Chest Radiology", "title": "Chest X-Ray Spotters", "description": "Pneumothorax, pleural effusion, silhouette sign, and mediastinal widening.", "tags": ["CXR", "Imaging"], "version": "1.1.4", "updatedAt": "2026-12-17T14:00:00Z", "questionCount": 1, "path": "./data/radiology/cxr-essentials.json"}, {"id": "oph-red-eye", "subject": "ophthalmology", "subtopic": "Red Eye & Cornea", "title": "Differential of Acute Red Eye", "description": "Acute angle-closure glaucoma, anterior uveitis, keratitis, and conjunctivitis.", "tags": ["Red Eye", "Emergencies"], "version": "1.1.3", "updatedAt": "2026-12-16T11:00:00Z", "questionCount": 1, "path": "./data/ophthalmology/red-eye.json"}], "updates": [{"id": "upd-ped-anemia-thalassemia-1.2.0", "type": "ADDED", "title": "Pediatrics: Anemia & Thalassemia MCQs (3 Qs)", "date": "2026-12-21", "version": "v1.2.0", "bankId": "ped-anemia-thalassemia"}, {"id": "upd-im-cardiology-acs-1.1.9", "type": "REVISED", "title": "Internal Medicine: ACS, Heart Failure & ECG MCQs (2 Qs)", "date": "2026-12-20", "version": "v1.1.9", "bankId": "im-cardiology-acs"}, {"id": "upd-ortho-upper-limb-1.1.8", "type": "FIXED", "title": "Orthopedics: Upper Limb & Nerve Injuries (1 Qs)", "date": "2026-12-18", "version": "v1.1.8", "bankId": "ortho-upper-limb"}]};
+    const FALLBACK_BANKS = {"ped-anemia-thalassemia": {"id": "ped-anemia-thalassemia", "subject": "pediatrics", "subtopic": "Pediatric Hematology", "title": "Anemia & Thalassemia MCQs", "description": "Iron deficiency, beta-thalassemia major/minor, G6PD, and sickle cell crises.", "tags": ["High-Yield", "RBC", "Hematology"], "version": "1.2.0", "updatedAt": "2026-12-21T10:00:00Z", "questions": [{"id": "ped-an-001", "stem": "A 14-month-old boy presents with pallor and irritability. He drinks 1.2 liters of whole cow's milk daily. Labs show Hb 8.2 g/dL, MCV 62 fL, RDW 19%, and Mentzer index > 13. What is the most likely diagnosis?", "choices": ["Beta-thalassemia trait", "Iron deficiency anemia", "Lead poisoning", "Anemia of chronic disease", "Hereditary spherocytosis"], "answer": 1, "explanation": "Excessive cow's milk intake in toddlers causes iron deficiency anemia due to low iron content and occult GI blood loss. A high RDW and Mentzer index (MCV/RBC) > 13 strongly favor iron deficiency over thalassemia trait."}, {"id": "ped-an-002", "stem": "A 9-month-old infant presents with severe pallor, hepatosplenomegaly, and frontal bossing. Skull X-ray demonstrates a 'hair-on-end' appearance. Hemoglobin electrophoresis is most likely to show:", "choices": ["Elevated HbA and absent HbF", "Markedly elevated HbF with absent or markedly reduced HbA", "Predominant HbS with normal HbA2", "Elevated HbH (four beta chains)", "Normal electrophoresis"], "answer": 1, "explanation": "Beta-thalassemia major presents after 6 months of age as HbF declines and beta-globin chains fail to synthesize, leading to markedly elevated HbF, ineffective erythropoiesis, and extramedullary hematopoiesis ('hair-on-end' skull)."}, {"id": "ped-an-003", "stem": "A 6-year-old boy develops dark urine and jaundice 24 hours after eating fava beans. Peripheral smear shows bite cells and Heinz bodies. Which enzyme is deficient?", "choices": ["Pyruvate kinase", "Glucose-6-phosphate dehydrogenase (G6PD)", "Hexokinase", "Glutathione synthetase", "Ferrochelatase"], "answer": 1, "explanation": "G6PD deficiency is an X-linked disorder causing episodic intravascular hemolysis triggered by oxidative stress (fava beans, sulfa drugs, antimalarials, infections). Precipitated hemoglobin forms Heinz bodies, which splenic macrophages remove to leave bite cells."}]}, "im-cardiology-acs": {"id": "im-cardiology-acs", "subject": "internal-medicine", "subtopic": "Cardiology", "title": "ACS, Heart Failure & ECG MCQs", "description": "STEMI/NSTEMI management, heart failure pharmacology, and arrhythmias.", "tags": ["ECG", "High-Yield", "Cardiology"], "version": "1.1.9", "updatedAt": "2026-12-20T15:30:00Z", "questions": [{"id": "im-ca-001", "stem": "A 62-year-old man presents with crushing substernal chest pain for 45 minutes. ECG shows ST-segment elevation in leads II, III, and aVF. His blood pressure is 84/52 mmHg with clear lungs and elevated JVP. Which medication should be AVOIDED?", "choices": ["Aspirin", "Unfractionated heparin", "Sublingual nitroglycerin", "Normal saline bolus", "Clopidogrel"], "answer": 2, "explanation": "Inferior STEMI (II, III, aVF) with hypotension, clear lungs, and elevated JVP indicates right ventricular infarction. RV infarcts are preload-dependent, so nitrates (nitroglycerin) can cause profound hypotension and must be avoided."}, {"id": "im-ca-002", "stem": "Which of the following medications has been proven to reduce mortality in patients with HFrEF (EF < 40%)?", "choices": ["Furosemide", "Digoxin", "Empagliflozin", "Amlodipine", "Diltiazem"], "answer": 2, "explanation": "SGLT2 inhibitors (empagliflozin, dapagliflozin) are one of the four pillars of GDMT for HFrEF alongside ARNI/ACEi, evidence-based beta-blockers, and MRAs. Loop diuretics and digoxin improve symptoms/hospitalizations but do not reduce mortality."}]}, "gyn-pcos-aub": {"id": "gyn-pcos-aub", "subject": "gynecology", "subtopic": "Reproductive Endocrinology", "title": "PCOS, Amenorrhea & AUB", "description": "Rotterdam criteria, primary/secondary amenorrhea workup, and PALM-COEIN.", "tags": ["PCOS", "AUB"], "version": "1.1.5", "updatedAt": "2026-12-19T09:00:00Z", "questions": [{"id": "gyn-re-001", "stem": "A 24-year-old woman presents with oligomenorrhea, hirsutism, and BMI of 31 kg/m\u00b2. Pelvic ultrasound shows 14 peripheral follicles per ovary. She does not desire pregnancy at this time. What is the first-line pharmacologic therapy?", "choices": ["Letrozole", "Combined oral contraceptive pills (COCPs)", "Clomiphene citrate", "GnRH agonist", "Bromocriptine"], "answer": 1, "explanation": "In PCOS patients not seeking pregnancy, combined oral contraceptives are first-line to regulate menses, protect the endometrium from unopposed estrogen, and reduce hyperandrogenism."}]}, "ortho-upper-limb": {"id": "ortho-upper-limb", "subject": "orthopedics", "subtopic": "Fractures & Trauma", "title": "Upper Limb & Nerve Injuries", "description": "Humeral shaft fractures, supracondylar fractures, Colles/Smith, and scaphoid.", "tags": ["Trauma", "Nerves"], "version": "1.1.8", "updatedAt": "2026-12-18T12:00:00Z", "questions": [{"id": "or-tr-001", "stem": "A 30-year-old man sustains a mid-shaft humeral fracture after a fall. On exam, he cannot extend his wrist or MCP joints and has sensory loss over the first dorsal web space. Which nerve is injured?", "choices": ["Axillary nerve", "Median nerve", "Ulnar nerve", "Radial nerve", "Musculocutaneous nerve"], "answer": 3, "explanation": "The radial nerve runs directly in the spiral groove of the mid-shaft humerus. Injury produces wrist drop and sensory loss over the dorsal first web space."}]}, "rad-cxr-essentials": {"id": "rad-cxr-essentials", "subject": "radiology", "subtopic": "Chest Radiology", "title": "Chest X-Ray Spotters", "description": "Pneumothorax, pleural effusion, silhouette sign, and mediastinal widening.", "tags": ["CXR", "Imaging"], "version": "1.1.4", "updatedAt": "2026-12-17T14:00:00Z", "questions": [{"id": "ra-ch-001", "stem": "On a frontal chest radiograph, obliteration of the right heart border with preservation of the right hemidiaphragm localizes consolidation to which lobe?", "choices": ["Right upper lobe", "Right middle lobe", "Right lower lobe", "Lingula", "Left lower lobe"], "answer": 1, "explanation": "By the silhouette sign, the right middle lobe lies directly adjacent to the right heart border; consolidation there obscures the right cardiac silhouette."}]}, "oph-red-eye": {"id": "oph-red-eye", "subject": "ophthalmology", "subtopic": "Red Eye & Cornea", "title": "Differential of Acute Red Eye", "description": "Acute angle-closure glaucoma, anterior uveitis, keratitis, and conjunctivitis.", "tags": ["Red Eye", "Emergencies"], "version": "1.1.3", "updatedAt": "2026-12-16T11:00:00Z", "questions": [{"id": "op-re-001", "stem": "A 68-year-old woman develops sudden severe right eye pain, blurred vision with halos around lights, nausea, and a mid-dilated fixed pupil with a hazy cornea. What is the most likely diagnosis?", "choices": ["Viral conjunctivitis", "Acute angle-closure glaucoma", "Central retinal artery occlusion", "Episcleritis", "Allergic conjunctivitis"], "answer": 1, "explanation": "Acute angle-closure glaucoma is an ophthalmic emergency presenting with severe ocular pain, halos, nausea/vomiting, corneal edema, a mid-dilated non-reactive pupil, and markedly elevated intraocular pressure."}]}};
+
+    /* ==========================================================================
+       2. LIVE DATA & LOCALSTORAGE STATE
+       ========================================================================== */
+    let MANIFEST = null;
+    const BANK_CACHE = {}; // bankId -> full JSON object
+    let isOfflineFallback = false;
+
+    const DEFAULT_STATE = {
+      userName: APP_CONFIG.defaultUserName,
+      dailyGoal: APP_CONFIG.defaultDailyGoal,
+      lastSeenUpdateId: null,
+      lastBankId: null,
+      // answers[questionId] = { selected: 1, correct: true, subject: "pediatrics", bankId: "...", date: "2026-12-21" }
+      answers: {},
+      flagged: {}, // flagged[questionId] = { bankId, subject, stemPreview }
+      notes: {}    // notes[questionId] = "personal study note"
+    };
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(APP_CONFIG.storageKey);
+        return raw ? { ...structuredClone(DEFAULT_STATE), ...JSON.parse(raw) } : structuredClone(DEFAULT_STATE);
+      } catch {
+        return structuredClone(DEFAULT_STATE);
+      }
+    }
+
+    let appState = loadState();
+    function saveState() { localStorage.setItem(APP_CONFIG.storageKey, JSON.stringify(appState)); }
+
+    async function loadManifest() {
+      try {
+        const res = await fetch(`${APP_CONFIG.manifestUrl}?t=${Date.now()}`, { cache: "no-store" });
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        MANIFEST = await res.json();
+        isOfflineFallback = false;
+      } catch (err) {
+        console.warn("Using embedded fallback data (expected when opening via file://):", err);
+        MANIFEST = FALLBACK_MANIFEST;
+        isOfflineFallback = true;
+      }
+    }
+
+    async function fetchBank(bankId) {
+      if (BANK_CACHE[bankId]) return BANK_CACHE[bankId];
+      const meta = MANIFEST.banks.find(b => b.id === bankId);
+      if (!meta) return null;
+      try {
+        const res = await fetch(`${meta.path}?t=${Date.now()}`, { cache: "no-store" });
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        const data = await res.json();
+        BANK_CACHE[bankId] = data;
+        return data;
+      } catch {
+        if (FALLBACK_BANKS[bankId]) {
+          BANK_CACHE[bankId] = FALLBACK_BANKS[bankId];
+          return FALLBACK_BANKS[bankId];
+        }
+        return null;
+      }
+    }
+
+    /* ==========================================================================
+       3. AUTOMATIC REAL-TIME CALCULATIONS (ZERO MANUAL COUNTS!)
+       ========================================================================== */
+    function todayStr() { return new Date().toISOString().slice(0, 10); }
+
+    function getSubjectStats(subjectId) {
+      const banks = MANIFEST.banks.filter(b => b.subject === subjectId);
+      const total = banks.reduce((sum, b) => sum + (b.questionCount || 0), 0);
+      const subtopics = [...new Set(banks.map(b => b.subtopic))];
+
+      const ansEntries = Object.values(appState.answers).filter(a => a.subject === subjectId);
+      const solved = Math.min(ansEntries.length, total);
+      const undone = Math.max(0, total - solved);
+      const correct = ansEntries.filter(a => a.correct).length;
+      const pct = total ? Math.round((solved / total) * 100) : 0;
+      const avgScore = ansEntries.length ? Math.round((correct / ansEntries.length) * 100) : 0;
+
+      return { total, solved, undone, pct, avgScore, subtopicCount: subtopics.length, banks };
+    }
+
+    function getOverallMetrics() {
+      const totalQuestions = MANIFEST.banks.reduce((s, b) => s + (b.questionCount || 0), 0);
+      const allAnswers = Object.values(appState.answers);
+      const totalSolved = Math.min(allAnswers.length, totalQuestions);
+      const totalUndone = Math.max(0, totalQuestions - totalSolved);
+      const correctCount = allAnswers.filter(a => a.correct).length;
+      const avgScore = allAnswers.length ? ((correctCount / allAnswers.length) * 100).toFixed(1) : "0.0";
+      const pct = totalQuestions ? ((totalSolved / totalQuestions) * 100).toFixed(1) : "0.0";
+
+      const today = todayStr();
+      const solvedToday = allAnswers.filter(a => a.date === today).length;
+      const flaggedCount = Object.keys(appState.flagged).length;
+
+      // Rolling accuracy sparkline from last 8 answers
+      let runningCorrect = 0;
+      const spark = [];
+      allAnswers.slice(-8).forEach((a, i) => {
+        if (a.correct) runningCorrect++;
+        spark.push(Math.round((runningCorrect / (i + 1)) * 100));
+      });
+
+      return {
+        totalQuestions, totalSolved, totalUndone, avgScore, pct, solvedToday, flaggedCount,
+        spark: spark.length >= 2 ? spark : [70, 72, 74, 73, 76]
+      };
+    }
+
+    /* ==========================================================================
+       4. ROUTING & AUTOMATIC NEW-FILE REMINDER
+       ========================================================================== */
+    let currentRoute = { view: "dashboard", subjectId: null, subtopicName: null };
+    let activeSession = null; // { title, mode, questions: [], idx: 0, submitted: false }
+
+    function navigateTo(view, subjectId = null, subtopicName = null) {
+      currentRoute = { view, subjectId, subtopicName };
+      closeMobileDrawer();
+      if (view === "updates" && MANIFEST.updates.length > 0) {
+        appState.lastSeenUpdateId = MANIFEST.updates[0].id;
+        saveState();
+        refreshUpdateIndicators();
+      }
+      const activeKey = (view === "subject" || view === "subtopic" || view === "player") ? "subjects" : view;
+      document.querySelectorAll(".nav-item, .bottom-nav-btn").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.view === activeKey);
+      });
+      renderCurrentView();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function refreshUpdateIndicators() {
+      const latest = MANIFEST.updates[0];
+      const hasUnread = Boolean(latest && appState.lastSeenUpdateId !== latest.id);
+      document.getElementById("sidebarUpdatesDot").classList.toggle("visible", hasUnread);
+      document.getElementById("mobileUpdatesDot").classList.toggle("visible", hasUnread);
+
+      const banner = document.getElementById("newFileBanner");
+      if (hasUnread) {
+        document.getElementById("newFileBannerText").textContent = `${latest.title} (${latest.version})`;
+        document.getElementById("bannerOpenBtn").onclick = () => {
+          dismissUpdateBanner();
+          if (latest.bankId) startBankSession(latest.bankId);
+          else navigateTo("updates");
+        };
+        banner.classList.add("visible");
+      } else {
+        banner.classList.remove("visible");
+      }
+    }
+
+    function dismissUpdateBanner() {
+      if (MANIFEST.updates.length > 0) {
+        appState.lastSeenUpdateId = MANIFEST.updates[0].id;
+        saveState();
+      }
+      refreshUpdateIndicators();
+    }
+
+    /* ==========================================================================
+       5. SVG HELPERS & VIEW RENDERERS
+       ========================================================================== */
+    function buildGoalRingSvg(solved, goal) {
+      const pct = Math.min(100, Math.round((solved / Math.max(1, goal)) * 100));
+      const r = 22, c = 2 * Math.PI * r, offset = c - (pct / 100) * c;
+      return `<svg class="goal-ring-svg" viewBox="0 0 56 56">
+        <circle cx="28" cy="28" r="${r}" fill="none" stroke="#F0EFEA" stroke-width="6"></circle>
+        <circle cx="28" cy="28" r="${r}" fill="none" stroke="#F5A623" stroke-width="6" stroke-linecap="round" stroke-dasharray="${c}" stroke-dashoffset="${offset}"></circle>
+      </svg>`;
+    }
+
+    function buildSparklineSvg(points) {
+      const w = 110, h = 44, pad = 5;
+      const min = Math.min(...points) - 5, max = Math.max(...points) + 5;
+      const coords = points.map((v, i) => {
+        const x = pad + (i / Math.max(1, points.length - 1)) * (w - pad * 2);
+        const y = h - pad - ((v - min) / Math.max(1, max - min)) * (h - pad * 2);
+        return `${x.toFixed(1)},${y.toFixed(1)}`;
+      }).join(" ");
+      return `<svg class="sparkline-svg" viewBox="0 0 ${w} ${h}"><polyline fill="none" stroke="#6EC1A3" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" points="${coords}" /></svg>`;
+    }
+
+    function getGreeting() {
+      const h = new Date().getHours();
+      return h < 12 ? "Good morning" : h < 18 ? "Good afternoon" : "Good evening";
+    }
+
+    function renderSubjectCard(subjectId) {
+      const meta = SUBJECT_META[subjectId];
+      const st = getSubjectStats(subjectId);
+      const isLast = appState.lastBankId && st.banks.some(b => b.id === appState.lastBankId);
+      return `
+        <article class="card subject-card" onclick="navigateTo('subject', '${subjectId}')">
+          <div class="subject-card-top">
+            <div class="subject-icon-box" style="background:${meta.iconBg};color:${meta.iconColor};">${meta.iconSvg}</div>
+            <div class="subject-info">
+              <div class="subject-name">${meta.name}</div>
+              <div class="subject-meta">${st.total} MCQs · ${st.solved} done · ${st.undone} left</div>
+            </div>
+          </div>
+          <div class="progress-bar-track"><div class="progress-bar-fill" style="width:${st.pct}%"></div></div>
+          <div class="subject-card-bottom">
+            <span>Avg: <strong>${st.avgScore}%</strong> · ${st.subtopicCount} topics</span>
+            ${isLast ? `<span class="resume-chip">Resume</span>` : `<span>${st.pct}%</span>`}
+          </div>
+        </article>`;
+    }
+
+    function renderCurrentView() {
+      const root = document.getElementById("viewRoot");
+      switch (currentRoute.view) {
+        case "dashboard": root.innerHTML = renderDashboardView(); break;
+        case "subjects":  root.innerHTML = renderAllSubjectsView(); break;
+        case "subject":   root.innerHTML = renderSubjectSubtopicsView(currentRoute.subjectId); break;
+        case "subtopic":  root.innerHTML = renderSubtopicFilesView(currentRoute.subjectId, currentRoute.subtopicName); break;
+        case "player":    root.innerHTML = renderPlayerView(); break;
+        case "updates":   root.innerHTML = renderUpdatesView(); break;
+        case "trackers":  root.innerHTML = renderTrackersView(); break;
+        case "flagged":   root.innerHTML = renderFlaggedView(); break;
+        case "mocks":     root.innerHTML = renderMocksView(); break;
+        case "settings":  root.innerHTML = renderSettingsView(); break;
+      }
+    }
+
+    function renderDashboardView() {
+      const m = getOverallMetrics();
+      const goalPct = Math.min(100, Math.round((m.solvedToday / Math.max(1, appState.dailyGoal)) * 100));
+      const remaining = Math.max(0, appState.dailyGoal - m.solvedToday);
+
+      const updatesHtml = MANIFEST.updates.slice(0, 4).map(u => `
+        <div class="update-row" onclick="if('${u.bankId}') startBankSession('${u.bankId}')">
+          <span class="status-badge badge-${u.type}">${u.type}</span>
+          <span class="update-title">${u.title}</span>
+          <span class="update-meta"><span>${u.date}</span><span>${u.version}</span></span>
+        </div>`).join("");
+
+      return `
+        <div class="page-header">
+          <div>
+            <h2 class="page-title">${getGreeting()}, ${appState.userName}. Ready for today's set?</h2>
+            <p class="page-subtitle">Auto-synced ${MANIFEST.version} · ${m.totalSolved} of ${m.totalQuestions} Questions Solved (${m.pct}%) · ${m.totalUndone} undone${isOfflineFallback ? " · Local Preview" : ""}</p>
+          </div>
+          <div class="header-actions">
+            <button class="btn btn-primary" onclick="openCustomSessionModal()">+ Create Custom Session</button>
+            <button class="btn btn-secondary" onclick="resumeRecentSession()">Resume Recent Session</button>
+          </div>
+        </div>
+
+        <div class="section-header"><h3 class="section-title">Performance & Progress Trackers</h3></div>
+        <div class="trackers-grid">
+          <div class="card tracker-card" onclick="navigateTo('trackers')">
+            <div class="tracker-top"><span>Daily Goal</span><span style="color:var(--text-muted)">→</span></div>
+            <div class="tracker-body">
+              <div class="goal-ring-wrap">
+                ${buildGoalRingSvg(m.solvedToday, appState.dailyGoal)}
+                <div>
+                  <div class="goal-stat-main">${m.solvedToday} / ${appState.dailyGoal} questions</div>
+                  <div class="goal-stat-sub">${goalPct}% completed today · ${remaining} remaining</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="card tracker-card" onclick="navigateTo('flagged')">
+            <div class="tracker-top"><span>Accuracy & Flagged</span><span style="color:var(--text-muted)">→</span></div>
+            <div class="tracker-body">
+              <div>
+                <div class="accuracy-main">${m.avgScore}%<span>Average Score</span></div>
+                <div class="goal-stat-sub">${m.flaggedCount} flagged for review</div>
+              </div>
+              ${buildSparklineSvg(m.spark)}
+            </div>
+          </div>
+        </div>
+
+        <div class="section-header"><h3 class="section-title">Recent File Updates & Changes</h3></div>
+        <div class="card updates-card">
+          <div class="updates-card-header">
+            <h3>Auto-Detected JSON Updates</h3>
+            <span class="version-pill">↻ ${MANIFEST.version} Live</span>
+          </div>
+          ${updatesHtml || '<div class="empty-state" style="padding:20px;">No updates yet.</div>'}
+          <button class="updates-footer" onclick="navigateTo('updates')">View full changelog (${MANIFEST.updates.length} entries) →</button>
+        </div>
+
+        <div class="section-header"><h3 class="section-title">Question Banks & Subject Modules</h3></div>
+        <div class="subjects-grid">
+          ${Object.keys(SUBJECT_META).map(renderSubjectCard).join("")}
+        </div>`;
+    }
+
+    function renderAllSubjectsView() {
+      return `
+        <div class="page-header"><div><h2 class="page-title">Subject Question Banks</h2><p class="page-subtitle">Counts and progress automatically recalculate whenever you push new JSON files.</p></div></div>
+        <div class="subjects-grid" style="margin-top:20px;">${Object.keys(SUBJECT_META).map(renderSubjectCard).join("")}</div>`;
+    }
+
+    function renderSubjectSubtopicsView(subjectId) {
+      const meta = SUBJECT_META[subjectId];
+      const st = getSubjectStats(subjectId);
+      const grouped = {};
+      st.banks.forEach(b => { (grouped[b.subtopic] = grouped[b.subtopic] || []).push(b); });
+
+      const cards = Object.entries(grouped).map(([subName, banks]) => {
+        const totalQ = banks.reduce((s, b) => s + b.questionCount, 0);
+        const solvedQ = Object.values(appState.answers).filter(a => banks.some(b => b.id === a.bankId)).length;
+        return `
+          <article class="card subtopic-card" data-name="${subName.toLowerCase()}" onclick="navigateTo('subtopic', '${subjectId}', '${subName.replace(/'/g, "\\'")}')">
+            <div class="subtopic-top">
+              <div class="subtopic-title">${subName}</div>
+              <span class="file-count-pill">${banks.length} ${banks.length === 1 ? "file" : "files"}</span>
+            </div>
+            <p class="subject-meta">${solvedQ} done · ${Math.max(0, totalQ - solvedQ)} undone (${totalQ} total)</p>
+            <div class="subject-card-bottom" style="margin-top:auto;">
+              <span>${totalQ ? Math.round((solvedQ / totalQ) * 100) : 0}% complete</span>
+              <span style="color:var(--accent-amber-text);font-weight:600;">Open →</span>
+            </div>
+          </article>`;
+      }).join("");
+
+      return `
+        <div class="breadcrumbs">
+          <span class="breadcrumb-link" onclick="navigateTo('dashboard')">Dashboard</span> /
+          <span class="breadcrumb-link" onclick="navigateTo('subjects')">Subject Banks</span> /
+          <span class="breadcrumb-current">${meta.name}</span>
+        </div>
+        <div class="page-header">
+          <div style="display:flex;align-items:center;gap:14px;">
+            <div class="subject-icon-box" style="background:${meta.iconBg};color:${meta.iconColor};">${meta.iconSvg}</div>
+            <div><h2 class="page-title">${meta.name}</h2><p class="page-subtitle">${st.total} total MCQs · ${st.solved} done · ${st.undone} undone</p></div>
+          </div>
+          <button class="btn btn-secondary" onclick="navigateTo('dashboard')">← Dashboard</button>
+        </div>
+        <div class="filter-bar"><input class="inline-search" placeholder="Filter ${meta.name} subtopics..." oninput="document.querySelectorAll('#subGrid .subtopic-card').forEach(c=>c.style.display=c.dataset.name.includes(this.value.toLowerCase())?'':'none')" /></div>
+        <div class="subtopics-grid" id="subGrid">${cards || '<div class="card empty-state">Drop a JSON file into <code>data/' + subjectId + '/</code> and push to GitHub to populate this subject automatically.</div>'}</div>`;
+    }
+
+    function renderSubtopicFilesView(subjectId, subtopicName) {
+      const meta = SUBJECT_META[subjectId];
+      const banks = MANIFEST.banks.filter(b => b.subject === subjectId && b.subtopic === subtopicName);
+
+      const list = banks.map(b => {
+        const done = Object.values(appState.answers).filter(a => a.bankId === b.id).length;
+        const left = Math.max(0, b.questionCount - done);
+        return `
+          <div class="card file-card">
+            <div class="file-card-left">
+              <div class="file-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg></div>
+              <div>
+                <div class="file-title">${b.title}</div>
+                <div class="file-meta">
+                  <span>${b.questionCount} MCQs (${done} done · ${left} left)</span> ·
+                  <span>v${b.version}</span>
+                  ${(b.tags || []).map(t => `<span class="tag-pill">${t}</span>`).join("")}
+                </div>
+              </div>
+            </div>
+            <button class="btn btn-primary btn-sm" onclick="startBankSession('${b.id}')">Start Practice →</button>
+          </div>`;
+      }).join("");
+
+      return `
+        <div class="breadcrumbs">
+          <span class="breadcrumb-link" onclick="navigateTo('dashboard')">Dashboard</span> /
+          <span class="breadcrumb-link" onclick="navigateTo('subject', '${subjectId}')">${meta.name}</span> /
+          <span class="breadcrumb-current">${subtopicName}</span>
+        </div>
+        <div class="page-header">
+          <div><h2 class="page-title">${subtopicName}</h2><p class="page-subtitle">${banks.length} JSON question bank(s)</p></div>
+          <button class="btn btn-secondary" onclick="navigateTo('subject', '${subjectId}')">← All ${meta.name} Topics</button>
+        </div>
+        <div class="file-list" style="margin-top:20px;">${list}</div>`;
+    }
+
+    /* ==========================================================================
+       6. BUILT-IN INTERACTIVE MCQ PLAYER
+       ========================================================================== */
+    async function startBankSession(bankId, mode = "tutor") {
+      const bank = await fetchBank(bankId);
+      if (!bank || !bank.questions || !bank.questions.length) {
+        alert("Could not load JSON bank: " + bankId);
+        return;
+      }
+      appState.lastBankId = bankId;
+      saveState();
+
+      activeSession = {
+        title: bank.title,
+        subjectId: bank.subject,
+        subtopicName: bank.subtopic,
+        mode,
+        idx: 0,
+        submitted: false,
+        questions: bank.questions.map(q => ({ ...q, bankId: bank.id, subject: bank.subject }))
+      };
+      navigateTo("player", bank.subject, bank.subtopic);
+    }
+
+    function resumeRecentSession() {
+      if (appState.lastBankId) startBankSession(appState.lastBankId);
+      else if (MANIFEST.banks.length) startBankSession(MANIFEST.banks[0].id);
+      else navigateTo("subjects");
+    }
+
+    function renderPlayerView() {
+      if (!activeSession || !activeSession.questions.length) return renderDashboardView();
+      const q = activeSession.questions[activeSession.idx];
+      const ans = appState.answers[q.id];
+      const isFlagged = Boolean(appState.flagged[q.id]);
+      const showFeedback = Boolean(ans) && (activeSession.mode === "tutor" || activeSession.submitted);
+      const letters = ["A", "B", "C", "D", "E", "F"];
+
+      const choicesHtml = q.choices.map((ch, i) => {
+        let cls = "choice-btn";
+        if (showFeedback) {
+          if (i === q.answer) cls += " correct";
+          else if (ans && ans.selected === i) cls += " wrong";
+        } else if (ans && ans.selected === i) {
+          cls += " current";
+        }
+        return `<button class="${cls}" onclick="selectAnswer(${i})">
+          <span class="choice-letter">${letters[i] || i + 1}</span>
+          <span>${ch}</span>
+        </button>`;
+      }).join("");
+
+      const navPills = activeSession.questions.map((item, idx) => {
+        const a = appState.answers[item.id];
+        let cls = "q-pill";
+        if (idx === activeSession.idx) cls += " current";
+        if (a && (activeSession.mode === "tutor" || activeSession.submitted)) {
+          cls += a.correct ? " is-correct" : " is-wrong";
+        }
+        if (appState.flagged[item.id]) cls += " is-flagged";
+        return `<button class="${cls}" onclick="jumpToQuestion(${idx})">${idx + 1}</button>`;
+      }).join("");
+
+      return `
+        <div class="breadcrumbs">
+          <span class="breadcrumb-link" onclick="navigateTo('dashboard')">Dashboard</span> /
+          <span class="breadcrumb-current">${activeSession.title}</span>
+        </div>
+        <div class="player-shell">
+          <section class="card q-card">
+            <div class="q-topbar">
+              <strong>Question ${activeSession.idx + 1} of ${activeSession.questions.length}</strong>
+              <div style="display:flex;gap:8px;">
+                <button class="btn btn-secondary btn-sm flag-btn ${isFlagged ? "flagged" : ""}" onclick="toggleFlagCurrent()">
+                  ${isFlagged ? "★ Flagged" : "☆ Flag"}
+                </button>
+                <button class="btn btn-secondary btn-sm" onclick="navigateTo('dashboard')">Exit</button>
+              </div>
+            </div>
+            <div class="q-stem">${q.stem}</div>
+            <div class="choices-list">${choicesHtml}</div>
+            ${showFeedback ? `<div class="explanation-box"><strong>Explanation:</strong> ${q.explanation || "No explanation provided."}</div>` : ""}
+            <div class="form-group">
+              <label for="qNoteInput" style="color:var(--text-secondary);">Personal Study Note (auto-saved)</label>
+              <textarea id="qNoteInput" class="note-box" placeholder="Add a clinical pearl or reminder for this question..." oninput="saveCurrentNote(this.value)">${appState.notes[q.id] || ""}</textarea>
+            </div>
+            <div style="display:flex;justify-content:space-between;gap:10px;">
+              <button class="btn btn-secondary" onclick="jumpToQuestion(${activeSession.idx - 1})" ${activeSession.idx === 0 ? "disabled" : ""}>← Previous</button>
+              ${activeSession.mode === "exam" && !activeSession.submitted && activeSession.idx === activeSession.questions.length - 1
+                ? `<button class="btn btn-primary" onclick="activeSession.submitted=true;renderCurrentView();">Submit Exam</button>`
+                : `<button class="btn btn-primary" onclick="jumpToQuestion(${activeSession.idx + 1})" ${activeSession.idx === activeSession.questions.length - 1 ? "disabled" : ""}>Next →</button>`
+              }
+            </div>
+          </section>
+
+          <aside class="card q-nav-panel">
+            <div style="font-size:13px;font-weight:600;">Question Navigator</div>
+            <div class="q-nav-grid">${navPills}</div>
+            <button class="btn btn-secondary btn-sm" onclick="clearSessionAnswers()">Reset This Set</button>
+          </aside>
+        </div>`;
+    }
+
+    function selectAnswer(choiceIdx) {
+      const q = activeSession.questions[activeSession.idx];
+      appState.answers[q.id] = {
+        selected: choiceIdx,
+        correct: choiceIdx === q.answer,
+        subject: q.subject,
+        bankId: q.bankId,
+        date: todayStr()
+      };
+      saveState();
+      renderCurrentView();
+    }
+
+    function toggleFlagCurrent() {
+      const q = activeSession.questions[activeSession.idx];
+      if (appState.flagged[q.id]) delete appState.flagged[q.id];
+      else appState.flagged[q.id] = { bankId: q.bankId, subject: q.subject, stemPreview: q.stem.slice(0, 95) + "..." };
+      saveState();
+      renderCurrentView();
+    }
+
+    function saveCurrentNote(val) {
+      const q = activeSession.questions[activeSession.idx];
+      if (val.trim()) appState.notes[q.id] = val;
+      else delete appState.notes[q.id];
+      saveState();
+    }
+
+    function jumpToQuestion(idx) {
+      if (idx < 0 || idx >= activeSession.questions.length) return;
+      activeSession.idx = idx;
+      renderCurrentView();
+    }
+
+    function clearSessionAnswers() {
+      if (!confirm("Clear your saved answers for the questions in this session?")) return;
+      activeSession.questions.forEach(q => delete appState.answers[q.id]);
+      activeSession.submitted = false;
+      saveState();
+      renderCurrentView();
+    }
+
+    /* ==========================================================================
+       7. UPDATES, TRACKERS, FLAGGED, MOCKS & SETTINGS VIEWS
+       ========================================================================== */
+    function renderUpdatesView() {
+      const rows = MANIFEST.updates.map(u => `
+        <div class="update-row" onclick="if('${u.bankId}') startBankSession('${u.bankId}')">
+          <span class="status-badge badge-${u.type}">${u.type}</span>
+          <span class="update-title">${u.title}</span>
+          <span class="update-meta"><span>${u.date}</span><span>${u.version}</span></span>
+        </div>`).join("");
+      return `
+        <div class="page-header">
+          <div><h2 class="page-title">Recent File Updates & Changelog</h2><p class="page-subtitle">Automatically rebuilt by GitHub Actions whenever you push a JSON file.</p></div>
+          <span class="version-pill">↻ ${MANIFEST.version} Live</span>
+        </div>
+        <div class="card updates-card" style="margin-top:20px;">${rows}</div>`;
+    }
+
+    function renderTrackersView() {
+      const m = getOverallMetrics();
+      const rows = Object.keys(SUBJECT_META).map(id => {
+        const st = getSubjectStats(id);
+        return `
+          <div style="display:flex;flex-direction:column;gap:6px;">
+            <div style="display:flex;justify-content:space-between;font-size:13.5px;">
+              <strong>${SUBJECT_META[id].name}</strong>
+              <span style="color:var(--text-secondary)">${st.solved}/${st.total} done · ${st.undone} left (${st.pct}%) · Avg ${st.avgScore}%</span>
+            </div>
+            <div class="progress-bar-track"><div class="progress-bar-fill" style="width:${st.pct}%"></div></div>
+          </div>`;
+      }).join("");
+      return `
+        <div class="page-header"><div><h2 class="page-title">Trackers & Analytics</h2><p class="page-subtitle">${m.totalSolved} solved · ${m.totalUndone} undone · ${m.avgScore}% accuracy</p></div></div>
+        <div class="card panel-card" style="margin-top:20px;"><h3 class="section-title">Live Subject Breakdown</h3>${rows}</div>`;
+    }
+
+    function renderFlaggedView() {
+      const entries = Object.entries(appState.flagged);
+      if (!entries.length) {
+        return `
+          <div class="page-header"><div><h2 class="page-title">Flagged & Bookmarks</h2><p class="page-subtitle">0 flagged questions.</p></div></div>
+          <div class="card empty-state" style="margin-top:20px;">Flag any question while practicing and it will appear here for one-click review.</div>`;
+      }
+      const rows = entries.map(([qId, info]) => `
+        <div class="card file-card">
+          <div class="file-card-left">
+            <div>
+              <div class="file-title" style="font-size:14px;">${info.stemPreview}</div>
+              <div class="file-meta"><span class="tag-pill">${SUBJECT_META[info.subject]?.name || info.subject}</span></div>
+            </div>
+          </div>
+          <button class="btn btn-secondary btn-sm" onclick="startBankSession('${info.bankId}')">Open Bank →</button>
+        </div>`).join("");
+      return `
+        <div class="page-header">
+          <div><h2 class="page-title">Flagged & Bookmarks</h2><p class="page-subtitle">${entries.length} questions marked for review across all subjects.</p></div>
+          <button class="btn btn-primary" onclick="launchFlaggedReview()">Review All Flagged (${entries.length}) →</button>
+        </div>
+        <div class="file-list" style="margin-top:20px;">${rows}</div>`;
+    }
+
+    async function launchFlaggedReview() {
+      const bankIds = [...new Set(Object.values(appState.flagged).map(f => f.bankId))];
+      const qs = [];
+      for (const bid of bankIds) {
+        const bank = await fetchBank(bid);
+        if (bank) bank.questions.forEach(q => { if (appState.flagged[q.id]) qs.push({ ...q, bankId: bid, subject: bank.subject }); });
+      }
+      if (!qs.length) return;
+      activeSession = { title: "Flagged Questions Review", mode: "tutor", idx: 0, submitted: false, questions: qs };
+      navigateTo("player");
+    }
+
+    function renderMocksView() {
+      return `
+        <div class="page-header">
+          <div><h2 class="page-title">Mock Exams</h2><p class="page-subtitle">Generate a live timed mock exam pulling questions across all your JSON files.</p></div>
+          <button class="btn btn-primary" onclick="openCustomSessionModal()">+ Configure Mock Exam</button>
+        </div>
+        <div class="card empty-state" style="margin-top:20px;">
+          <h3 style="color:var(--text-primary);margin-bottom:6px;">Cross-Subject Timed Mock Ready</h3>
+          <p style="max-width:460px;margin:0 auto 16px;">Pulls live questions from all 6 subjects in Exam Mode (answers revealed after submission).</p>
+          <button class="btn btn-primary" onclick="launchQuickMock()">Start Mixed Mock Exam Now →</button>
+        </div>`;
+    }
+
+    async function launchQuickMock() {
+      const qs = [];
+      for (const b of MANIFEST.banks) {
+        const bank = await fetchBank(b.id);
+        if (bank) bank.questions.forEach(q => qs.push({ ...q, bankId: b.id, subject: b.subject }));
+      }
+      qs.sort(() => Math.random() - 0.5);
+      activeSession = { title: "Mixed Mock Exam", mode: "exam", idx: 0, submitted: false, questions: qs };
+      navigateTo("player");
+    }
+
+    function renderSettingsView() {
+      return `
+        <div class="page-header"><div><h2 class="page-title">Profile & Hub Settings</h2><p class="page-subtitle">Customize your study targets and manage local progress.</p></div></div>
+        <div class="settings-grid">
+          <div class="card panel-card">
+            <h3 class="section-title">Preferences</h3>
+            <div class="form-group"><label>Display Name</label><input id="setUserName" class="form-control" value="${appState.userName}" /></div>
+            <div class="form-group"><label>Daily Question Goal</label><input id="setDailyGoal" type="number" min="5" max="500" class="form-control" value="${appState.dailyGoal}" /></div>
+            <button class="btn btn-primary" onclick="saveSettings()">Save Preferences</button>
+          </div>
+          <div class="card panel-card">
+            <h3 class="section-title">Data & Sync</h3>
+            <p class="subject-meta">Manifest version: <strong>${MANIFEST.version}</strong> (${MANIFEST.banks.length} JSON banks loaded).</p>
+            <button class="btn btn-secondary" onclick="appState.lastSeenUpdateId='old';saveState();refreshUpdateIndicators();navigateTo('dashboard');">Test "New Files Added" Banner</button>
+            <button class="btn btn-danger" onclick="if(confirm('Reset all local answers, notes, and flags?')){localStorage.removeItem(APP_CONFIG.storageKey);appState=loadState();syncChrome();refreshUpdateIndicators();navigateTo('dashboard');}">Reset Local Progress</button>
+          </div>
+        </div>`;
+    }
+
+    function saveSettings() {
+      appState.userName = document.getElementById("setUserName").value.trim() || APP_CONFIG.defaultUserName;
+      appState.dailyGoal = Math.max(5, parseInt(document.getElementById("setDailyGoal").value, 10) || APP_CONFIG.defaultDailyGoal);
+      saveState(); syncChrome(); alert("Preferences saved!");
+    }
+
+    /* ==========================================================================
+       8. SEARCH & CUSTOM SESSION BUILDER
+       ========================================================================== */
+    function openSearchModal() {
+      document.getElementById("searchModal").classList.add("open");
+      const inp = document.getElementById("globalSearchInput");
+      inp.value = ""; renderSearchResults(""); setTimeout(() => inp.focus(), 30);
+    }
+    function closeSearchModal() { document.getElementById("searchModal").classList.remove("open"); }
+
+    function renderSearchResults(q) {
+      const query = q.trim().toLowerCase();
+      const list = document.getElementById("searchResultsList");
+      const res = [];
+      Object.entries(SUBJECT_META).forEach(([id, m]) => {
+        if (!query || m.name.toLowerCase().includes(query))
+          res.push({ type: "Subject", title: m.name, meta: "View subtopics", action: () => navigateTo("subject", id) });
+      });
+      MANIFEST.banks.forEach(b => {
+        const match = !query || b.title.toLowerCase().includes(query) || b.subtopic.toLowerCase().includes(query) || (b.tags || []).some(t => t.toLowerCase().includes(query));
+        if (match) res.push({ type: "JSON Bank", title: b.title, meta: `${SUBJECT_META[b.subject]?.name} › ${b.subtopic} (${b.questionCount} Qs)`, action: () => startBankSession(b.id) });
+      });
+      list.innerHTML = res.slice(0, 14).map((r, i) => `
+        <div class="search-result-item" data-i="${i}">
+          <div><div style="font-size:14px;font-weight:600;">${r.title}</div><div style="font-size:12px;color:var(--text-secondary);">${r.meta}</div></div>
+          <span class="tag-pill">${r.type}</span>
+        </div>`).join("") || `<div class="empty-state" style="padding:24px;">No matches found.</div>`;
+      list.querySelectorAll(".search-result-item").forEach((el, i) => el.onclick = () => { closeSearchModal(); res[i].action(); });
+    }
+
+    function openCustomSessionModal() {
+      const sel = document.getElementById("csSubject");
+      sel.innerHTML = `<option value="all">All 6 Subjects (Mixed)</option>` +
+        Object.entries(SUBJECT_META).map(([id, m]) => `<option value="${id}">${m.name}</option>`).join("");
+      document.getElementById("customSessionModal").classList.add("open");
+    }
+    function closeCustomSessionModal() { document.getElementById("customSessionModal").classList.remove("open"); }
+
+    async function launchCustomSession() {
+      const subj = document.getElementById("csSubject").value;
+      const filter = document.getElementById("csFilter").value;
+      const mode = document.getElementById("csMode").value;
+      const targetBanks = subj === "all" ? MANIFEST.banks : MANIFEST.banks.filter(b => b.subject === subj);
+      const qs = [];
+      for (const b of targetBanks) {
+        const bank = await fetchBank(b.id);
+        if (!bank) continue;
+        bank.questions.forEach(q => {
+          const ans = appState.answers[q.id];
+          if (filter === "undone" && ans) return;
+          if (filter === "flagged" && !appState.flagged[q.id]) return;
+          if (filter === "incorrect" && (!ans || ans.correct)) return;
+          qs.push({ ...q, bankId: b.id, subject: b.subject });
+        });
+      }
+      closeCustomSessionModal();
+      if (!qs.length) { alert("No questions match that filter yet!"); return; }
+      activeSession = { title: "Custom Session", mode, idx: 0, submitted: false, questions: qs };
+      navigateTo("player");
+    }
+
+    /* ==========================================================================
+       9. INIT & CHROME
+       ========================================================================== */
+    const sidebarEl = document.getElementById("sidebar");
+    const backdropEl = document.getElementById("sidebarBackdrop");
+    document.getElementById("mobileMenuBtn").onclick = () => { sidebarEl.classList.add("open"); backdropEl.classList.add("open"); };
+    function closeMobileDrawer() { sidebarEl.classList.remove("open"); backdropEl.classList.remove("open"); }
+    backdropEl.onclick = closeMobileDrawer;
+
+    document.addEventListener("keydown", e => {
+      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") { e.preventDefault(); openSearchModal(); }
+      else if (e.key === "Escape") { closeSearchModal(); closeCustomSessionModal(); closeMobileDrawer(); }
+    });
+
+    function syncChrome() {
+      const initials = appState.userName.slice(0, 2).toUpperCase();
+      document.getElementById("sidebarProfileName").textContent = appState.userName;
+      document.getElementById("sidebarAvatar").textContent = initials;
+      document.getElementById("mobileAvatar").textContent = initials;
+      document.getElementById("sidebarSyncText").textContent = `Auto-Sync: ${MANIFEST.version}`;
+    }
+
+    (async function boot() {
+      await loadManifest();
+      syncChrome();
+      refreshUpdateIndicators();
+      renderCurrentView();
+    })();
+  </script>
+</body>
+</html>

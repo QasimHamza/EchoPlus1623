@@ -1,0 +1,55 @@
+{
+  "id": "ped-anemia-thalassemia",
+  "subject": "pediatrics",
+  "subtopic": "Pediatric Hematology",
+  "title": "Anemia & Thalassemia MCQs",
+  "description": "Iron deficiency, beta-thalassemia major/minor, G6PD, and sickle cell crises.",
+  "tags": [
+    "High-Yield",
+    "RBC",
+    "Hematology"
+  ],
+  "version": "1.2.0",
+  "updatedAt": "2026-12-21T10:00:00Z",
+  "questions": [
+    {
+      "id": "ped-an-001",
+      "stem": "A 14-month-old boy presents with pallor and irritability. He drinks 1.2 liters of whole cow's milk daily. Labs show Hb 8.2 g/dL, MCV 62 fL, RDW 19%, and Mentzer index > 13. What is the most likely diagnosis?",
+      "choices": [
+        "Beta-thalassemia trait",
+        "Iron deficiency anemia",
+        "Lead poisoning",
+        "Anemia of chronic disease",
+        "Hereditary spherocytosis"
+      ],
+      "answer": 1,
+      "explanation": "Excessive cow's milk intake in toddlers causes iron deficiency anemia due to low iron content and occult GI blood loss. A high RDW and Mentzer index (MCV/RBC) > 13 strongly favor iron deficiency over thalassemia trait."
+    },
+    {
+      "id": "ped-an-002",
+      "stem": "A 9-month-old infant presents with severe pallor, hepatosplenomegaly, and frontal bossing. Skull X-ray demonstrates a 'hair-on-end' appearance. Hemoglobin electrophoresis is most likely to show:",
+      "choices": [
+        "Elevated HbA and absent HbF",
+        "Markedly elevated HbF with absent or markedly reduced HbA",
+        "Predominant HbS with normal HbA2",
+        "Elevated HbH (four beta chains)",
+        "Normal electrophoresis"
+      ],
+      "answer": 1,
+      "explanation": "Beta-thalassemia major presents after 6 months of age as HbF declines and beta-globin chains fail to synthesize, leading to markedly elevated HbF, ineffective erythropoiesis, and extramedullary hematopoiesis ('hair-on-end' skull)."
+    },
+    {
+      "id": "ped-an-003",
+      "stem": "A 6-year-old boy develops dark urine and jaundice 24 hours after eating fava beans. Peripheral smear shows bite cells and Heinz bodies. Which enzyme is deficient?",
+      "choices": [
+        "Pyruvate kinase",
+        "Glucose-6-phosphate dehydrogenase (G6PD)",
+        "Hexokinase",
+        "Glutathione synthetase",
+        "Ferrochelatase"
+      ],
+      "answer": 1,
+      "explanation": "G6PD deficiency is an X-linked disorder causing episodic intravascular hemolysis triggered by oxidative stress (fava beans, sulfa drugs, antimalarials, infections). Precipitated hemoglobin forms Heinz bodies, which splenic macrophages remove to leave bite cells."
+    }
+  ]
+}
