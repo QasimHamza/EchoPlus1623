@@ -1,0 +1,28 @@
+{
+  "id": "ortho-upper-limb",
+  "subject": "orthopedics",
+  "subtopic": "Fractures & Trauma",
+  "title": "Upper Limb & Nerve Injuries",
+  "description": "Humeral shaft fractures, supracondylar fractures, Colles/Smith, and scaphoid.",
+  "tags": [
+    "Trauma",
+    "Nerves"
+  ],
+  "version": "1.1.8",
+  "updatedAt": "2026-12-18T12:00:00Z",
+  "questions": [
+    {
+      "id": "or-tr-001",
+      "stem": "A 30-year-old man sustains a mid-shaft humeral fracture after a fall. On exam, he cannot extend his wrist or MCP joints and has sensory loss over the first dorsal web space. Which nerve is injured?",
+      "choices": [
+        "Axillary nerve",
+        "Median nerve",
+        "Ulnar nerve",
+        "Radial nerve",
+        "Musculocutaneous nerve"
+      ],
+      "answer": 3,
+      "explanation": "The radial nerve runs directly in the spiral groove of the mid-shaft humerus. Injury produces wrist drop and sensory loss over the dorsal first web space."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "im-cardiology-acs",
+  "subject": "internal-medicine",
+  "subtopic": "Cardiology",
+  "title": "ACS, Heart Failure & ECG MCQs",
+  "description": "STEMI/NSTEMI management, heart failure pharmacology, and arrhythmias.",
+  "tags": [
+    "ECG",
+    "High-Yield",
+    "Cardiology"
+  ],
+  "version": "1.1.9",
+  "updatedAt": "2026-12-20T15:30:00Z",
+  "questions": [
+    {
+      "id": "im-ca-001",
+      "stem": "A 62-year-old man presents with crushing substernal chest pain for 45 minutes. ECG shows ST-segment elevation in leads II, III, and aVF. His blood pressure is 84/52 mmHg with clear lungs and elevated JVP. Which medication should be AVOIDED?",
+      "choices": [
+        "Aspirin",
+        "Unfractionated heparin",
+        "Sublingual nitroglycerin",
+        "Normal saline bolus",
+        "Clopidogrel"
+      ],
+      "answer": 2,
+      "explanation": "Inferior STEMI (II, III, aVF) with hypotension, clear lungs, and elevated JVP indicates right ventricular infarction. RV infarcts are preload-dependent, so nitrates (nitroglycerin) can cause profound hypotension and must be avoided."
+    },
+    {
+      "id": "im-ca-002",
+      "stem": "Which of the following medications has been proven to reduce mortality in patients with HFrEF (EF < 40%)?",
+      "choices": [
+        "Furosemide",
+        "Digoxin",
+        "Empagliflozin",
+        "Amlodipine",
+        "Diltiazem"
+      ],
+      "answer": 2,
+      "explanation": "SGLT2 inhibitors (empagliflozin, dapagliflozin) are one of the four pillars of GDMT for HFrEF alongside ARNI/ACEi, evidence-based beta-blockers, and MRAs. Loop diuretics and digoxin improve symptoms/hospitalizations but do not reduce mortality."
+    }
+  ]
+}

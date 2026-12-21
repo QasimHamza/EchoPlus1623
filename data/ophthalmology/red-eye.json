@@ -1,0 +1,28 @@
+{
+  "id": "oph-red-eye",
+  "subject": "ophthalmology",
+  "subtopic": "Red Eye & Cornea",
+  "title": "Differential of Acute Red Eye",
+  "description": "Acute angle-closure glaucoma, anterior uveitis, keratitis, and conjunctivitis.",
+  "tags": [
+    "Red Eye",
+    "Emergencies"
+  ],
+  "version": "1.1.3",
+  "updatedAt": "2026-12-16T11:00:00Z",
+  "questions": [
+    {
+      "id": "op-re-001",
+      "stem": "A 68-year-old woman develops sudden severe right eye pain, blurred vision with halos around lights, nausea, and a mid-dilated fixed pupil with a hazy cornea. What is the most likely diagnosis?",
+      "choices": [
+        "Viral conjunctivitis",
+        "Acute angle-closure glaucoma",
+        "Central retinal artery occlusion",
+        "Episcleritis",
+        "Allergic conjunctivitis"
+      ],
+      "answer": 1,
+      "explanation": "Acute angle-closure glaucoma is an ophthalmic emergency presenting with severe ocular pain, halos, nausea/vomiting, corneal edema, a mid-dilated non-reactive pupil, and markedly elevated intraocular pressure."
+    }
+  ]
+}

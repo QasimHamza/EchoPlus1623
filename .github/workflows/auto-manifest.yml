@@ -1,0 +1,93 @@
+name: Auto-Update MedHub Manifest
+
+on:
+  push:
+    branches: [ main, master ]
+    paths:
+      - 'data/**/*.json'
+      - '!data/manifest.json'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-manifest:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Scan data/*.json and rebuild data/manifest.json
+        run: |
+          python3 - <<'PY'
+          import glob, json, os, subprocess
+          from datetime import datetime, timezone
+
+          banks = []
+          for fp in sorted(glob.glob("data/**/*.json", recursive=True)):
+              if os.path.basename(fp) == "manifest.json":
+                  continue
+              with open(fp, "r", encoding="utf-8") as f:
+                  data = json.load(f)
+
+              # Get last git commit date for this file (fallback to now)
+              try:
+                  git_date = subprocess.check_output(
+                      ["git", "log", "-1", "--format=%cI", "--", fp],
+                      text=True
+                  ).strip()
+              except Exception:
+                  git_date = ""
+
+              updated_at = data.get("updatedAt") or git_date or datetime.now(timezone.utc).isoformat()
+              banks.append({
+                  "id": data.get("id") or os.path.splitext(os.path.basename(fp))[0],
+                  "subject": data.get("subject", "pediatrics"),
+                  "subtopic": data.get("subtopic", "General"),
+                  "title": data.get("title", os.path.basename(fp)),
+                  "description": data.get("description", ""),
+                  "tags": data.get("tags", []),
+                  "version": data.get("version", "1.0.0"),
+                  "updatedAt": updated_at,
+                  "questionCount": len(data.get("questions", [])),
+                  "path": "./" + fp.replace("\\", "/")
+              })
+
+          # Sort newest first for Recent File Updates
+          sorted_by_date = sorted(banks, key=lambda b: b["updatedAt"], reverse=True)
+          updates = []
+          for b in sorted_by_date[:25]:
+              date_short = b["updatedAt"][:10]
+              subj_label = b["subject"].replace("-", " ").title()
+              updates.append({
+                  "id": f"upd-{b['id']}-{b['version']}-{b['questionCount']}",
+                  "type": "ADDED" if b["version"].startswith("1.0") else "REVISED",
+                  "title": f"{subj_label}: {b['title']} ({b['questionCount']} Qs)",
+                  "date": date_short,
+                  "version": "v" + b["version"].lstrip("v"),
+                  "bankId": b["id"]
+              })
+
+          now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+          manifest = {
+              "generatedAt": now_iso,
+              "version": updates[0]["version"] if updates else "v1.0.0",
+              "banks": banks,
+              "updates": updates
+          }
+
+          with open("data/manifest.json", "w", encoding="utf-8") as f:
+              json.dump(manifest, f, indent=2, ensure_ascii=False)
+          print(f"Rebuilt data/manifest.json with {len(banks)} banks.")
+          PY
+
+      - name: Commit updated manifest.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/manifest.json
+          git diff --staged --quiet || git commit -m "chore: auto-update data/manifest.json"
+          git push

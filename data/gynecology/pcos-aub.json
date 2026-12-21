@@ -1,0 +1,28 @@
+{
+  "id": "gyn-pcos-aub",
+  "subject": "gynecology",
+  "subtopic": "Reproductive Endocrinology",
+  "title": "PCOS, Amenorrhea & AUB",
+  "description": "Rotterdam criteria, primary/secondary amenorrhea workup, and PALM-COEIN.",
+  "tags": [
+    "PCOS",
+    "AUB"
+  ],
+  "version": "1.1.5",
+  "updatedAt": "2026-12-19T09:00:00Z",
+  "questions": [
+    {
+      "id": "gyn-re-001",
+      "stem": "A 24-year-old woman presents with oligomenorrhea, hirsutism, and BMI of 31 kg/m². Pelvic ultrasound shows 14 peripheral follicles per ovary. She does not desire pregnancy at this time. What is the first-line pharmacologic therapy?",
+      "choices": [
+        "Letrozole",
+        "Combined oral contraceptive pills (COCPs)",
+        "Clomiphene citrate",
+        "GnRH agonist",
+        "Bromocriptine"
+      ],
+      "answer": 1,
+      "explanation": "In PCOS patients not seeking pregnancy, combined oral contraceptives are first-line to regulate menses, protect the endometrium from unopposed estrogen, and reduce hyperandrogenism."
+    }
+  ]
+}
