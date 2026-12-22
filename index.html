@@ -3010,6 +3010,10 @@
             <div class="hl-toolbar">
               <div class="hl-toolbar-left">
                 <span class="hl-label">Highlight</span>
+                <button type="button" class="hl-mode-btn ${hlTapMode ? "active" : ""}" onclick="toggleHlTapMode()" title="Tap whole phrases instead of dragging (great for iPad & iPhone)">
+                  ${hlTapMode ? "✎ Tap Mode: ON" : "✎ Tap Mode"}
+                </button>
+                ${hlTapMode ? `
                 <button type="button" class="hl-swatch ${hlActiveColor === 0 ? "active" : ""}" onclick="setHighlightColor(0)" title="Yellow highlighter">
                   <span class="hl-dot hl-dot-0"></span>Yellow
                 </button>
@@ -3018,10 +3022,7 @@
                 </button>
                 <button type="button" class="hl-swatch ${hlActiveColor === 2 ? "active" : ""}" onclick="setHighlightColor(2)" title="Pink highlighter">
                   <span class="hl-dot hl-dot-2"></span>Pink
-                </button>
-                <button type="button" class="hl-mode-btn ${hlTapMode ? "active" : ""}" onclick="toggleHlTapMode()" title="Tap whole phrases instead of dragging (great for iPad & iPhone)">
-                  ${hlTapMode ? "✎ Tap Mode: ON" : "✎ Tap Mode"}
-                </button>
+                </button>` : ""}
               </div>
               <div class="hl-toolbar-right">
                 ${countQuestionHighlights(q.id) > 0
