@@ -3,7 +3,16 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <meta name="theme-color" id="metaThemeColor" content="#FAF9F6" />
+  <meta name="theme-color" id="metaThemeColor" content="#E2E2E2" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Echo Plus" />
+  <link rel="apple-touch-icon" href="./icon-192.png" />
+  <script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
+  <script>
+    window.OneSignalDeferred = window.OneSignalDeferred || [];
+  </script>
   <title>Echo Plus — Medical MCQ Bank</title>
   <script>
     (function () {
@@ -12,7 +21,7 @@
         if (t === "dark" || t === "light") {
           document.documentElement.setAttribute("data-theme", t);
           var mc = document.getElementById("metaThemeColor");
-          if (mc) mc.setAttribute("content", t === "dark" ? "#12192B" : "#FAF9F6");
+          if (mc) mc.setAttribute("content", t === "dark" ? "#12192B" : "#E2E2E2");
         }
       } catch (e) {}
     })();
@@ -23,30 +32,30 @@
        ========================================================================== */
     :root {
       color-scheme: light;
-      --bg-page: #FAF9F6;
-      --bg-card: #FFFFFF;
-      --bg-subtle: #F5F4F0;
-      --bg-hover: #F2F0EB;
-      --bg-active-nav: #E6F7F5;
-      --bg-topbar: rgba(250, 249, 246, 0.94);
+      --bg-page: #E2E2E2;
+      --bg-card: #EDEDED;
+      --bg-subtle: #DADADA;
+      --bg-hover: #D4D4D4;
+      --bg-active-nav: rgba(87, 172, 220, 0.22);
+      --bg-topbar: rgba(226, 226, 226, 0.94);
 
-      --border-light: #EAEAEA;
-      --border-medium: #DFDDD6;
-      --shadow-sm: 0 1px 2px rgba(24, 24, 27, 0.04);
-      --shadow-md: 0 4px 12px rgba(24, 24, 27, 0.06);
-      --shadow-lg: 0 12px 32px rgba(24, 24, 27, 0.10);
+      --border-light: #CCCCCC;
+      --border-medium: #B8B8B8;
+      --shadow-sm: 0 1px 2px rgba(24, 24, 27, 0.06);
+      --shadow-md: 0 4px 12px rgba(24, 24, 27, 0.09);
+      --shadow-lg: 0 12px 32px rgba(24, 24, 27, 0.13);
 
-      --text-primary: #1A1A1A;
-      --text-secondary: #6B6B6B;
-      --text-muted: #9A9A9A;
-      --logo-color: #000000;
-      --ring-track: #F0EFEA;
+      --text-primary: #1E242B;
+      --text-secondary: #4E5863;
+      --text-muted: #6C7680;
+      --logo-color: #1A1A1A;
+      --ring-track: #CFCFCF;
 
-      --accent-amber: #0D9488;
-      --accent-amber-hover: #0F766E;
-      --accent-amber-soft: #E6F7F5;
-      --accent-amber-border: #99E2D9;
-      --accent-amber-text: #0F766E;
+      --accent-amber: #57ACDC;
+      --accent-amber-hover: #3F96C9;
+      --accent-amber-soft: rgba(87, 172, 220, 0.18);
+      --accent-amber-border: rgba(87, 172, 220, 0.48);
+      --accent-amber-text: #226B96;
       --accent-amber-ink: #FFFFFF;
       --accent-mint: #6EC1A3;
       --accent-mint-soft: #E8F7F1;
@@ -73,11 +82,11 @@
       --hl-active-ring: rgba(26, 26, 26, 0.14);
       --hl-clause-dash: rgba(184, 114, 8, 0.35);
 
-      /* Theme toggle pill colors (Day Mode active = soft amber/cream like reference) */
-      --theme-pill-bg: #F3F2EE;
-      --theme-active-bg: #FDEEC1;
-      --theme-active-ink: #9A5E06;
-      --theme-inactive-ink: #6B6B6B;
+      /* Theme toggle pill colors (Day Mode active = #57ACDC soft sky pill) */
+      --theme-pill-bg: #DADADA;
+      --theme-active-bg: #FFFFFF;
+      --theme-active-ink: #226B96;
+      --theme-inactive-ink: #4E5863;
 
       /* Student Highlighter Swatches */
       --hl-0-bg: #FFF1A8; --hl-0-border: #EBCB4D; --hl-0-ink: #3B3000; /* Yellow */
@@ -650,7 +659,7 @@
     .dash-hero {
       position: relative; overflow: hidden;
       padding: 28px 32px; border-radius: var(--radius-lg);
-      background: linear-gradient(120deg, #FFFDF7 0%, #FDF2DC 100%);
+      background: linear-gradient(120deg, #EFEFEF 0%, #DDE9F0 100%);
       border: 1px solid var(--border-light);
       box-shadow: var(--shadow-sm);
       display: flex; flex-direction: column; gap: 16px;
@@ -663,12 +672,12 @@
     .dash-hero-content { position: relative; z-index: 2; max-width: 560px; display: flex; flex-direction: column; gap: 10px; }
     .dash-hero-title { font-size: 24px; font-weight: 700; letter-spacing: -0.025em; line-height: 1.25; }
     .dash-hero-sub { font-size: 13.5px; color: var(--text-secondary); }
-    .dash-hero-progress { width: 100%; max-width: 380px; height: 8px; background: rgba(13, 148, 136, 0.14); border-radius: var(--radius-pill); overflow: hidden; margin: 4px 0 6px; }
+    .dash-hero-progress { width: 100%; max-width: 380px; height: 8px; background: rgba(87, 172, 220, 0.22); border-radius: var(--radius-pill); overflow: hidden; margin: 4px 0 6px; }
     [data-theme="dark"] .dash-hero-progress { background: rgba(255, 255, 255, 0.08); }
-    .dash-hero-progress-fill { height: 100%; background: #0D9488; border-radius: var(--radius-pill); transition: width 0.35s ease; }
+    .dash-hero-progress-fill { height: 100%; background: #57ACDC; border-radius: var(--radius-pill); transition: width 0.35s ease; }
     .dash-hero-watermark {
       position: absolute; right: 24px; bottom: -18px; width: 190px; height: 190px;
-      color: #F5A623; opacity: 0.16; pointer-events: none; z-index: 1;
+      color: #57ACDC; opacity: 0.20; pointer-events: none; z-index: 1;
     }
     [data-theme="dark"] .dash-hero-watermark { color: #9FB0C5; opacity: 0.12; }
 
@@ -693,7 +702,8 @@
     .focus-row { display: flex; flex-direction: column; gap: 5px; }
     .focus-row-top { display: flex; justify-content: space-between; font-size: 12.5px; font-weight: 600; }
     .focus-bar-track { width: 100%; height: 7px; background: var(--bg-subtle); border-radius: var(--radius-pill); overflow: hidden; }
-    .focus-bar-fill { height: 100%; background: #0D9488; border-radius: var(--radius-pill); }
+    .focus-bar-fill { height: 100%; background: #57ACDC; border-radius: var(--radius-pill); }
+    [data-theme="dark"] .focus-bar-fill { background: #0D9488; }
 
     .today-spark-wrap { flex: 1; display: flex; align-items: flex-end; justify-content: center; padding-top: 6px; }
     .today-spark-wrap svg { width: 100%; height: 96px; }
@@ -1046,6 +1056,7 @@
       idbStore: "kv",
       defaultUserName: "Doctor",
       defaultDailyGoal: 50,
+      oneSignalAppId: "YOUR_ONESIGNAL_APP_ID", // Paste your OneSignal App ID here
       backupReminderChanges: 25,
       backupReminderDays: 6,
       navChunkSize: 50
@@ -1198,7 +1209,7 @@
       const theme = mode === "dark" ? "dark" : "light";
       document.documentElement.setAttribute("data-theme", theme);
       const mc = document.getElementById("metaThemeColor");
-      if (mc) mc.setAttribute("content", theme === "dark" ? "#12192B" : "#FAF9F6");
+      if (mc) mc.setAttribute("content", theme === "dark" ? "#12192B" : "#E2E2E2");
       if (persist) {
         try { localStorage.setItem(APP_CONFIG.themeStorageKey, theme); } catch {}
       }
@@ -2209,7 +2220,7 @@
         <div class="today-ring-wrap">
           <svg viewBox="0 0 100 100">
             <circle cx="50" cy="50" r="${r}" fill="none" stroke="var(--ring-track)" stroke-width="9"></circle>
-            <circle cx="50" cy="50" r="${r}" fill="none" stroke="#0D9488" stroke-width="9" stroke-linecap="round" stroke-dasharray="${c}" stroke-dashoffset="${offset}"></circle>
+            <circle cx="50" cy="50" r="${r}" fill="none" stroke="var(--accent-amber)" stroke-width="9" stroke-linecap="round" stroke-dasharray="${c}" stroke-dashoffset="${offset}"></circle>
           </svg>
           <div class="today-ring-label">
             <div class="today-ring-pct">${pct}%</div>
@@ -2231,9 +2242,9 @@
       const last = pts[pts.length - 1];
       return `
         <svg viewBox="0 0 ${w} ${h}" preserveAspectRatio="none">
-          <polygon points="${area}" fill="rgba(13, 148, 136, 0.14)"></polygon>
-          <polyline fill="none" stroke="#0D9488" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" points="${line}"></polyline>
-          <circle cx="${last[0].toFixed(1)}" cy="${last[1].toFixed(1)}" r="4" fill="#0D9488"></circle>
+          <polygon points="${area}" fill="var(--accent-amber-soft)"></polygon>
+          <polyline fill="none" stroke="var(--accent-amber)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" points="${line}"></polyline>
+          <circle cx="${last[0].toFixed(1)}" cy="${last[1].toFixed(1)}" r="4" fill="var(--accent-amber)"></circle>
         </svg>`;
     }
 
@@ -3355,6 +3366,22 @@
             </div>
           </div>
 
+          <!-- Offline PWA & Push Notifications -->
+          <div class="card panel-card full-span">
+            <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
+              <h3 class="section-title">Offline App (PWA) &amp; Push Notifications</h3>
+              <span class="version-pill" id="pwaCacheBadge">Offline Ready</span>
+            </div>
+            <p class="helper-text">
+              Install Echo Plus to your phone or iPad Home Screen to solve MCQs offline without Wi-Fi. Enable notifications to get a phone alert whenever a new question bank is pushed to GitHub.
+              *(On iPhone/iPad, tap Share → Add to Home Screen first so iOS allows web push notifications.)*
+            </p>
+            <div class="btn-row">
+              <button class="btn btn-primary" onclick="requestPushNotifications()">🔔 Enable Push Notifications</button>
+              <button class="btn btn-secondary" onclick="refreshOfflineCache()">↻ Refresh Offline Cache</button>
+            </div>
+          </div>
+
           <!-- Diagnostics & Reset -->
           <div class="card panel-card full-span">
             <h3 class="section-title">Diagnostics & Reset</h3>
@@ -3564,6 +3591,70 @@
         syncEl.classList.remove("warn");
       }
     }
+
+    /* ==========================================================================
+       14. PWA SERVICE WORKER & ONESIGNAL WEB PUSH
+       ========================================================================== */
+    function initServiceWorker() {
+      if (!("serviceWorker" in navigator)) return;
+      window.addEventListener("load", () => {
+        navigator.serviceWorker.register("./sw.js").then(reg => {
+          const badge = document.getElementById("pwaCacheBadge");
+          if (badge) badge.textContent = "Offline Ready";
+        }).catch(err => console.warn("SW registration skipped:", err));
+      });
+    }
+
+    async function refreshOfflineCache() {
+      if (!("serviceWorker" in navigator)) {
+        showToast("Offline caching is not supported in this browser.");
+        return;
+      }
+      showToast("Updating offline question bank cache...");
+      try {
+        const cache = await caches.open("echo-plus-offline-v1");
+        const urls = ["./", "./index.html", "./manifest.webmanifest", "./data/manifest.json"];
+        if (MANIFEST && Array.isArray(MANIFEST.banks)) {
+          MANIFEST.banks.forEach(b => { if (b.path) urls.push(b.path); });
+        }
+        await Promise.allSettled(urls.map(u => fetch(u, { cache: "no-store" }).then(r => { if (r.ok) return cache.put(u, r); })));
+        showToast("Offline cache updated! All banks are ready without Wi-Fi.");
+      } catch {
+        showToast("Could not refresh cache — check your internet connection.");
+      }
+    }
+
+    function initOneSignal() {
+      const appId = APP_CONFIG.oneSignalAppId;
+      if (!appId || appId === "YOUR_ONESIGNAL_APP_ID") return;
+      window.OneSignalDeferred.push(async function (OneSignal) {
+        await OneSignal.init({
+          appId: appId,
+          allowLocalhostAsSecureOrigin: true,
+          serviceWorkerParam: { scope: "./" },
+          serviceWorkerPath: "OneSignalSDKWorker.js"
+        });
+      });
+    }
+
+    function requestPushNotifications() {
+      const appId = APP_CONFIG.oneSignalAppId;
+      if (!appId || appId === "YOUR_ONESIGNAL_APP_ID") {
+        showToast("Add your OneSignal App ID in index.html (APP_CONFIG.oneSignalAppId) first.");
+        return;
+      }
+      window.OneSignalDeferred.push(async function (OneSignal) {
+        try {
+          await OneSignal.Notifications.requestPermission();
+          showToast("Notification preference saved!");
+        } catch {
+          showToast("Enable notifications in your browser/device settings.");
+        }
+      });
+    }
+
+    initServiceWorker();
+    initOneSignal();
 
     (async function boot() {
       applyTheme(getCurrentTheme(), false);
