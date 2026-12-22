@@ -455,6 +455,44 @@
     }
     .pill-filter-btn.active { background: var(--accent-amber-soft); border-color: var(--accent-amber); color: var(--accent-amber-text); }
 
+    /* Per-Question Origin / Tag Rounded Pill Badges */
+    .q-tags-row { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+    .q-tag-pill {
+      display: inline-flex; align-items: center; gap: 4px;
+      padding: 3px 9px; border-radius: 7px; font-size: 11px; font-weight: 600;
+      letter-spacing: 0.01em; line-height: 1.3;
+      background: var(--bg-subtle); color: var(--text-secondary);
+      border: 1px solid var(--border-medium);
+      cursor: pointer; transition: all 0.14s ease; white-space: nowrap;
+    }
+    .q-tag-pill:hover { border-color: var(--accent-amber); color: var(--text-primary); }
+    .q-tag-pill.origin {
+      background: var(--accent-amber-soft); color: var(--accent-amber-text);
+      border-color: var(--accent-amber-border);
+    }
+    .q-tag-pill.active {
+      background: var(--accent-amber); color: var(--accent-amber-ink);
+      border-color: var(--accent-amber);
+    }
+    .player-tag-filter-row {
+      display: flex; align-items: center; gap: 6px; flex-wrap: wrap;
+      margin: -4px 0 12px;
+    }
+    .player-tag-filter-label {
+      font-size: 11px; font-weight: 700; text-transform: uppercase;
+      letter-spacing: 0.04em; color: var(--text-muted); margin-right: 2px;
+    }
+    .q-tag-filter-btn {
+      padding: 4px 10px; border-radius: 7px; font-size: 11.5px; font-weight: 600;
+      border: 1px solid var(--border-light); background: var(--bg-card);
+      color: var(--text-secondary); cursor: pointer; transition: all 0.14s ease;
+    }
+    .q-tag-filter-btn:hover { border-color: var(--border-medium); color: var(--text-primary); }
+    .q-tag-filter-btn.active {
+      background: var(--accent-amber-soft); border-color: var(--accent-amber);
+      color: var(--accent-amber-text);
+    }
+
     .player-shell { display: grid; grid-template-columns: 1fr 264px; gap: 18px; align-items: start; margin-top: 10px; }
     .q-card { padding: 24px; display: flex; flex-direction: column; gap: 18px; }
     .q-topbar { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; border-bottom: 1px solid var(--border-light); padding-bottom: 12px; }
@@ -850,6 +888,12 @@
             <option value="solved">Already Solved MCQs</option>
             <option value="flagged">Flagged MCQs Only</option>
             <option value="incorrect">Previously Incorrect Only</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="csTag">Origin / Tag Filter</label>
+          <select id="csTag" class="form-control">
+            <option value="all">All Origins & Tags</option>
           </select>
         </div>
         <div class="form-group">
@@ -1824,6 +1868,39 @@
       return q && typeof q.id === "string" && typeof q.stem === "string" && Array.isArray(q.choices) && q.choices.length >= 2 && Number.isFinite(q.answer);
     }
 
+    function getQuestionTags(q, bankTags = []) {
+      const out = [];
+      const seen = new Set();
+      const add = val => {
+        const s = String(val ?? "").trim();
+        if (!s) return;
+        const key = s.toLowerCase();
+        if (!seen.has(key)) { seen.add(key); out.push(s); }
+      };
+      if (q && typeof q.origin === "string") add(q.origin);
+      if (q && Array.isArray(q.tags)) q.tags.forEach(add);
+      // Fall back to file/bank tags when the individual question has none
+      if (out.length === 0) {
+        const fallback = Array.isArray(q?.bankTags) ? q.bankTags : (Array.isArray(bankTags) ? bankTags : []);
+        fallback.forEach(add);
+      }
+      return out;
+    }
+
+    function getQuestionOrigin(q) {
+      if (q && typeof q.origin === "string" && q.origin.trim()) return q.origin.trim();
+      return "";
+    }
+
+    function collectSessionTags(questions) {
+      const counts = {};
+      (questions || []).forEach(q => {
+        const tags = Array.isArray(q.displayTags) ? q.displayTags : getQuestionTags(q, q.bankTags);
+        tags.forEach(t => { counts[t] = (counts[t] || 0) + 1; });
+      });
+      return Object.entries(counts).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+    }
+
     /* ==========================================================================
        7. LIVE REAL-TIME CALCULATIONS AGAINST CURRENT MANIFEST
        ========================================================================== */
@@ -2228,13 +2305,20 @@
       appState.lastBankId = bankId;
       saveState(false);
 
-      const allQs = mcqs.map(q => ({ ...q, bankId: bank.id, subject: bank.subject }));
+      const allQs = mcqs.map(q => ({
+        ...q,
+        bankId: bank.id,
+        subject: bank.subject,
+        bankTags: Array.isArray(bank.tags) ? bank.tags : [],
+        displayTags: getQuestionTags(q, bank.tags)
+      }));
       activeSession = {
         title: bank.title,
         subjectId: bank.subject,
         subtopicName: bank.subtopic,
         mode,
         filter: initialFilter,
+        tagFilter: "all",
         allQuestions: allQs,
         questions: [],
         idx: 0,
@@ -2250,18 +2334,30 @@
       flushPendingNoteSave();
       hideHighlightBar(false);
       activeSession.filter = filterKey;
+      const tagKey = activeSession.tagFilter || "all";
       const filtered = activeSession.allQuestions.filter(q => {
         const entry = getCheckedEntry(q.subject, q.bankId, q.id);
-        if (filterKey === "undone") return !entry;
-        if (filterKey === "solved") return Boolean(entry);
-        if (filterKey === "incorrect") return Boolean(entry) && entry[1] === 0;
-        if (filterKey === "flagged") return Boolean(appState.flagged[q.id]);
+        if (filterKey === "undone" && entry) return false;
+        if (filterKey === "solved" && !entry) return false;
+        if (filterKey === "incorrect" && (!entry || entry[1] === 1)) return false;
+        if (filterKey === "flagged" && !appState.flagged[q.id]) return false;
+        if (tagKey !== "all") {
+          const tags = Array.isArray(q.displayTags) ? q.displayTags : getQuestionTags(q, q.bankTags);
+          if (!tags.some(t => t.toLowerCase() === tagKey.toLowerCase())) return false;
+        }
         return true;
       });
       activeSession.questions = filtered;
       activeSession.idx = 0;
       activeSession.chunk = 0;
       if (rerender) renderCurrentView();
+    }
+
+    function applySessionTagFilter(tagValue) {
+      if (!activeSession) return;
+      const next = (activeSession.tagFilter && activeSession.tagFilter.toLowerCase() === String(tagValue).toLowerCase()) ? "all" : String(tagValue);
+      activeSession.tagFilter = next;
+      applySessionFilter(activeSession.filter || "all", true);
     }
 
     function resumeRecentSession() {
@@ -2656,6 +2752,18 @@
         if (appState.flagged[item.id]) counts.flagged++;
       });
 
+      const sessionTags = collectSessionTags(allQs);
+      const activeTag = activeSession.tagFilter || "all";
+      const tagFilterHtml = sessionTags.length > 0 ? `
+        <div class="player-tag-filter-row">
+          <span class="player-tag-filter-label">Origin / Tag:</span>
+          <button class="q-tag-filter-btn ${activeTag === "all" ? "active" : ""}" onclick="applySessionTagFilter('all')">All</button>
+          ${sessionTags.map(([tag, cnt]) => {
+            const isAct = activeTag.toLowerCase() === tag.toLowerCase();
+            return `<button class="q-tag-filter-btn ${isAct ? "active" : ""}" onclick="applySessionTagFilter('${escapeHtml(tag).replace(/'/g, "\\'")}')">${escapeHtml(tag)} (${cnt})</button>`;
+          }).join("")}
+        </div>` : "";
+
       const filterPillsHtml = `
         <div class="player-filter-pills">
           <button class="pill-filter-btn ${activeSession.filter === "all" ? "active" : ""}" onclick="applySessionFilter('all')">All (${counts.all})</button>
@@ -2663,7 +2771,7 @@
           <button class="pill-filter-btn ${activeSession.filter === "solved" ? "active" : ""}" onclick="applySessionFilter('solved')">Solved (${counts.solved})</button>
           <button class="pill-filter-btn ${activeSession.filter === "incorrect" ? "active" : ""}" onclick="applySessionFilter('incorrect')">Incorrect (${counts.incorrect})</button>
           <button class="pill-filter-btn ${activeSession.filter === "flagged" ? "active" : ""}" onclick="applySessionFilter('flagged')">Flagged (${counts.flagged})</button>
-        </div>`;
+        </div>${tagFilterHtml}`;
 
       if (!activeSession.questions.length) {
         return `
@@ -2675,7 +2783,7 @@
           <div class="card empty-state">
             <h3 style="color:var(--text-primary);margin-bottom:6px;">No MCQs in "${escapeHtml(activeSession.filter)}"</h3>
             <p style="margin-bottom:14px;">All questions here are complete or none match this filter yet.</p>
-            <button class="btn btn-primary btn-sm" onclick="applySessionFilter('all')">Show All MCQs (${counts.all})</button>
+            <button class="btn btn-primary btn-sm" onclick="activeSession.tagFilter='all';applySessionFilter('all')">Show All MCQs (${counts.all})</button>
           </div>`;
       }
 
@@ -2742,6 +2850,16 @@
               <div class="q-topbar-left">
                 <strong>MCQ ${activeSession.idx + 1} of ${activeSession.questions.length}</strong>
                 ${statusChip}
+                ${(() => {
+                  const qTags = Array.isArray(q.displayTags) ? q.displayTags : getQuestionTags(q, q.bankTags);
+                  const origin = getQuestionOrigin(q);
+                  if (!qTags.length) return "";
+                  return `<span class="q-tags-row">${qTags.map(t => {
+                    const isOrigin = origin && t.toLowerCase() === origin.toLowerCase();
+                    const isAct = activeTag !== "all" && activeTag.toLowerCase() === t.toLowerCase();
+                    return `<button type="button" class="q-tag-pill ${isOrigin ? "origin" : ""} ${isAct ? "active" : ""}" title="Filter by ${escapeHtml(t)}" onclick="applySessionTagFilter('${escapeHtml(t).replace(/'/g, "\\'")}')">${escapeHtml(t)}</button>`;
+                  }).join("")}</span>`;
+                })()}
               </div>
               <div style="display:flex;gap:8px;flex-wrap:wrap;">
                 <button class="btn btn-secondary btn-sm flag-btn ${isFlagged ? "flagged" : ""}" onclick="toggleFlagCurrent()">
@@ -2947,11 +3065,15 @@
       const qs = [];
       banks.forEach(bank => {
         (bank.questions || []).filter(isValidMcq).forEach(q => {
-          if (appState.flagged[q.id]) qs.push({ ...q, bankId: bank.id, subject: bank.subject });
+          if (appState.flagged[q.id]) qs.push({
+            ...q, bankId: bank.id, subject: bank.subject,
+            bankTags: Array.isArray(bank.tags) ? bank.tags : [],
+            displayTags: getQuestionTags(q, bank.tags)
+          });
         });
       });
       if (!qs.length) { showToast("No matching flagged MCQs found."); return; }
-      activeSession = { title: "Flagged MCQs Review", mode: "tutor", filter: "all", allQuestions: qs, questions: qs, idx: 0, chunk: 0, submitted: false };
+      activeSession = { title: "Flagged MCQs Review", mode: "tutor", filter: "all", tagFilter: "all", allQuestions: qs, questions: qs, idx: 0, chunk: 0, submitted: false };
       navigateTo("player");
     }
 
@@ -2973,11 +3095,15 @@
       const banks = await fetchBanksParallel(MANIFEST.banks.map(b => b.id));
       const qs = [];
       banks.forEach(bank => {
-        (bank.questions || []).filter(isValidMcq).forEach(q => qs.push({ ...q, bankId: bank.id, subject: bank.subject }));
+        (bank.questions || []).filter(isValidMcq).forEach(q => qs.push({
+          ...q, bankId: bank.id, subject: bank.subject,
+          bankTags: Array.isArray(bank.tags) ? bank.tags : [],
+          displayTags: getQuestionTags(q, bank.tags)
+        }));
       });
       if (!qs.length) { showToast("No MCQs available yet."); return; }
       qs.sort(() => Math.random() - 0.5);
-      activeSession = { title: "Mixed Mock Exam", mode: "exam", filter: "all", allQuestions: qs, questions: qs, idx: 0, chunk: 0, submitted: false };
+      activeSession = { title: "Mixed Mock Exam", mode: "exam", filter: "all", tagFilter: "all", allQuestions: qs, questions: qs, idx: 0, chunk: 0, submitted: false };
       navigateTo("player");
     }
 
@@ -3162,6 +3288,23 @@
       const sel = document.getElementById("csSubject");
       sel.innerHTML = `<option value="all">All Subjects (Mixed)</option>` +
         getActiveSubjectIds().map(id => `<option value="${escapeHtml(id)}">${escapeHtml(getSubjectMeta(id).name)}</option>`).join("");
+      const tagSel = document.getElementById("csTag");
+      if (tagSel) {
+        const tagSet = new Set();
+        (MANIFEST?.banks || []).forEach(b => {
+          (b.tags || []).forEach(t => { if (t) tagSet.add(String(t).trim()); });
+          const cached = BANK_CACHE[b.id];
+          if (cached && Array.isArray(cached.questions)) {
+            cached.questions.forEach(q => {
+              if (q && typeof q.origin === "string" && q.origin.trim()) tagSet.add(q.origin.trim());
+              if (q && Array.isArray(q.tags)) q.tags.forEach(t => { if (t) tagSet.add(String(t).trim()); });
+            });
+          }
+        });
+        const sortedTags = [...tagSet].sort((a, b) => a.localeCompare(b));
+        tagSel.innerHTML = `<option value="all">All Origins & Tags</option>` +
+          sortedTags.map(t => `<option value="${escapeHtml(t)}">${escapeHtml(t)}</option>`).join("");
+      }
       document.getElementById("customSessionModal").classList.add("open");
     }
     function closeCustomSessionModal() { document.getElementById("customSessionModal").classList.remove("open"); }
@@ -3169,6 +3312,7 @@
     async function launchCustomSession() {
       const subj = document.getElementById("csSubject").value;
       const filter = document.getElementById("csFilter").value;
+      const tagFilter = document.getElementById("csTag") ? document.getElementById("csTag").value : "all";
       const limit = parseInt(document.getElementById("csLimit").value, 10) || 0;
       const mode = document.getElementById("csMode").value;
       const targetBanks = subj === "all" ? MANIFEST.banks : MANIFEST.banks.filter(b => b.subject === subj);
@@ -3182,7 +3326,13 @@
           if (filter === "solved" && !entry) return;
           if (filter === "flagged" && !appState.flagged[q.id]) return;
           if (filter === "incorrect" && (!entry || entry[1] === 1)) return;
-          qs.push({ ...q, bankId: bank.id, subject: bank.subject });
+          const displayTags = getQuestionTags(q, bank.tags);
+          if (tagFilter !== "all" && !displayTags.some(t => t.toLowerCase() === tagFilter.toLowerCase())) return;
+          qs.push({
+            ...q, bankId: bank.id, subject: bank.subject,
+            bankTags: Array.isArray(bank.tags) ? bank.tags : [],
+            displayTags
+          });
         });
       });
       closeCustomSessionModal();
@@ -3191,7 +3341,7 @@
         qs.sort(() => Math.random() - 0.5);
         qs = qs.slice(0, limit);
       }
-      activeSession = { title: "Custom MCQ Session", mode, filter: "all", allQuestions: qs, questions: qs, idx: 0, chunk: 0, submitted: false };
+      activeSession = { title: tagFilter !== "all" ? `Custom Session · ${tagFilter}` : "Custom MCQ Session", mode, filter: "all", tagFilter: "all", allQuestions: qs, questions: qs, idx: 0, chunk: 0, submitted: false };
       navigateTo("player");
     }
 
