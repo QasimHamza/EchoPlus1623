@@ -27,7 +27,7 @@
       --bg-card: #FFFFFF;
       --bg-subtle: #F5F4F0;
       --bg-hover: #F2F0EB;
-      --bg-active-nav: #FEF4E4;
+      --bg-active-nav: #E6F7F5;
       --bg-topbar: rgba(250, 249, 246, 0.94);
 
       --border-light: #EAEAEA;
@@ -42,12 +42,12 @@
       --logo-color: #000000;
       --ring-track: #F0EFEA;
 
-      --accent-amber: #F5A623;
-      --accent-amber-hover: #E09416;
-      --accent-amber-soft: #FEF4E4;
-      --accent-amber-border: #F7D8A0;
-      --accent-amber-text: #B87208;
-      --accent-amber-ink: #1A1A1A;
+      --accent-amber: #0D9488;
+      --accent-amber-hover: #0F766E;
+      --accent-amber-soft: #E6F7F5;
+      --accent-amber-border: #99E2D9;
+      --accent-amber-text: #0F766E;
+      --accent-amber-ink: #FFFFFF;
       --accent-mint: #6EC1A3;
       --accent-mint-soft: #E8F7F1;
       --accent-mint-hover: #D7F0E6;
@@ -124,12 +124,12 @@
       --logo-color: #FFFFFF;
       --ring-track: #2B3B50;
 
-      --accent-amber: #F5A623;
-      --accent-amber-hover: #FFB73B;
-      --accent-amber-soft: rgba(245, 166, 35, 0.16);
-      --accent-amber-border: rgba(245, 166, 35, 0.36);
-      --accent-amber-text: #FFCA6B;
-      --accent-amber-ink: #171207;
+      --accent-amber: #0D9488;
+      --accent-amber-hover: #14B8A6;
+      --accent-amber-soft: rgba(13, 148, 136, 0.18);
+      --accent-amber-border: rgba(13, 148, 136, 0.42);
+      --accent-amber-text: #5EEAD4;
+      --accent-amber-ink: #FFFFFF;
       --accent-mint: #59C49E;
       --accent-mint-soft: rgba(89, 196, 158, 0.16);
       --accent-mint-hover: rgba(89, 196, 158, 0.25);
@@ -643,6 +643,104 @@
     .checkin-report-box { padding: 12px 14px; border-radius: var(--radius-sm); background: var(--accent-mint-soft); border: 1px solid var(--accent-mint-border); font-size: 13px; color: var(--correct-ink); }
     .empty-state { text-align: center; padding: 42px 20px; color: var(--text-secondary); }
     .helper-text { font-size: 12.5px; color: var(--text-secondary); line-height: 1.5; }
+
+    /* ==========================================================================
+       SIMPLIFIED DASHBOARD (MATCHING REFERENCE MOCKUP)
+       ========================================================================== */
+    .dash-hero {
+      position: relative; overflow: hidden;
+      padding: 28px 32px; border-radius: var(--radius-lg);
+      background: linear-gradient(120deg, #FFFDF7 0%, #FDF2DC 100%);
+      border: 1px solid var(--border-light);
+      box-shadow: var(--shadow-sm);
+      display: flex; flex-direction: column; gap: 16px;
+      margin-bottom: 26px;
+    }
+    [data-theme="dark"] .dash-hero {
+      background: linear-gradient(120deg, #1E2C3B 0%, #162230 100%);
+      border-color: var(--border-light);
+    }
+    .dash-hero-content { position: relative; z-index: 2; max-width: 560px; display: flex; flex-direction: column; gap: 10px; }
+    .dash-hero-title { font-size: 24px; font-weight: 700; letter-spacing: -0.025em; line-height: 1.25; }
+    .dash-hero-sub { font-size: 13.5px; color: var(--text-secondary); }
+    .dash-hero-progress { width: 100%; max-width: 380px; height: 8px; background: rgba(13, 148, 136, 0.14); border-radius: var(--radius-pill); overflow: hidden; margin: 4px 0 6px; }
+    [data-theme="dark"] .dash-hero-progress { background: rgba(255, 255, 255, 0.08); }
+    .dash-hero-progress-fill { height: 100%; background: #0D9488; border-radius: var(--radius-pill); transition: width 0.35s ease; }
+    .dash-hero-watermark {
+      position: absolute; right: 24px; bottom: -18px; width: 190px; height: 190px;
+      color: #F5A623; opacity: 0.16; pointer-events: none; z-index: 1;
+    }
+    [data-theme="dark"] .dash-hero-watermark { color: #9FB0C5; opacity: 0.12; }
+
+    .today-grid {
+      display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px;
+    }
+    .today-card {
+      padding: 20px 22px; display: flex; flex-direction: column; gap: 14px;
+      cursor: pointer; transition: 0.15s ease;
+    }
+    .today-card:hover { border-color: var(--border-medium); box-shadow: var(--shadow-md); }
+    .today-card-title { font-size: 14px; font-weight: 700; }
+    .today-card-sub { font-size: 12px; color: var(--text-secondary); margin-top: 2px; }
+    .today-ring-center { display: flex; align-items: center; justify-content: center; flex: 1; padding: 6px 0; }
+    .today-ring-wrap { position: relative; width: 104px; height: 104px; display: grid; place-items: center; }
+    .today-ring-wrap svg { width: 104px; height: 104px; transform: rotate(-90deg); }
+    .today-ring-label { position: absolute; text-align: center; }
+    .today-ring-pct { font-size: 20px; font-weight: 700; line-height: 1.1; }
+    .today-ring-cap { font-size: 10.5px; color: var(--text-secondary); }
+
+    .focus-list { display: flex; flex-direction: column; gap: 12px; flex: 1; justify-content: center; }
+    .focus-row { display: flex; flex-direction: column; gap: 5px; }
+    .focus-row-top { display: flex; justify-content: space-between; font-size: 12.5px; font-weight: 600; }
+    .focus-bar-track { width: 100%; height: 7px; background: var(--bg-subtle); border-radius: var(--radius-pill); overflow: hidden; }
+    .focus-bar-fill { height: 100%; background: #0D9488; border-radius: var(--radius-pill); }
+
+    .today-spark-wrap { flex: 1; display: flex; align-items: flex-end; justify-content: center; padding-top: 6px; }
+    .today-spark-wrap svg { width: 100%; height: 96px; }
+
+    /* ==========================================================================
+       PLAYER: FULL-WIDTH + HIDDEN FILTER & NAVIGATOR DRAWER
+       ========================================================================== */
+    .player-shell { display: block; margin-top: 10px; }
+    .filter-icon-btn {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 6px 11px; border-radius: var(--radius-sm);
+      border: 1px solid var(--border-light); background: var(--bg-card);
+      color: var(--text-primary); font-size: 12.5px; font-weight: 600; cursor: pointer;
+    }
+    .filter-icon-btn:hover { background: var(--bg-subtle); border-color: var(--border-medium); }
+    .filter-icon-btn.has-active {
+      border-color: var(--accent-amber); background: var(--accent-amber-soft); color: var(--accent-amber-text);
+    }
+
+    .player-drawer-backdrop {
+      display: none; position: fixed; inset: 0; background: var(--modal-backdrop);
+      backdrop-filter: blur(2px); z-index: 95;
+    }
+    .player-drawer-backdrop.open { display: block; }
+    .player-drawer {
+      position: fixed; top: 0; right: 0; bottom: 0; width: 320px; max-width: 90vw;
+      background: var(--bg-card); border-left: 1px solid var(--border-light);
+      box-shadow: var(--shadow-lg); z-index: 100;
+      padding: 20px; display: flex; flex-direction: column; gap: 16px;
+      overflow-y: auto; transform: translateX(100%); transition: transform 0.22s ease;
+    }
+    .player-drawer.open { transform: translateX(0); }
+    .player-drawer-header {
+      display: flex; align-items: center; justify-content: space-between;
+      padding-bottom: 12px; border-bottom: 1px solid var(--border-light);
+    }
+    .player-drawer-section { display: flex; flex-direction: column; gap: 8px; }
+    .player-drawer-label {
+      font-size: 11px; font-weight: 700; text-transform: uppercase;
+      letter-spacing: 0.04em; color: var(--text-secondary);
+    }
+
+    @media (max-width: 900px) {
+      .today-grid { grid-template-columns: 1fr; }
+      .dash-hero { padding: 22px 20px; }
+      .dash-hero-watermark { width: 130px; height: 130px; right: 10px; bottom: -14px; }
+    }
 
     @media (max-width: 1023px) {
       .sidebar { transform: translateX(-100%); }
@@ -2104,87 +2202,105 @@
       });
     }
 
+    function buildLargeGoalRingSvg(solved, goal) {
+      const pct = Math.min(100, Math.round((solved / Math.max(1, goal)) * 100));
+      const r = 42, c = 2 * Math.PI * r, offset = c - (pct / 100) * c;
+      return `
+        <div class="today-ring-wrap">
+          <svg viewBox="0 0 100 100">
+            <circle cx="50" cy="50" r="${r}" fill="none" stroke="var(--ring-track)" stroke-width="9"></circle>
+            <circle cx="50" cy="50" r="${r}" fill="none" stroke="#0D9488" stroke-width="9" stroke-linecap="round" stroke-dasharray="${c}" stroke-dashoffset="${offset}"></circle>
+          </svg>
+          <div class="today-ring-label">
+            <div class="today-ring-pct">${pct}%</div>
+            <div class="today-ring-cap">Complete</div>
+          </div>
+        </div>`;
+    }
+
+    function buildWideSparklineSvg(points) {
+      const w = 260, h = 92, pad = 8;
+      const min = Math.min(...points) - 5, max = Math.max(...points) + 5;
+      const pts = points.map((v, i) => {
+        const x = pad + (i / Math.max(1, points.length - 1)) * (w - pad * 2);
+        const y = h - pad - ((v - min) / Math.max(1, max - min)) * (h - pad * 2);
+        return [x, y];
+      });
+      const line = pts.map(p => `${p[0].toFixed(1)},${p[1].toFixed(1)}`).join(" ");
+      const area = `${pts[0][0].toFixed(1)},${h - pad} ${line} ${pts[pts.length - 1][0].toFixed(1)},${h - pad}`;
+      const last = pts[pts.length - 1];
+      return `
+        <svg viewBox="0 0 ${w} ${h}" preserveAspectRatio="none">
+          <polygon points="${area}" fill="rgba(13, 148, 136, 0.14)"></polygon>
+          <polyline fill="none" stroke="#0D9488" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" points="${line}"></polyline>
+          <circle cx="${last[0].toFixed(1)}" cy="${last[1].toFixed(1)}" r="4" fill="#0D9488"></circle>
+        </svg>`;
+    }
+
     function renderDashboardView() {
       const m = getOverallMetrics();
-      const goalPct = Math.min(100, Math.round((m.solvedToday / Math.max(1, appState.dailyGoal)) * 100));
-      const remaining = Math.max(0, appState.dailyGoal - m.solvedToday);
-      const totalSavedCard = countAllChecked();
+      const topSubjects = getActiveSubjectIds()
+        .map(id => ({ id, name: getSubjectMeta(id).name, st: getSubjectStats(id) }))
+        .sort((a, b) => b.st.pct - a.st.pct || b.st.total - a.st.total)
+        .slice(0, 3);
 
-      const updatesHtml = MANIFEST.updates.slice(0, 4).map(u => `
-        <div class="update-row" ${u.bankId ? `data-start-bank="${escapeHtml(u.bankId)}"` : `onclick="navigateTo('updates')"`}>
-          <span class="status-badge badge-${escapeHtml(u.type)}">${escapeHtml(u.type)}</span>
-          <span class="update-title">${escapeHtml(u.title)}</span>
-          <span class="update-meta"><span>${escapeHtml(u.date)}</span><span>${escapeHtml(u.version)}</span></span>
+      const focusRows = topSubjects.map(s => `
+        <div class="focus-row">
+          <div class="focus-row-top">
+            <span>${escapeHtml(s.name)}</span>
+            <span style="color:var(--text-secondary);">${s.st.pct}%</span>
+          </div>
+          <div class="focus-bar-track"><div class="focus-bar-fill" style="width:${s.st.pct}%"></div></div>
         </div>`).join("");
 
       return `
-        <div class="page-header">
-          <div>
-            <h2 class="page-title">${getGreeting()}, ${escapeHtml(appState.userName)}. Ready for today's set?</h2>
-            <p class="page-subtitle">Auto-synced ${escapeHtml(MANIFEST.version)}${isOfflineFallback ? " · Local Preview" : ""}</p>
-          </div>
-          <div class="header-actions">
-            <button class="btn btn-primary" onclick="openCustomSessionModal()">+ Create Custom Session</button>
-            <button class="btn btn-secondary" onclick="resumeRecentSession()">Resume Recent Session</button>
-          </div>
-        </div>
-
-        <div class="checkin-strip">
-          <div class="checkin-strip-info">
-            <div class="checkin-icon-badge">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"/><polyline points="17 21 17 13 7 13 7 21"/><polyline points="7 3 7 8 15 8"/></svg>
-            </div>
+        <section class="dash-hero">
+          <div class="dash-hero-content">
+            <h2 class="dash-hero-title">${getGreeting()}, ${escapeHtml(appState.userName)}. Ready for today's set?</h2>
+            <p class="dash-hero-sub">${m.totalSolved.toLocaleString()} of ${m.totalQuestions.toLocaleString()} MCQs Solved (${m.pct}%) · ${m.totalUndone.toLocaleString()} left${isOfflineFallback ? " · Local Preview" : ""}</p>
+            <div class="dash-hero-progress"><div class="dash-hero-progress-fill" style="width:${Math.min(100, parseFloat(m.pct) || 0)}%"></div></div>
             <div>
-              <div class="checkin-strip-title">Student Check-In Card · ${totalSavedCard.toLocaleString()} MCQs checked in</div>
-              <div class="checkin-strip-sub">Save or load your solved checkmarks, highlights & notes without changing any questions · Last saved card: ${escapeHtml(formatShortTime(appState.lastBackupAt))}</div>
+              <button class="btn btn-primary" onclick="resumeRecentSession()">Continue Practice Set</button>
             </div>
           </div>
-          <div class="checkin-strip-actions">
-            <button class="btn btn-mint btn-sm" onclick="exportCheckInFile()">⬇ Save Check-In (.json)</button>
-            <button class="btn btn-secondary btn-sm" onclick="triggerQuickCheckInImport()">⬆ Load Check-In</button>
-          </div>
-        </div>
-        ${lastCheckInReport ? `<div class="checkin-report-box" style="margin-top:10px;">${escapeHtml(lastCheckInReport)}</div>` : ""}
+          <svg class="dash-hero-watermark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4.8 2.3A.3.3 0 1 0 5 2H4a2 2 0 0 0-2 2v5a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6V4a2 2 0 0 0-2-2h-1"/>
+            <path d="M8 15v1a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6v-4"/>
+            <circle cx="20" cy="10" r="2"/>
+          </svg>
+        </section>
 
-        <div class="section-header"><h3 class="section-title">Performance & Progress Trackers</h3></div>
-        <div class="trackers-grid">
-          <div class="card tracker-card" onclick="navigateTo('trackers')">
-            <div class="tracker-top"><span>Daily Goal</span><span style="color:var(--text-muted)">→</span></div>
-            <div class="tracker-body">
-              <div class="goal-ring-wrap">
-                ${buildGoalRingSvg(m.solvedToday, appState.dailyGoal)}
-                <div>
-                  <div class="goal-stat-main">${m.solvedToday} / ${appState.dailyGoal} MCQs</div>
-                  <div class="goal-stat-sub">${goalPct}% completed today · ${remaining} remaining</div>
-                </div>
-              </div>
+        ${lastCheckInReport ? `<div class="checkin-report-box" style="margin-bottom:16px;">${escapeHtml(lastCheckInReport)}</div>` : ""}
+
+        <div class="section-header" style="margin-top:0;"><h3 class="section-title">Today's Practice</h3></div>
+        <div class="today-grid">
+          <article class="card today-card" onclick="navigateTo('trackers')">
+            <div>
+              <div class="today-card-title">Daily Progress</div>
+              <div class="today-card-sub">${m.solvedToday} of ${appState.dailyGoal} MCQs</div>
             </div>
-          </div>
-          <div class="card tracker-card" onclick="navigateTo('flagged')">
-            <div class="tracker-top"><span>Accuracy & Flagged</span><span style="color:var(--text-muted)">→</span></div>
-            <div class="tracker-body">
-              <div>
-                <div class="accuracy-main">${m.avgScore}%<span>Average Score</span></div>
-                <div class="goal-stat-sub">${m.flaggedCount} flagged for review</div>
-              </div>
-              ${buildSparklineSvg(m.spark)}
+            <div class="today-ring-center">
+              ${buildLargeGoalRingSvg(m.solvedToday, appState.dailyGoal)}
             </div>
-          </div>
-        </div>
+          </article>
 
-        <div class="section-header"><h3 class="section-title">Recent File Updates & Changes</h3></div>
-        <div class="card updates-card">
-          <div class="updates-card-header">
-            <h3>Auto-Detected JSON Updates</h3>
-            <span class="version-pill">↻ ${escapeHtml(MANIFEST.version)} Live</span>
-          </div>
-          ${updatesHtml || '<div class="empty-state" style="padding:20px;">No updates yet.</div>'}
-          <button class="updates-footer" onclick="navigateTo('updates')">View full changelog (${MANIFEST.updates.length} entries) →</button>
-        </div>
+          <article class="card today-card" onclick="navigateTo('subjects')">
+            <div>
+              <div class="today-card-title">Subject Focus</div>
+              <div class="today-card-sub">Top active banks</div>
+            </div>
+            <div class="focus-list">${focusRows}</div>
+          </article>
 
-        <div class="section-header"><h3 class="section-title">Question Banks & Subject Modules</h3></div>
-        <div class="subjects-grid">
-          ${getActiveSubjectIds().map(renderSubjectCard).join("")}
+          <article class="card today-card" onclick="navigateTo('trackers')">
+            <div>
+              <div class="today-card-title">Recent Accuracy</div>
+              <div class="today-card-sub">${m.avgScore}% average score</div>
+            </div>
+            <div class="today-spark-wrap">
+              ${buildWideSparklineSvg(m.spark)}
+            </div>
+          </article>
         </div>`;
     }
 
@@ -2741,6 +2857,15 @@
     document.addEventListener("touchend", scheduleSelectionCheck, { passive: true });
     document.addEventListener("click", handleHighlightClick);
 
+    let playerDrawerOpen = false;
+    function togglePlayerDrawer(forceState) {
+      playerDrawerOpen = typeof forceState === "boolean" ? forceState : !playerDrawerOpen;
+      const d = document.getElementById("playerDrawer");
+      const b = document.getElementById("playerDrawerBackdrop");
+      if (d) d.classList.toggle("open", playerDrawerOpen);
+      if (b) b.classList.toggle("open", playerDrawerOpen);
+    }
+
     function renderPlayerView() {
       if (!activeSession) return renderDashboardView();
       const allQs = activeSession.allQuestions || activeSession.questions || [];
@@ -2843,7 +2968,6 @@
           <span class="breadcrumb-link" onclick="navigateTo('dashboard')">Dashboard</span> /
           <span class="breadcrumb-current">${escapeHtml(activeSession.title)}</span>
         </div>
-        ${filterPillsHtml}
         <div class="player-shell">
           <section class="card q-card">
             <div class="q-topbar">
@@ -2861,7 +2985,11 @@
                   }).join("")}</span>`;
                 })()}
               </div>
-              <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+                <button type="button" class="filter-icon-btn ${activeSession.filter !== "all" || activeTag !== "all" ? "has-active" : ""}" onclick="togglePlayerDrawer(true)" title="Filters & Question Navigator">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"/></svg>
+                  Filter &amp; Nav
+                </button>
                 <button class="btn btn-secondary btn-sm flag-btn ${isFlagged ? "flagged" : ""}" onclick="toggleFlagCurrent()">
                   ${isFlagged ? "★ Flagged" : "☆ Flag"}
                 </button>
@@ -2911,14 +3039,25 @@
             </div>
           </section>
 
-          <aside class="card q-nav-panel">
-            <div style="display:flex;justify-content:space-between;align-items:center;">
-              <span style="font-size:13px;font-weight:600;">Navigator</span>
-              <span style="font-size:11.5px;color:var(--text-secondary);">${counts.solved}/${counts.all} done</span>
+          <div class="player-drawer-backdrop ${playerDrawerOpen ? "open" : ""}" id="playerDrawerBackdrop" onclick="togglePlayerDrawer(false)"></div>
+          <aside class="player-drawer ${playerDrawerOpen ? "open" : ""}" id="playerDrawer" aria-label="Filters and question navigator">
+            <div class="player-drawer-header">
+              <strong>Filter &amp; Navigator</strong>
+              <button type="button" class="btn btn-secondary btn-xs" onclick="togglePlayerDrawer(false)">Close</button>
             </div>
-            ${chunkTabsHtml}
-            <div class="q-nav-grid">${navPills}</div>
-            <div class="btn-row">
+            <div class="player-drawer-section">
+              <span class="player-drawer-label">Status Filter</span>
+              ${filterPillsHtml}
+            </div>
+            <div class="player-drawer-section">
+              <div style="display:flex;justify-content:space-between;align-items:center;">
+                <span class="player-drawer-label">Navigator</span>
+                <span style="font-size:11.5px;color:var(--text-secondary);">${counts.solved}/${counts.all} done</span>
+              </div>
+              ${chunkTabsHtml}
+              <div class="q-nav-grid">${navPills}</div>
+            </div>
+            <div class="btn-row" style="margin-top:auto;">
               <button class="btn btn-mint btn-xs" style="flex:1;" onclick="exportCheckInFile()">⬇ Save Card</button>
               <button class="btn btn-secondary btn-xs" style="flex:1;" onclick="clearSessionAnswers()">Reset Set</button>
             </div>
@@ -3369,6 +3508,7 @@
         closeSearchModal();
         closeCustomSessionModal();
         closeMobileDrawer();
+        togglePlayerDrawer(false);
         hideHighlightBar(true);
         return;
       }
