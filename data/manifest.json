@@ -1,22 +1,21 @@
 {
-  "generatedAt": "2026-12-21T10:00:00Z",
-  "version": "v1.2.0",
+  "generatedAt": "2026-12-22T03:52:56Z",
+  "version": "v1.0.0",
   "banks": [
     {
-      "id": "ped-anemia-thalassemia",
-      "subject": "pediatrics",
-      "subtopic": "Pediatric Hematology",
-      "title": "Anemia & Thalassemia MCQs",
-      "description": "Iron deficiency, beta-thalassemia major/minor, G6PD, and sickle cell crises.",
+      "id": "gyn-pcos-aub",
+      "subject": "gynecology",
+      "subtopic": "Reproductive Endocrinology",
+      "title": "PCOS, Amenorrhea & AUB",
+      "description": "Rotterdam criteria, primary/secondary amenorrhea workup, and PALM-COEIN.",
       "tags": [
-        "High-Yield",
-        "RBC",
-        "Hematology"
+        "PCOS",
+        "AUB"
       ],
-      "version": "1.2.0",
-      "updatedAt": "2026-12-21T10:00:00Z",
-      "questionCount": 3,
-      "path": "./data/pediatrics/anemia-thalassemia.json"
+      "version": "1.1.5",
+      "updatedAt": "2026-12-19T09:00:00Z",
+      "questionCount": 1,
+      "path": "./data/gynecology/pcos-aub.json"
     },
     {
       "id": "im-cardiology-acs",
@@ -35,19 +34,19 @@
       "path": "./data/internal-medicine/acs-hf.json"
     },
     {
-      "id": "gyn-pcos-aub",
-      "subject": "gynecology",
-      "subtopic": "Reproductive Endocrinology",
-      "title": "PCOS, Amenorrhea & AUB",
-      "description": "Rotterdam criteria, primary/secondary amenorrhea workup, and PALM-COEIN.",
+      "id": "oph-red-eye",
+      "subject": "ophthalmology",
+      "subtopic": "Red Eye & Cornea",
+      "title": "Differential of Acute Red Eye",
+      "description": "Acute angle-closure glaucoma, anterior uveitis, keratitis, and conjunctivitis.",
       "tags": [
-        "PCOS",
-        "AUB"
+        "Red Eye",
+        "Emergencies"
       ],
-      "version": "1.1.5",
-      "updatedAt": "2026-12-19T09:00:00Z",
+      "version": "1.1.3",
+      "updatedAt": "2026-12-16T11:00:00Z",
       "questionCount": 1,
-      "path": "./data/gynecology/pcos-aub.json"
+      "path": "./data/ophthalmology/red-eye.json"
     },
     {
       "id": "ortho-upper-limb",
@@ -65,6 +64,38 @@
       "path": "./data/orthopedics/upper-limb.json"
     },
     {
+      "id": "ped-anemia-thalassemia",
+      "subject": "pediatrics",
+      "subtopic": "Pediatric Hematology",
+      "title": "Anemia & Thalassemia MCQs",
+      "description": "Iron deficiency, beta-thalassemia major/minor, G6PD, and sickle cell crises.",
+      "tags": [
+        "High-Yield",
+        "RBC",
+        "Hematology"
+      ],
+      "version": "1.2.0",
+      "updatedAt": "2026-12-21T10:00:00Z",
+      "questionCount": 3,
+      "path": "./data/pediatrics/anemia-thalassemia.json"
+    },
+    {
+      "id": "bucom29-paediatrics-final-2026",
+      "subject": "pediatrics",
+      "subtopic": "Final Exam Recall (BUCOM 29)",
+      "title": "BUCOM 29 — Final Exam: Paediatrics (Fifth Stage - C1)",
+      "description": "Standardized & annotated 2026 Paediatrics final exam recall questions across 11 organ systems.",
+      "tags": [
+        "2026 Final MCQ",
+        "BUCOM 29",
+        "Paediatrics"
+      ],
+      "version": "1.0.0",
+      "updatedAt": "2026-12-22T00:00:00Z",
+      "questionCount": 53,
+      "path": "./data/pediatrics/bucom29-paediatrics-final-2026.json"
+    },
+    {
       "id": "rad-cxr-essentials",
       "subject": "radiology",
       "subtopic": "Chest Radiology",
@@ -78,34 +109,27 @@
       "updatedAt": "2026-12-17T14:00:00Z",
       "questionCount": 1,
       "path": "./data/radiology/cxr-essentials.json"
-    },
-    {
-      "id": "oph-red-eye",
-      "subject": "ophthalmology",
-      "subtopic": "Red Eye & Cornea",
-      "title": "Differential of Acute Red Eye",
-      "description": "Acute angle-closure glaucoma, anterior uveitis, keratitis, and conjunctivitis.",
-      "tags": [
-        "Red Eye",
-        "Emergencies"
-      ],
-      "version": "1.1.3",
-      "updatedAt": "2026-12-16T11:00:00Z",
-      "questionCount": 1,
-      "path": "./data/ophthalmology/red-eye.json"
     }
   ],
   "updates": [
     {
-      "id": "upd-ped-anemia-thalassemia-1.2.0",
+      "id": "upd-bucom29-paediatrics-final-2026-1.0.0-53",
       "type": "ADDED",
+      "title": "Pediatrics: BUCOM 29 — Final Exam: Paediatrics (Fifth Stage - C1) (53 Qs)",
+      "date": "2026-12-22",
+      "version": "v1.0.0",
+      "bankId": "bucom29-paediatrics-final-2026"
+    },
+    {
+      "id": "upd-ped-anemia-thalassemia-1.2.0-3",
+      "type": "REVISED",
       "title": "Pediatrics: Anemia & Thalassemia MCQs (3 Qs)",
       "date": "2026-12-21",
       "version": "v1.2.0",
       "bankId": "ped-anemia-thalassemia"
     },
     {
-      "id": "upd-im-cardiology-acs-1.1.9",
+      "id": "upd-im-cardiology-acs-1.1.9-2",
       "type": "REVISED",
       "title": "Internal Medicine: ACS, Heart Failure & ECG MCQs (2 Qs)",
       "date": "2026-12-20",
@@ -113,12 +137,36 @@
       "bankId": "im-cardiology-acs"
     },
     {
-      "id": "upd-ortho-upper-limb-1.1.8",
-      "type": "FIXED",
+      "id": "upd-gyn-pcos-aub-1.1.5-1",
+      "type": "REVISED",
+      "title": "Gynecology: PCOS, Amenorrhea & AUB (1 Qs)",
+      "date": "2026-12-19",
+      "version": "v1.1.5",
+      "bankId": "gyn-pcos-aub"
+    },
+    {
+      "id": "upd-ortho-upper-limb-1.1.8-1",
+      "type": "REVISED",
       "title": "Orthopedics: Upper Limb & Nerve Injuries (1 Qs)",
       "date": "2026-12-18",
       "version": "v1.1.8",
       "bankId": "ortho-upper-limb"
+    },
+    {
+      "id": "upd-rad-cxr-essentials-1.1.4-1",
+      "type": "REVISED",
+      "title": "Radiology: Chest X-Ray Spotters (1 Qs)",
+      "date": "2026-12-17",
+      "version": "v1.1.4",
+      "bankId": "rad-cxr-essentials"
+    },
+    {
+      "id": "upd-oph-red-eye-1.1.3-1",
+      "type": "REVISED",
+      "title": "Ophthalmology: Differential of Acute Red Eye (1 Qs)",
+      "date": "2026-12-16",
+      "version": "v1.1.3",
+      "bankId": "oph-red-eye"
     }
   ]
 }
