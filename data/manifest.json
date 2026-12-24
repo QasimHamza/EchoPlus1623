@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T07:52:35Z",
+  "generatedAt": "2026-12-24T14:28:04Z",
   "version": "v1.0.0",
   "banks": [
     {
@@ -96,6 +96,22 @@
       "path": "./data/pediatrics/bucom29-paediatrics-final-2026.json"
     },
     {
+      "id": "babylon-6th-stage-exam-1-pediatrics",
+      "subject": "pediatrics",
+      "subtopic": "Sixth Stage Exam 1 (University of Babylon)",
+      "title": "Sixth Stage Exam 1 — Paediatrics (82 MCQs)",
+      "description": "All 82 OCR'd pediatric MCQs across 11 organ systems with form-marked answers (☑) and answer keys.",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Babylon",
+        "Paediatrics"
+      ],
+      "version": "1.0.0",
+      "updatedAt": "2026-12-24T17:10:00Z",
+      "questionCount": 100,
+      "path": "./data/pediatrics/sixth-stage-exam-1-pediatrics.json"
+    },
+    {
       "id": "rad-cxr-essentials",
       "subject": "radiology",
       "subtopic": "Chest Radiology",
@@ -112,6 +128,14 @@
     }
   ],
   "updates": [
+    {
+      "id": "upd-babylon-6th-stage-exam-1-pediatrics-1.0.0-100",
+      "type": "ADDED",
+      "title": "Pediatrics: Sixth Stage Exam 1 — Paediatrics (82 MCQs) (100 Qs)",
+      "date": "2026-12-24",
+      "version": "v1.0.0",
+      "bankId": "babylon-6th-stage-exam-1-pediatrics"
+    },
     {
       "id": "upd-bucom29-paediatrics-final-2026-1.0.0-53",
       "type": "ADDED",
