@@ -9,10 +9,6 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
   <meta name="apple-mobile-web-app-title" content="Echo Plus" />
   <link rel="apple-touch-icon" href="./icon-192.png" />
-  <script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
-  <script>
-    window.OneSignalDeferred = window.OneSignalDeferred || [];
-  </script>
   <title>Echo Plus — Medical MCQ Bank</title>
   <script>
     (function () {
@@ -784,6 +780,197 @@
       .hl-float-bar { bottom: calc(var(--mobile-bottomnav-height) + env(safe-area-inset-bottom) + 12px); }
       .toast { bottom: calc(var(--mobile-bottomnav-height) + env(safe-area-inset-bottom) + 14px); left: 14px; right: 14px; max-width: none; text-align: center; }
     }
+
+    /* Collapsible Desktop Sidebar */
+    .sidebar-header-row { display: flex; align-items: center; justify-content: space-between; gap: 6px; padding-bottom: 14px; }
+    .sidebar-header-row .brand-block { padding: 4px 4px; flex: 1; min-width: 0; }
+    .sidebar-toggle-btn {
+      width: 32px; height: 32px; border-radius: var(--radius-sm);
+      border: 1px solid var(--border-light); background: var(--bg-page);
+      color: var(--text-primary); display: grid; place-items: center;
+      cursor: pointer; flex-shrink: 0; font-size: 16px; transition: background-color 0.15s, border-color 0.15s;
+    }
+    .sidebar-toggle-btn:hover { background: var(--bg-subtle); border-color: var(--border-medium); }
+    .desktop-expand-btn {
+      display: none; position: fixed; top: 18px; left: 16px; z-index: 45;
+      width: 38px; height: 38px; border-radius: var(--radius-sm);
+      border: 1px solid var(--border-light); background: var(--bg-card);
+      color: var(--text-primary); box-shadow: var(--shadow-md);
+      align-items: center; justify-content: center; cursor: pointer; font-size: 18px;
+    }
+    .desktop-expand-btn:hover { background: var(--bg-subtle); border-color: var(--border-medium); }
+    body.sidebar-collapsed .sidebar { transform: translateX(-100%); }
+    body.sidebar-collapsed .main-content { margin-left: 0; padding-left: 68px; }
+    body.sidebar-collapsed .desktop-expand-btn { display: inline-flex; }
+    .main-content { transition: margin-left 0.25s ease, padding-left 0.25s ease; }
+
+    /* Profile Row + Inline Theme Icon + Dropdown Menu */
+    .sidebar-footer { position: relative; margin-top: 10px; padding-top: 12px; border-top: 1px solid var(--border-light); }
+    .profile-row-bar { display: flex; align-items: center; gap: 6px; }
+    .profile-card { display: flex; align-items: center; gap: 10px; padding: 6px 8px; border-radius: var(--radius-sm); cursor: pointer; flex: 1; min-width: 0; border: none; background: transparent; text-align: left; }
+    .profile-card:hover { background: var(--bg-subtle); }
+    .profile-chevron { font-size: 12px; color: var(--text-secondary); margin-left: auto; flex-shrink: 0; transition: transform 0.15s ease; }
+    .profile-dropdown.open ~ .profile-row-bar .profile-chevron { transform: rotate(180deg); }
+    .profile-dropdown {
+      display: none; position: absolute; bottom: calc(100% + 8px); left: 0; right: 0;
+      background: var(--bg-card); border: 1px solid var(--border-light);
+      border-radius: var(--radius-md); box-shadow: var(--shadow-lg);
+      padding: 6px; flex-direction: column; gap: 2px; z-index: 60;
+    }
+    .profile-dropdown.open { display: flex; }
+    .profile-dd-item {
+      display: flex; align-items: center; gap: 9px; width: 100%;
+      padding: 9px 10px; border-radius: var(--radius-sm); border: none;
+      background: transparent; color: var(--text-primary); font-size: 13px; font-weight: 500;
+      cursor: pointer; text-align: left;
+    }
+    .profile-dd-item:hover { background: var(--bg-subtle); }
+    .profile-dd-divider { height: 1px; background: var(--border-light); margin: 4px 2px; }
+
+    /* Two-column enlarged Today's Practice grid */
+    .today-grid.two-col { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+
+    /* Removable Recent File Updates card below Daily Progress & Subject Focus */
+    .dash-updates-card {
+      margin-top: 16px; padding: 18px 22px;
+      display: flex; flex-direction: column; gap: 12px;
+    }
+    .dash-updates-header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+    .dash-updates-title { font-size: 15px; font-weight: 700; }
+    .dash-updates-dismiss {
+      display: inline-flex; align-items: center; gap: 5px;
+      padding: 5px 10px; border-radius: var(--radius-sm);
+      border: 1px solid var(--border-light); background: var(--bg-page);
+      color: var(--text-secondary); font-size: 12px; font-weight: 600; cursor: pointer;
+    }
+    .dash-updates-dismiss:hover { background: var(--bg-subtle); color: var(--text-primary); border-color: var(--border-medium); }
+    .dash-updates-list { list-style: none; display: flex; flex-direction: column; gap: 7px; font-size: 13.5px; color: var(--text-secondary); }
+    .dash-updates-list li { line-height: 1.45; }
+
+    @media (max-width: 900px) {
+      .today-grid.two-col { grid-template-columns: 1fr; }
+      body.sidebar-collapsed .main-content { padding-left: 20px; }
+      .desktop-expand-btn { display: none !important; }
+    }
+
+
+    /* Redesigned File Card (clean stacked layout matching reference, Day/Night adaptive) */
+    .file-card {
+      padding: 18px 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: stretch;
+      gap: 14px;
+    }
+    .file-card-top {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      min-width: 0;
+    }
+    .file-card-heading {
+      flex: 1;
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .file-card .file-title {
+      font-size: 16px;
+      font-weight: 700;
+      line-height: 1.3;
+      color: var(--text-primary);
+      word-break: break-word;
+    }
+    .file-desc {
+      font-size: 13px;
+      color: var(--text-secondary);
+      line-height: 1.4;
+      word-break: break-word;
+    }
+    .file-card-divider {
+      height: 1px;
+      background: var(--border-light);
+      width: 100%;
+    }
+    .file-card-stats {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .file-stats-text {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+    .file-progress-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .file-progress-track {
+      flex: 1;
+      height: 8px;
+    }
+    .file-progress-count {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--text-secondary);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .file-tags-row {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .file-card .tag-pill {
+      font-size: 11.5px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 7px;
+      background: var(--bg-subtle);
+      color: var(--text-secondary);
+      border: 1px solid var(--border-light);
+      white-space: nowrap;
+    }
+    .file-card-actions {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 10px;
+      width: 100%;
+    }
+    .file-card-actions .btn {
+      width: 100%;
+      padding: 10px 14px;
+      font-size: 13px;
+      justify-content: center;
+    }
+    @media (min-width: 768px) {
+      .file-card-actions {
+        display: flex;
+        justify-content: flex-end;
+      }
+      .file-card-actions .btn {
+        width: auto;
+        min-width: 155px;
+      }
+    }
+    @media (max-width: 480px) {
+      .file-card {
+        padding: 16px;
+        gap: 12px;
+      }
+      .file-card-actions {
+        grid-template-columns: 1fr 1fr;
+      }
+      .file-card-actions .btn {
+        padding: 10px 8px;
+        font-size: 12.5px;
+      }
+    }
+
   </style>
 </head>
 <body>
@@ -819,14 +1006,20 @@
 
   <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
 
+  <!-- Floating hamburger button shown when desktop sidebar is collapsed -->
+  <button type="button" class="desktop-expand-btn" id="desktopExpandBtn" onclick="toggleDesktopSidebar()" aria-label="Open sidebar" title="Show menu">☰</button>
+
   <div class="app-shell">
     <!-- Fixed Sidebar -->
     <aside class="sidebar" id="sidebar">
-      <div class="brand-block" onclick="navigateTo('dashboard')">
-        <div class="brand-icon">
-          <svg class="brand-logo-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 942 632" width="54" height="36" aria-label="Echo Plus logo" role="img"><path fill="currentColor" fill-rule="evenodd" d="M43,475C34,460 27,440 22,427C17,414 16,406 14,395C12,384 10,377 10,363C10,347 12,314 14,300C15,290 16,286 19,276C22,266 27,251 32,240C36,229 41,221 46,212C51,203 55,197 63,188C72,177 88,159 103,147C118,135 134,125 151,117C168,108 188,102 205,98C222,93 234,91 255,91C282,90 340,93 366,93C386,93 398,92 414,89C430,87 443,84 463,76C487,67 534,44 559,34C580,26 591,22 610,18C629,14 656,11 671,10C684,9 692,10 702,11C712,12 722,13 734,16C746,19 763,24 776,29C789,34 800,41 812,47C806,53 798,59 795,66C791,73 790,81 790,87C789,93 791,97 792,101C793,105 794,107 797,111C801,115 810,122 817,128C814,133 810,137 808,142C806,147 805,151 805,156C804,161 805,168 807,173C809,178 812,183 815,187C818,191 821,194 825,196C829,199 834,201 839,202C844,203 849,204 854,203C859,203 863,201 867,200C867,207 866,214 866,219C867,224 868,228 870,232C871,236 873,240 876,243C879,246 882,250 887,252C892,255 900,259 907,259C914,260 923,257 931,256C930,276 931,296 927,315C924,334 918,354 911,371C905,388 897,403 886,419C876,435 862,452 847,467C833,482 819,494 801,506C784,518 764,530 742,542C720,553 695,563 670,572C645,581 619,589 592,595C565,602 538,607 510,611C482,615 452,619 422,620C392,622 356,621 327,619C298,617 272,614 247,608C222,603 197,595 177,587C157,579 138,568 125,560C114,554 108,549 100,542C92,535 85,530 76,520C67,509 52,490 43,475ZM63,461C69,473 74,479 81,488C88,497 95,505 103,513C111,520 120,528 129,534C138,540 146,545 155,550C164,554 172,557 181,560C190,563 196,566 207,566C224,567 268,564 282,565C286,565 288,567 291,570C296,574 302,582 308,586C314,590 317,592 325,593C336,595 358,598 375,598C392,598 416,596 430,594C441,593 446,591 456,586C466,581 479,568 487,564C493,560 498,558 503,557C508,556 512,556 518,558C527,560 547,570 559,572C571,574 578,572 590,570C602,568 617,564 630,560C643,556 660,550 670,545C678,541 683,537 688,531C693,525 697,513 701,508C703,504 705,502 708,501C711,499 714,498 719,498C726,497 742,498 750,497C758,495 762,495 770,491C778,488 789,483 798,477C807,472 813,467 822,458C832,448 847,432 857,419C866,406 874,394 881,379C888,364 895,345 899,328C903,311 904,294 906,277C899,277 891,279 884,278C877,277 868,274 863,272C858,269 855,266 852,263C849,259 846,255 843,251C841,247 840,243 839,238C838,233 838,227 837,222C831,222 824,223 819,223C814,222 810,222 805,220C800,218 795,215 791,212C787,210 785,207 782,203C779,199 775,193 774,187C772,181 772,174 772,169C773,164 774,159 776,154C779,149 782,145 786,140C780,134 773,130 770,123C766,116 763,107 762,99C762,91 764,84 767,77C770,70 776,64 781,58C765,52 746,44 734,41C723,37 715,37 706,36C697,35 690,34 682,35C674,35 664,37 655,39C646,41 638,45 631,48C624,51 621,53 615,57C609,61 603,64 597,72C587,84 563,119 554,130C551,134 548,136 545,137C542,139 540,139 537,140C535,139 532,140 530,138C526,133 516,119 510,114C505,110 501,109 496,108C491,106 488,106 482,106C472,106 454,106 439,109C424,111 403,116 391,120C380,123 376,125 366,131C356,136 340,148 334,152C331,154 329,153 327,154C324,153 321,153 319,151C315,146 309,132 304,127C299,122 295,120 288,119C280,117 268,115 255,116C242,116 228,117 213,121C198,124 182,128 167,136C152,143 133,155 120,164C108,173 101,181 95,188C88,195 85,198 80,206C73,216 61,235 54,251C47,267 42,286 39,300C36,313 35,322 35,332C34,342 33,350 35,363C36,376 38,395 43,411C48,427 57,448 63,461ZM300,323C297,317 294,307 292,299C291,291 291,284 291,276C292,268 293,258 296,250C298,242 300,236 304,228C307,220 312,211 318,204C323,197 327,191 335,183C345,174 361,160 375,152C389,143 406,137 421,133C436,129 452,129 462,128C469,128 473,129 478,131C483,132 488,134 492,137C496,140 500,143 502,146C505,149 506,152 508,156C509,160 510,166 509,171C509,176 507,182 505,187C502,192 498,197 494,201C490,206 483,210 478,212C473,214 467,216 462,216C457,216 453,213 449,212C447,210 445,209 444,205C443,201 442,190 441,186C441,184 440,183 438,182C436,181 433,179 429,180C424,181 414,183 407,188C400,193 391,203 386,210C381,217 379,222 377,228C374,234 373,239 373,244C372,249 372,255 373,259C373,263 374,267 376,270C378,273 380,277 383,280C386,283 389,285 393,286C397,288 402,289 407,290C412,290 416,291 422,289C430,287 444,283 457,275C470,268 485,255 497,244C509,234 515,226 527,211C543,191 577,143 591,125C598,116 603,111 610,104C617,98 623,92 631,87C639,81 649,76 658,72C667,68 677,65 687,64C697,62 707,62 718,63C729,64 743,68 756,71C754,77 752,82 751,88C750,94 750,101 751,107C752,113 754,119 757,125C760,131 765,136 768,141L767,145C753,146 736,147 724,149C712,150 704,153 693,156C682,159 672,163 661,168C650,173 642,176 629,185C616,193 601,202 583,218C559,238 509,290 486,310C470,324 456,332 445,339C436,345 430,347 422,350C414,353 407,356 400,357C393,359 389,360 382,360C375,361 366,361 359,360C352,360 348,359 343,357C338,355 332,353 327,350C322,347 315,342 311,337C307,333 303,329 300,323ZM221,542C207,541 194,538 183,534C172,531 163,527 153,521C143,515 131,507 122,499C113,491 107,484 100,475C93,466 87,456 81,445C76,434 71,424 68,411C64,398 61,380 60,366C58,352 58,338 60,324C61,310 64,296 67,284C70,272 75,261 80,250C85,239 91,230 98,220C105,210 113,200 122,192C131,184 141,176 151,170C161,163 171,158 183,153C195,148 208,144 221,142C234,139 249,138 259,139C269,139 277,143 282,146C286,148 288,151 290,154C292,157 294,159 294,164C295,170 295,183 292,192C290,201 283,213 278,220C273,227 267,230 262,232C257,235 255,235 250,235C239,235 210,231 197,231C185,232 176,235 169,238C163,240 160,244 156,247C152,251 149,255 146,260C143,265 141,271 140,276C138,281 138,284 138,288C138,292 139,296 140,299C141,302 142,305 144,307C146,309 148,311 151,312C154,314 158,315 163,315C168,315 174,315 182,312C192,308 214,294 223,291C229,288 234,289 238,289C242,289 243,290 246,291C249,293 252,295 254,299C257,303 259,308 260,314C262,320 263,330 262,336C262,342 261,348 259,352C257,356 255,360 252,363C249,366 246,369 240,369C230,370 201,365 189,365C179,366 172,369 167,372C163,373 161,376 159,379C157,381 154,384 154,388C153,393 152,404 154,411C155,418 158,422 161,427C165,432 170,436 175,439C180,442 183,444 189,445C195,447 203,447 209,447C215,447 220,446 226,444C232,443 236,442 242,438C254,431 284,409 295,403C300,400 304,399 308,398C312,398 318,398 322,399C326,400 331,401 335,405C338,409 343,414 346,420C348,426 350,434 351,440C352,446 352,453 351,459C351,465 349,471 347,477C345,483 343,488 340,493C336,498 331,505 326,510C321,515 317,518 310,522C303,526 293,531 286,534C279,537 276,538 268,539C257,541 235,543 221,542ZM719,471C712,470 707,468 702,466C696,464 692,461 687,457C682,454 678,450 674,445C671,440 667,436 665,429C661,420 656,407 655,392C653,377 653,358 656,340C659,322 665,299 672,282C678,265 686,250 695,236C704,222 715,210 725,200C736,190 748,186 759,178C762,186 763,195 767,202C770,209 775,214 780,219C785,224 791,228 799,231C807,234 817,234 826,236C828,241 828,247 831,253C834,259 837,265 842,270C847,275 853,280 859,283C865,287 872,288 879,290C878,296 879,300 877,307C876,315 874,328 870,339C867,350 863,361 858,371C854,381 849,391 842,401C835,411 827,421 819,430C811,438 804,444 795,450C787,456 776,462 768,465C760,469 753,470 745,471C737,472 726,472 719,471ZM330,570C327,568 327,565 326,563C326,560 325,557 327,554C333,545 356,522 364,509C373,496 376,486 379,475C382,464 382,456 381,444C380,432 372,412 371,403C371,398 374,395 375,391C380,389 383,385 389,383C400,379 431,370 442,367C448,365 453,365 456,366C459,366 460,368 462,368C463,371 466,373 466,377C466,385 461,407 461,416C460,422 464,424 465,429C468,430 472,432 475,432C478,433 482,433 486,431C494,428 513,421 522,417C530,412 534,408 538,403C543,398 546,391 548,384C550,377 550,371 550,362C550,349 546,320 546,308C546,301 548,297 550,292C552,287 554,282 558,276C564,269 574,258 583,250C592,242 606,232 615,226C624,221 632,218 639,217C645,216 649,219 654,220C655,222 658,225 658,228C659,231 660,235 658,240C654,256 636,308 631,327C627,339 627,346 626,356C625,366 624,378 624,387C625,396 625,404 627,413C629,422 629,430 635,441C641,456 662,488 667,500C669,504 668,508 667,511C667,514 665,518 662,521C658,525 650,530 642,534C634,538 622,542 612,545C602,548 592,550 584,551C577,552 571,551 567,550C563,548 561,547 559,544C556,541 554,539 554,534C553,525 555,502 554,492C554,484 553,479 550,474C547,469 542,467 538,464C532,464 527,462 519,464C510,465 495,470 486,475C477,479 468,486 463,492C458,497 457,501 456,508C454,518 454,542 452,551C451,556 449,559 446,562C443,565 440,568 435,570C429,573 419,576 410,577C401,579 391,579 381,579C371,579 360,579 351,577C342,576 334,572 330,570ZM748,367C752,368 762,370 766,369C770,369 772,367 774,366C776,364 776,362 777,360C779,354 782,337 784,332C784,331 784,331 785,331C790,332 809,334 815,334C818,334 820,333 822,332C824,330 825,329 825,327C827,323 830,312 830,308C830,305 828,303 827,301C826,299 824,299 822,298C816,297 803,295 793,294C796,284 799,269 800,263C801,260 800,259 799,257C798,255 796,254 794,254C790,253 779,251 775,251C772,251 770,253 768,255C766,256 766,257 765,260C763,266 760,280 757,290C747,289 733,287 727,287C724,287 722,288 720,289C719,290 717,291 716,294C714,298 712,308 711,312C711,314 712,316 712,317C713,318 713,319 714,320C716,321 717,322 719,322C724,323 742,325 747,326C748,326 748,327 748,327C746,337 742,352 741,358C741,361 742,362 743,364C744,366 746,367 748,367ZM806,373C808,373 811,371 813,370C815,368 815,365 815,363C815,361 815,360 814,359C813,358 813,357 812,356C810,355 806,354 804,354C802,354 800,355 799,356C797,357 796,359 796,360C795,361 795,362 795,363C795,364 795,366 796,367C797,368 797,370 799,371C801,372 804,373 806,373Z"/></svg>
+      <div class="sidebar-header-row">
+        <div class="brand-block" onclick="navigateTo('dashboard')">
+          <div class="brand-icon">
+            <svg class="brand-logo-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 942 632" width="54" height="36" aria-label="Echo Plus logo" role="img"><path fill="currentColor" fill-rule="evenodd" d="M43,475C34,460 27,440 22,427C17,414 16,406 14,395C12,384 10,377 10,363C10,347 12,314 14,300C15,290 16,286 19,276C22,266 27,251 32,240C36,229 41,221 46,212C51,203 55,197 63,188C72,177 88,159 103,147C118,135 134,125 151,117C168,108 188,102 205,98C222,93 234,91 255,91C282,90 340,93 366,93C386,93 398,92 414,89C430,87 443,84 463,76C487,67 534,44 559,34C580,26 591,22 610,18C629,14 656,11 671,10C684,9 692,10 702,11C712,12 722,13 734,16C746,19 763,24 776,29C789,34 800,41 812,47C806,53 798,59 795,66C791,73 790,81 790,87C789,93 791,97 792,101C793,105 794,107 797,111C801,115 810,122 817,128C814,133 810,137 808,142C806,147 805,151 805,156C804,161 805,168 807,173C809,178 812,183 815,187C818,191 821,194 825,196C829,199 834,201 839,202C844,203 849,204 854,203C859,203 863,201 867,200C867,207 866,214 866,219C867,224 868,228 870,232C871,236 873,240 876,243C879,246 882,250 887,252C892,255 900,259 907,259C914,260 923,257 931,256C930,276 931,296 927,315C924,334 918,354 911,371C905,388 897,403 886,419C876,435 862,452 847,467C833,482 819,494 801,506C784,518 764,530 742,542C720,553 695,563 670,572C645,581 619,589 592,595C565,602 538,607 510,611C482,615 452,619 422,620C392,622 356,621 327,619C298,617 272,614 247,608C222,603 197,595 177,587C157,579 138,568 125,560C114,554 108,549 100,542C92,535 85,530 76,520C67,509 52,490 43,475ZM63,461C69,473 74,479 81,488C88,497 95,505 103,513C111,520 120,528 129,534C138,540 146,545 155,550C164,554 172,557 181,560C190,563 196,566 207,566C224,567 268,564 282,565C286,565 288,567 291,570C296,574 302,582 308,586C314,590 317,592 325,593C336,595 358,598 375,598C392,598 416,596 430,594C441,593 446,591 456,586C466,581 479,568 487,564C493,560 498,558 503,557C508,556 512,556 518,558C527,560 547,570 559,572C571,574 578,572 590,570C602,568 617,564 630,560C643,556 660,550 670,545C678,541 683,537 688,531C693,525 697,513 701,508C703,504 705,502 708,501C711,499 714,498 719,498C726,497 742,498 750,497C758,495 762,495 770,491C778,488 789,483 798,477C807,472 813,467 822,458C832,448 847,432 857,419C866,406 874,394 881,379C888,364 895,345 899,328C903,311 904,294 906,277C899,277 891,279 884,278C877,277 868,274 863,272C858,269 855,266 852,263C849,259 846,255 843,251C841,247 840,243 839,238C838,233 838,227 837,222C831,222 824,223 819,223C814,222 810,222 805,220C800,218 795,215 791,212C787,210 785,207 782,203C779,199 775,193 774,187C772,181 772,174 772,169C773,164 774,159 776,154C779,149 782,145 786,140C780,134 773,130 770,123C766,116 763,107 762,99C762,91 764,84 767,77C770,70 776,64 781,58C765,52 746,44 734,41C723,37 715,37 706,36C697,35 690,34 682,35C674,35 664,37 655,39C646,41 638,45 631,48C624,51 621,53 615,57C609,61 603,64 597,72C587,84 563,119 554,130C551,134 548,136 545,137C542,139 540,139 537,140C535,139 532,140 530,138C526,133 516,119 510,114C505,110 501,109 496,108C491,106 488,106 482,106C472,106 454,106 439,109C424,111 403,116 391,120C380,123 376,125 366,131C356,136 340,148 334,152C331,154 329,153 327,154C324,153 321,153 319,151C315,146 309,132 304,127C299,122 295,120 288,119C280,117 268,115 255,116C242,116 228,117 213,121C198,124 182,128 167,136C152,143 133,155 120,164C108,173 101,181 95,188C88,195 85,198 80,206C73,216 61,235 54,251C47,267 42,286 39,300C36,313 35,322 35,332C34,342 33,350 35,363C36,376 38,395 43,411C48,427 57,448 63,461ZM300,323C297,317 294,307 292,299C291,291 291,284 291,276C292,268 293,258 296,250C298,242 300,236 304,228C307,220 312,211 318,204C323,197 327,191 335,183C345,174 361,160 375,152C389,143 406,137 421,133C436,129 452,129 462,128C469,128 473,129 478,131C483,132 488,134 492,137C496,140 500,143 502,146C505,149 506,152 508,156C509,160 510,166 509,171C509,176 507,182 505,187C502,192 498,197 494,201C490,206 483,210 478,212C473,214 467,216 462,216C457,216 453,213 449,212C447,210 445,209 444,205C443,201 442,190 441,186C441,184 440,183 438,182C436,181 433,179 429,180C424,181 414,183 407,188C400,193 391,203 386,210C381,217 379,222 377,228C374,234 373,239 373,244C372,249 372,255 373,259C373,263 374,267 376,270C378,273 380,277 383,280C386,283 389,285 393,286C397,288 402,289 407,290C412,290 416,291 422,289C430,287 444,283 457,275C470,268 485,255 497,244C509,234 515,226 527,211C543,191 577,143 591,125C598,116 603,111 610,104C617,98 623,92 631,87C639,81 649,76 658,72C667,68 677,65 687,64C697,62 707,62 718,63C729,64 743,68 756,71C754,77 752,82 751,88C750,94 750,101 751,107C752,113 754,119 757,125C760,131 765,136 768,141L767,145C753,146 736,147 724,149C712,150 704,153 693,156C682,159 672,163 661,168C650,173 642,176 629,185C616,193 601,202 583,218C559,238 509,290 486,310C470,324 456,332 445,339C436,345 430,347 422,350C414,353 407,356 400,357C393,359 389,360 382,360C375,361 366,361 359,360C352,360 348,359 343,357C338,355 332,353 327,350C322,347 315,342 311,337C307,333 303,329 300,323ZM221,542C207,541 194,538 183,534C172,531 163,527 153,521C143,515 131,507 122,499C113,491 107,484 100,475C93,466 87,456 81,445C76,434 71,424 68,411C64,398 61,380 60,366C58,352 58,338 60,324C61,310 64,296 67,284C70,272 75,261 80,250C85,239 91,230 98,220C105,210 113,200 122,192C131,184 141,176 151,170C161,163 171,158 183,153C195,148 208,144 221,142C234,139 249,138 259,139C269,139 277,143 282,146C286,148 288,151 290,154C292,157 294,159 294,164C295,170 295,183 292,192C290,201 283,213 278,220C273,227 267,230 262,232C257,235 255,235 250,235C239,235 210,231 197,231C185,232 176,235 169,238C163,240 160,244 156,247C152,251 149,255 146,260C143,265 141,271 140,276C138,281 138,284 138,288C138,292 139,296 140,299C141,302 142,305 144,307C146,309 148,311 151,312C154,314 158,315 163,315C168,315 174,315 182,312C192,308 214,294 223,291C229,288 234,289 238,289C242,289 243,290 246,291C249,293 252,295 254,299C257,303 259,308 260,314C262,320 263,330 262,336C262,342 261,348 259,352C257,356 255,360 252,363C249,366 246,369 240,369C230,370 201,365 189,365C179,366 172,369 167,372C163,373 161,376 159,379C157,381 154,384 154,388C153,393 152,404 154,411C155,418 158,422 161,427C165,432 170,436 175,439C180,442 183,444 189,445C195,447 203,447 209,447C215,447 220,446 226,444C232,443 236,442 242,438C254,431 284,409 295,403C300,400 304,399 308,398C312,398 318,398 322,399C326,400 331,401 335,405C338,409 343,414 346,420C348,426 350,434 351,440C352,446 352,453 351,459C351,465 349,471 347,477C345,483 343,488 340,493C336,498 331,505 326,510C321,515 317,518 310,522C303,526 293,531 286,534C279,537 276,538 268,539C257,541 235,543 221,542ZM719,471C712,470 707,468 702,466C696,464 692,461 687,457C682,454 678,450 674,445C671,440 667,436 665,429C661,420 656,407 655,392C653,377 653,358 656,340C659,322 665,299 672,282C678,265 686,250 695,236C704,222 715,210 725,200C736,190 748,186 759,178C762,186 763,195 767,202C770,209 775,214 780,219C785,224 791,228 799,231C807,234 817,234 826,236C828,241 828,247 831,253C834,259 837,265 842,270C847,275 853,280 859,283C865,287 872,288 879,290C878,296 879,300 877,307C876,315 874,328 870,339C867,350 863,361 858,371C854,381 849,391 842,401C835,411 827,421 819,430C811,438 804,444 795,450C787,456 776,462 768,465C760,469 753,470 745,471C737,472 726,472 719,471ZM330,570C327,568 327,565 326,563C326,560 325,557 327,554C333,545 356,522 364,509C373,496 376,486 379,475C382,464 382,456 381,444C380,432 372,412 371,403C371,398 374,395 375,391C380,389 383,385 389,383C400,379 431,370 442,367C448,365 453,365 456,366C459,366 460,368 462,368C463,371 466,373 466,377C466,385 461,407 461,416C460,422 464,424 465,429C468,430 472,432 475,432C478,433 482,433 486,431C494,428 513,421 522,417C530,412 534,408 538,403C543,398 546,391 548,384C550,377 550,371 550,362C550,349 546,320 546,308C546,301 548,297 550,292C552,287 554,282 558,276C564,269 574,258 583,250C592,242 606,232 615,226C624,221 632,218 639,217C645,216 649,219 654,220C655,222 658,225 658,228C659,231 660,235 658,240C654,256 636,308 631,327C627,339 627,346 626,356C625,366 624,378 624,387C625,396 625,404 627,413C629,422 629,430 635,441C641,456 662,488 667,500C669,504 668,508 667,511C667,514 665,518 662,521C658,525 650,530 642,534C634,538 622,542 612,545C602,548 592,550 584,551C577,552 571,551 567,550C563,548 561,547 559,544C556,541 554,539 554,534C553,525 555,502 554,492C554,484 553,479 550,474C547,469 542,467 538,464C532,464 527,462 519,464C510,465 495,470 486,475C477,479 468,486 463,492C458,497 457,501 456,508C454,518 454,542 452,551C451,556 449,559 446,562C443,565 440,568 435,570C429,573 419,576 410,577C401,579 391,579 381,579C371,579 360,579 351,577C342,576 334,572 330,570ZM748,367C752,368 762,370 766,369C770,369 772,367 774,366C776,364 776,362 777,360C779,354 782,337 784,332C784,331 784,331 785,331C790,332 809,334 815,334C818,334 820,333 822,332C824,330 825,329 825,327C827,323 830,312 830,308C830,305 828,303 827,301C826,299 824,299 822,298C816,297 803,295 793,294C796,284 799,269 800,263C801,260 800,259 799,257C798,255 796,254 794,254C790,253 779,251 775,251C772,251 770,253 768,255C766,256 766,257 765,260C763,266 760,280 757,290C747,289 733,287 727,287C724,287 722,288 720,289C719,290 717,291 716,294C714,298 712,308 711,312C711,314 712,316 712,317C713,318 713,319 714,320C716,321 717,322 719,322C724,323 742,325 747,326C748,326 748,327 748,327C746,337 742,352 741,358C741,361 742,362 743,364C744,366 746,367 748,367ZM806,373C808,373 811,371 813,370C815,368 815,365 815,363C815,361 815,360 814,359C813,358 813,357 812,356C810,355 806,354 804,354C802,354 800,355 799,356C797,357 796,359 796,360C795,361 795,362 795,363C795,364 795,366 796,367C797,368 797,370 799,371C801,372 804,373 806,373Z"/></svg>
         </div>
-        <div class="brand-text"><h1 id="sidebarBrandTitle">Echo Plus</h1><span id="sidebarBrandSub">MCQ Bank</span></div>
+          <div class="brand-text"><h1 id="sidebarBrandTitle">Echo Plus</h1><span id="sidebarBrandSub">MCQ Bank</span></div>
+        </div>
+        <button type="button" class="sidebar-toggle-btn" id="sidebarCollapseBtn" onclick="toggleDesktopSidebar()" aria-label="Collapse sidebar" title="Toggle menu">☰</button>
       </div>
 
       <button class="search-trigger" onclick="openSearchModal()">
@@ -840,18 +1033,9 @@
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg>
           Dashboard
         </button>
-        <button class="nav-item" data-view="trackers" onclick="navigateTo('trackers')">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
-          Trackers & Analytics
-        </button>
         <button class="nav-item" data-view="subjects" onclick="navigateTo('subjects')">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
           Subject Banks
-        </button>
-        <button class="nav-item" data-view="updates" onclick="navigateTo('updates')">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg>
-          Recent File Updates
-          <span class="unread-dot" id="sidebarUpdatesDot"></span>
         </button>
         <button class="nav-item" data-view="flagged" onclick="navigateTo('flagged')">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
@@ -861,44 +1045,39 @@
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
           Mock Exams
         </button>
-        <button class="nav-item" data-view="settings" onclick="navigateTo('settings')">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
-          Settings & Check-In
-          <span class="unread-dot" id="sidebarBackupDot"></span>
-        </button>
       </nav>
 
-      <!-- Day Mode / Night Mode Toggle -->
-      <div class="theme-switch" role="group" aria-label="Theme mode">
-        <button type="button" class="theme-switch-btn active" id="themeDayBtn" onclick="setTheme('light')">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
-          Day Mode
-        </button>
-        <button type="button" class="theme-switch-btn" id="themeNightBtn" onclick="setTheme('dark')">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
-          Night Mode
-        </button>
-      </div>
-
-      <!-- Always-reachable Student Check-In Card slot -->
-      <div class="sidebar-checkin-box">
-        <div class="sidebar-checkin-label">
-          <span>Check-In Card</span>
-          <span id="sidebarSolvedCount">0 done</span>
-        </div>
-        <div class="sidebar-checkin-btns">
-          <button class="btn btn-mint btn-xs" onclick="exportCheckInFile()">⬇ Save</button>
-          <button class="btn btn-secondary btn-xs" onclick="triggerQuickCheckInImport()">⬆ Load</button>
-        </div>
-      </div>
-
       <div class="sidebar-footer">
-        <div class="profile-card" onclick="navigateTo('settings')">
-          <div class="avatar" id="sidebarAvatar">DR</div>
-          <div style="min-width:0;">
-            <div class="profile-name" id="sidebarProfileName">Doctor</div>
-            <div class="profile-sync" id="sidebarSyncText">Saved on device</div>
-          </div>
+        <div class="profile-dropdown" id="profileDropdown" role="menu">
+          <button type="button" class="profile-dd-item" onclick="closeProfileDropdown(); navigateTo('settings');">
+            <span>⚙️</span><span>User Settings &amp; Profile</span>
+          </button>
+          <button type="button" class="profile-dd-item" onclick="closeProfileDropdown(); navigateTo('trackers');">
+            <span>📊</span><span>Trackers &amp; Analytics</span>
+          </button>
+          <button type="button" class="profile-dd-item" onclick="closeProfileDropdown(); navigateTo('updates');">
+            <span>🔄</span><span>Recent File Updates</span>
+          </button>
+          <div class="profile-dd-divider"></div>
+          <button type="button" class="profile-dd-item" onclick="closeProfileDropdown(); exportCheckInFile();">
+            <span>⬇</span><span>Save Check-In Card</span>
+          </button>
+          <button type="button" class="profile-dd-item" onclick="closeProfileDropdown(); triggerQuickCheckInImport();">
+            <span>⬆</span><span>Load Check-In Card</span>
+          </button>
+        </div>
+        <div class="profile-row-bar">
+          <button type="button" class="profile-card" id="profileMenuBtn" onclick="toggleProfileDropdown(event)" aria-haspopup="true" aria-expanded="false">
+            <div class="avatar" id="sidebarAvatar">DR</div>
+            <div style="min-width:0;flex:1;">
+              <div class="profile-name" id="sidebarProfileName">Doctor</div>
+              <div class="profile-sync" id="sidebarSyncText">Saved on device</div>
+            </div>
+            <span class="profile-chevron">⌄</span>
+          </button>
+          <button type="button" class="theme-icon-btn" id="sidebarThemeBtn" onclick="toggleTheme()" aria-label="Toggle Day or Night mode" title="Toggle Day / Night mode">
+            <svg id="sidebarThemeIcon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          </button>
         </div>
       </div>
     </aside>
@@ -1056,7 +1235,6 @@
       idbStore: "kv",
       defaultUserName: "Doctor",
       defaultDailyGoal: 50,
-      oneSignalAppId: "2524e59f-e1aa-4969-beba-124ff1422cce",
       backupReminderChanges: 25,
       backupReminderDays: 6,
       navChunkSize: 50
@@ -1232,6 +1410,8 @@
       if (nightBtn) nightBtn.classList.toggle("active", theme === "dark");
       const mIcon = document.getElementById("mobileThemeIcon");
       if (mIcon) mIcon.innerHTML = theme === "dark" ? SUN_ICON_PATH : MOON_ICON_PATH;
+      const sIcon = document.getElementById("sidebarThemeIcon");
+      if (sIcon) sIcon.innerHTML = theme === "dark" ? SUN_ICON_PATH : MOON_ICON_PATH;
       const mBtn = document.getElementById("mobileThemeBtn");
       if (mBtn) {
         mBtn.setAttribute("aria-label", theme === "dark" ? "Switch to Day Mode" : "Switch to Night Mode");
@@ -1919,7 +2099,7 @@
       } else {
         banner.classList.remove("visible");
       }
-      document.getElementById("sidebarBackupDot").classList.toggle("visible", due);
+      document.getElementById("sidebarBackupDot")?.classList.toggle("visible", due);
       document.getElementById("mobileBackupDot").classList.toggle("visible", due);
     }
 
@@ -2111,7 +2291,7 @@
     function refreshUpdateIndicators() {
       const latest = MANIFEST.updates[0];
       const hasUnread = Boolean(latest && appState.lastSeenUpdateId !== latest.id);
-      document.getElementById("sidebarUpdatesDot").classList.toggle("visible", hasUnread);
+      document.getElementById("sidebarUpdatesDot")?.classList.toggle("visible", hasUnread);
       document.getElementById("mobileUpdatesDot").classList.toggle("visible", hasUnread);
 
       const banner = document.getElementById("newFileBanner");
@@ -2284,7 +2464,7 @@
         ${lastCheckInReport ? `<div class="checkin-report-box" style="margin-bottom:16px;">${escapeHtml(lastCheckInReport)}</div>` : ""}
 
         <div class="section-header" style="margin-top:0;"><h3 class="section-title">Today's Practice</h3></div>
-        <div class="today-grid">
+        <div class="today-grid two-col">
           <article class="card today-card" onclick="navigateTo('trackers')">
             <div>
               <div class="today-card-title">Daily Progress</div>
@@ -2302,17 +2482,20 @@
             </div>
             <div class="focus-list">${focusRows}</div>
           </article>
-
-          <article class="card today-card" onclick="navigateTo('trackers')">
-            <div>
-              <div class="today-card-title">Recent Accuracy</div>
-              <div class="today-card-sub">${m.avgScore}% average score</div>
-            </div>
-            <div class="today-spark-wrap">
-              ${buildWideSparklineSvg(m.spark)}
-            </div>
-          </article>
-        </div>`;
+        </div>
+        ${isDashUpdatesDismissed() ? "" : `
+        <section class="card dash-updates-card" id="dashRecentUpdatesCard">
+          <div class="dash-updates-header">
+            <h3 class="dash-updates-title">Recent File Updates</h3>
+            <button type="button" class="dash-updates-dismiss" onclick="dismissDashUpdatesCard()" aria-label="Dismiss Recent File Updates">✕ Dismiss</button>
+          </div>
+          <ul class="dash-updates-list">
+            <li>• New subject added.</li>
+            <li>• Pediatrics MCQ bank updated with new questions</li>
+            <li>• Internal Medicine review updates</li>
+            <li>• System-wide question bank synchronization completed</li>
+          </ul>
+        </section>`}`;
     }
 
     function renderAllSubjectsView() {
@@ -2374,27 +2557,42 @@
         const total = b.questionCount || 0;
         const done = Math.min(getBankSolvedCount(subjectId, b.id), total);
         const left = Math.max(0, total - done);
+        const pct = total ? Math.round((done / total) * 100) : 0;
         const isComplete = total > 0 && left === 0;
         return `
           <div class="card file-card">
-            <div class="file-card-left">
+            <div class="file-card-top">
               <div class="file-icon ${isComplete ? "complete" : ""}">
                 ${isComplete
-                  ? `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>`
-                  : `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>`}
+                  ? `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>`
+                  : `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>`}
               </div>
-              <div style="min-width:0;flex:1;">
+              <div class="file-card-heading">
                 <div class="file-title">
                   <span>${escapeHtml(b.title)}</span>
                   ${isComplete ? `<span class="done-badge">✓ Solved</span>` : ""}
                 </div>
-                <div class="file-meta">
-                  <span>${total} MCQs (${done} solved · ${left} left)</span> ·
-                  <span>v${escapeHtml(b.version)}</span>
-                  ${(b.tags || []).map(t => `<span class="tag-pill">${escapeHtml(t)}</span>`).join("")}
-                </div>
+                ${b.description ? `<div class="file-desc">${escapeHtml(b.description)}</div>` : ""}
               </div>
             </div>
+
+            <div class="file-card-divider"></div>
+
+            <div class="file-card-stats">
+              <div class="file-stats-text">${total} MCQs &middot; ${done} solved &middot; ${left} left</div>
+              <div class="file-progress-row">
+                <div class="progress-bar-track file-progress-track">
+                  <div class="progress-bar-fill" style="width:${pct}%;background:linear-gradient(90deg, var(--accent-amber), var(--accent-mint));"></div>
+                </div>
+                <span class="file-progress-count">${done}/${total}</span>
+              </div>
+            </div>
+
+            <div class="file-tags-row">
+              <span class="tag-pill">v${escapeHtml(b.version)}</span>
+              ${(b.tags || []).map(t => `<span class="tag-pill">${escapeHtml(t)}</span>`).join("")}
+            </div>
+
             <div class="file-card-actions">
               ${done > 0 && left > 0 ? `<button class="btn btn-mint btn-sm" data-start-bank="${escapeHtml(b.id)}" data-bank-filter="undone">Resume Undone (${left})</button>` : ""}
               <button class="btn btn-primary btn-sm" data-start-bank="${escapeHtml(b.id)}" data-bank-filter="all">${done > 0 ? "Open All" : "Start Practice →"}</button>
@@ -3367,18 +3565,16 @@
             </div>
           </div>
 
-          <!-- Offline PWA & Push Notifications -->
+          <!-- Offline App (PWA) -->
           <div class="card panel-card full-span">
             <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
-              <h3 class="section-title">Offline App (PWA) &amp; Push Notifications</h3>
+              <h3 class="section-title">Offline App (PWA)</h3>
               <span class="version-pill" id="pwaCacheBadge">Offline Ready</span>
             </div>
             <p class="helper-text">
-              Install Echo Plus to your phone or iPad Home Screen to solve MCQs offline without Wi-Fi. Enable notifications to get a phone alert whenever a new question bank is pushed to GitHub.
-              *(On iPhone/iPad, tap Share → Add to Home Screen first so iOS allows web push notifications.)*
+              Install Echo Plus to your phone or iPad Home Screen to solve MCQs offline without Wi-Fi.
             </p>
             <div class="btn-row">
-              <button class="btn btn-primary" onclick="requestPushNotifications()">🔔 Enable Push Notifications</button>
               <button class="btn btn-secondary" onclick="refreshOfflineCache()">↻ Refresh Offline Cache</button>
             </div>
           </div>
@@ -3594,7 +3790,7 @@
     }
 
     /* ==========================================================================
-       14. PWA SERVICE WORKER & ONESIGNAL WEB PUSH
+       14. PWA SERVICE WORKER
        ========================================================================== */
     function initServiceWorker() {
       if (!("serviceWorker" in navigator)) return;
@@ -3625,57 +3821,53 @@
       }
     }
 
-    function initOneSignal() {
-      const appId = APP_CONFIG.oneSignalAppId;
-      if (!appId || appId === "YOUR_ONESIGNAL_APP_ID") return;
-      window.OneSignalDeferred.push(async function (OneSignal) {
-        await OneSignal.init({
-          appId: appId,
-          allowLocalhostAsSecureOrigin: true,
-          serviceWorkerParam: { scope: "./" },
-          serviceWorkerPath: "sw.js"
-        });
-      });
+
+
+    /* Collapsible Desktop Sidebar */
+    function toggleDesktopSidebar() {
+      const collapsed = document.body.classList.toggle("sidebar-collapsed");
+      try { localStorage.setItem("echo_plus_sidebar_collapsed", collapsed ? "1" : "0"); } catch {}
     }
 
-    function requestPushNotifications() {
-      const appId = APP_CONFIG.oneSignalAppId;
-      if (!appId || appId === "YOUR_ONESIGNAL_APP_ID") {
-        showToast("Add your OneSignal App ID in index.html (APP_CONFIG.oneSignalAppId) first.");
-        return;
-      }
-      if (!("Notification" in window)) {
-        showToast("On iPhone/iPad, tap Share → Add to Home Screen first to enable notifications.");
-        return;
-      }
-      if (Notification.permission === "denied") {
-        showToast("Notifications are blocked — allow them in your browser/device settings.");
-        return;
-      }
-      if (Notification.permission === "granted") {
-        showToast("Notifications are already enabled on this device!");
-        return;
-      }
-      showToast("Opening notification prompt...");
-      window.OneSignalDeferred.push(async function (OneSignal) {
-        try {
-          await OneSignal.Notifications.requestPermission();
-          showToast(
-            Notification.permission === "granted"
-              ? "Notifications enabled!"
-              : "Permission not granted."
-          );
-        } catch {
-          showToast("Enable notifications in your browser/device settings.");
-        }
-      });
+    /* Profile Settings Dropdown */
+    function toggleProfileDropdown(e) {
+      if (e) e.stopPropagation();
+      const dd = document.getElementById("profileDropdown");
+      const btn = document.getElementById("profileMenuBtn");
+      if (!dd) return;
+      const open = dd.classList.toggle("open");
+      if (btn) btn.setAttribute("aria-expanded", open ? "true" : "false");
+    }
+    function closeProfileDropdown() {
+      const dd = document.getElementById("profileDropdown");
+      const btn = document.getElementById("profileMenuBtn");
+      if (dd) dd.classList.remove("open");
+      if (btn) btn.setAttribute("aria-expanded", "false");
+    }
+    document.addEventListener("click", e => {
+      if (!e.target.closest?.(".sidebar-footer")) closeProfileDropdown();
+    });
+
+    /* Dismissible Dashboard Recent File Updates Card */
+    function isDashUpdatesDismissed() {
+      try { return sessionStorage.getItem("echo_plus_dash_updates_dismissed") === "1"; }
+      catch { return false; }
+    }
+    function dismissDashUpdatesCard() {
+      try { sessionStorage.setItem("echo_plus_dash_updates_dismissed", "1"); } catch {}
+      const card = document.getElementById("dashRecentUpdatesCard");
+      if (card) card.remove();
     }
 
     initServiceWorker();
-    initOneSignal();
 
     (async function boot() {
       applyTheme(getCurrentTheme(), false);
+      try {
+        if (localStorage.getItem("echo_plus_sidebar_collapsed") === "1") {
+          document.body.classList.add("sidebar-collapsed");
+        }
+      } catch {}
       await loadManifest();
       appState = await loadStateAsync(getActiveProfile());
       syncChrome();
