@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T14:35:10Z",
+  "generatedAt": "2026-12-24T14:59:13Z",
   "version": "v1.0.0",
   "banks": [
     {
@@ -112,6 +112,26 @@
       "path": "./data/pediatrics/bucom29-paediatrics-final-2026.json"
     },
     {
+      "id": "pediatrics-all-in-one-bank",
+      "subject": "pediatrics",
+      "subtopic": "All Pediatrics Combined",
+      "title": "Pediatrics Complete MCQ Bank (All-in-One)",
+      "description": "Combined bank of 251 Pediatrics MCQs from BUCOM 29 Final 2026, Sixth Stage Exam 1, 5th Stage 2023, and Hematology Master Batch 1. Chunked in navigator as 1–50, 51–100, etc.",
+      "tags": [
+        "All-in-One",
+        "Pediatrics",
+        "2026 Final MCQ",
+        "Sixth Stage Exam 1",
+        "5th Stage 2023",
+        "Wizary",
+        "Self Assessment"
+      ],
+      "version": "1.0.0",
+      "updatedAt": "2026-12-24T17:55:00Z",
+      "questionCount": 251,
+      "path": "./data/pediatrics/pediatrics-all-in-one.json"
+    },
+    {
       "id": "babylon-6th-stage-exam-1-pediatrics",
       "subject": "pediatrics",
       "subtopic": "Sixth Stage Exam 1 (University of Babylon)",
@@ -144,6 +164,14 @@
     }
   ],
   "updates": [
+    {
+      "id": "upd-pediatrics-all-in-one-bank-1.0.0-251",
+      "type": "ADDED",
+      "title": "Pediatrics: Pediatrics Complete MCQ Bank (All-in-One) (251 Qs)",
+      "date": "2026-12-24",
+      "version": "v1.0.0",
+      "bankId": "pediatrics-all-in-one-bank"
+    },
     {
       "id": "upd-babylon-5th-stage-2023-pediatrics-1.0.0-49",
       "type": "ADDED",
