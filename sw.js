@@ -1,4 +1,3 @@
-importScripts("https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.sw.js");
 const CACHE_NAME = "echo-plus-offline-v1";
 const CORE_ASSETS = [
   "./",
