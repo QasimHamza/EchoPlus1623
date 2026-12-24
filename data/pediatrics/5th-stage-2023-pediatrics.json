@@ -1,0 +1,898 @@
+{
+  "id": "babylon-5th-stage-2023-pediatrics",
+  "subject": "pediatrics",
+  "subtopic": "5th Stage Exam (2023)",
+  "title": "5th Stage 2023 — Paediatrics (Completed & Annotated)",
+  "description": "49 cleaned pediatric MCQs across 10 organ systems with filler options completed, answer keys, and concise explanations.",
+  "tags": [
+    "5th Stage 2023",
+    "Paediatrics",
+    "Past Paper"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-24T17:33:00Z",
+  "questions": [
+    {
+      "id": "stg5-2023-ped-001",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Respiratory System"
+      ],
+      "stem": "In supraglottitis (acute epiglottitis), all are true except:",
+      "choices": [
+        "Quiet stridor",
+        "Sitting up or arching posture",
+        "Hoarse voice",
+        "Drooling and dysphagia",
+        "Gradual onset over several days"
+      ],
+      "answer": 4,
+      "explanation": "Supraglottitis (epiglottitis) presents acutely and progresses rapidly over hours with high fever, drooling, tripod/sitting-up posture, and soft/quiet stridor—unlike viral croup, which has a gradual onset over days."
+    },
+    {
+      "id": "stg5-2023-ped-002",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Respiratory System"
+      ],
+      "stem": "In moderate asthma, all are true except:",
+      "choices": [
+        "Pallor",
+        "Respiratory rate 30–50% above normal",
+        "Expiratory and inspiratory wheeze",
+        "O₂ saturation less than 90%",
+        "Speaks in phrases"
+      ],
+      "answer": 3,
+      "explanation": "An oxygen saturation (SpO₂) below 90% indicates severe acute asthma/respiratory failure. Moderate asthma typically maintains SpO₂ around 91–95%."
+    },
+    {
+      "id": "stg5-2023-ped-003",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Respiratory System"
+      ],
+      "stem": "Pleural Effusion: All are true except:",
+      "choices": [
+        "TB and pneumonia are important causes",
+        "Serous type (transudate) has specific gravity less than 1.010",
+        "Chest tube is indicated in all serous types",
+        "Dullness to percussion is found on examination",
+        "Breath sounds are decreased over the effusion"
+      ],
+      "answer": 2,
+      "explanation": "Simple serous/transudative effusions are usually managed by treating the underlying cause or diagnostic/therapeutic thoracentesis; chest tube drainage is reserved for empyema, complicated parapneumonic effusions, or large symptomatic effusions."
+    },
+    {
+      "id": "stg5-2023-ped-004",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Respiratory System"
+      ],
+      "stem": "Regarding bronchiolitis, all are true except:",
+      "choices": [
+        "Respiratory Syncytial Virus (RSV) is responsible for more than 50% of cases",
+        "Death rate is more than 5%",
+        "Apnea is more prominent than wheezing in early course of disease in very young infants (<2 months)",
+        "WBC count is normal",
+        "Frequent suction of nose & oral secretions is an essential part and often provides relief of distress or cyanosis"
+      ],
+      "answer": 1,
+      "explanation": "Acute bronchiolitis has a very low mortality rate (<1%) in otherwise healthy infants, not more than 5%."
+    },
+    {
+      "id": "stg5-2023-ped-005",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Respiratory System"
+      ],
+      "stem": "Regarding croup, all are true except:",
+      "choices": [
+        "Age is between 6 months and 3 years",
+        "Parainfluenza virus (PIV) is the cause in ~75%",
+        "The course is progressive and preceded by upper respiratory tract infection",
+        "Steeple sign is an X-ray finding",
+        "Hospital admission is required in most cases"
+      ],
+      "answer": 4,
+      "explanation": "Most cases of viral croup are mild and managed safely at home (often with a single dose of oral/IM dexamethasone); only a minority require hospital admission."
+    },
+    {
+      "id": "stg5-2023-ped-006",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Hematology & Oncology"
+      ],
+      "stem": "Regarding indications for blood/platelet transfusion, all are true except:",
+      "choices": [
+        "Platelets less than 20,000/µL with bone marrow failure without hemorrhage",
+        "Severe symptomatic anemia with heart failure",
+        "Active major hemorrhage with hemodynamic instability",
+        "Platelets less than 50,000/µL prior to major invasive surgery",
+        "Routine RBC transfusion for mild iron-deficiency anemia (Hb 9.5 g/dL) in a stable child"
+      ],
+      "answer": 4,
+      "explanation": "Stable children with mild-to-moderate iron deficiency anemia (Hb 9.5 g/dL) are treated with oral iron, not RBC transfusion."
+    },
+    {
+      "id": "stg5-2023-ped-007",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Hematology & Oncology"
+      ],
+      "stem": "In hemolytic anemia, all are true except:",
+      "choices": [
+        "Red urine (hemoglobinuria) is an important symptom",
+        "Elevation of unconjugated bilirubin",
+        "Decrease in haptoglobin and hemopexin",
+        "Decreased reticulocyte count",
+        "Elevated LDH"
+      ],
+      "answer": 3,
+      "explanation": "Hemolytic anemia triggers a compensatory marrow response resulting in an elevated reticulocyte count (unless complicated by an aplastic crisis)."
+    },
+    {
+      "id": "stg5-2023-ped-008",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Hematology & Oncology"
+      ],
+      "stem": "In thalassemia, all are true except:",
+      "choices": [
+        "Thalassemia major can occur before 6 months",
+        "Thalassemia intermedia Hb is 7–9 g/dL",
+        "Patient has jaundice",
+        "Indication for splenectomy when transfusion requirement exceeds 240 mL/kg/year",
+        "Microcytic hypochromic anemia is characteristic"
+      ],
+      "answer": 0,
+      "explanation": "Beta-thalassemia major classically presents after 6 months of age (once fetal hemoglobin HbF declines and fails to be replaced by adult HbA)."
+    },
+    {
+      "id": "stg5-2023-ped-009",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Hematology & Oncology"
+      ],
+      "stem": "In sickle cell anemia, all are true except:",
+      "choices": [
+        "Hemolytic crisis can be caused by acidosis, cold, or infection",
+        "Capillary refilling 4 sec or more and Hb 5–8 g/dL are risks for bacteremia",
+        "Overt stroke occurs in about 11% of untreated patients",
+        "Infants seldom exhibit signs and symptoms in the first 6 months",
+        "HbF completely disappears at birth"
+      ],
+      "answer": 4,
+      "explanation": "HbF remains high at birth and declines gradually over the first 6 months of life, which is why infants with sickle cell disease are usually asymptomatic early on."
+    },
+    {
+      "id": "stg5-2023-ped-010",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Hematology & Oncology"
+      ],
+      "stem": "Regarding electrolyte abnormalities in tumor lysis syndrome (TLS), all are true except:",
+      "choices": [
+        "Hyperkalemia",
+        "Hypernatremia",
+        "Hyperuricemia",
+        "Hyperphosphatemia",
+        "Hypocalcemia"
+      ],
+      "answer": 1,
+      "explanation": "TLS causes hyperkalemia, hyperphosphatemia, hyperuricemia, and secondary hypocalcemia. Hypernatremia is not a classic feature of TLS."
+    },
+    {
+      "id": "stg5-2023-ped-011",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Hematology & Oncology"
+      ],
+      "stem": "In neuroblastoma, all are true except:",
+      "choices": [
+        "Can cause ataxia (opsoclonus-myoclonus syndrome)",
+        "Can cause sweating and hypertension",
+        "Can cause profound secretory diarrhea (VIP secretion)",
+        "Can cause ptosis, miosis, anhidrosis (Horner syndrome)",
+        "Characteristically shows decreased urinary VMA and HVA"
+      ],
+      "answer": 4,
+      "explanation": "Neuroblastoma is a catecholamine-secreting tumor and classically presents with elevated urinary VMA and HVA in over 90% of cases."
+    },
+    {
+      "id": "stg5-2023-ped-012",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Hematology & Oncology"
+      ],
+      "stem": "Regarding standard-risk factors in pediatric Acute Lymphoblastic Leukemia (ALL), all are true except:",
+      "choices": [
+        "Children older than 10 years old",
+        "Age between 1 and 10 years",
+        "Initial WBC count < 50,000/µL",
+        "B-cell precursor immunophenotype",
+        "Absence of CNS involvement at diagnosis"
+      ],
+      "answer": 0,
+      "explanation": "Age ≥10 years (or <1 year) is a high-risk feature in pediatric ALL; standard risk is defined as age 1–9 years with initial WBC < 50,000/µL."
+    },
+    {
+      "id": "stg5-2023-ped-013",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Hematology & Oncology"
+      ],
+      "stem": "A 14-year-old boy diagnosed with Hodgkin lymphoma has left cervical and supraclavicular lymphadenopathy, drenching night sweats, and high fever. Which stage is this?",
+      "choices": [
+        "Stage 1A",
+        "Stage 1B",
+        "Stage 2A",
+        "Stage 2B",
+        "Stage 3B"
+      ],
+      "answer": 3,
+      "explanation": "Involvement of two lymph node regions on the same side of the diaphragm (cervical + supraclavicular) is Stage 2, and systemic B symptoms (fever, drenching night sweats) make it Stage 2B."
+    },
+    {
+      "id": "stg5-2023-ped-014",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Hematology & Oncology"
+      ],
+      "stem": "Regarding von Willebrand factor (vWF), all of the following are true except:",
+      "choices": [
+        "Usually inherited as an autosomal dominant trait",
+        "It is a multimeric glycoprotein",
+        "It serves as a carrier protein for Factor VIII",
+        "It mediates platelet adhesion to exposed subendothelium",
+        "Deficiency classically causes isolated prolonged PT"
+      ],
+      "answer": 4,
+      "explanation": "vWF deficiency typically causes a normal PT and normal or prolonged aPTT (due to reduced Factor VIII stabilization), not an isolated prolonged PT."
+    },
+    {
+      "id": "stg5-2023-ped-015",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Hematology & Oncology"
+      ],
+      "stem": "Regarding Hemophilia A, all of the following are true except:",
+      "choices": [
+        "Inherited as an X-linked recessive trait",
+        "The level of Factor VIII reflects its severity",
+        "Clot formation is delayed",
+        "Treated with recombinant Factor VIII",
+        "Prothrombin time (PT) is markedly prolonged"
+      ],
+      "answer": 4,
+      "explanation": "Hemophilia A affects the intrinsic pathway, prolonging aPTT while PT and platelet count remain normal."
+    },
+    {
+      "id": "stg5-2023-ped-016",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Neonatology"
+      ],
+      "stem": "All of the following are benign conditions of the newborn except:",
+      "choices": [
+        "Cerebral cry",
+        "Vernix caseosa",
+        "Acrocyanosis",
+        "Erythema toxicum",
+        "Laryngomalacia"
+      ],
+      "answer": 0,
+      "explanation": "A high-pitched 'cerebral' cry is an abnormal neurological sign suggesting raised intracranial pressure, meningitis, or hypoxic-ischemic encephalopathy."
+    },
+    {
+      "id": "stg5-2023-ped-017",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Neonatology"
+      ],
+      "stem": "Which one is not true regarding hypoxic-ischemic encephalopathy (HIE)?",
+      "choices": [
+        "It may cause permanent damage to the CNS",
+        "It may cause renal failure",
+        "It may present as hypotonia and fits",
+        "In patients who require cardiopulmonary resuscitation, there is decreased incidence of HIE",
+        "It can cause multi-organ dysfunction"
+      ],
+      "answer": 3,
+      "explanation": "Newborns who require cardiopulmonary resuscitation at birth have a higher (not decreased) incidence of HIE due to perinatal asphyxia."
+    },
+    {
+      "id": "stg5-2023-ped-018",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Neonatology"
+      ],
+      "stem": "Which one is not true regarding neonatal sepsis?",
+      "choices": [
+        "Transplacental route is more common than ascending route",
+        "L. monocytogenes is a recognized cause",
+        "Gram-negative bacteria are common in nosocomial sepsis",
+        "Premature babies have increased risk for sepsis",
+        "Signs of sepsis can be subtle and non-specific"
+      ],
+      "answer": 0,
+      "explanation": "In early-onset bacterial neonatal sepsis, the ascending route from the maternal genital tract is much more common than the transplacental route."
+    },
+    {
+      "id": "stg5-2023-ped-019",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Neonatology"
+      ],
+      "stem": "All of the following are true regarding Respiratory Distress Syndrome (RDS) except:",
+      "choices": [
+        "Low pH affects surfactant activity and increases risk of RDS",
+        "The risk is increased in those born before 28 weeks of gestation",
+        "Doing cesarean section decreases the risk of RDS",
+        "X-ray findings include ground-glass appearance",
+        "RDS can cause cyanosis in room air"
+      ],
+      "answer": 2,
+      "explanation": "Cesarean delivery (especially elective before labor) increases the risk of RDS due to lack of labor-induced catecholamine and fluid-clearance surge."
+    },
+    {
+      "id": "stg5-2023-ped-020",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Neonatology"
+      ],
+      "stem": "Regarding neonatal convulsions, all are true except:",
+      "choices": [
+        "It usually presents in the first 48 hours of life",
+        "Myoclonic is the commonest type",
+        "Tonic has a poor prognosis",
+        "Subtle seizures may present with chewing and blinking",
+        "Myoclonic is usually associated with severe brain damage"
+      ],
+      "answer": 1,
+      "explanation": "Subtle seizures—not myoclonic seizures—are the most common type of neonatal convulsion."
+    },
+    {
+      "id": "stg5-2023-ped-021",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Neonatology"
+      ],
+      "stem": "Regarding neonatal jaundice, all are true except:",
+      "choices": [
+        "It becomes clinically apparent when TSB is more than 2 mg/dL",
+        "It progresses in a cephalocaudal direction",
+        "Crudely assessed TSB level in abdomen is about 15 mg/dL",
+        "Direct hyperbilirubinemia of more than 10% (or >1–2 mg/dL) is usually abnormal",
+        "Physiological jaundice in term infant usually resolves within 1 week"
+      ],
+      "answer": 0,
+      "explanation": "Neonatal jaundice usually becomes clinically visible when total serum bilirubin (TSB) exceeds ~5 mg/dL (not 2 mg/dL)."
+    },
+    {
+      "id": "stg5-2023-ped-022",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Neonatology"
+      ],
+      "stem": "Regarding neonatal aspiration pneumonitis, all are true except:",
+      "choices": [
+        "Meconium aspiration usually occurs in post-term more than pre-term",
+        "Meconium aspiration can inactivate surfactant",
+        "Meconium aspiration can cause pneumothorax",
+        "Milk aspiration causes collapse usually involving the left upper lobe",
+        "Milk aspiration can be prevented with proper feeding technique"
+      ],
+      "answer": 3,
+      "explanation": "Milk aspiration classically affects the right upper lobe (in supine infants) or right lower/middle lobe due to the shorter, straighter right main bronchus."
+    },
+    {
+      "id": "stg5-2023-ped-023",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Neurology & Development"
+      ],
+      "stem": "All of the following may present with pseudoparalysis except:",
+      "choices": [
+        "Rickets",
+        "Congenital syphilis (Parrot's pseudoparalysis)",
+        "Scurvy (vitamin C deficiency)",
+        "Septic arthritis or osteomyelitis",
+        "Long bone fracture"
+      ],
+      "answer": 0,
+      "explanation": "Classic causes of painful pseudoparalysis include congenital syphilis, scurvy, septic arthritis/osteomyelitis, and fractures. Uncomplicated rickets causes hypotonia/weakness rather than acute pseudoparalysis."
+    },
+    {
+      "id": "stg5-2023-ped-024",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Neurology & Development"
+      ],
+      "stem": "Regarding cerebral palsy (CP), all are true except:",
+      "choices": [
+        "Spastic type is the most common",
+        "In spastic diplegia, legs are affected more than arms",
+        "The incidence of CP has decreased due to enhanced survival of very premature infants",
+        "Hyperbilirubinemia is an important cause",
+        "It may be associated with cognitive dysfunction"
+      ],
+      "answer": 2,
+      "explanation": "Enhanced survival of very low birth weight and very premature infants initially maintained or slightly increased CP rates rather than eliminating/dramatically decreasing them solely via survival."
+    },
+    {
+      "id": "stg5-2023-ped-025",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Neurology & Development"
+      ],
+      "stem": "Regarding intellectual disability, all are true except:",
+      "choices": [
+        "Onset usually before 18 years",
+        "IQ below 70",
+        "The severe intellectual disability prevalence varies inversely with socioeconomic state",
+        "CP is a common cause of intellectual disability",
+        "It is strictly defined by IQ score without adaptive functioning deficits"
+      ],
+      "answer": 4,
+      "explanation": "Intellectual disability requires both deficits in intellectual functioning (IQ < 70) and significant limitations in adaptive behavior starting before age 18."
+    },
+    {
+      "id": "stg5-2023-ped-026",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Neurology & Development"
+      ],
+      "stem": "Regarding the etiology of status epilepticus, all are true except:",
+      "choices": [
+        "Hypertensive encephalopathy is not included in etiology",
+        "CNS infections (meningitis, encephalitis)",
+        "Severe hypoglycemia or electrolyte imbalance",
+        "Abrupt withdrawal of antiepileptic drugs",
+        "Head trauma or intracranial hemorrhage"
+      ],
+      "answer": 0,
+      "explanation": "Hypertensive encephalopathy is a recognized acute symptomatic cause of status epilepticus in children."
+    },
+    {
+      "id": "stg5-2023-ped-027",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Neurology & Development"
+      ],
+      "stem": "Regarding risk factors for relapse in epilepsy, all are true except:",
+      "choices": [
+        "Younger age of onset for epilepsy",
+        "Abnormal baseline EEG prior to withdrawal",
+        "Underlying structural brain lesion or neurological deficit",
+        "Multiple seizure types",
+        "Long seizure-free period on monotherapy with normal EEG"
+      ],
+      "answer": 4,
+      "explanation": "A long seizure-free period on a single drug with a normal EEG favors lower relapse risk after stopping therapy."
+    },
+    {
+      "id": "stg5-2023-ped-028",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Neurology & Development"
+      ],
+      "stem": "Regarding febrile seizure, all are true except:",
+      "choices": [
+        "Complex febrile seizure (CFS) lasts > 15 min",
+        "CFS is focal",
+        "CFS recurs within 24 hours",
+        "The age range is 6–60 months",
+        "It can be caused by CNS infection or metabolic imbalance"
+      ],
+      "answer": 4,
+      "explanation": "By definition, febrile seizures occur in children aged 6–60 months without CNS infection, metabolic imbalance, or prior afebrile seizures."
+    },
+    {
+      "id": "stg5-2023-ped-029",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Neurology & Development"
+      ],
+      "stem": "Regarding the choice of anti-epileptic drugs, all are true except:",
+      "choices": [
+        "Type of seizure and epilepsy syndrome",
+        "Risk of potential or paradoxical seizure worsening",
+        "Adverse effect profile",
+        "Coexisting medical conditions",
+        "Do not depend on patient or family preference"
+      ],
+      "answer": 4,
+      "explanation": "Patient and family preference (dosing convenience, cost, side-effect tolerance) is an important consideration when selecting long-term antiepileptic therapy."
+    },
+    {
+      "id": "stg5-2023-ped-030",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Neurology & Development"
+      ],
+      "stem": "All of the following are developmental warning signs in a child of 6–8 months age, except:",
+      "choices": [
+        "Can't hold his head",
+        "Brisk reflexes or clonus",
+        "Not alert",
+        "Not turning to sound",
+        "Absence of persistent primitive reflexes"
+      ],
+      "answer": 4,
+      "explanation": "By 6–8 months, primitive reflexes should normally be fading or absent; persistence (not absence) of primitive reflexes is a warning sign."
+    },
+    {
+      "id": "stg5-2023-ped-031",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Infectious Diseases"
+      ],
+      "stem": "Regarding the incidence of scarlet fever, all of the following are true except:",
+      "choices": [
+        "It occurs in the patient with antitoxin antibodies",
+        "Caused by erythrogenic toxin-producing Group A Streptococcus",
+        "Commonly follows streptococcal pharyngitis",
+        "Peak incidence is in school-aged children (5–15 years)",
+        "Rare in infants due to maternal antibodies"
+      ],
+      "answer": 0,
+      "explanation": "Scarlet fever occurs only in individuals who lack antitoxin antibodies against the streptococcal pyrogenic exotoxin."
+    },
+    {
+      "id": "stg5-2023-ped-032",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Infectious Diseases"
+      ],
+      "stem": "Regarding glandular fever (infectious mononucleosis), which is true?",
+      "choices": [
+        "It is usually symptomatic in those more than 4 years of age",
+        "It is caused by Group A beta-hemolytic Streptococcus",
+        "Ampicillin is the first-line treatment of choice",
+        "Splenomegaly never occurs",
+        "Atypical lymphocytes are absent on blood smear"
+      ],
+      "answer": 0,
+      "explanation": "EBV infection is usually asymptomatic or mild in young children (<4 years) and becomes classically symptomatic (fever, pharyngitis, lymphadenopathy) in older children and adolescents."
+    },
+    {
+      "id": "stg5-2023-ped-033",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Infectious Diseases"
+      ],
+      "stem": "In a developing country, you are called to see a 2-year-old child with history of fever, dysphagia, and lethargy. On examination, a grayish-brown membrane is seen on the oropharynx and hypopharynx. What is the most likely diagnosis?",
+      "choices": [
+        "Diphtheria",
+        "Scarlet fever",
+        "Infectious mononucleosis",
+        "Herpangina",
+        "Oral candidiasis"
+      ],
+      "answer": 0,
+      "explanation": "An adherent grayish-brown pseudomembrane on the tonsils, oropharynx, or hypopharynx in an unimmunized child is classic for diphtheria (Corynebacterium diphtheriae)."
+    },
+    {
+      "id": "stg5-2023-ped-034",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Infectious Diseases"
+      ],
+      "stem": "Regarding spinal paralytic poliomyelitis, which of the following is true?",
+      "choices": [
+        "Asymmetric involvement of one leg is the most common presentation",
+        "Sensory loss is always severe and symmetric",
+        "Upper motor neuron signs (hyperreflexia, Babinski) predominate",
+        "Paralysis is typically ascending and symmetric from toes to face",
+        "Deep tendon reflexes are markedly increased"
+      ],
+      "answer": 0,
+      "explanation": "Spinal poliomyelitis causes acute asymmetric lower motor neuron flaccid paralysis with absent reflexes and intact sensation, most commonly affecting one leg."
+    },
+    {
+      "id": "stg5-2023-ped-035",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Infectious Diseases"
+      ],
+      "stem": "Factors increasing the risk of transmission of tuberculosis (TB) include all the following except:",
+      "choices": [
+        "Thick sputum",
+        "Sputum smear positive for AFB",
+        "An extensive upper lobe infiltrate",
+        "Severe forceful cough",
+        "Upper lobe cavity"
+      ],
+      "answer": 0,
+      "explanation": "Thin, aerosolized respiratory droplets from cavitary, smear-positive disease with a forceful cough drive TB transmission—not thick sputum."
+    },
+    {
+      "id": "stg5-2023-ped-036",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Infectious Diseases"
+      ],
+      "stem": "A probable case of H1N1 influenza is defined as:",
+      "choices": [
+        "Patient positive for influenza A and negative for H1N1 by RT-PCR",
+        "Patient positive for influenza A and positive for H1N1 by RT-PCR",
+        "Patient negative for influenza A and negative for H1N1 by RT-PCR",
+        "Patient negative for influenza A and positive for H1N1 by RT-PCR",
+        "Any febrile child with rhinorrhea without laboratory testing"
+      ],
+      "answer": 0,
+      "explanation": "A probable case tests positive for influenza A (unsubtyped/non-seasonal H1/H3) without definitive positive confirmation for novel H1N1 (which defines a confirmed case)."
+    },
+    {
+      "id": "stg5-2023-ped-037",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Infectious Diseases"
+      ],
+      "stem": "Which of the following microorganisms is least likely to be transmitted by breastfeeding?",
+      "choices": [
+        "Typhoid bacilli",
+        "Tubercle bacilli",
+        "Hepatitis B",
+        "CMV",
+        "Streptococcus"
+      ],
+      "answer": 1,
+      "explanation": "Mycobacterium tuberculosis is transmitted via respiratory droplets rather than breast milk (mothers with active TB are separated only if untreated/infectious, while expressed milk itself is safe)."
+    },
+    {
+      "id": "stg5-2023-ped-038",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Nephrology & Urology"
+      ],
+      "stem": "Which of the following features suggests TTP rather than HUS?",
+      "choices": [
+        "Microangiopathic hemolytic anemia",
+        "Thrombocytopenia",
+        "Renal insufficiency",
+        "Preceded by GIT infection",
+        "More CNS involvement"
+      ],
+      "answer": 4,
+      "explanation": "Both TTP and HUS share MAHA and thrombocytopenia, but TTP classically shows prominent neurological/CNS involvement, whereas HUS has more severe renal failure and a diarrheal prodrome."
+    },
+    {
+      "id": "stg5-2023-ped-039",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Nephrology & Urology"
+      ],
+      "stem": "All are true in the treatment of Hemolytic Uremic Syndrome (HUS) except:",
+      "choices": [
+        "Early institution of dialysis when indicated",
+        "Red cell transfusion for severe anemia",
+        "Plasmapheresis and plasma exchange (for atypical/complement-mediated HUS)",
+        "Careful management of fluid and electrolytes",
+        "Routine anticoagulants, antifibrinolytics, and antiplatelet agents"
+      ],
+      "answer": 4,
+      "explanation": "Anticoagulants, antifibrinolytics, and antiplatelet agents are not beneficial and increase bleeding risk in typical diarrhea-associated HUS."
+    },
+    {
+      "id": "stg5-2023-ped-040",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Nephrology & Urology"
+      ],
+      "stem": "Regarding urinary tract infection (UTI) in children, which of the following is true?",
+      "choices": [
+        "Hematogenous route is the most common route beyond the neonatal period",
+        "Gram-positive bacteria are the most common pathogens",
+        "Viruses can cause UTI (e.g., adenovirus hemorrhagic cystitis)",
+        "Incidence is strictly equal in both sexes at all ages",
+        "E. coli accounts for less than 10% of cases"
+      ],
+      "answer": 2,
+      "explanation": "While E. coli via the ascending route causes the majority of pediatric UTIs, viruses such as adenovirus can cause hemorrhagic cystitis."
+    },
+    {
+      "id": "stg5-2023-ped-041",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Genetics & Dysmorphology"
+      ],
+      "stem": "Fetal alpha-fetoprotein (AFP) is increased in:",
+      "choices": [
+        "Rh incompatibility",
+        "Congenital nephrosis",
+        "NTD (Neural tube defect)",
+        "Polycystic kidney disease",
+        "None of the above"
+      ],
+      "answer": 2,
+      "explanation": "Open neural tube defects (e.g., spina bifida, anencephaly) are the classic cause of markedly elevated maternal/amniotic AFP."
+    },
+    {
+      "id": "stg5-2023-ped-042",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Genetics & Dysmorphology"
+      ],
+      "stem": "Trisomy is seen in all except:",
+      "choices": [
+        "Down syndrome (Trisomy 21)",
+        "Patau syndrome (Trisomy 13)",
+        "Klinefelter syndrome (47,XXY)",
+        "Turner syndrome (45,X)",
+        "Edwards syndrome (Trisomy 18)"
+      ],
+      "answer": 3,
+      "explanation": "Turner syndrome is monosomy X (45,X), not a trisomy."
+    },
+    {
+      "id": "stg5-2023-ped-043",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Genetics & Dysmorphology"
+      ],
+      "stem": "Non-traditional (non-Mendelian) inheritance includes all of the following except:",
+      "choices": [
+        "Triplet repeat expansion",
+        "Family clustering (classic Mendelian ratio)",
+        "Mitochondrial inheritance",
+        "Genetic imprinting",
+        "Uniparental disomy"
+      ],
+      "answer": 1,
+      "explanation": "Non-traditional inheritance includes triplet repeat expansion, mitochondrial inheritance, genomic imprinting, and uniparental disomy."
+    },
+    {
+      "id": "stg5-2023-ped-044",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Toxicology & Poisoning"
+      ],
+      "stem": "Induced emesis is contraindicated in:",
+      "choices": [
+        "Acid (corrosive) ingestion",
+        "Tricyclic antidepressant ingestion",
+        "Lithium ingestion",
+        "Iron ingestion",
+        "Calcium channel blocker ingestion"
+      ],
+      "answer": 0,
+      "explanation": "Inducing emesis after acid/alkali corrosive ingestion re-exposes the esophagus to the caustic agent and risks perforation and aspiration."
+    },
+    {
+      "id": "stg5-2023-ped-045",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Toxicology & Poisoning"
+      ],
+      "stem": "N-Acetylcysteine is used as the antidote for:",
+      "choices": [
+        "Salicylates",
+        "Digoxin",
+        "Acetaminophen (paracetamol)",
+        "Calcium channel blockers",
+        "Iron"
+      ],
+      "answer": 2,
+      "explanation": "N-acetylcysteine replenishes hepatic glutathione stores to detoxify NAPQI in acetaminophen toxicity."
+    },
+    {
+      "id": "stg5-2023-ped-046",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Toxicology & Poisoning"
+      ],
+      "stem": "Pink disease (acrodynia), caused by mercury poisoning, is named for the pink coloration of the:",
+      "choices": [
+        "Face",
+        "Lips",
+        "Extremities (hands and feet)",
+        "Abdomen",
+        "Buttocks"
+      ],
+      "answer": 2,
+      "explanation": "Acrodynia ('pink disease') from mercury toxicity classically produces painful, swollen, pink discoloration of the hands and feet."
+    },
+    {
+      "id": "stg5-2023-ped-047",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Gastroenterology & Nutrition"
+      ],
+      "stem": "Which one of these food items is permitted in celiac disease (in its pure, uncontaminated form)?",
+      "choices": [
+        "Wheat",
+        "Oat",
+        "Gluten",
+        "Rye",
+        "Barley"
+      ],
+      "answer": 1,
+      "explanation": "Wheat, rye, and barley contain toxic gluten/prolamins; pure, uncontaminated oats are generally tolerated in celiac disease."
+    },
+    {
+      "id": "stg5-2023-ped-048",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Gastroenterology & Nutrition"
+      ],
+      "stem": "The caloric content of mature breast milk is approximately:",
+      "choices": [
+        "67 kcal/100 mL",
+        "66 kcal/100 mL",
+        "65 kcal/100 mL",
+        "64 kcal/100 mL",
+        "63 kcal/100 mL"
+      ],
+      "answer": 0,
+      "explanation": "Standard mature human breast milk provides about 67 kcal per 100 mL (~20 kcal/oz)."
+    },
+    {
+      "id": "stg5-2023-ped-049",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Endocrinology"
+      ],
+      "stem": "Regarding the etiology of Type 1 Diabetes Mellitus (T1DM), all are true except:",
+      "choices": [
+        "Early introduction of cow's milk results in a decrease in development of autoimmunity",
+        "Genetic susceptibility (e.g., HLA-DR3/DR4) plays a major role",
+        "Autoimmune destruction of pancreatic beta cells",
+        "Viral triggers (e.g., coxsackievirus) may precipitate autoimmunity",
+        "Breastfeeding is generally considered protective"
+      ],
+      "answer": 0,
+      "explanation": "Early exposure to cow's milk proteins has been hypothesized to increase (not decrease) the risk of islet autoimmunity in genetically susceptible infants."
+    }
+  ]
+}
