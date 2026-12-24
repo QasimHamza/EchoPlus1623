@@ -1,0 +1,4588 @@
+{
+  "id": "pediatrics-all-in-one-bank",
+  "subject": "pediatrics",
+  "subtopic": "All Pediatrics Combined",
+  "title": "Pediatrics Complete MCQ Bank (All-in-One)",
+  "description": "Combined bank of 251 Pediatrics MCQs from BUCOM 29 Final 2026, Sixth Stage Exam 1, 5th Stage 2023, and Hematology Master Batch 1. Chunked in navigator as 1–50, 51–100, etc.",
+  "tags": [
+    "All-in-One",
+    "Pediatrics",
+    "2026 Final MCQ",
+    "Sixth Stage Exam 1",
+    "5th Stage 2023",
+    "Wizary",
+    "Self Assessment"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-24T17:55:00Z",
+  "questions": [
+    {
+      "id": "ped-all-001",
+      "origin": "2026 Final MCQ",
+      "tags": [
+        "2026 Final MCQ",
+        "Respiratory"
+      ],
+      "stem": "A 7-year-old boy presents with persistent productive cough following a recent severe pneumonia. He later develops shortness of breath on exertion. Chest radiograph demonstrates bronchial wall thickening and abnormal dilation of the bronchi. What is the most likely diagnosis?",
+      "choices": [
+        "Acute bronchiolitis",
+        "Bronchiectasis",
+        "Lobar pneumonia",
+        "Pulmonary edema",
+        "Foreign body aspiration"
+      ],
+      "answer": 1,
+      "explanation": "Chronic productive cough and recurrent/post-infectious lower respiratory injury leading to bronchial wall thickening and permanent dilation on imaging are classic for bronchiectasis."
+    },
+    {
+      "id": "ped-all-002",
+      "origin": "2026 Final MCQ",
+      "tags": [
+        "2026 Final MCQ",
+        "Respiratory"
+      ],
+      "stem": "A 6-month-old infant presents with persistent noisy breathing since early infancy. Physical examination reveals biphasic stridor that worsens with crying and feeding. What is the most likely diagnosis?",
+      "choices": [
+        "Laryngomalacia",
+        "Subglottic stenosis",
+        "Acute bronchiolitis",
+        "Viral croup",
+        "Asthma"
+      ],
+      "answer": 1,
+      "explanation": "Biphasic stridor (both inspiratory and expiratory) indicates a fixed airway narrowing at the level of the subglottis/trachea, classically subglottic stenosis (whereas laryngomalacia typically causes isolated inspiratory stridor)."
+    },
+    {
+      "id": "ped-all-003",
+      "origin": "2026 Final MCQ",
+      "tags": [
+        "2026 Final MCQ",
+        "Respiratory"
+      ],
+      "stem": "A 6-month-old girl is referred after her first episode of wheezing. She had rhinorrhea and cough for three days, followed by breathing difficulty. Her respiratory rate is 60/min, temperature is 38.2°C, and subcostal retractions with diffuse wheezing are observed. Which of the following is the most likely diagnosis?",
+      "choices": [
+        "Mycoplasma pneumonia",
+        "Acute laryngotracheobronchitis",
+        "Airway foreign body",
+        "Acute bronchiolitis",
+        "Epiglottitis"
+      ],
+      "answer": 3,
+      "explanation": "First episode of wheezing in an infant (<2 years) following a viral URI prodrome (rhinorrhea, cough) with tachypnea and subcostal retractions is classic for acute bronchiolitis (most commonly RSV)."
+    },
+    {
+      "id": "ped-all-004",
+      "origin": "2026 Final MCQ",
+      "tags": [
+        "2026 Final MCQ",
+        "Respiratory"
+      ],
+      "stem": "A 2-year-old girl is brought to the ED by her parents. She has had a cold for five days and developed a barking cough and noisy breathing. Examination reveals a listless child with mild fever, inspiratory stridor, and diminished breath sounds. Which one of the following is the most likely pathogen?",
+      "choices": [
+        "Bordetella pertussis",
+        "Streptococcus pneumoniae",
+        "Parainfluenza virus",
+        "Respiratory syncytial virus",
+        "Haemophilus influenzae"
+      ],
+      "answer": 2,
+      "explanation": "Barking cough, hoarseness, and inspiratory stridor following a viral prodrome describe croup (laryngotracheobronchitis), most commonly caused by parainfluenza virus."
+    },
+    {
+      "id": "ped-all-005",
+      "origin": "2026 Final MCQ",
+      "tags": [
+        "2026 Final MCQ",
+        "Respiratory"
+      ],
+      "stem": "A 2-month-old infant presents with noisy inspiratory breathing that worsens when supine or crying and improves when prone. Growth and feeding are normal. What is the most appropriate management for laryngomalacia?",
+      "choices": [
+        "Immediate tracheostomy",
+        "Observation and reassurance",
+        "High-dose systemic corticosteroids",
+        "Intravenous broad-spectrum antibiotics",
+        "Urgent rigid bronchoscopy"
+      ],
+      "answer": 1,
+      "explanation": "Laryngomalacia is the most common cause of congenital inspiratory stridor; it is self-limiting and resolves spontaneously by 12–24 months, so mild cases without failure to thrive are managed with observation."
+    },
+    {
+      "id": "ped-all-006",
+      "origin": "2026 Final MCQ",
+      "tags": [
+        "2026 Final MCQ",
+        "Respiratory"
+      ],
+      "stem": "A child presents with persistent biphasic stridor involving both inspiration and expiration. Which of the following is the most likely underlying diagnosis?",
+      "choices": [
+        "Subglottic stenosis",
+        "Laryngomalacia",
+        "Choanal atresia",
+        "Bronchial asthma",
+        "Acute tonsillitis"
+      ],
+      "answer": 0,
+      "explanation": "Fixed extrathoracic/subglottic airway obstruction restricts airflow during both inspiration and expiration, producing biphasic stridor."
+    },
+    {
+      "id": "ped-all-007",
+      "origin": "2026 Final MCQ",
+      "tags": [
+        "2026 Final MCQ",
+        "Respiratory"
+      ],
+      "stem": "A 3-year-old boy initially diagnosed with viral croup suddenly deteriorates with high fever, severe respiratory distress, and a toxic appearance. He does not respond to nebulized epinephrine. What is the most likely diagnosis?",
+      "choices": [
+        "Bacterial tracheitis",
+        "Mild viral croup",
+        "Allergic rhinitis",
+        "Bronchiolitis",
+        "Foreign body aspiration"
+      ],
+      "answer": 0,
+      "explanation": "A child with croup who becomes toxic, febrile, and unresponsive to epinephrine should raise high suspicion for secondary bacterial tracheitis (commonly Staphylococcus aureus)."
+    },
+    {
+      "id": "ped-all-008",
+      "origin": "2026 Final MCQ",
+      "tags": [
+        "2026 Final MCQ",
+        "Respiratory"
+      ],
+      "stem": "A 4-year-old unimmunized child presents with acute onset of high fever, drooling, tripod positioning, and inspiratory stridor. Acute epiglottitis is suspected. What is the most appropriate management?",
+      "choices": [
+        "Discharge on oral amoxicillin",
+        "Maintain the airway and administer intravenous antibiotics",
+        "Perform immediate throat swab before securing the airway",
+        "Give nebulized salbutamol only",
+        "Reassure and observe without intervention"
+      ],
+      "answer": 1,
+      "explanation": "Acute epiglottitis is a life-threatening airway emergency; the priority is securing/maintaining the airway (ideally in a controlled setting) followed by intravenous antibiotics."
+    },
+    {
+      "id": "ped-all-009",
+      "origin": "2026 Final MCQ",
+      "tags": [
+        "2026 Final MCQ",
+        "Respiratory"
+      ],
+      "stem": "Which of the following is the most common causative organism of acute laryngotracheobronchitis (croup) in children?",
+      "choices": [
+        "Parainfluenza virus",
+        "Staphylococcus aureus",
+        "Haemophilus influenzae type b",
+        "Streptococcus pneumoniae",
+        "Mycoplasma pneumoniae"
+      ],
+      "answer": 0,
+      "explanation": "Parainfluenza virus (especially types 1 and 2) accounts for the majority of viral croup cases in young children."
+    },
+    {
+      "id": "ped-all-010",
+      "origin": "2026 Final MCQ",
+      "tags": [
+        "2026 Final MCQ",
+        "Respiratory"
+      ],
+      "stem": "A child with asthma experiences weekly nocturnal awakenings and frequent daytime symptoms requiring short-acting beta-agonist therapy. How is this child's asthma severity best classified?",
+      "choices": [
+        "Intermittent asthma",
+        "Mild persistent asthma",
+        "Moderate persistent asthma",
+        "Exercise-induced bronchospasm only",
+        "Well-controlled asthma"
+      ],
+      "answer": 2,
+      "explanation": "Persistent nighttime awakenings (>1x/week) alongside daily/frequent symptom burden align with moderate persistent asthma."
+    },
+    {
+      "id": "ped-all-011",
+      "origin": "2026 Final MCQ",
+      "tags": [
+        "2026 Final MCQ",
+        "Respiratory"
+      ],
+      "stem": "Which of the following monoclonal antibodies is recommended for passive immunization to prevent severe lower respiratory tract disease caused by respiratory syncytial virus (RSV) in eligible infants?",
+      "choices": [
+        "Infliximab",
+        "Nirsevimab",
+        "Rituximab",
+        "Omalizumab",
+        "Adalimumab"
+      ],
+      "answer": 1,
+      "explanation": "Nirsevimab is a long-acting anti-RSV F protein monoclonal antibody used as a single-dose prophylaxis to prevent severe RSV disease in infants entering their first RSV season."
+    },
+    {
+      "id": "ped-all-012",
+      "origin": "2026 Final MCQ",
+      "tags": [
+        "2026 Final MCQ",
+        "Cardiovascular"
+      ],
+      "stem": "A 3-year-old child presents with 6 days of high fever, bilateral non-exudative conjunctivitis, strawberry tongue, erythematous palms, and cervical lymphadenopathy. What is the mainstay of treatment to prevent coronary artery aneurysms?",
+      "choices": [
+        "Intravenous immunoglobulin (IVIG)",
+        "High-dose oral penicillin",
+        "Intravenous acyclovir",
+        "Methotrexate monotherapy",
+        "Furosemide"
+      ],
+      "answer": 0,
+      "explanation": "IVIG (2 g/kg as a single infusion) combined with aspirin is the mainstay of Kawasaki disease therapy and dramatically lowers the risk of coronary artery aneurysms when given within the first 10 days of fever."
+    },
+    {
+      "id": "ped-all-013",
+      "origin": "2026 Final MCQ",
+      "tags": [
+        "2026 Final MCQ",
+        "Gastrointestinal & Hepatobiliary"
+      ],
+      "stem": "A 2-year-old child presents with acute vomiting followed by watery, non-bloody diarrhea. Stool examination reveals mucus but no leukocytes or red blood cells. What is the most likely causative organism?",
+      "choices": [
+        "Rotavirus",
+        "Shigella species",
+        "Campylobacter jejuni",
+        "Entamoeba histolytica",
+        "Salmonella typhi"
+      ],
+      "answer": 0,
+      "explanation": "Watery, non-bloody diarrhea preceded by vomiting without fecal leukocytes is classic for viral gastroenteritis, most commonly rotavirus."
+    },
+    {
+      "id": "ped-all-014",
+      "origin": "2026 Final MCQ",
+      "tags": [
+        "2026 Final MCQ",
+        "Gastrointestinal & Hepatobiliary"
+      ],
+      "stem": "A 6-month-old child presents with acute diarrhea. On examination, the child drinks water eagerly, has sunken eyes, and a skin pinch returns slowly/rapidly (as documented in recall). How is the child's hydration status classified?",
+      "choices": [
+        "No dehydration",
+        "Some dehydration",
+        "Severe dehydration",
+        "Hypernatremic shock",
+        "Septic shock"
+      ],
+      "answer": 1,
+      "explanation": "Drinking eagerly and sunken eyes are classic WHO criteria for some dehydration. (Note: Recall mentions 'skin pinch back rapidly'; in WHO guidelines, 'goes back slowly' further confirms some dehydration—review the original exam wording.)"
+    },
+    {
+      "id": "ped-all-015",
+      "origin": "2026 Final MCQ",
+      "tags": [
+        "2026 Final MCQ",
+        "Gastrointestinal & Hepatobiliary"
+      ],
+      "stem": "A 7-month-old infant presents with a history of diarrhea without vomiting, associated with high fever, overt fecal blood, and large-volume stools. Which of the following is the most common etiology?",
+      "choices": [
+        "Norovirus",
+        "Campylobacter",
+        "Cryptosporidium",
+        "Rotavirus",
+        "Giardia duodenalis"
+      ],
+      "answer": 1,
+      "explanation": "Invasive, bloody diarrhea with fever in an infant points to bacterial enteritis; among the choices listed, Campylobacter is the classic bacterial cause of bloody diarrhea."
+    },
+    {
+      "id": "ped-all-016",
+      "origin": "2026 Final MCQ",
+      "tags": [
+        "2026 Final MCQ",
+        "Gastrointestinal & Hepatobiliary"
+      ],
+      "stem": "A young girl presents with chronic diarrhea, pallor, and alternating constipation. What is the most likely diagnosis?",
+      "choices": [
+        "Celiac disease",
+        "Acute viral gastroenteritis",
+        "Intussusception",
+        "Lactose intolerance",
+        "Giardiasis"
+      ],
+      "answer": 0,
+      "explanation": "Chronic diarrhea, pallor (from iron-deficiency anemia), and variable bowel habits including constipation are classic features of celiac disease."
+    },
+    {
+      "id": "ped-all-017",
+      "origin": "2026 Final MCQ",
+      "tags": [
+        "2026 Final MCQ",
+        "Gastrointestinal & Hepatobiliary"
+      ],
+      "stem": "After a breastfeeding session, a caregiver advises the mother to hold her baby in an erect position for a few minutes with gentle taps over the back to burp him, then place him on his right side. What is the main aim of this maneuver?",
+      "choices": [
+        "Prevent diarrhea",
+        "Prevent constipation",
+        "Prevent colic",
+        "Prevent vomiting",
+        "Prevent regurgitation"
+      ],
+      "answer": 4,
+      "explanation": "Upright positioning with burping allows swallowed air to escape, and right lateral positioning facilitates gastric emptying, reducing milk regurgitation."
+    },
+    {
+      "id": "ped-all-018",
+      "origin": "2026 Final MCQ",
+      "tags": [
+        "2026 Final MCQ",
+        "Gastrointestinal & Hepatobiliary"
+      ],
+      "stem": "After feeding, a baby is held upright with gentle taps on the back to burp and then placed on his right side. This maneuver is primarily performed to prevent which of the following?",
+      "choices": [
+        "Diarrhea",
+        "Constipation",
+        "Milk regurgitation",
+        "Intussusception",
+        "Jaundice"
+      ],
+      "answer": 2,
+      "explanation": "Repeat recall item confirming the aim of post-feed burping and positioning is to prevent milk regurgitation (spitting up)."
+    },
+    {
+      "id": "ped-all-019",
+      "origin": "2026 Final MCQ",
+      "tags": [
+        "2026 Final MCQ",
+        "Gastrointestinal & Hepatobiliary"
+      ],
+      "stem": "A 4-year-old child has diarrhea persisting for one month. Stool analysis shows a stool pH less than 5 with reducing substances. What is the most likely underlying mechanism?",
+      "choices": [
+        "Carbohydrate malabsorption (lactose intolerance)",
+        "Invasive bacterial colitis",
+        "Parasitic infestation",
+        "Celiac disease",
+        "Hirschsprung disease"
+      ],
+      "answer": 0,
+      "explanation": "Acidic stool (pH < 5) with reducing substances occurs when unabsorbed lactose is fermented by colonic bacteria into organic acids and gas."
+    },
+    {
+      "id": "ped-all-020",
+      "origin": "2026 Final MCQ",
+      "tags": [
+        "2026 Final MCQ",
+        "Gastrointestinal & Hepatobiliary"
+      ],
+      "stem": "A 3-year-old child presents with chronic diarrhea associated with pallor, hypoproteinemia, and iron-deficiency anemia. What is the most likely diagnosis?",
+      "choices": [
+        "Celiac disease",
+        "Functional diarrhea",
+        "Acute rotavirus infection",
+        "Lactose intolerance",
+        "Hirschsprung disease"
+      ],
+      "answer": 0,
+      "explanation": "Villous atrophy in celiac disease leads to malabsorption of iron (anemia), proteins (hypoproteinemia), and chronic diarrhea."
+    },
+    {
+      "id": "ped-all-021",
+      "origin": "2026 Final MCQ",
+      "tags": [
+        "2026 Final MCQ",
+        "Gastrointestinal & Hepatobiliary"
+      ],
+      "stem": "A patient develops watery diarrhea, fever, and abdominal pain following recent antibiotic therapy. Stool testing is positive for Clostridioides difficile. What is the diagnosis?",
+      "choices": [
+        "Pseudomembranous colitis",
+        "Ulcerative colitis",
+        "Acute appendicitis",
+        "Intussusception",
+        "Celiac disease"
+      ],
+      "answer": 0,
+      "explanation": "C. difficile toxins cause mucosal injury and pseudomembrane formation in the colon, termed pseudomembranous colitis."
+    },
+    {
+      "id": "ped-all-022",
+      "origin": "2026 Final MCQ",
+      "tags": [
+        "2026 Final MCQ",
+        "Gastrointestinal & Hepatobiliary"
+      ],
+      "stem": "A child presents with diarrhea, abdominal pain, and localized tenderness in the right lower abdominal quadrant. Abdominal ultrasound shows a normal appendix. What is the most likely diagnosis?",
+      "choices": [
+        "Pseudoappendicitis",
+        "Acute appendicitis",
+        "Meckel diverticulum",
+        "Intussusception",
+        "Pyloric stenosis"
+      ],
+      "answer": 0,
+      "explanation": "Mesenteric adenitis or bacterial enteritis (such as Yersinia or Campylobacter) can mimic appendicitis clinically with right lower quadrant tenderness while the appendix remains normal on ultrasound."
+    },
+    {
+      "id": "ped-all-023",
+      "origin": "2026 Final MCQ",
+      "tags": [
+        "2026 Final MCQ",
+        "Gastrointestinal & Hepatobiliary"
+      ],
+      "stem": "A 1-year-old girl develops watery diarrhea after 2 days of fever, cough, and rhinitis. She has been taking paracetamol and amoxicillin. Which of the following is NOT true regarding the likely causes of her diarrhea?",
+      "choices": [
+        "Parenteral diarrhea",
+        "Antibiotic-associated diarrhea",
+        "Acute gastroenteritis",
+        "Viral upper respiratory infection",
+        "Medication side effect"
+      ],
+      "answer": 2,
+      "explanation": "With concurrent URI symptoms and amoxicillin exposure, parenteral diarrhea (secondary to extra-intestinal infection) and antibiotic-associated diarrhea are key considerations rather than primary isolated gastroenteritis."
+    },
+    {
+      "id": "ped-all-024",
+      "origin": "2026 Final MCQ",
+      "tags": [
+        "2026 Final MCQ",
+        "Nervous System & Development"
+      ],
+      "stem": "Which of the following is one of the earliest and most specific signs of autism spectrum disorder in infants and toddlers?",
+      "choices": [
+        "No response to name",
+        "No eye contact",
+        "No response to smile",
+        "Delayed walking",
+        "Hand preference before 12 months"
+      ],
+      "answer": 0,
+      "explanation": "Failure to respond to one's name by 9–12 months is widely recognized as one of the earliest and most specific red flags for autism spectrum disorder."
+    },
+    {
+      "id": "ped-all-025",
+      "origin": "2026 Final MCQ",
+      "tags": [
+        "2026 Final MCQ",
+        "Renal & Genitourinary"
+      ],
+      "stem": "A 4-year-old child presents with recurrent urinary tract infections. Vesicoureteral reflux (VUR) is suspected. What is the investigation of choice to confirm the diagnosis?",
+      "choices": [
+        "Renal ultrasound",
+        "Intravenous urography (IVU)",
+        "DMSA renal scan",
+        "Voiding cystourethrogram (VCUG)",
+        "CT abdomen"
+      ],
+      "answer": 3,
+      "explanation": "VCUG is the gold-standard imaging study to diagnose and grade vesicoureteral reflux; DMSA is used to assess for renal scarring."
+    },
+    {
+      "id": "ped-all-026",
+      "origin": "2026 Final MCQ",
+      "tags": [
+        "2026 Final MCQ",
+        "Renal & Genitourinary"
+      ],
+      "stem": "Which of the following is a recognized hematological finding associated with Wilms tumor (nephroblastoma)?",
+      "choices": [
+        "Thrombocytosis",
+        "Polycythemia",
+        "Iron-deficiency anemia",
+        "Acquired von Willebrand factor deficiency",
+        "Aplastic anemia"
+      ],
+      "answer": 3,
+      "explanation": "Wilms tumor is classically associated with acquired von Willebrand disease (vWF deficiency), as well as polycythemia from erythropoietin secretion in a subset of cases."
+    },
+    {
+      "id": "ped-all-027",
+      "origin": "2026 Final MCQ",
+      "tags": [
+        "2026 Final MCQ",
+        "Renal & Genitourinary"
+      ],
+      "stem": "All of the following are classic clinical features of Wilms tumor EXCEPT:",
+      "choices": [
+        "Asymptomatic abdominal mass",
+        "Hypertension",
+        "Mass that does not cross the midline",
+        "Gross painful hematuria",
+        "Unilateral flank enlargement"
+      ],
+      "answer": 3,
+      "explanation": "Wilms tumor typically presents as a painless, smooth abdominal mass that does not cross the midline, often with hypertension. Hematuria, when present, is usually microscopic or painless."
+    },
+    {
+      "id": "ped-all-028",
+      "origin": "2026 Final MCQ",
+      "tags": [
+        "2026 Final MCQ",
+        "Renal & Genitourinary"
+      ],
+      "stem": "A 2-year-old boy treated for dehydration with oral rehydration solution (ORS) for 5 days develops a seizure. On examination, he has sunken eyes and hypertonicity (doughy skin). What is the most likely electrolyte disturbance?",
+      "choices": [
+        "Hyponatremic dehydration",
+        "Hypernatremic dehydration",
+        "Isotonic dehydration",
+        "Hypokalemia",
+        "Hypocalcemia"
+      ],
+      "answer": 1,
+      "explanation": "Improperly prepared/concentrated ORS or excess sodium loss/free water deficit causes hypernatremic dehydration, presenting with CNS irritability, seizures, and hypertonicity."
+    },
+    {
+      "id": "ped-all-029",
+      "origin": "2026 Final MCQ",
+      "tags": [
+        "2026 Final MCQ",
+        "Renal & Genitourinary"
+      ],
+      "stem": "In a patient with acute kidney injury (AKI), all of the following should generally be restricted EXCEPT:",
+      "choices": [
+        "Restricted sodium (Na)",
+        "Restricted phosphate (P)",
+        "Restricted potassium (K)",
+        "Restricted protein",
+        "Restricted calories"
+      ],
+      "answer": 4,
+      "explanation": "Patients with AKI are in a catabolic state and require adequate caloric intake (non-protein calories) to prevent tissue breakdown, whereas sodium, potassium, phosphate, and protein may need restriction."
+    },
+    {
+      "id": "ped-all-030",
+      "origin": "2026 Final MCQ",
+      "tags": [
+        "2026 Final MCQ",
+        "Renal & Genitourinary"
+      ],
+      "stem": "In the emergency correction of severe metabolic acidosis, which target pH is classically used as the desired threshold when calculating the sodium bicarbonate (NaHCO3) replacement dose?",
+      "choices": [
+        "Desired pH 7.0, NaHCO3 8 mEq/L",
+        "Desired pH 7.2, NaHCO3 12 mEq/L",
+        "Desired pH 7.35, NaHCO3 18 mEq/L",
+        "Desired pH 7.4, NaHCO3 24 mEq/L",
+        "Desired pH 7.5, NaHCO3 28 mEq/L"
+      ],
+      "answer": 1,
+      "explanation": "Complete rapid correction to normal pH is avoided to prevent overshoot alkalosis and hypokalemia; the standard initial target is a pH of approximately 7.2 and serum bicarbonate around 12 mEq/L."
+    },
+    {
+      "id": "ped-all-031",
+      "origin": "2026 Final MCQ",
+      "tags": [
+        "2026 Final MCQ",
+        "Hematology & Oncology"
+      ],
+      "stem": "Which of the following is NOT a common presenting feature of acute leukemia in children?",
+      "choices": [
+        "Anemia",
+        "Splenomegaly",
+        "Bleeding tendency",
+        "CNS infiltration",
+        "Lymphadenopathy"
+      ],
+      "answer": 3,
+      "explanation": "Anemia, thrombocytopenia (bleeding), lymphadenopathy, and hepatosplenomegaly are common at initial presentation; overt symptomatic CNS infiltration is less common at diagnosis."
+    },
+    {
+      "id": "ped-all-032",
+      "origin": "2026 Final MCQ",
+      "tags": [
+        "2026 Final MCQ",
+        "Hematology & Oncology"
+      ],
+      "stem": "Which of the following investigations is NOT important in the diagnostic workup of chronic immune thrombocytopenia (ITP)?",
+      "choices": [
+        "Antinuclear antibody (ANA)",
+        "Helicobacter pylori testing",
+        "Hepatitis B and HIV screening",
+        "von Willebrand factor antigen (vWF Ag)",
+        "Bleeding time"
+      ],
+      "answer": 4,
+      "explanation": "Bleeding time is obsolete, poorly reproducible, and non-specific; chronic ITP workup focuses on excluding secondary causes (autoimmune, infectious, or inherited bleeding disorders)."
+    },
+    {
+      "id": "ped-all-033",
+      "origin": "2026 Final MCQ",
+      "tags": [
+        "2026 Final MCQ",
+        "Hematology & Oncology"
+      ],
+      "stem": "All of the following drugs are recognized causes of drug-induced thrombocytopenia EXCEPT:",
+      "choices": [
+        "Heparin",
+        "Quinine",
+        "Sulfonamides",
+        "Valproic acid",
+        "Paracetamol (acetaminophen)"
+      ],
+      "answer": 4,
+      "explanation": "Heparin (HIT), quinine, sulfonamides, and valproic acid are classic triggers of thrombocytopenia; therapeutic paracetamol does not typically cause thrombocytopenia."
+    },
+    {
+      "id": "ped-all-034",
+      "origin": "2026 Final MCQ",
+      "tags": [
+        "2026 Final MCQ",
+        "Hematology & Oncology"
+      ],
+      "stem": "A patient with systemic lupus erythematosus (SLE) and concomitant G6PD deficiency requires therapy. Which of the following medications should be avoided due to the risk of acute hemolysis?",
+      "choices": [
+        "Sunscreen",
+        "Hydroxychloroquine / antimalarials",
+        "Calcium and vitamin D",
+        "Corticosteroids",
+        "Topical emollients"
+      ],
+      "answer": 1,
+      "explanation": "Antimalarial agents (and oxidative drugs like dapsone/sulfonamides) can precipitate oxidative hemolysis in patients with G6PD deficiency."
+    },
+    {
+      "id": "ped-all-035",
+      "origin": "2026 Final MCQ",
+      "tags": [
+        "2026 Final MCQ",
+        "Hematology & Oncology"
+      ],
+      "stem": "The best methods for assessment of iron overload include all of the following EXCEPT:",
+      "choices": [
+        "Liver iron concentration (biopsy or MRI assessment)",
+        "History of repeated blood transfusions",
+        "Serum iron",
+        "Serum ferritin",
+        "Cardiac T2* MRI"
+      ],
+      "answer": 2,
+      "explanation": "Serum iron fluctuates significantly with diurnal variation and recent dietary intake, making it unreliable for assessing total body iron overload compared to ferritin or liver/cardiac MRI."
+    },
+    {
+      "id": "ped-all-036",
+      "origin": "2026 Final MCQ",
+      "tags": [
+        "2026 Final MCQ",
+        "Hematology & Oncology"
+      ],
+      "stem": "A 6-year-old boy presents with progressive pallor over 2 months, easy fatigability, jaundice, and splenomegaly without fever. Investigations show PCV 20%, reticulocytes 11%, MCV 87 fL, and MCHC 37 g/dL. What is the most likely diagnosis?",
+      "choices": [
+        "Autoimmune hemolytic anemia",
+        "Hereditary spherocytosis",
+        "β-thalassemia major",
+        "Aplastic anemia",
+        "Iron-deficiency anemia"
+      ],
+      "answer": 1,
+      "explanation": "Chronic extravascular hemolysis (pallor, jaundice, splenomegaly, elevated reticulocytes) combined with an elevated MCHC (>36 g/dL) is the hallmark of hereditary spherocytosis."
+    },
+    {
+      "id": "ped-all-037",
+      "origin": "2026 Final MCQ",
+      "tags": [
+        "2026 Final MCQ",
+        "Hematology & Oncology"
+      ],
+      "stem": "A 2.5-year-old boy with known sickle cell anemia presents with acute severe pallor, no fever, and no dark urine. Examination shows splenomegaly 5 cm below the costal margin with tenderness in the left hypochondrium. Labs show Hb 4 g/dL, reticulocytes 6%, bilirubin 4 mg/dL, and a negative Coombs test. What is the most likely cause?",
+      "choices": [
+        "Splenic sequestration crisis",
+        "Hemolytic crisis",
+        "Aplastic crisis",
+        "Anaphylactic reaction",
+        "Allergic reaction"
+      ],
+      "answer": 0,
+      "explanation": "Acute drop in hemoglobin with a rapidly enlarging, tender spleen and an elevated reticulocyte count (showing active marrow response) in a young child with sickle cell disease is diagnostic of splenic sequestration crisis."
+    },
+    {
+      "id": "ped-all-038",
+      "origin": "2026 Final MCQ",
+      "tags": [
+        "2026 Final MCQ",
+        "Hematology & Oncology"
+      ],
+      "stem": "A child presents with chronic hemolytic anemia, jaundice, splenomegaly, and elevated MCHC. Blood film demonstrates spherocytes. What is the underlying molecular defect in hereditary spherocytosis?",
+      "choices": [
+        "Defect in ankyrin and spectrin",
+        "Beta-globin chain substitution",
+        "Glucose-6-phosphate dehydrogenase deficiency",
+        "Autoantibodies against RBC surface",
+        "Decreased alpha-globin synthesis"
+      ],
+      "answer": 0,
+      "explanation": "Hereditary spherocytosis results from mutations in red cell membrane cytoskeleton proteins—most commonly ankyrin, spectrin, band 3, or protein 4.2—leading to loss of membrane surface area."
+    },
+    {
+      "id": "ped-all-039",
+      "origin": "2026 Final MCQ",
+      "tags": [
+        "2026 Final MCQ",
+        "Endocrine, Metabolic & Genetic"
+      ],
+      "stem": "A 6-year-old boy is evaluated for short stature. His father's height is 175 cm and his mother's height is 165 cm. What is his calculated mid-parental height?",
+      "choices": [
+        "163.5 cm",
+        "170.0 cm",
+        "176.5 cm",
+        "180.0 cm",
+        "182.5 cm"
+      ],
+      "answer": 2,
+      "explanation": "For a boy, mid-parental height = [(Father's height + Mother's height + 13) / 2] = (175 + 165 + 13) / 2 = 353 / 2 = 176.5 cm."
+    },
+    {
+      "id": "ped-all-040",
+      "origin": "2026 Final MCQ",
+      "tags": [
+        "2026 Final MCQ",
+        "Endocrine, Metabolic & Genetic"
+      ],
+      "stem": "A 3-year-old boy is brought for growth follow-up. Weight is 15 kg, height is 75 cm, OFC is 50 cm, and his upper-to-lower segment (U/L) ratio is 1.8. Which of the following is the most likely diagnosis?",
+      "choices": [
+        "Short-limb dwarfism / achondroplasia",
+        "Nutritional rickets",
+        "Hypothyroidism",
+        "Marfan syndrome",
+        "Familial tall stature"
+      ],
+      "answer": 0,
+      "explanation": "Severe short stature (75 cm at 3 years) with a markedly elevated U/L ratio (1.8; normal is ~1.3 at 3 years) and relatively large head circumference points to disproportionate short-limb dwarfism such as achondroplasia."
+    },
+    {
+      "id": "ped-all-041",
+      "origin": "2026 Final MCQ",
+      "tags": [
+        "2026 Final MCQ",
+        "Neonatology"
+      ],
+      "stem": "A healthy formula-fed infant weighs 6 kg. Approximately how much milk per day should this infant receive based on standard fluid/milk requirements?",
+      "choices": [
+        "600 mL/day",
+        "750 mL/day",
+        "900 mL/day",
+        "1,200 mL/day",
+        "1,500 mL/day"
+      ],
+      "answer": 2,
+      "explanation": "Standard infant maintenance milk requirement is approximately 150 mL/kg/day: 6 kg × 150 mL/kg = 900 mL/day."
+    },
+    {
+      "id": "ped-all-042",
+      "origin": "2026 Final MCQ",
+      "tags": [
+        "2026 Final MCQ",
+        "Neonatology"
+      ],
+      "stem": "What is the recommended daily dose of prophylactic vitamin D supplementation for a healthy 3-month-old breastfed infant?",
+      "choices": [
+        "200 IU/day",
+        "400 IU/day",
+        "600 IU/day",
+        "1,000 IU/day",
+        "2,000 IU/day"
+      ],
+      "answer": 1,
+      "explanation": "All breastfed (and partially breastfed) infants should receive 400 IU of vitamin D daily starting in the first days of life through 12 months of age."
+    },
+    {
+      "id": "ped-all-043",
+      "origin": "2026 Final MCQ",
+      "tags": [
+        "2026 Final MCQ",
+        "Neonatology"
+      ],
+      "stem": "Compared to mature human milk, cow's milk is characterized by which of the following differences?",
+      "choices": [
+        "Higher protein content",
+        "Higher lactose content",
+        "Higher iron bioavailability",
+        "Lower calcium content",
+        "Lower sodium content"
+      ],
+      "answer": 0,
+      "explanation": "Cow's milk contains significantly more protein (especially casein) and minerals (higher renal solute load) than mature human milk."
+    },
+    {
+      "id": "ped-all-044",
+      "origin": "2026 Final MCQ",
+      "tags": [
+        "2026 Final MCQ",
+        "Neonatology"
+      ],
+      "stem": "What is the primary compositional difference between cow's milk and mature human milk regarding macronutrients?",
+      "choices": [
+        "Cow's milk contains more protein",
+        "Cow's milk contains more lactose",
+        "Cow's milk contains more whey than casein",
+        "Human milk contains more saturated fat",
+        "Human milk contains higher sodium"
+      ],
+      "answer": 0,
+      "explanation": "Cow's milk has roughly three times the protein concentration of human milk (~3.3 g/dL vs ~1.0 g/dL), predominantly casein."
+    },
+    {
+      "id": "ped-all-045",
+      "origin": "2026 Final MCQ",
+      "tags": [
+        "2026 Final MCQ",
+        "Infectious Diseases & Immunization"
+      ],
+      "stem": "A 6-year-old girl has never received any doses of the DTaP vaccine. How many catch-up doses of DTaP should be given to her?",
+      "choices": [
+        "1 dose",
+        "3 doses",
+        "4 doses",
+        "5 doses",
+        "No dose is indicated"
+      ],
+      "answer": 3,
+      "explanation": "Standard childhood DTaP series consists of 5 doses (2, 4, 6, 15–18 months, and 4–6 years). Note: For an unimmunized child aged 6 years, DTaP is still eligible through age 6 (under 7 years); once aged ≥7 years, Tdap/Td is used."
+    },
+    {
+      "id": "ped-all-046",
+      "origin": "2026 Final MCQ",
+      "tags": [
+        "2026 Final MCQ",
+        "Infectious Diseases & Immunization"
+      ],
+      "stem": "A patient received the last dose of DTaP vaccine 4 years ago and now presents with a large, dirty, soil-contaminated wound. What is the most appropriate next step for tetanus prophylaxis?",
+      "choices": [
+        "Give DTaP",
+        "Give IVIG",
+        "Give anti-tetanus immunoglobulin (TIG) only",
+        "Give Tdap",
+        "Give Td and tetanus immunoglobulin (TIG)"
+      ],
+      "answer": 4,
+      "explanation": "For a dirty/major wound, a booster toxoid is given if ≥5 years since the last dose (or per recall key: Td and TIG if vaccination status is incomplete/uncertain or high-risk wound)."
+    },
+    {
+      "id": "ped-all-047",
+      "origin": "2026 Final MCQ",
+      "tags": [
+        "2026 Final MCQ",
+        "Nutrition & Growth"
+      ],
+      "stem": "A 3-year-old boy with poor weight gain and a poor-quality diet presents with edema starting on the feet and extending up the legs. Weight is below the 3rd percentile with dark peeling skin patches ('flaky paint' dermatosis). Which of the following treatments should be avoided?",
+      "choices": [
+        "Warm compress / preventing hypothermia",
+        "Potassium and magnesium for 2 weeks",
+        "Iron in the rehabilitation phase",
+        "F-75 milk in the stabilization phase",
+        "Treating edema with diuretics"
+      ],
+      "answer": 4,
+      "explanation": "In kwashiorkor, edema is due to hypoalbuminemia and sodium/fluid shifts; diuretics worsen intravascular volume depletion and can be fatal."
+    },
+    {
+      "id": "ped-all-048",
+      "origin": "2026 Final MCQ",
+      "tags": [
+        "2026 Final MCQ",
+        "Nutrition & Growth"
+      ],
+      "stem": "Which anthropometric measurement is most commonly used in field settings to screen children aged 6–59 months for severe acute malnutrition?",
+      "choices": [
+        "Mid-upper arm circumference (MUAC)",
+        "Occipitofrontal circumference",
+        "Chest circumference",
+        "Upper-to-lower segment ratio",
+        "Foot length"
+      ],
+      "answer": 0,
+      "explanation": "MUAC is rapid, reliable, and age-independent for screening acute malnutrition in children aged 6–59 months (<11.5 cm indicates severe acute malnutrition)."
+    },
+    {
+      "id": "ped-all-049",
+      "origin": "2026 Final MCQ",
+      "tags": [
+        "2026 Final MCQ",
+        "Nutrition & Growth"
+      ],
+      "stem": "What is the recommended daily prophylactic dose of vitamin D for a healthy 5-year-old child?",
+      "choices": [
+        "400 IU/day",
+        "600 IU/day",
+        "1,000 IU/day",
+        "2,000 IU/day",
+        "50,000 IU/day"
+      ],
+      "answer": 1,
+      "explanation": "For children aged 1 to 18 years, the recommended daily vitamin D intake/prophylaxis is 600 IU/day."
+    },
+    {
+      "id": "ped-all-050",
+      "origin": "2026 Final MCQ",
+      "tags": [
+        "2026 Final MCQ",
+        "Nutrition & Growth"
+      ],
+      "stem": "A child presents with itchy dermatitis involving the buttocks and thighs along with chronic diarrhea and alopecia. What is the most likely diagnosis?",
+      "choices": [
+        "Acrodermatitis enteropathica",
+        "Atopic dermatitis",
+        "Seborrheic dermatitis",
+        "Psoriasis",
+        "Scabies"
+      ],
+      "answer": 0,
+      "explanation": "Acrodermatitis enteropathica (zinc deficiency) presents classically with periorificial/acral and gluteal dermatitis, diarrhea, and alopecia."
+    },
+    {
+      "id": "ped-all-051",
+      "origin": "2026 Final MCQ",
+      "tags": [
+        "2026 Final MCQ",
+        "Nutrition & Growth"
+      ],
+      "stem": "A 2-year-old child is brought to the clinic with a pruritic rash involving the buttocks and thighs. On examination, there is dermatitis over the buttocks with extension to the thighs. What is the most likely diagnosis?",
+      "choices": [
+        "Acrodermatitis enteropathica",
+        "Contact dermatitis",
+        "Impetigo",
+        "Tinea corporis",
+        "Scarlet fever"
+      ],
+      "answer": 0,
+      "explanation": "Matches the recall exam key; zinc malabsorption causes characteristic well-demarcated eczematous plaques around the buttocks, perineum, and thighs."
+    },
+    {
+      "id": "ped-all-052",
+      "origin": "2026 Final MCQ",
+      "tags": [
+        "2026 Final MCQ",
+        "Nutrition & Growth"
+      ],
+      "stem": "A 5-year-old child weighs 15 kg (expected ideal weight ~18–20 kg; ~75–83% of ideal body weight). How is this child's nutritional status classified?",
+      "choices": [
+        "Severe wasting",
+        "Moderate wasting",
+        "Mild wasting",
+        "Normal weight",
+        "Overweight"
+      ],
+      "answer": 2,
+      "explanation": "Using Gomez/Waterlow weight-for-age approximations for a 5-year-old (~18 kg expected), 15 kg is approximately 83% of expected weight, falling within mild wasting/malnutrition (75–89%)."
+    },
+    {
+      "id": "ped-all-053",
+      "origin": "2026 Final MCQ",
+      "tags": [
+        "2026 Final MCQ",
+        "Rheumatology & Immunology"
+      ],
+      "stem": "What is the first-line drug class used for symptom control in Juvenile Idiopathic Arthritis (JIA)?",
+      "choices": [
+        "Nonsteroidal anti-inflammatory drugs (NSAIDs)",
+        "High-dose intravenous cyclophosphamide",
+        "Oral penicillamine",
+        "Broad-spectrum antibiotics",
+        "Aspirin monotherapy"
+      ],
+      "answer": 0,
+      "explanation": "NSAIDs are first-line symptomatic therapy to reduce joint pain, stiffness, and inflammation in newly diagnosed JIA while awaiting or alongside disease-modifying therapy."
+    },
+    {
+      "id": "ped-all-054",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Cardiology"
+      ],
+      "stem": "8–10 days premature baby with tachypnea and SpO₂ in upper limb = 95% and SpO₂ in lower limb = 82%, soft murmur in upper left sternal area and loud second heart sound. The most likely diagnosis is:",
+      "choices": [
+        "Pulmonary stenosis",
+        "Aortic stenosis",
+        "PDA",
+        "VSD",
+        "ASD"
+      ],
+      "answer": 2,
+      "explanation": "Answer Key (marked ☑ in form): C. PDA"
+    },
+    {
+      "id": "ped-all-055",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Cardiology"
+      ],
+      "stem": "In Heart failure management which is not true?",
+      "choices": [
+        "Inotropic drugs improve the myocardial contractility in an acute crisis",
+        "Captopril has been demonstrated to be superior to Digoxin in improving the quality of life.",
+        "Furosemide (Lasix) it does not reduce renal flow",
+        "The thiazide diuretic, administered in conjunction with a loop diuretic can be uniquely successful in effecting a diuresis in edematous or diuretic resistant patients",
+        "Beta Adrenergic Antagonists drugs are carvedilol are reserved for those patients who are clinically stable on ACE inhibitors, diuretic and digitalis."
+      ],
+      "answer": 1,
+      "explanation": "Answer Key (marked ☑ in form): B. Captopril has been demonstrated to be superior to Digoxin in improving the quality of life."
+    },
+    {
+      "id": "ped-all-056",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Cardiology"
+      ],
+      "stem": "In TOF which is not true?",
+      "choices": [
+        "Some patients, particularly those with severe TOF, develop AR.",
+        "Growth retardation may be present if cyanosis is severe",
+        "Right aortic arch (25%) may be present",
+        "A concave main PA segment with an upturned apex (i.e., \"boot-shaped\" heart or coeur-en-sabot) is characteristic",
+        "In TOF The more severe the obstruction the loud and harsher the systolic murmur."
+      ],
+      "answer": 4,
+      "explanation": "Answer Key (marked ☑ in form): E. In TOF The more severe the obstruction the loud and harsher the systolic murmur."
+    },
+    {
+      "id": "ped-all-057",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Cardiology"
+      ],
+      "stem": "Regarding COA:",
+      "choices": [
+        "Infants with COA are pale and experience varying degrees of respiratory distress. Oliguria or anuria",
+        "radio-femoral delay more audible in COA with severe heart failure",
+        "The heart murmur may become softer after treatment",
+        "A normal or rightward QRS axis and RVH or right bundle branch block (RBBB) are present in most children with COA",
+        "30% of patients with COA has a bicuspid aortic valve"
+      ],
+      "answer": 3,
+      "explanation": "Answer Key (marked ☑ in form): D. A normal or rightward QRS axis and RVH or right bundle branch block (RBBB) are present in most children with COA"
+    },
+    {
+      "id": "ped-all-058",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Cardiology"
+      ],
+      "stem": "One day old baby delivered with NVD for mother with G4P3A1, body weight about 5 kg and SpO₂ = 51% that is not responding to 100% O₂, during auscultation we hear normal first heart sound and loud S2 with no murmur + history of recurrent fit. On CXR (narrow mediastinum and increase of pulmonary vascularity) the most likely diagnosis is:",
+      "choices": [
+        "TOF + PV atresia",
+        "Persistent pulmonary hypertension of newborn",
+        "PDA",
+        "Critical PS",
+        "DTGA"
+      ],
+      "answer": 4,
+      "explanation": "Answer Key (marked ☑ in form): E. DTGA"
+    },
+    {
+      "id": "ped-all-059",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Cardiology"
+      ],
+      "stem": "Regarding severe critical AS which is true:",
+      "choices": [
+        "Most likely age presentation after 2 weeks of age",
+        "Baby will appear cyanotic irritable crying with rapid large volume pulse",
+        "The most likely auscultatory finding is soft ejection systolic murmur in upper right sternal border and pansystolic murmur in apical area.",
+        "Indomethacin is important line of therapy",
+        "Sudden death is commonly to occur"
+      ],
+      "answer": 2,
+      "explanation": "Answer Key (marked ☑ in form): C. The most likely auscultatory finding is soft ejection systolic murmur in upper right sternal border and pansystolic murmur in apical area."
+    },
+    {
+      "id": "ped-all-060",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Cardiology"
+      ],
+      "stem": "Regarding SVT which is false?",
+      "choices": [
+        "The heart rate is extremely rapid and regular (usually 240 ± 40 beats/minute).",
+        "No heart disease is found in about half of patients",
+        "WPW preexcitation is present in 10% to 20% of cases",
+        "SVT may occur following cardiac surgeries.",
+        "Verapamil is the first choice drug in preexcitation"
+      ],
+      "answer": 4,
+      "explanation": "Answer Key (marked ☑ in form): E. Verapamil is the first choice drug in preexcitation"
+    },
+    {
+      "id": "ped-all-061",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Cardiology"
+      ],
+      "stem": "Six months old baby presented to Emergency unit with irritability, crying and pallor. During auscultation there is heart rate = 230 bpm. You send for ECG and you find the rate = 250 bpm and regular with QRS duration = 150 millisecond and you start treatment then the baby stabilizes with the following ECG result: QRS = 100 millisecond and PR interval = 0.04 second. The drug that was used is?",
+      "choices": [
+        "Adenosine",
+        "Propranolol",
+        "Amiodarone",
+        "Verapamil",
+        "Digoxin"
+      ],
+      "answer": 1,
+      "explanation": "Answer Key (marked ☑ in form): B. Propranolol"
+    },
+    {
+      "id": "ped-all-062",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Cardiology"
+      ],
+      "stem": "One month old baby, which of the following is normal to be present in ECG:",
+      "choices": [
+        "RAD",
+        "Tall RV wave in V1 and V2",
+        "Negative T-wave in V1 and V2",
+        "Deep S-wave in V5, V6",
+        "Corrected QT about 0.55"
+      ],
+      "answer": 1,
+      "explanation": "Answer Key (marked ☑ in form): B. Tall RV wave in V1 and V2"
+    },
+    {
+      "id": "ped-all-063",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Respiratory System"
+      ],
+      "stem": "Which of the following is not related to bronchial asthma:",
+      "choices": [
+        "the prognosis in general is a good in children.",
+        "respiratory syncytial virus and para influenza virus are commonest trigger viral infections in children.",
+        "in severe case associated with metabolic and respiratory acidosis.",
+        "extrinsic type is mostly triggered by viral infection.",
+        "intrinsic is commonly occurred in first 2 years of life while extrinsic occurred after 2 years of age."
+      ],
+      "answer": 3,
+      "explanation": "Answer Key (marked ☑ in form): D. extrinsic type is mostly triggered by viral infection."
+    },
+    {
+      "id": "ped-all-064",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Respiratory System"
+      ],
+      "stem": "The following is wrong regarding pneumothorax:",
+      "choices": [
+        "severity of chest pain does not directly reflect to severity of collapse",
+        "evidence of circulatory collapse is suggestive of tension pneumothorax.",
+        "if collapse of mild and moderate is usually resolve spontaneously.",
+        "recurrent pneumothorax is needed pleurodesis.",
+        "occurred about 12% in asthma."
+      ],
+      "answer": 4,
+      "explanation": "Answer Key (marked ☑ in form): E. occurred about 12% in asthma."
+    },
+    {
+      "id": "ped-all-065",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Respiratory System"
+      ],
+      "stem": "The following is related to epiglottitis is wrong:",
+      "choices": [
+        "the age is usually 2–7 years.",
+        "no other members of family are ill.",
+        "cherry red epiglottis appeared in laryngoscope.",
+        "thumb sign is x-ray finding.",
+        "patients are usually needed admission."
+      ],
+      "answer": 4,
+      "explanation": "Answer Key (marked ☑ in form): E. patients are usually needed admission."
+    },
+    {
+      "id": "ped-all-066",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Respiratory System"
+      ],
+      "stem": "Three years old male over active child, he is playing with paint toys and pens, few hours later developed shortness of breath, increasing suddenly over few hours associated with difficulty of walking and increasing difficulty of talking and reached just speak phrases or partial sentences, he has positive family history of same condition. On examination: Temperature: 37.3°C, pulse rate 140 pulse/min., blood pressure 100/60, respiratory rate: 59 breath/min. Chest examination: expiratory and inspiratory rhonchi, scattered crepitation, chest indrawing and grunting. The diagnosis and severity of distress is:",
+      "choices": [
+        "acute asthma with severe distress",
+        "acute asthma with moderate distress",
+        "chronic asthma with moderate distress",
+        "bronchiolitis with severe distress",
+        "bronchiolitis with moderate distress"
+      ],
+      "answer": 0,
+      "explanation": "Answer Key (marked ☑ in form): A. acute asthma with severe distress"
+    },
+    {
+      "id": "ped-all-067",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Respiratory System"
+      ],
+      "stem": "Which of the following is wrong:",
+      "choices": [
+        "staph aureus is commonest causing purulent effusion.",
+        "bacterial infection is most commonly associated with serous effusion.",
+        "subcutaneous emphysema is diagnostic feature of lobar emphysema.",
+        "WBC of less than 5000 is bad prognosis in staph pneumonia.",
+        "recurrent croup is commonly occurred in spasmodic type."
+      ],
+      "answer": 1,
+      "explanation": "Answer Key (marked ☑ in form): B. bacterial infection is most commonly associated with serous effusion."
+    },
+    {
+      "id": "ped-all-068",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Hematology & Oncology"
+      ],
+      "stem": "Which of the following is not related to B-thalassemia:",
+      "choices": [
+        "anemia is commonly occurring after 6 month of age.",
+        "anemia is caused either by hemolysis or ineffective erythropoiesis.",
+        "associated with increased retic count of more than 8%.",
+        "iron chelating therapy is given if serum ferritin of more than 1000 ng/ml in major type.",
+        "Hb F of less than 50% goes with B-thalassemia intermedia."
+      ],
+      "answer": 2,
+      "explanation": "Answer Key (marked ☑ in form): C. associated with increased retic count of more than 8%."
+    },
+    {
+      "id": "ped-all-069",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Hematology & Oncology"
+      ],
+      "stem": "Tumor lysis syndrome (TLS) is a common complication during the treatment of pediatric malignancies, which of the following malignancies is more likely to manifest such complication?",
+      "choices": [
+        "Acute myelogenous leukemia AML.",
+        "Chronic myelogenous leukemia CML.",
+        "Neuroblastoma.",
+        "Burkitt lymphoma.",
+        "Hodgkin lymphoma."
+      ],
+      "answer": 3,
+      "explanation": "Answer Key (marked ☑ in form): D. Burkitt lymphoma."
+    },
+    {
+      "id": "ped-all-070",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Hematology & Oncology"
+      ],
+      "stem": "You are meeting with parents of 10 year old who recently develops acute lymphoblastic leukemia (ALL); the mother has concern about risk of CNS relapse. Which of the following is least likely to increase the risk of CNS relapse in children with ALL?",
+      "choices": [
+        "First traumatic lumbar puncture (LP).",
+        "T-cell leukemia.",
+        "Cranial nerve involvement at the time of diagnosis.",
+        "Presence of lymphoblast in the CSF at any time during treatment.",
+        "Age of more than 10 year at the time of diagnosis."
+      ],
+      "answer": 4,
+      "explanation": "Answer Key (marked ☑ in form): E. Age of more than 10 year at the time of diagnosis."
+    },
+    {
+      "id": "ped-all-071",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Hematology & Oncology"
+      ],
+      "stem": "The following true statements regarding Hodgkin's disease:",
+      "choices": [
+        "Rare before the age of 5 years.",
+        "Fever and night sweats can be presenting symptoms.",
+        "Eosinophilia can be associated finding.",
+        "Cervical lymph nodes are the common presentation.",
+        "Staging laparotomy is mandatory in every patient"
+      ],
+      "answer": 3,
+      "explanation": "Answer Key (marked ☑ in form): D. Cervical lymph nodes are the common presentation."
+    },
+    {
+      "id": "ped-all-072",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Hematology & Oncology"
+      ],
+      "stem": "Which of the following is risk factor of bacteremia in sickle cell anemia:",
+      "choices": [
+        "WBC of less than 5,000 mm³",
+        "temperature of more than 38°C",
+        "Hb between 5–8 gm/dl",
+        "mild to moderate pain",
+        "hypertension"
+      ],
+      "answer": 4,
+      "explanation": "Answer Key (marked ☑ in form): E. hypertension"
+    },
+    {
+      "id": "ped-all-073",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Hematology & Oncology"
+      ],
+      "stem": "Which of the following is wrong related to G6PD deficiency:",
+      "choices": [
+        "associated with elevation of reduced glutathione.",
+        "presented suddenly with red urine, jaundice and anemia.",
+        "may precipitate by hepatitis [or icpaulis].",
+        "enzyme assay may be normal during severe attack of hemolysis.",
+        "is normochromic normocytic anemia"
+      ],
+      "answer": 0,
+      "explanation": "Answer Key (marked ☑ in form): A. associated with elevation of reduced glutathione."
+    },
+    {
+      "id": "ped-all-074",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Hematology & Oncology"
+      ],
+      "stem": "Acute Myelogenous Leukemia can present with the followings except:",
+      "choices": [
+        "Any or all of the findings associated with marrow failure.",
+        "Subcutaneous nodules.",
+        "Infiltration of the gingiva is not occur.",
+        "Signs and laboratory findings of disseminated intravascular coagulation.",
+        "Discrete masses, known as chloromas or granulocytic sarcomas."
+      ],
+      "answer": 2,
+      "explanation": "Answer Key (marked ☑ in form): C. Infiltration of the gingiva is not occur."
+    },
+    {
+      "id": "ped-all-075",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Hematology & Oncology"
+      ],
+      "stem": "In acute lymphoblastic leukemia, high risk and additional characteristics that adversely affect the outcome include the following except:",
+      "choices": [
+        "Children who are younger than 1.",
+        "Who have an initial leukocyte count of >50,000/µL.",
+        "T-cell immunophenotype.",
+        "A slow response to initial therapy.",
+        "Hyperdiploidy."
+      ],
+      "answer": 4,
+      "explanation": "Answer Key (marked ☑ in form): E. Hyperdiploidy."
+    },
+    {
+      "id": "ped-all-076",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Hematology & Oncology"
+      ],
+      "stem": "In hemophilia the following are true except:",
+      "choices": [
+        "Severe hemophilia is characterized as having <1% activity of the specific clotting factor, and bleeding is often spontaneous.",
+        "Moderate hemophilia have factor levels of 6–10%.",
+        "Mild hemophilia have levels >5%, may go many years before the condition is diagnosed",
+        "Hemostatic level for factor VIII is >30–40%, and for factor IX, it is >25–30%.",
+        "Lower limit of levels for factors VIII and IX in normal individuals is approximately 50%."
+      ],
+      "answer": 1,
+      "explanation": "Answer Key (marked ☑ in form): B. Moderate hemophilia have factor levels of 6–10%."
+    },
+    {
+      "id": "ped-all-077",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Hematology & Oncology"
+      ],
+      "stem": "Which of the following is not related to iron deficiency anemia:",
+      "choices": [
+        "associated with low level of serum ferritin and increased iron binding capacity.",
+        "associated with thrombocytosis.",
+        "is hypochromic microcytic anemia.",
+        "mood change occurs within first day of given iron",
+        "blood transfusion is given if Hb count of less than 7 gm/dl."
+      ],
+      "answer": 4,
+      "explanation": "Answer Key (marked ☑ in form): E. blood transfusion is given if Hb count of less than 7 gm/dl."
+    },
+    {
+      "id": "ped-all-078",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Hematology & Oncology"
+      ],
+      "stem": "The laboratory findings in Von Willebrand Disease the following are true except:",
+      "choices": [
+        "There are no reliable screening tests for VWD.",
+        "Patients with significant bleeding may present with anemia.",
+        "Some patients with type 2B VWD and platelet-type pseudo-VWD may have thrombocytopenia.",
+        "The partial thromboplastin time may be prolonged.",
+        "Bleeding times are a reliable tests in diagnosis of VWD."
+      ],
+      "answer": 4,
+      "explanation": "Answer Key (marked ☑ in form): E. Bleeding times are a reliable tests in diagnosis of VWD."
+    },
+    {
+      "id": "ped-all-079",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Hematology & Oncology"
+      ],
+      "stem": "A 2 year-old male child has an asymptomatic right flank mass discovered incidentally by the mother while bathing. Suspicion of Wilms tumor is raised. Of the following, the least likely investigations to be performed in this child is:",
+      "choices": [
+        "Plain abdominal radiography.",
+        "Computerized tomography (CT) scan of the abdomen.",
+        "CT scan of the chest.",
+        "Biopsy of the mass.",
+        "Ultrasonography with Doppler imaging of the abdominal blood vessels."
+      ],
+      "answer": 3,
+      "explanation": "Answer Key (marked ☑ in form): D. Biopsy of the mass."
+    },
+    {
+      "id": "ped-all-080",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Hematology & Oncology"
+      ],
+      "stem": "Neuroblastoma may present with all the following except:",
+      "choices": [
+        "Abdominal mass.",
+        "Fever, irritability, orbital proptosis.",
+        "Bone pain.",
+        "Negative test for vanillylmandelic acid (VMA) in urine.",
+        "Paraspinal neuroblastoma tumors can invade the neural foramina, causing spinal cord and nerve root compression."
+      ],
+      "answer": 3,
+      "explanation": "Answer Key (marked ☑ in form): D. Negative test for vanillylmandelic acid (VMA) in urine."
+    },
+    {
+      "id": "ped-all-081",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Hematology & Oncology"
+      ],
+      "stem": "A 10 year-old male, recently diagnosed with Hodgkin lymphoma; the PET-CT scan shows an involvement of lymph node regions on both sides of the diaphragm, accompanied by involvement of the spleen. He has history of fever >38°C for 3 consecutive days, drenching night sweats and unexplained loss of >10% of body weight in the 6 mo preceding admission. Based on the Staging Classification for Hodgkin Lymphoma, the patient is classified as:",
+      "choices": [
+        "Stage 1A.",
+        "Stage 2B.",
+        "Stage 2A.",
+        "Stage 3A.",
+        "Stage 3 S B."
+      ],
+      "answer": 4,
+      "explanation": "Answer Key (marked ☑ in form): E. Stage 3 S B."
+    },
+    {
+      "id": "ped-all-082",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Hematology & Oncology"
+      ],
+      "stem": "Thalassemia: which of the following is wrong:",
+      "choices": [
+        "B-thalassemia is resulting from deletion or mutation, while alpha thalassemia is resulting from deletion only.",
+        "HbH disease is resulting from deletion of 3 gene associated with mild anemia.",
+        "splenectomy is indicated if patient required of more than 240 cc/kg per year of packed red blood cell.",
+        "serum ferritin should measured yearly.",
+        "in B-thalassemia minor associated with elevation of HbA2 and normal HbF."
+      ],
+      "answer": 1,
+      "explanation": "Answer Key (marked ☑ in form): B. HbH disease is resulting from deletion of 3 gene associated with mild anemia."
+    },
+    {
+      "id": "ped-all-083",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Hematology & Oncology"
+      ],
+      "stem": "Two months old infant with history of progressive pallor of last 4 Weeks associated with tiredness and no fever or rash. The patient had negative family history of such condition. O/E: has pallor, no jaundice, no organomegaly. Temperature: 37°C, pulse rate 135 beat/minute. On investigation: Hb: 5.5 gm/dl, retic count 0.1%, WBC 10,000/mm³, platelets count 120,000/mm³. The most likely diagnosis is:",
+      "choices": [
+        "Transient erythrocytopenia of childhood",
+        "α-thalassemia",
+        "physiological anemia of infancy",
+        "Blackfan-Diamond syndrome",
+        "leukemia"
+      ],
+      "answer": 3,
+      "explanation": "Answer Key (marked ☑ in form): D. Blackfan-Diamond syndrome"
+    },
+    {
+      "id": "ped-all-084",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Gastrointestinal & Nutrition"
+      ],
+      "stem": "The followings are features of osmotic diarrhea except:",
+      "choices": [
+        "it is caused by ingestion of magnesium",
+        "it is of large volume stool",
+        "stops with fasting",
+        "stool osmolality is more than 50 mosm.",
+        "it is watery diarrhea"
+      ],
+      "answer": 1,
+      "explanation": "Answer Key (marked ☑ in form): B. it is of large volume stool"
+    },
+    {
+      "id": "ped-all-085",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Gastrointestinal & Nutrition"
+      ],
+      "stem": "Two years child developed diarrhea for 3 months duration which is watery and sometime the stool contain undigested food, in the history his mother said he eats more apples. On examination; weight and height is normal and no fat in the stool. The most likely diagnosis is:",
+      "choices": [
+        "celiac disease",
+        "congenital chloride diarrhea",
+        "monosaccharide intolerance",
+        "chronic non specific diarrhea",
+        "Rota virus diarrhea"
+      ],
+      "answer": 3,
+      "explanation": "Answer Key (marked ☑ in form): D. chronic non specific diarrhea"
+    },
+    {
+      "id": "ped-all-086",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Gastrointestinal & Nutrition"
+      ],
+      "stem": "One of the following fluids is not suitable for rehydration:",
+      "choices": [
+        "fruit juice",
+        "yogurt",
+        "soup",
+        "rice water",
+        "clean water"
+      ],
+      "answer": 0,
+      "explanation": "Answer Key (marked ☑ in form): A. fruit juice"
+    },
+    {
+      "id": "ped-all-087",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Gastrointestinal & Nutrition"
+      ],
+      "stem": "In carbohydrate free formula, one of the following sugar can be added safely:",
+      "choices": [
+        "glucose",
+        "galactose",
+        "maltose",
+        "sorbitol",
+        "fructose"
+      ],
+      "answer": 4,
+      "explanation": "Answer Key (marked ☑ in form): E. fructose"
+    },
+    {
+      "id": "ped-all-088",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Gastrointestinal & Nutrition"
+      ],
+      "stem": "In breast feeding which one is true:",
+      "choices": [
+        "Breast is the largest endocrine gland",
+        "It consist from 18 segment",
+        "The secretory unit called ductuli",
+        "The ductuli open into the nipple",
+        "The myoepithelial cells surround the nipple"
+      ],
+      "answer": 2,
+      "explanation": "Answer Key (marked ☑ in form): C. The secretory unit called ductuli"
+    },
+    {
+      "id": "ped-all-089",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Gastrointestinal & Nutrition"
+      ],
+      "stem": "Six years old male child, presented to emergency ward with repeated vomiting of last 2 days associated with fever, itching and abdominal pain. On examination: temperature 38.3°C, pulse rate 110 beat/min., jaundice of sclera, soft abdomen. On investigations: Hb 11 gm/dl, bilirubin level 7 mg/dl mostly direct, SGPT 850 I.U and negative screen for HBsAg, HCV Abs. The most likely diagnosis is:",
+      "choices": [
+        "acute hepatitis",
+        "Wilson",
+        "auto immune hepatitis",
+        "acute cholangitis",
+        "gall stone"
+      ],
+      "answer": 0,
+      "explanation": "Answer Key (marked ☑ in form): A. acute hepatitis"
+    },
+    {
+      "id": "ped-all-090",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Gastrointestinal & Nutrition"
+      ],
+      "stem": "Three months old infant has diarrhea for 1 month duration with failure to gain weight, he is afebrile but has some dehydration, skin rash around mouth and anus and alopecia. The most important investigation for diagnosis is:",
+      "choices": [
+        "serum creatinine",
+        "serum calcium",
+        "serum zinc",
+        "blood sugar",
+        "blood magnesium"
+      ],
+      "answer": 2,
+      "explanation": "Answer Key (marked ☑ in form): C. serum zinc"
+    },
+    {
+      "id": "ped-all-091",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Gastrointestinal & Nutrition"
+      ],
+      "stem": "Breast milk enhances the growth of normal flora in the intestine because it contains:",
+      "choices": [
+        "Lactoperoxide",
+        "Bifidus factor",
+        "Interferon",
+        "Lactoferrin",
+        "Bile salt"
+      ],
+      "answer": 1,
+      "explanation": "Answer Key (marked ☑ in form): B. Bifidus factor"
+    },
+    {
+      "id": "ped-all-092",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Gastrointestinal & Nutrition"
+      ],
+      "stem": "In breastfeeding, we must supply the baby with extra vit. D starting from the age of:",
+      "choices": [
+        "first - second m.",
+        "Second - third m.",
+        "Third - forth m.",
+        "Forth - fifth m.",
+        "Fifth - sixth m."
+      ],
+      "answer": 1,
+      "explanation": "Answer Key (marked ☑ in form): B. Second - third m."
+    },
+    {
+      "id": "ped-all-093",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Gastrointestinal & Nutrition"
+      ],
+      "stem": "In breast feeding the maximum time by which the baby finish the milk in one meal is:",
+      "choices": [
+        "10 minutes",
+        "15 min.",
+        "20 min.",
+        "25 min.",
+        "30 min."
+      ],
+      "answer": 2,
+      "explanation": "Answer Key (marked ☑ in form): C. 20 min."
+    },
+    {
+      "id": "ped-all-094",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Gastrointestinal & Nutrition"
+      ],
+      "stem": "In treatment of hypernatremic dehydration, serum sodium should be decreased in a rate per 24 h. not more than:",
+      "choices": [
+        "12 meq",
+        "14 meq",
+        "16 meq",
+        "18 meq",
+        "20 meq"
+      ],
+      "answer": 0,
+      "explanation": "Answer Key (marked ☑ in form): A. 12 meq"
+    },
+    {
+      "id": "ped-all-095",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Nephrology & Urology"
+      ],
+      "stem": "Which of the following distinguish IgA nephropathy from post infectious glomerulonephritis?",
+      "choices": [
+        "Gross hematuria",
+        "Proteinuria",
+        "Normal C3 level",
+        "RBC casts",
+        "Serum IgA level"
+      ],
+      "answer": 2,
+      "explanation": "Answer Key (marked ☑ in form): C. Normal C3 level"
+    },
+    {
+      "id": "ped-all-096",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Nephrology & Urology"
+      ],
+      "stem": "A 2-year-old toddler is admitted to hospital with diarrhea and lethargy. There is a known local outbreak of E. coli O157:H7 and his initial blood investigations showed evidence of acute renal failure and anemia. Which of the following investigation results would be expected?",
+      "choices": [
+        "Prolong prothrombin time",
+        "Fragmented red blood cells",
+        "Thrombocytosis",
+        "Right-shift of the white blood cells",
+        "Raised serum haptoglobins"
+      ],
+      "answer": 1,
+      "explanation": "Answer Key (marked ☑ in form): B. Fragmented red blood cells"
+    },
+    {
+      "id": "ped-all-097",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Nephrology & Urology"
+      ],
+      "stem": "Which of the following causes heme-positive red urine?",
+      "choices": [
+        "Homogentisic acid",
+        "Myoglobin",
+        "Methemoglobin",
+        "Porphyrin",
+        "Urates"
+      ],
+      "answer": 1,
+      "explanation": "Answer Key (marked ☑ in form): B. Myoglobin"
+    },
+    {
+      "id": "ped-all-098",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Nephrology & Urology"
+      ],
+      "stem": "Which of the following is the MOST appropriate initial treatment to reduce proteinuria in minimal change disease?",
+      "choices": [
+        "Protein restriction in diet",
+        "Lipid lowering agent",
+        "Angiotensin converting enzyme inhibitor",
+        "Loop diuretics",
+        "Prednisolone"
+      ],
+      "answer": 4,
+      "explanation": "Answer Key (marked ☑ in form): E. Prednisolone"
+    },
+    {
+      "id": "ped-all-099",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Nephrology & Urology"
+      ],
+      "stem": "A 13-year-old boy presents with progressive proteinuria, his brother on regular hemodialysis sessions, wearing glasses for his eyes problem and is also suffering from hearing impairment. Which of the following ophthalmological findings is pathognomonic for their disease?",
+      "choices": [
+        "Macular flecks",
+        "Recurrent corneal erosions",
+        "Anterior lenticonus",
+        "Optic nerve atrophy",
+        "Retinitis pigmentosa"
+      ],
+      "answer": 2,
+      "explanation": "Answer Key (marked ☑ in form): C. Anterior lenticonus"
+    },
+    {
+      "id": "ped-all-100",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Nephrology & Urology"
+      ],
+      "stem": "Which of the following predispose to the development of venous thromboembolism in patients with nephrotic syndrome?",
+      "choices": [
+        "Decreased platelet number",
+        "Loss of antithrombin III",
+        "Hemodilution",
+        "Loss of fibrinogen",
+        "Reduced metabolism of vitamin K"
+      ],
+      "answer": 1,
+      "explanation": "Answer Key (marked ☑ in form): B. Loss of antithrombin III"
+    },
+    {
+      "id": "ped-all-101",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Nephrology & Urology"
+      ],
+      "stem": "A 7-year-old male presents with sudden onset of gross hematuria and edema. Blood pressure is 130/90 mmHg. Investigations results: blood urea 160 mg/dl, low C3 level, and urinalysis shows RBC casts. He had history of treatment for acute tonsillitis with penicillin for 10 days. Which of the following is the MOST likely diagnosis?",
+      "choices": [
+        "IgA nephropathy",
+        "Alport syndrome",
+        "Essential mixed cryoglobulinemia",
+        "Post infectious glomerulonephritis",
+        "Membranoproliferative glomerulonephritis"
+      ],
+      "answer": 3,
+      "explanation": "Answer Key (marked ☑ in form): D. Post infectious glomerulonephritis"
+    },
+    {
+      "id": "ped-all-102",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Nephrology & Urology"
+      ],
+      "stem": "What is the MOST common virus causing hemorrhagic cystitis?",
+      "choices": [
+        "Para influenza",
+        "Adenovirus",
+        "Parvo virus",
+        "Enterovirus",
+        "Rhinovirus"
+      ],
+      "answer": 1,
+      "explanation": "Answer Key (marked ☑ in form): B. Adenovirus"
+    },
+    {
+      "id": "ped-all-103",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Nephrology & Urology"
+      ],
+      "stem": "Which of the following may be the only manifestation of pyelonephritis?",
+      "choices": [
+        "Flank pain",
+        "Fever",
+        "Malaise",
+        "Rigor",
+        "Vomiting"
+      ],
+      "answer": 1,
+      "explanation": "Answer Key (marked ☑ in form): B. Fever"
+    },
+    {
+      "id": "ped-all-104",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Nephrology & Urology"
+      ],
+      "stem": "A 10-year-old girl presents with loin pain and hematuria. Urine dipstick demonstrates blood ++++, nitrates +ve, leukocyte +++, and protein ++, urine culture shows Proteus infection. KUB demonstrates a stag-horn calculus in the left renal pelvis. What is the MOST likely composition of this renal stone?",
+      "choices": [
+        "Calcium oxalate",
+        "Xanthine",
+        "Cystine",
+        "Struvite",
+        "Urate"
+      ],
+      "answer": 3,
+      "explanation": "Answer Key (marked ☑ in form): D. Struvite"
+    },
+    {
+      "id": "ped-all-105",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Nephrology & Urology"
+      ],
+      "stem": "An 8-year-old boy with steroid dependent nephrotic syndrome presented to the emergency unit with fever and abdominal pain. Examination reveals moderate ascites and abdominal tenderness; aspiration of peritoneal fluid shows peritoneal leukocyte counts 350 cells/µL. Of the following, the MOST likely microorganism isolated from the ascitic fluid is:",
+      "choices": [
+        "Streptococcus viridans",
+        "Staphylococcus epidermidis",
+        "Escherichia coli",
+        "Streptococcus pneumonia",
+        "Enterococcus"
+      ],
+      "answer": 3,
+      "explanation": "Answer Key (marked ☑ in form): D. Streptococcus pneumonia"
+    },
+    {
+      "id": "ped-all-106",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Neurology & Development"
+      ],
+      "stem": "A 2.5-yr-old girl is evaluated for a 1st seizure associated with a temperature of 40°C. Which of the following factors in the history is most likely to increase the risk of Epilepsy?",
+      "choices": [
+        "Fever <1 hour before febrile seizure",
+        "Family history of epilepsy",
+        "Focal complex febrile seizure",
+        "Neurodevelopmental abnormalities",
+        "Female gender"
+      ],
+      "answer": 0,
+      "explanation": "Answer Key (marked ☑ in form): A. Fever <1 hour before febrile seizure"
+    },
+    {
+      "id": "ped-all-107",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Neurology & Development"
+      ],
+      "stem": "Regard Pyogenic meningitis all true except:",
+      "choices": [
+        "Is commonly a result of meningococcal infection.",
+        "due to meningococcal infection is very rare in those aged less than 1 year old",
+        "is associated with raised levels of IgM in the cerebrospinal fluid",
+        "due to haemophilus influenzae is prone to complicate with hearing loss",
+        "is complicated by cranial nerve lesions."
+      ],
+      "answer": 1,
+      "explanation": "Answer Key (marked ☑ in form): B. due to meningococcal infection is very rare in those aged less than 1 year old"
+    },
+    {
+      "id": "ped-all-108",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Neurology & Development"
+      ],
+      "stem": "Stiff neck in a young child may be present in the following conditions except:",
+      "choices": [
+        "Acute poliomyelitis",
+        "Retropharyngeal abscess",
+        "Still's disease",
+        "Rubeola",
+        "CNS Tuberculosis"
+      ],
+      "answer": 2,
+      "explanation": "Answer Key (marked ☑ in form): C. Still's disease"
+    },
+    {
+      "id": "ped-all-109",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Neurology & Development"
+      ],
+      "stem": "Regarding development all the following are warning signs after 6–8 Mon. ages except:",
+      "choices": [
+        "Poor head control",
+        "Not alert",
+        "Not turning to sound",
+        "Persistent primitive reflexes",
+        "Not standing"
+      ],
+      "answer": 4,
+      "explanation": "Answer Key (marked ☑ in form): E. Not standing"
+    },
+    {
+      "id": "ped-all-110",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Neurology & Development"
+      ],
+      "stem": "A child appears in the ER with a history of fever 40°C, vomiting, headache, lethargy, and a focal seizure. Mother denies any trauma. Physical examination reveals right hemiparesis and bilateral papilledema. CBC reveals WBC count is 21,000, polymorphs 75%, lymphocytes 20%, monocytes 5%, platelet 195,000. Head CT scan with contrast reveals a ring-enhancing lesion in the left cerebrum. Most likely diagnosis:",
+      "choices": [
+        "Arteriovenous malformation",
+        "Cerebral aneurysm",
+        "Brain tumor",
+        "Brain abscess",
+        "Meningitis"
+      ],
+      "answer": 3,
+      "explanation": "Answer Key (marked ☑ in form): D. Brain abscess"
+    },
+    {
+      "id": "ped-all-111",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Neurology & Development"
+      ],
+      "stem": "A normal 4 year old would be expected to do all except:",
+      "choices": [
+        "walks downstairs, one foot per step.",
+        "copies a cube.",
+        "Can say first and last name.",
+        "climbs well.",
+        "knows 3–4 colors."
+      ],
+      "answer": 1,
+      "explanation": "Answer Key (marked ☑ in form): B. copies a cube."
+    },
+    {
+      "id": "ped-all-112",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Neurology & Development"
+      ],
+      "stem": "A 10-yr-old boy experienced diarrhea, which lasted for 3 days, 2 wk before manifesting progressive weakness and inability to walk. She has intermittent tingling of her fingers and toes. Physical examination reveals marked peripheral muscle weakness without atrophy or fasciculations. The deep tendon reflexes are absent in her ankles. Based on your diagnosis all the following have role in treatment except:",
+      "choices": [
+        "IVIG",
+        "Methylprednisolone",
+        "Benzodiazepines",
+        "Plasmapheresis",
+        "interferon"
+      ],
+      "answer": 1,
+      "explanation": "Answer Key (marked ☑ in form): B. Methylprednisolone"
+    },
+    {
+      "id": "ped-all-113",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Neurology & Development"
+      ],
+      "stem": "A newborn baby with history of perinatal asphyxia and hypoxic-ischemic encephalopathy complains from recurrent fits during the second day of life. What is the most common type of neonatal convulsions in this condition?",
+      "choices": [
+        "Tonic fit.",
+        "Subtle seizures.",
+        "Focal fit.",
+        "Generalized tonic-clonic fit.",
+        "Myoclonic seizures."
+      ],
+      "answer": 1,
+      "explanation": "Answer Key (marked ☑ in form): B. Subtle seizures."
+    },
+    {
+      "id": "ped-all-114",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Neurology & Development"
+      ],
+      "stem": "Regard benign childhood epilepsy (Rolandic epilepsy), all true except:",
+      "choices": [
+        "The most common epileptic syndrome",
+        "This typically starts during early childhood with remission in adolescence.",
+        "EEG shows typical hypsarrhythmia",
+        "Complex partial and secondary generalized seizures can also occur.",
+        "Patients respond very well to antiepileptic drugs such as carbamazepine."
+      ],
+      "answer": 2,
+      "explanation": "Answer Key (marked ☑ in form): C. EEG shows typical hypsarrhythmia"
+    },
+    {
+      "id": "ped-all-115",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Neurology & Development"
+      ],
+      "stem": "Regarding breath holding (Pallid spells), all true except:",
+      "choices": [
+        "It is the more common type",
+        "The child stop breathing, rapidly loss consciousness, becomes pale and hypotonic.",
+        "normal inter ictal EEG",
+        "The attack can be induced spontaneously by ocular compression that produce oculo cardiac reflex",
+        "Treatment is Conservative, or trial of oral atropine sulfate"
+      ],
+      "answer": 0,
+      "explanation": "Answer Key (marked ☑ in form): A. It is the more common type"
+    },
+    {
+      "id": "ped-all-116",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Neurology & Development"
+      ],
+      "stem": "In infantile spasm:",
+      "choices": [
+        "has characteristic EEG (hypsarrhythmia).",
+        "ACTH gel has important role in treatment.",
+        "mostly has a poor long term outcome.",
+        "Often has strong family history.",
+        "occurs predominantly in the 1st year of life."
+      ],
+      "answer": 3,
+      "explanation": "Answer Key (marked ☑ in form): D. Often has strong family history."
+    },
+    {
+      "id": "ped-all-117",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Endocrinology, Growth & Metabolism"
+      ],
+      "stem": "Regarding nutrition, type 1 diabetic patients differ from normal children in:",
+      "choices": [
+        "Total calories per day.",
+        "Percentages of major components of the meal.",
+        "Number of vegetables and fruits per day.",
+        "Constituents of carbohydrates.",
+        "Saturated fat <10% of total fat intake"
+      ],
+      "answer": 4,
+      "explanation": "Answer Key (marked ☑ in form): E. Saturated fat <10% of total fat intake"
+    },
+    {
+      "id": "ped-all-118",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Endocrinology, Growth & Metabolism"
+      ],
+      "stem": "In DKA:",
+      "choices": [
+        "Neutrophilia always indicate underlying infection.",
+        "Fever could be a part of DKA.",
+        "Bolus fluid is glucose saline.",
+        "Insulin must not be given in the first hour.",
+        "Insulin infusion is stopped when blood sugar reaches 150 mg/dl."
+      ],
+      "answer": 1,
+      "explanation": "Answer Key (marked ☑ in form): B. Fever could be a part of DKA."
+    },
+    {
+      "id": "ped-all-119",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Endocrinology, Growth & Metabolism"
+      ],
+      "stem": "One of the following is not a routine in management of cerebral edema due to DKA:",
+      "choices": [
+        "Mannitol.",
+        "Hypertonic saline 3%.",
+        "Head elevation.",
+        "Slowing fluid infusion rate.",
+        "Mechanical ventilation."
+      ],
+      "answer": 1,
+      "explanation": "Answer Key (marked ☑ in form): B. Hypertonic saline 3%."
+    },
+    {
+      "id": "ped-all-120",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Endocrinology, Growth & Metabolism"
+      ],
+      "stem": "The midparental height for a female with her father and mother heights 173 and 160 cm, respectively is:",
+      "choices": [
+        "150 cm.",
+        "156.5 cm",
+        "160 cm.",
+        "166.5 cm",
+        "170 cm."
+      ],
+      "answer": 2,
+      "explanation": "Answer Key (marked ☑ in form): C. 160 cm."
+    },
+    {
+      "id": "ped-all-121",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Endocrinology, Growth & Metabolism"
+      ],
+      "stem": "Regarding type 1 diabetes mellitus inheritance:",
+      "choices": [
+        "Autosomal dominant",
+        "Autosomal recessive",
+        "Multifactorial inheritance.",
+        "Polygenic",
+        "Non inherited disease."
+      ],
+      "answer": 3,
+      "explanation": "Answer Key (marked ☑ in form): D. Polygenic"
+    },
+    {
+      "id": "ped-all-122",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Endocrinology, Growth & Metabolism"
+      ],
+      "stem": "Regarding precocious puberty:",
+      "choices": [
+        "defined as pubertal signs before 11 year age in male",
+        "defined as pubertal signs before 10 year age in female",
+        "FSH is more beneficial than LH",
+        "Thelarche is the first sign in female with central PP.",
+        "Pubic hair is the first sign in male with central PP."
+      ],
+      "answer": 2,
+      "explanation": "Answer Key (marked ☑ in form): C. FSH is more beneficial than LH"
+    },
+    {
+      "id": "ped-all-123",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Endocrinology, Growth & Metabolism"
+      ],
+      "stem": "Diagnosis of Somogyi phenomenon is done by the finding of blood sugar:",
+      "choices": [
+        "<60 mg/dl at 3 am–4 am and hyperglycemia at 7 am–9 am",
+        "<60 mg/dl at 3 am–4 am and hypoglycemia at 7 am–9 am",
+        ">60 mg/dl at 3 am–4 am and hyperglycemia at 7 am–9 am",
+        ">80 mg/dl at 3 am–4 am and hyperglycemia at 7 am–9 am",
+        ">80 mg/dl at 3 am–4 am and hypoglycemia at 7 am–9 am"
+      ],
+      "answer": 0,
+      "explanation": "Answer Key (marked ☑ in form): A. <60 mg/dl at 3 am–4 am and hyperglycemia at 7 am–9 am"
+    },
+    {
+      "id": "ped-all-124",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Endocrinology, Growth & Metabolism"
+      ],
+      "stem": "An infant has neurological manifestation and retinal cherry red spot, he is most likely has:",
+      "choices": [
+        "Tay-Sachs disease",
+        "Niemann-Pick disease",
+        "galactosemia",
+        "Gaucher disease",
+        "Von-Gierke disease"
+      ],
+      "answer": 0,
+      "explanation": "Answer Key (marked ☑ in form): A. Tay-Sachs disease"
+    },
+    {
+      "id": "ped-all-125",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Endocrinology, Growth & Metabolism"
+      ],
+      "stem": "One of the following medications is not used in treatment of adrenal crisis:",
+      "choices": [
+        "Hydrocortisone.",
+        "Fludrocortisone.",
+        "Hypertonic (10%) dextrose.",
+        "Normal saline (9%).",
+        "Glucose saline."
+      ],
+      "answer": 0,
+      "explanation": "Answer Key (marked ☑ in form): A. Hydrocortisone."
+    },
+    {
+      "id": "ped-all-126",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Endocrinology, Growth & Metabolism"
+      ],
+      "stem": "7 yr old boy with short stature and normal weight, bone age is 7, normal growth velocity, no dysmorphic features, the most probable cause of short stature is:",
+      "choices": [
+        "Constitutional.",
+        "Genetic (familial).",
+        "GH deficiency.",
+        "Turner syndrome.",
+        "Chronic disease."
+      ],
+      "answer": 0,
+      "explanation": "Answer Key (marked ☑ in form): A. Constitutional."
+    },
+    {
+      "id": "ped-all-127",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Endocrinology, Growth & Metabolism"
+      ],
+      "stem": "One of the following is false regarding hypergonadotropic hypogonadism:",
+      "choices": [
+        "Turner syndrome can be a cause.",
+        "It requires lifelong hormonal replacement therapy.",
+        "Infertility is a natural sequence.",
+        "Pituitary MRI is not indicated.",
+        "Reassurance and monitoring is a good treatment option."
+      ],
+      "answer": 1,
+      "explanation": "Answer Key (marked ☑ in form): B. It requires lifelong hormonal replacement therapy."
+    },
+    {
+      "id": "ped-all-128",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Endocrinology, Growth & Metabolism"
+      ],
+      "stem": "The most common cause of primary congenital hypothyroidism is:",
+      "choices": [
+        "Thyroid dysgenesis.",
+        "Thyroid dyshormonogenesis.",
+        "TSH unresponsiveness.",
+        "Maternal iodine deficiency.",
+        "Maternal antithyroid medication."
+      ],
+      "answer": 0,
+      "explanation": "Answer Key (marked ☑ in form): A. Thyroid dysgenesis."
+    },
+    {
+      "id": "ped-all-129",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Infectious Diseases & Vaccination"
+      ],
+      "stem": "A newborn baby has microcephaly, hepatosplenomegaly, and skin rash. His brain CT scan shows periventricular calcifications. Which of the following therapies is curative for this condition?",
+      "choices": [
+        "Ganciclovir.",
+        "Acyclovir.",
+        "Valganciclovir.",
+        "Combination of Ganciclovir and Valganciclovir.",
+        "No curative therapy."
+      ],
+      "answer": 4,
+      "explanation": "Answer Key (marked ☑ in form): E. No curative therapy."
+    },
+    {
+      "id": "ped-all-130",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Infectious Diseases & Vaccination"
+      ],
+      "stem": "In visceral leishmaniasis, all are true except:",
+      "choices": [
+        "After inoculation of the organism into the skin by the sandfly, the child may have a completely asymptomatic infection",
+        "Children with asymptomatic infection are transiently seropositive but show no clinical evidence of disease",
+        "The classical clinical features of high fever, marked splenomegaly, hepatomegaly, and severe cachexia typically develop 2–4 wks after onset of illness",
+        "Anemia may be severe enough to precipitate heart failure",
+        "Leishmaniasis may result from reactivation of longstanding subclinical infection"
+      ],
+      "answer": 2,
+      "explanation": "Answer Key (marked ☑ in form): C. The classical clinical features of high fever, marked splenomegaly, hepatomegaly, and severe cachexia typically develop 2–4 wks after onset of illness"
+    },
+    {
+      "id": "ped-all-131",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Infectious Diseases & Vaccination"
+      ],
+      "stem": "The following is a contraindication to the administration of the live virus measles vaccine:",
+      "choices": [
+        "history of egg allergy",
+        "history of allergy to chickens or feathers",
+        "mild upper respiratory tract infection",
+        "IVIG given 3 mo. ago for treatment of Kawasaki disease",
+        "daily prednisolone dose 2 mg/kg for <1 week."
+      ],
+      "answer": 0,
+      "explanation": "Answer Key (marked ☑ in form): A. history of egg allergy"
+    },
+    {
+      "id": "ped-all-132",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Infectious Diseases & Vaccination"
+      ],
+      "stem": "All are true about pertussis except:",
+      "choices": [
+        "The catarrhal stage begins insidiously after incubation period",
+        "Cough marks the onset of the paroxysmal stage",
+        "Infants <3 months of age display the classic stages",
+        "Adolescents and previously immunized children have foreshortening of all stages of pertussis",
+        "Adults have no distinct stages"
+      ],
+      "answer": 2,
+      "explanation": "Answer Key (marked ☑ in form): C. Infants <3 months of age display the classic stages"
+    },
+    {
+      "id": "ped-all-133",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Infectious Diseases & Vaccination"
+      ],
+      "stem": "The treatment option for a patient <8 yrs with brucellosis is:",
+      "choices": [
+        "Doxycycline + Rifampicin",
+        "Trimethoprim-sulphamethoxazole + Rifampicin",
+        "Doxycycline + Gentamicin",
+        "Trimethoprim-sulphamethoxazole + Doxycycline",
+        "Rifampicin + Streptomycin"
+      ],
+      "answer": 1,
+      "explanation": "Answer Key (marked ☑ in form): B. Trimethoprim-sulphamethoxazole + Rifampicin"
+    },
+    {
+      "id": "ped-all-134",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Infectious Diseases & Vaccination"
+      ],
+      "stem": "A 2 yr old child presented with fever and rash, O/E: suboccipital LAP. The most likely diagnosis is:",
+      "choices": [
+        "Measles",
+        "Mumps",
+        "Rubella",
+        "Roseola",
+        "Varicella"
+      ],
+      "answer": 2,
+      "explanation": "Answer Key (marked ☑ in form): C. Rubella"
+    },
+    {
+      "id": "ped-all-135",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Infectious Diseases & Vaccination"
+      ],
+      "stem": "All of the followings about herpes zoster in children are true except:",
+      "choices": [
+        "Herpes zoster is caused by reactivation of latent varicella zoster virus.",
+        "Herpes zoster in children tends to be milder than in adults.",
+        "Infectious varicella zoster virus is present in the skin lesions of herpes zoster.",
+        "The use of corticosteroids is beneficial.",
+        "Treatment of uncomplicated herpes zoster in children with antiviral agent may not be necessary."
+      ],
+      "answer": 3,
+      "explanation": "Answer Key (marked ☑ in form): D. The use of corticosteroids is beneficial."
+    },
+    {
+      "id": "ped-all-136",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Infectious Diseases & Vaccination"
+      ],
+      "stem": "In Roseola infantum, all are true except:",
+      "choices": [
+        "It is an acute self-limited disease of infancy",
+        "Cases caused by human herpes virus 7 are more common than those caused by human herpes virus 6",
+        "Fever usually resolves acutely after 72 hrs",
+        "Nagayama spots at the uvulopalatoglossal junction could be reported",
+        "Clinical manifestations of human herpes virus 6 are indistinguishable from that caused by human herpes virus 7"
+      ],
+      "answer": 1,
+      "explanation": "Answer Key (marked ☑ in form): B. Cases caused by human herpes virus 7 are more common than those caused by human herpes virus 6"
+    },
+    {
+      "id": "ped-all-137",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Infectious Diseases & Vaccination"
+      ],
+      "stem": "All are true about typhoid fever except:",
+      "choices": [
+        "After ingestion, the organisms invade the body through gut mucosa in the terminal ileum",
+        "During primary bacteremia, fever begins",
+        "The disease is more severe in children below 5 yrs",
+        "The classic stepladder rise of fever is relatively rare",
+        "Rose spots develop in about 25% of cases."
+      ],
+      "answer": 1,
+      "explanation": "Answer Key (marked ☑ in form): B. During primary bacteremia, fever begins"
+    },
+    {
+      "id": "ped-all-138",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Infectious Diseases & Vaccination"
+      ],
+      "stem": "All are true about Koplik spots except:",
+      "choices": [
+        "represent the enanthem in patient with measles.",
+        "are pathognomonic sign of measles.",
+        "appear as discrete red lesions with white spots at the level of premolars.",
+        "appear 7 days after the rash appears.",
+        "reported in 50–70% of measles cases."
+      ],
+      "answer": 3,
+      "explanation": "Answer Key (marked ☑ in form): D. appear 7 days after the rash appears."
+    },
+    {
+      "id": "ped-all-139",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Infectious Diseases & Vaccination"
+      ],
+      "stem": "The drug of choice for patient with scarlet fever who is allergic to penicillin is:",
+      "choices": [
+        "Ciprofloxacin",
+        "Clindamycin",
+        "Doxycycline",
+        "Trimethoprim-sulphamethoxazole",
+        "Cephalexin"
+      ],
+      "answer": 1,
+      "explanation": "Answer Key (marked ☑ in form): B. Clindamycin"
+    },
+    {
+      "id": "ped-all-140",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Neonatology"
+      ],
+      "stem": "A macrosomic infant of diabetic mother presents in shock state. He is pale, cyanosed, and has a palpable abdominal mass. The most likely diagnosis is:",
+      "choices": [
+        "Congenital heart disease.",
+        "Renal cyst.",
+        "Adrenal hemorrhage.",
+        "Congenital toxoplasmosis.",
+        "Galactosemia."
+      ],
+      "answer": 2,
+      "explanation": "Answer Key (marked ☑ in form): C. Adrenal hemorrhage."
+    },
+    {
+      "id": "ped-all-141",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Neonatology"
+      ],
+      "stem": "A two days old term baby weighing 3 kg presents with lethargy, irritability, and poor feeding. His blood glucose = 1.8 mmol/dl, and venous PCV = 80%. Partial exchange transfusion should be done using which volume of normal saline?",
+      "choices": [
+        "100 ml.",
+        "50 ml.",
+        "150 ml.",
+        "75 ml.",
+        "180 ml."
+      ],
+      "answer": 3,
+      "explanation": "Answer Key (marked ☑ in form): D. 75 ml."
+    },
+    {
+      "id": "ped-all-142",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Neonatology"
+      ],
+      "stem": "A term baby weighing 4600 g presents shortly after birth with fast breathing. His R.R. = 76/min with no retractions or cyanosis. His cardiac exam is normal. His C.X.R. shows hyperinflated lung fields with streaks of fluid. Which of the followings in his management is not true?",
+      "choices": [
+        "Avoid diuretics.",
+        "Start antibiotics.",
+        "Avoid corticosteroids.",
+        "Start oral feeding when R.R. becomes less than 60/min",
+        "Give O₂ at concentration of 80–90%."
+      ],
+      "answer": 4,
+      "explanation": "Answer Key (marked ☑ in form): E. Give O₂ at concentration of 80–90%."
+    },
+    {
+      "id": "ped-all-143",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Neonatology"
+      ],
+      "stem": "Two days old baby presents with recurrent cessation of breathing associated with cyanosis and bradycardia and absent chest wall motions. Which of the following interventions is not useful in his management?",
+      "choices": [
+        "Theophylline.",
+        "Oxygen supplement.",
+        "Repeated stimulation.",
+        "C.P.A.P.",
+        "Caffeine."
+      ],
+      "answer": 3,
+      "explanation": "Answer Key (marked ☑ in form): D. C.P.A.P."
+    },
+    {
+      "id": "ped-all-144",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Neonatology"
+      ],
+      "stem": "Five days old baby weighing 3 kg presents with jaundice, lethargy, and reluctance to feed. His T.S.B. = 28 mmol/dl. Blood exchange transfusion should be done with which volume of compatible blood?",
+      "choices": [
+        "280 ml.",
+        "510 ml.",
+        "400 ml.",
+        "360 ml.",
+        "450 ml."
+      ],
+      "answer": 1,
+      "explanation": "Answer Key (marked ☑ in form): B. 510 ml."
+    },
+    {
+      "id": "ped-all-145",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Neonatology"
+      ],
+      "stem": "An A-ve mother delivers an A+ve baby who appears grossly edematous, with hepatosplenomegaly and heart failure. His cord blood sample shows: T.S.B. = 11 mmol/dl, P.C.V. 18%, and +ve Coombs test. The most important step in management of this baby is:",
+      "choices": [
+        "Phototherapy.",
+        "Broad spectrum antibiotics.",
+        "Immediate blood exchange transfusion.",
+        "Partial exchange transfusion.",
+        "Loop diuretics."
+      ],
+      "answer": 2,
+      "explanation": "Answer Key (marked ☑ in form): C. Immediate blood exchange transfusion."
+    },
+    {
+      "id": "ped-all-146",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Neonatology"
+      ],
+      "stem": "A baby delivered at 34 weeks of gestation presents at the age of five weeks with pallor. His Hb = 8 g/dl, retic count = 0.2%. He looks healthy and has no signs of underlying disease. The most likely diagnosis is:",
+      "choices": [
+        "Congenital infection.",
+        "Anemia of prematurity.",
+        "Thalassemia.",
+        "G6PD deficiency.",
+        "Neonatal sepsis."
+      ],
+      "answer": 1,
+      "explanation": "Answer Key (marked ☑ in form): B. Anemia of prematurity."
+    },
+    {
+      "id": "ped-all-147",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Neonatology"
+      ],
+      "stem": "A newborn baby appears blue all over, with some flexion of the extremities and grimace, with no detectable heart rate and absent respiratory effort. Which of the following steps in his management is not true?",
+      "choices": [
+        "Mannitol infusion.",
+        "Intravenous Dexamethasone.",
+        "Stop oral feeding.",
+        "Endotracheal intubation.",
+        "Intravenous fluid as 100 ml/kg/day."
+      ],
+      "answer": 4,
+      "explanation": "Answer Key (marked ☑ in form): E. Intravenous fluid as 100 ml/kg/day."
+    },
+    {
+      "id": "ped-all-148",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Genetics & Syndromes"
+      ],
+      "stem": "In X-linked dominant inheritance all are true except:",
+      "choices": [
+        "Female carrier typically manifests abnormal findings.",
+        "An affected man will have only affected daughters and unaffected sons.",
+        "Some X-linked disorders are lethal in high percentage of males.",
+        "25% of the offspring of an affected woman will be affected.",
+        "The pedigree shows affected females and overall ratio of 2:1 females:males with an increased number of miscarriages."
+      ],
+      "answer": 3,
+      "explanation": "Answer Key (marked ☑ in form): D. 25% of the offspring of an affected woman will be affected."
+    },
+    {
+      "id": "ped-all-149",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Genetics & Syndromes"
+      ],
+      "stem": "All are true about Klinefelter syndrome except:",
+      "choices": [
+        "There is an extra chromosome X",
+        "Long legs out of proportion to the arms",
+        "Tall stature",
+        "Presence of additional X chromosome does not affect the IQ of the patient",
+        "Azoospermia"
+      ],
+      "answer": 3,
+      "explanation": "Answer Key (marked ☑ in form): D. Presence of additional X chromosome does not affect the IQ of the patient"
+    },
+    {
+      "id": "ped-all-150",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Genetics & Syndromes"
+      ],
+      "stem": "Craniofacial features in Down syndrome include all of the followings except:",
+      "choices": [
+        "Flat nasal bridge",
+        "Flat occiput",
+        "Flat face",
+        "Large ears",
+        "Three fontanels"
+      ],
+      "answer": 3,
+      "explanation": "Answer Key (marked ☑ in form): D. Large ears"
+    },
+    {
+      "id": "ped-all-151",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Genetics & Syndromes"
+      ],
+      "stem": "One of the following is an autosomal dominant disorder:",
+      "choices": [
+        "Color blindness",
+        "Galactosemia",
+        "Congenital adrenal hyperplasia",
+        "Hereditary spherocytosis",
+        "Cystic fibrosis"
+      ],
+      "answer": 3,
+      "explanation": "Answer Key (marked ☑ in form): D. Hereditary spherocytosis"
+    },
+    {
+      "id": "ped-all-152",
+      "origin": "Sixth Stage Exam 1",
+      "tags": [
+        "Sixth Stage Exam 1",
+        "Radiology (Cross-System)"
+      ],
+      "stem": "Which of the following is wrong regarding X-ray finding:",
+      "choices": [
+        "double bubble goes with duodenal obstruction",
+        "hair on end appearance goes with chronic hemolytic anemia",
+        "thumb defect associated with Fanconi anemia and pure red cell Aplasia.",
+        "egg shape goes with TGA",
+        "atelectasis is suggestive by shifting mediastinum to opposite side."
+      ],
+      "answer": 1,
+      "explanation": "Answer Key (marked ☑ in form): B. hair on end appearance goes with chronic hemolytic anemia"
+    },
+    {
+      "id": "ped-all-153",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Respiratory System"
+      ],
+      "stem": "In supraglottitis (acute epiglottitis), all are true except:",
+      "choices": [
+        "Quiet stridor",
+        "Sitting up or arching posture",
+        "Hoarse voice",
+        "Drooling and dysphagia",
+        "Gradual onset over several days"
+      ],
+      "answer": 4,
+      "explanation": "Supraglottitis (epiglottitis) presents acutely and progresses rapidly over hours with high fever, drooling, tripod/sitting-up posture, and soft/quiet stridor—unlike viral croup, which has a gradual onset over days."
+    },
+    {
+      "id": "ped-all-154",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Respiratory System"
+      ],
+      "stem": "In moderate asthma, all are true except:",
+      "choices": [
+        "Pallor",
+        "Respiratory rate 30–50% above normal",
+        "Expiratory and inspiratory wheeze",
+        "O₂ saturation less than 90%",
+        "Speaks in phrases"
+      ],
+      "answer": 3,
+      "explanation": "An oxygen saturation (SpO₂) below 90% indicates severe acute asthma/respiratory failure. Moderate asthma typically maintains SpO₂ around 91–95%."
+    },
+    {
+      "id": "ped-all-155",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Respiratory System"
+      ],
+      "stem": "Pleural Effusion: All are true except:",
+      "choices": [
+        "TB and pneumonia are important causes",
+        "Serous type (transudate) has specific gravity less than 1.010",
+        "Chest tube is indicated in all serous types",
+        "Dullness to percussion is found on examination",
+        "Breath sounds are decreased over the effusion"
+      ],
+      "answer": 2,
+      "explanation": "Simple serous/transudative effusions are usually managed by treating the underlying cause or diagnostic/therapeutic thoracentesis; chest tube drainage is reserved for empyema, complicated parapneumonic effusions, or large symptomatic effusions."
+    },
+    {
+      "id": "ped-all-156",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Respiratory System"
+      ],
+      "stem": "Regarding bronchiolitis, all are true except:",
+      "choices": [
+        "Respiratory Syncytial Virus (RSV) is responsible for more than 50% of cases",
+        "Death rate is more than 5%",
+        "Apnea is more prominent than wheezing in early course of disease in very young infants (<2 months)",
+        "WBC count is normal",
+        "Frequent suction of nose & oral secretions is an essential part and often provides relief of distress or cyanosis"
+      ],
+      "answer": 1,
+      "explanation": "Acute bronchiolitis has a very low mortality rate (<1%) in otherwise healthy infants, not more than 5%."
+    },
+    {
+      "id": "ped-all-157",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Respiratory System"
+      ],
+      "stem": "Regarding croup, all are true except:",
+      "choices": [
+        "Age is between 6 months and 3 years",
+        "Parainfluenza virus (PIV) is the cause in ~75%",
+        "The course is progressive and preceded by upper respiratory tract infection",
+        "Steeple sign is an X-ray finding",
+        "Hospital admission is required in most cases"
+      ],
+      "answer": 4,
+      "explanation": "Most cases of viral croup are mild and managed safely at home (often with a single dose of oral/IM dexamethasone); only a minority require hospital admission."
+    },
+    {
+      "id": "ped-all-158",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Hematology & Oncology"
+      ],
+      "stem": "Regarding indications for blood/platelet transfusion, all are true except:",
+      "choices": [
+        "Platelets less than 20,000/µL with bone marrow failure without hemorrhage",
+        "Severe symptomatic anemia with heart failure",
+        "Active major hemorrhage with hemodynamic instability",
+        "Platelets less than 50,000/µL prior to major invasive surgery",
+        "Routine RBC transfusion for mild iron-deficiency anemia (Hb 9.5 g/dL) in a stable child"
+      ],
+      "answer": 4,
+      "explanation": "Stable children with mild-to-moderate iron deficiency anemia (Hb 9.5 g/dL) are treated with oral iron, not RBC transfusion."
+    },
+    {
+      "id": "ped-all-159",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Hematology & Oncology"
+      ],
+      "stem": "In hemolytic anemia, all are true except:",
+      "choices": [
+        "Red urine (hemoglobinuria) is an important symptom",
+        "Elevation of unconjugated bilirubin",
+        "Decrease in haptoglobin and hemopexin",
+        "Decreased reticulocyte count",
+        "Elevated LDH"
+      ],
+      "answer": 3,
+      "explanation": "Hemolytic anemia triggers a compensatory marrow response resulting in an elevated reticulocyte count (unless complicated by an aplastic crisis)."
+    },
+    {
+      "id": "ped-all-160",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Hematology & Oncology"
+      ],
+      "stem": "In thalassemia, all are true except:",
+      "choices": [
+        "Thalassemia major can occur before 6 months",
+        "Thalassemia intermedia Hb is 7–9 g/dL",
+        "Patient has jaundice",
+        "Indication for splenectomy when transfusion requirement exceeds 240 mL/kg/year",
+        "Microcytic hypochromic anemia is characteristic"
+      ],
+      "answer": 0,
+      "explanation": "Beta-thalassemia major classically presents after 6 months of age (once fetal hemoglobin HbF declines and fails to be replaced by adult HbA)."
+    },
+    {
+      "id": "ped-all-161",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Hematology & Oncology"
+      ],
+      "stem": "In sickle cell anemia, all are true except:",
+      "choices": [
+        "Hemolytic crisis can be caused by acidosis, cold, or infection",
+        "Capillary refilling 4 sec or more and Hb 5–8 g/dL are risks for bacteremia",
+        "Overt stroke occurs in about 11% of untreated patients",
+        "Infants seldom exhibit signs and symptoms in the first 6 months",
+        "HbF completely disappears at birth"
+      ],
+      "answer": 4,
+      "explanation": "HbF remains high at birth and declines gradually over the first 6 months of life, which is why infants with sickle cell disease are usually asymptomatic early on."
+    },
+    {
+      "id": "ped-all-162",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Hematology & Oncology"
+      ],
+      "stem": "Regarding electrolyte abnormalities in tumor lysis syndrome (TLS), all are true except:",
+      "choices": [
+        "Hyperkalemia",
+        "Hypernatremia",
+        "Hyperuricemia",
+        "Hyperphosphatemia",
+        "Hypocalcemia"
+      ],
+      "answer": 1,
+      "explanation": "TLS causes hyperkalemia, hyperphosphatemia, hyperuricemia, and secondary hypocalcemia. Hypernatremia is not a classic feature of TLS."
+    },
+    {
+      "id": "ped-all-163",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Hematology & Oncology"
+      ],
+      "stem": "In neuroblastoma, all are true except:",
+      "choices": [
+        "Can cause ataxia (opsoclonus-myoclonus syndrome)",
+        "Can cause sweating and hypertension",
+        "Can cause profound secretory diarrhea (VIP secretion)",
+        "Can cause ptosis, miosis, anhidrosis (Horner syndrome)",
+        "Characteristically shows decreased urinary VMA and HVA"
+      ],
+      "answer": 4,
+      "explanation": "Neuroblastoma is a catecholamine-secreting tumor and classically presents with elevated urinary VMA and HVA in over 90% of cases."
+    },
+    {
+      "id": "ped-all-164",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Hematology & Oncology"
+      ],
+      "stem": "Regarding standard-risk factors in pediatric Acute Lymphoblastic Leukemia (ALL), all are true except:",
+      "choices": [
+        "Children older than 10 years old",
+        "Age between 1 and 10 years",
+        "Initial WBC count < 50,000/µL",
+        "B-cell precursor immunophenotype",
+        "Absence of CNS involvement at diagnosis"
+      ],
+      "answer": 0,
+      "explanation": "Age ≥10 years (or <1 year) is a high-risk feature in pediatric ALL; standard risk is defined as age 1–9 years with initial WBC < 50,000/µL."
+    },
+    {
+      "id": "ped-all-165",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Hematology & Oncology"
+      ],
+      "stem": "A 14-year-old boy diagnosed with Hodgkin lymphoma has left cervical and supraclavicular lymphadenopathy, drenching night sweats, and high fever. Which stage is this?",
+      "choices": [
+        "Stage 1A",
+        "Stage 1B",
+        "Stage 2A",
+        "Stage 2B",
+        "Stage 3B"
+      ],
+      "answer": 3,
+      "explanation": "Involvement of two lymph node regions on the same side of the diaphragm (cervical + supraclavicular) is Stage 2, and systemic B symptoms (fever, drenching night sweats) make it Stage 2B."
+    },
+    {
+      "id": "ped-all-166",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Hematology & Oncology"
+      ],
+      "stem": "Regarding von Willebrand factor (vWF), all of the following are true except:",
+      "choices": [
+        "Usually inherited as an autosomal dominant trait",
+        "It is a multimeric glycoprotein",
+        "It serves as a carrier protein for Factor VIII",
+        "It mediates platelet adhesion to exposed subendothelium",
+        "Deficiency classically causes isolated prolonged PT"
+      ],
+      "answer": 4,
+      "explanation": "vWF deficiency typically causes a normal PT and normal or prolonged aPTT (due to reduced Factor VIII stabilization), not an isolated prolonged PT."
+    },
+    {
+      "id": "ped-all-167",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Hematology & Oncology"
+      ],
+      "stem": "Regarding Hemophilia A, all of the following are true except:",
+      "choices": [
+        "Inherited as an X-linked recessive trait",
+        "The level of Factor VIII reflects its severity",
+        "Clot formation is delayed",
+        "Treated with recombinant Factor VIII",
+        "Prothrombin time (PT) is markedly prolonged"
+      ],
+      "answer": 4,
+      "explanation": "Hemophilia A affects the intrinsic pathway, prolonging aPTT while PT and platelet count remain normal."
+    },
+    {
+      "id": "ped-all-168",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Neonatology"
+      ],
+      "stem": "All of the following are benign conditions of the newborn except:",
+      "choices": [
+        "Cerebral cry",
+        "Vernix caseosa",
+        "Acrocyanosis",
+        "Erythema toxicum",
+        "Laryngomalacia"
+      ],
+      "answer": 0,
+      "explanation": "A high-pitched 'cerebral' cry is an abnormal neurological sign suggesting raised intracranial pressure, meningitis, or hypoxic-ischemic encephalopathy."
+    },
+    {
+      "id": "ped-all-169",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Neonatology"
+      ],
+      "stem": "Which one is not true regarding hypoxic-ischemic encephalopathy (HIE)?",
+      "choices": [
+        "It may cause permanent damage to the CNS",
+        "It may cause renal failure",
+        "It may present as hypotonia and fits",
+        "In patients who require cardiopulmonary resuscitation, there is decreased incidence of HIE",
+        "It can cause multi-organ dysfunction"
+      ],
+      "answer": 3,
+      "explanation": "Newborns who require cardiopulmonary resuscitation at birth have a higher (not decreased) incidence of HIE due to perinatal asphyxia."
+    },
+    {
+      "id": "ped-all-170",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Neonatology"
+      ],
+      "stem": "Which one is not true regarding neonatal sepsis?",
+      "choices": [
+        "Transplacental route is more common than ascending route",
+        "L. monocytogenes is a recognized cause",
+        "Gram-negative bacteria are common in nosocomial sepsis",
+        "Premature babies have increased risk for sepsis",
+        "Signs of sepsis can be subtle and non-specific"
+      ],
+      "answer": 0,
+      "explanation": "In early-onset bacterial neonatal sepsis, the ascending route from the maternal genital tract is much more common than the transplacental route."
+    },
+    {
+      "id": "ped-all-171",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Neonatology"
+      ],
+      "stem": "All of the following are true regarding Respiratory Distress Syndrome (RDS) except:",
+      "choices": [
+        "Low pH affects surfactant activity and increases risk of RDS",
+        "The risk is increased in those born before 28 weeks of gestation",
+        "Doing cesarean section decreases the risk of RDS",
+        "X-ray findings include ground-glass appearance",
+        "RDS can cause cyanosis in room air"
+      ],
+      "answer": 2,
+      "explanation": "Cesarean delivery (especially elective before labor) increases the risk of RDS due to lack of labor-induced catecholamine and fluid-clearance surge."
+    },
+    {
+      "id": "ped-all-172",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Neonatology"
+      ],
+      "stem": "Regarding neonatal convulsions, all are true except:",
+      "choices": [
+        "It usually presents in the first 48 hours of life",
+        "Myoclonic is the commonest type",
+        "Tonic has a poor prognosis",
+        "Subtle seizures may present with chewing and blinking",
+        "Myoclonic is usually associated with severe brain damage"
+      ],
+      "answer": 1,
+      "explanation": "Subtle seizures—not myoclonic seizures—are the most common type of neonatal convulsion."
+    },
+    {
+      "id": "ped-all-173",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Neonatology"
+      ],
+      "stem": "Regarding neonatal jaundice, all are true except:",
+      "choices": [
+        "It becomes clinically apparent when TSB is more than 2 mg/dL",
+        "It progresses in a cephalocaudal direction",
+        "Crudely assessed TSB level in abdomen is about 15 mg/dL",
+        "Direct hyperbilirubinemia of more than 10% (or >1–2 mg/dL) is usually abnormal",
+        "Physiological jaundice in term infant usually resolves within 1 week"
+      ],
+      "answer": 0,
+      "explanation": "Neonatal jaundice usually becomes clinically visible when total serum bilirubin (TSB) exceeds ~5 mg/dL (not 2 mg/dL)."
+    },
+    {
+      "id": "ped-all-174",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Neonatology"
+      ],
+      "stem": "Regarding neonatal aspiration pneumonitis, all are true except:",
+      "choices": [
+        "Meconium aspiration usually occurs in post-term more than pre-term",
+        "Meconium aspiration can inactivate surfactant",
+        "Meconium aspiration can cause pneumothorax",
+        "Milk aspiration causes collapse usually involving the left upper lobe",
+        "Milk aspiration can be prevented with proper feeding technique"
+      ],
+      "answer": 3,
+      "explanation": "Milk aspiration classically affects the right upper lobe (in supine infants) or right lower/middle lobe due to the shorter, straighter right main bronchus."
+    },
+    {
+      "id": "ped-all-175",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Neurology & Development"
+      ],
+      "stem": "All of the following may present with pseudoparalysis except:",
+      "choices": [
+        "Rickets",
+        "Congenital syphilis (Parrot's pseudoparalysis)",
+        "Scurvy (vitamin C deficiency)",
+        "Septic arthritis or osteomyelitis",
+        "Long bone fracture"
+      ],
+      "answer": 0,
+      "explanation": "Classic causes of painful pseudoparalysis include congenital syphilis, scurvy, septic arthritis/osteomyelitis, and fractures. Uncomplicated rickets causes hypotonia/weakness rather than acute pseudoparalysis."
+    },
+    {
+      "id": "ped-all-176",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Neurology & Development"
+      ],
+      "stem": "Regarding cerebral palsy (CP), all are true except:",
+      "choices": [
+        "Spastic type is the most common",
+        "In spastic diplegia, legs are affected more than arms",
+        "The incidence of CP has decreased due to enhanced survival of very premature infants",
+        "Hyperbilirubinemia is an important cause",
+        "It may be associated with cognitive dysfunction"
+      ],
+      "answer": 2,
+      "explanation": "Enhanced survival of very low birth weight and very premature infants initially maintained or slightly increased CP rates rather than eliminating/dramatically decreasing them solely via survival."
+    },
+    {
+      "id": "ped-all-177",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Neurology & Development"
+      ],
+      "stem": "Regarding intellectual disability, all are true except:",
+      "choices": [
+        "Onset usually before 18 years",
+        "IQ below 70",
+        "The severe intellectual disability prevalence varies inversely with socioeconomic state",
+        "CP is a common cause of intellectual disability",
+        "It is strictly defined by IQ score without adaptive functioning deficits"
+      ],
+      "answer": 4,
+      "explanation": "Intellectual disability requires both deficits in intellectual functioning (IQ < 70) and significant limitations in adaptive behavior starting before age 18."
+    },
+    {
+      "id": "ped-all-178",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Neurology & Development"
+      ],
+      "stem": "Regarding the etiology of status epilepticus, all are true except:",
+      "choices": [
+        "Hypertensive encephalopathy is not included in etiology",
+        "CNS infections (meningitis, encephalitis)",
+        "Severe hypoglycemia or electrolyte imbalance",
+        "Abrupt withdrawal of antiepileptic drugs",
+        "Head trauma or intracranial hemorrhage"
+      ],
+      "answer": 0,
+      "explanation": "Hypertensive encephalopathy is a recognized acute symptomatic cause of status epilepticus in children."
+    },
+    {
+      "id": "ped-all-179",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Neurology & Development"
+      ],
+      "stem": "Regarding risk factors for relapse in epilepsy, all are true except:",
+      "choices": [
+        "Younger age of onset for epilepsy",
+        "Abnormal baseline EEG prior to withdrawal",
+        "Underlying structural brain lesion or neurological deficit",
+        "Multiple seizure types",
+        "Long seizure-free period on monotherapy with normal EEG"
+      ],
+      "answer": 4,
+      "explanation": "A long seizure-free period on a single drug with a normal EEG favors lower relapse risk after stopping therapy."
+    },
+    {
+      "id": "ped-all-180",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Neurology & Development"
+      ],
+      "stem": "Regarding febrile seizure, all are true except:",
+      "choices": [
+        "Complex febrile seizure (CFS) lasts > 15 min",
+        "CFS is focal",
+        "CFS recurs within 24 hours",
+        "The age range is 6–60 months",
+        "It can be caused by CNS infection or metabolic imbalance"
+      ],
+      "answer": 4,
+      "explanation": "By definition, febrile seizures occur in children aged 6–60 months without CNS infection, metabolic imbalance, or prior afebrile seizures."
+    },
+    {
+      "id": "ped-all-181",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Neurology & Development"
+      ],
+      "stem": "Regarding the choice of anti-epileptic drugs, all are true except:",
+      "choices": [
+        "Type of seizure and epilepsy syndrome",
+        "Risk of potential or paradoxical seizure worsening",
+        "Adverse effect profile",
+        "Coexisting medical conditions",
+        "Do not depend on patient or family preference"
+      ],
+      "answer": 4,
+      "explanation": "Patient and family preference (dosing convenience, cost, side-effect tolerance) is an important consideration when selecting long-term antiepileptic therapy."
+    },
+    {
+      "id": "ped-all-182",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Neurology & Development"
+      ],
+      "stem": "All of the following are developmental warning signs in a child of 6–8 months age, except:",
+      "choices": [
+        "Can't hold his head",
+        "Brisk reflexes or clonus",
+        "Not alert",
+        "Not turning to sound",
+        "Absence of persistent primitive reflexes"
+      ],
+      "answer": 4,
+      "explanation": "By 6–8 months, primitive reflexes should normally be fading or absent; persistence (not absence) of primitive reflexes is a warning sign."
+    },
+    {
+      "id": "ped-all-183",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Infectious Diseases"
+      ],
+      "stem": "Regarding the incidence of scarlet fever, all of the following are true except:",
+      "choices": [
+        "It occurs in the patient with antitoxin antibodies",
+        "Caused by erythrogenic toxin-producing Group A Streptococcus",
+        "Commonly follows streptococcal pharyngitis",
+        "Peak incidence is in school-aged children (5–15 years)",
+        "Rare in infants due to maternal antibodies"
+      ],
+      "answer": 0,
+      "explanation": "Scarlet fever occurs only in individuals who lack antitoxin antibodies against the streptococcal pyrogenic exotoxin."
+    },
+    {
+      "id": "ped-all-184",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Infectious Diseases"
+      ],
+      "stem": "Regarding glandular fever (infectious mononucleosis), which is true?",
+      "choices": [
+        "It is usually symptomatic in those more than 4 years of age",
+        "It is caused by Group A beta-hemolytic Streptococcus",
+        "Ampicillin is the first-line treatment of choice",
+        "Splenomegaly never occurs",
+        "Atypical lymphocytes are absent on blood smear"
+      ],
+      "answer": 0,
+      "explanation": "EBV infection is usually asymptomatic or mild in young children (<4 years) and becomes classically symptomatic (fever, pharyngitis, lymphadenopathy) in older children and adolescents."
+    },
+    {
+      "id": "ped-all-185",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Infectious Diseases"
+      ],
+      "stem": "In a developing country, you are called to see a 2-year-old child with history of fever, dysphagia, and lethargy. On examination, a grayish-brown membrane is seen on the oropharynx and hypopharynx. What is the most likely diagnosis?",
+      "choices": [
+        "Diphtheria",
+        "Scarlet fever",
+        "Infectious mononucleosis",
+        "Herpangina",
+        "Oral candidiasis"
+      ],
+      "answer": 0,
+      "explanation": "An adherent grayish-brown pseudomembrane on the tonsils, oropharynx, or hypopharynx in an unimmunized child is classic for diphtheria (Corynebacterium diphtheriae)."
+    },
+    {
+      "id": "ped-all-186",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Infectious Diseases"
+      ],
+      "stem": "Regarding spinal paralytic poliomyelitis, which of the following is true?",
+      "choices": [
+        "Asymmetric involvement of one leg is the most common presentation",
+        "Sensory loss is always severe and symmetric",
+        "Upper motor neuron signs (hyperreflexia, Babinski) predominate",
+        "Paralysis is typically ascending and symmetric from toes to face",
+        "Deep tendon reflexes are markedly increased"
+      ],
+      "answer": 0,
+      "explanation": "Spinal poliomyelitis causes acute asymmetric lower motor neuron flaccid paralysis with absent reflexes and intact sensation, most commonly affecting one leg."
+    },
+    {
+      "id": "ped-all-187",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Infectious Diseases"
+      ],
+      "stem": "Factors increasing the risk of transmission of tuberculosis (TB) include all the following except:",
+      "choices": [
+        "Thick sputum",
+        "Sputum smear positive for AFB",
+        "An extensive upper lobe infiltrate",
+        "Severe forceful cough",
+        "Upper lobe cavity"
+      ],
+      "answer": 0,
+      "explanation": "Thin, aerosolized respiratory droplets from cavitary, smear-positive disease with a forceful cough drive TB transmission—not thick sputum."
+    },
+    {
+      "id": "ped-all-188",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Infectious Diseases"
+      ],
+      "stem": "A probable case of H1N1 influenza is defined as:",
+      "choices": [
+        "Patient positive for influenza A and negative for H1N1 by RT-PCR",
+        "Patient positive for influenza A and positive for H1N1 by RT-PCR",
+        "Patient negative for influenza A and negative for H1N1 by RT-PCR",
+        "Patient negative for influenza A and positive for H1N1 by RT-PCR",
+        "Any febrile child with rhinorrhea without laboratory testing"
+      ],
+      "answer": 0,
+      "explanation": "A probable case tests positive for influenza A (unsubtyped/non-seasonal H1/H3) without definitive positive confirmation for novel H1N1 (which defines a confirmed case)."
+    },
+    {
+      "id": "ped-all-189",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Infectious Diseases"
+      ],
+      "stem": "Which of the following microorganisms is least likely to be transmitted by breastfeeding?",
+      "choices": [
+        "Typhoid bacilli",
+        "Tubercle bacilli",
+        "Hepatitis B",
+        "CMV",
+        "Streptococcus"
+      ],
+      "answer": 1,
+      "explanation": "Mycobacterium tuberculosis is transmitted via respiratory droplets rather than breast milk (mothers with active TB are separated only if untreated/infectious, while expressed milk itself is safe)."
+    },
+    {
+      "id": "ped-all-190",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Nephrology & Urology"
+      ],
+      "stem": "Which of the following features suggests TTP rather than HUS?",
+      "choices": [
+        "Microangiopathic hemolytic anemia",
+        "Thrombocytopenia",
+        "Renal insufficiency",
+        "Preceded by GIT infection",
+        "More CNS involvement"
+      ],
+      "answer": 4,
+      "explanation": "Both TTP and HUS share MAHA and thrombocytopenia, but TTP classically shows prominent neurological/CNS involvement, whereas HUS has more severe renal failure and a diarrheal prodrome."
+    },
+    {
+      "id": "ped-all-191",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Nephrology & Urology"
+      ],
+      "stem": "All are true in the treatment of Hemolytic Uremic Syndrome (HUS) except:",
+      "choices": [
+        "Early institution of dialysis when indicated",
+        "Red cell transfusion for severe anemia",
+        "Plasmapheresis and plasma exchange (for atypical/complement-mediated HUS)",
+        "Careful management of fluid and electrolytes",
+        "Routine anticoagulants, antifibrinolytics, and antiplatelet agents"
+      ],
+      "answer": 4,
+      "explanation": "Anticoagulants, antifibrinolytics, and antiplatelet agents are not beneficial and increase bleeding risk in typical diarrhea-associated HUS."
+    },
+    {
+      "id": "ped-all-192",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Nephrology & Urology"
+      ],
+      "stem": "Regarding urinary tract infection (UTI) in children, which of the following is true?",
+      "choices": [
+        "Hematogenous route is the most common route beyond the neonatal period",
+        "Gram-positive bacteria are the most common pathogens",
+        "Viruses can cause UTI (e.g., adenovirus hemorrhagic cystitis)",
+        "Incidence is strictly equal in both sexes at all ages",
+        "E. coli accounts for less than 10% of cases"
+      ],
+      "answer": 2,
+      "explanation": "While E. coli via the ascending route causes the majority of pediatric UTIs, viruses such as adenovirus can cause hemorrhagic cystitis."
+    },
+    {
+      "id": "ped-all-193",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Genetics & Dysmorphology"
+      ],
+      "stem": "Fetal alpha-fetoprotein (AFP) is increased in:",
+      "choices": [
+        "Rh incompatibility",
+        "Congenital nephrosis",
+        "NTD (Neural tube defect)",
+        "Polycystic kidney disease",
+        "None of the above"
+      ],
+      "answer": 2,
+      "explanation": "Open neural tube defects (e.g., spina bifida, anencephaly) are the classic cause of markedly elevated maternal/amniotic AFP."
+    },
+    {
+      "id": "ped-all-194",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Genetics & Dysmorphology"
+      ],
+      "stem": "Trisomy is seen in all except:",
+      "choices": [
+        "Down syndrome (Trisomy 21)",
+        "Patau syndrome (Trisomy 13)",
+        "Klinefelter syndrome (47,XXY)",
+        "Turner syndrome (45,X)",
+        "Edwards syndrome (Trisomy 18)"
+      ],
+      "answer": 3,
+      "explanation": "Turner syndrome is monosomy X (45,X), not a trisomy."
+    },
+    {
+      "id": "ped-all-195",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Genetics & Dysmorphology"
+      ],
+      "stem": "Non-traditional (non-Mendelian) inheritance includes all of the following except:",
+      "choices": [
+        "Triplet repeat expansion",
+        "Family clustering (classic Mendelian ratio)",
+        "Mitochondrial inheritance",
+        "Genetic imprinting",
+        "Uniparental disomy"
+      ],
+      "answer": 1,
+      "explanation": "Non-traditional inheritance includes triplet repeat expansion, mitochondrial inheritance, genomic imprinting, and uniparental disomy."
+    },
+    {
+      "id": "ped-all-196",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Toxicology & Poisoning"
+      ],
+      "stem": "Induced emesis is contraindicated in:",
+      "choices": [
+        "Acid (corrosive) ingestion",
+        "Tricyclic antidepressant ingestion",
+        "Lithium ingestion",
+        "Iron ingestion",
+        "Calcium channel blocker ingestion"
+      ],
+      "answer": 0,
+      "explanation": "Inducing emesis after acid/alkali corrosive ingestion re-exposes the esophagus to the caustic agent and risks perforation and aspiration."
+    },
+    {
+      "id": "ped-all-197",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Toxicology & Poisoning"
+      ],
+      "stem": "N-Acetylcysteine is used as the antidote for:",
+      "choices": [
+        "Salicylates",
+        "Digoxin",
+        "Acetaminophen (paracetamol)",
+        "Calcium channel blockers",
+        "Iron"
+      ],
+      "answer": 2,
+      "explanation": "N-acetylcysteine replenishes hepatic glutathione stores to detoxify NAPQI in acetaminophen toxicity."
+    },
+    {
+      "id": "ped-all-198",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Toxicology & Poisoning"
+      ],
+      "stem": "Pink disease (acrodynia), caused by mercury poisoning, is named for the pink coloration of the:",
+      "choices": [
+        "Face",
+        "Lips",
+        "Extremities (hands and feet)",
+        "Abdomen",
+        "Buttocks"
+      ],
+      "answer": 2,
+      "explanation": "Acrodynia ('pink disease') from mercury toxicity classically produces painful, swollen, pink discoloration of the hands and feet."
+    },
+    {
+      "id": "ped-all-199",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Gastroenterology & Nutrition"
+      ],
+      "stem": "Which one of these food items is permitted in celiac disease (in its pure, uncontaminated form)?",
+      "choices": [
+        "Wheat",
+        "Oat",
+        "Gluten",
+        "Rye",
+        "Barley"
+      ],
+      "answer": 1,
+      "explanation": "Wheat, rye, and barley contain toxic gluten/prolamins; pure, uncontaminated oats are generally tolerated in celiac disease."
+    },
+    {
+      "id": "ped-all-200",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Gastroenterology & Nutrition"
+      ],
+      "stem": "The caloric content of mature breast milk is approximately:",
+      "choices": [
+        "67 kcal/100 mL",
+        "66 kcal/100 mL",
+        "65 kcal/100 mL",
+        "64 kcal/100 mL",
+        "63 kcal/100 mL"
+      ],
+      "answer": 0,
+      "explanation": "Standard mature human breast milk provides about 67 kcal per 100 mL (~20 kcal/oz)."
+    },
+    {
+      "id": "ped-all-201",
+      "origin": "5th Stage 2023",
+      "tags": [
+        "5th Stage 2023",
+        "Endocrinology"
+      ],
+      "stem": "Regarding the etiology of Type 1 Diabetes Mellitus (T1DM), all are true except:",
+      "choices": [
+        "Early introduction of cow's milk results in a decrease in development of autoimmunity",
+        "Genetic susceptibility (e.g., HLA-DR3/DR4) plays a major role",
+        "Autoimmune destruction of pancreatic beta cells",
+        "Viral triggers (e.g., coxsackievirus) may precipitate autoimmunity",
+        "Breastfeeding is generally considered protective"
+      ],
+      "answer": 0,
+      "explanation": "Early exposure to cow's milk proteins has been hypothesized to increase (not decrease) the risk of islet autoimmunity in genetically susceptible infants."
+    },
+    {
+      "id": "ped-all-202",
+      "origin": "Self Assessment",
+      "tags": [
+        "Self Assessment",
+        "Hematology",
+        "Thalassemia | H. Spherocytosis | Sickle CD"
+      ],
+      "stem": "A 9-month-old child with a hemoglobin concentration of 10 gm/dL and marked microcytosis; serum iron and total iron binding capacity are within normal limits; serum ferritin and hemoglobin electrophoresis are also normal. Of the following, the MOST likely diagnosis is :",
+      "choices": [
+        "iron deficiency anemia",
+        "sideroblastic anemia",
+        "B-thalassemia minor",
+        "a-thalassemia trait",
+        "anemia due to chronic disease"
+      ],
+      "answer": 3,
+      "explanation": "Correct answer: D) a-thalassemia trait."
+    },
+    {
+      "id": "ped-all-203",
+      "origin": "Self Assessment",
+      "tags": [
+        "Self Assessment",
+        "Hematology",
+        "Thalassemia | H. Spherocytosis | Sickle CD"
+      ],
+      "stem": "A 5-year-old with hereditary spherocytosis develops sudden pallor, tachycardia, and lethargy. Hb drops from 10 to 6 g/dL in 24 hours. Reticulocyte count is 0.5%. What is the most urgent intervention?",
+      "choices": [
+        "IV iron",
+        "Oral folic acid",
+        "Packed RBC transfusion",
+        "IV hydrocortisone",
+        "Cholecystectomy"
+      ],
+      "answer": 2,
+      "explanation": "Correct answer: C) Packed RBC transfusion."
+    },
+    {
+      "id": "ped-all-204",
+      "origin": "Self Assessment",
+      "tags": [
+        "Self Assessment",
+        "Hematology",
+        "Thalassemia | H. Spherocytosis | Sickle CD"
+      ],
+      "stem": "A 9-year-old child with sickle cell anemia presents with sudden onset severe headache, confusion, and right-sided weakness that began 6 hours ago. MRI shows acute left middle cerebral artery infarction. Neurological examination reveals receptive and expressive aphasia with right hemiparesis. Transcranial Doppler shows increased flow velocities consistent with cerebral vasculopathy. What is the most appropriate immediate management including specific HbS targets and duration of therapy?",
+      "choices": [
+        "Simple transfusion to raise Hb to 10 g/dL with neurological monitoring",
+        "Exchange transfusion to reduce HbS <30% for 1 year minimum",
+        "Thrombolytic therapy with tPA if within 4.5-hour window",
+        "Immediate craniotomy for decompression and hematoma evacuation",
+        "Start low-molecular-weight heparin with gradual transfusion support"
+      ],
+      "answer": 1,
+      "explanation": "Correct answer: B) Exchange transfusion to reduce HbS <30% for 1 year minimum."
+    },
+    {
+      "id": "ped-all-205",
+      "origin": "Self Assessment",
+      "tags": [
+        "Self Assessment",
+        "Hematology",
+        "Thalassemia | H. Spherocytosis | Sickle CD"
+      ],
+      "stem": "A 4-year-old child presents with microcytic hypochromic anemia. Laboratory results: Hb 8.5 g/dL, MCV 62 fL, RBC 6.2 million/μL (elevated), serum ferritin 45 ng/mL (normal), TIBC 280 μg/dL (normal), RDW 12% (normal), serum iron 85 μg/dL (normal). Mentzer index is 10, and red cell distribution width is normal. Family history reveals father's MCV is 68 fL. What is the most likely diagnosis and what would hemoglobin electrophoresis likely show?",
+      "choices": [
+        "Alpha-thalassemia minor; normal electrophoresis with elevated HbA2 >3.5%",
+        "Iron deficiency anemia; normal electrophoresis with low serum ferritin",
+        "Beta-thalassemia minor; elevated HbA2 >3.5% and normal HbF",
+        "Alpha-thalassemia trait; normal electrophoresis pattern with target cells",
+        "Chronic disease anemia; normal electrophoresis with elevated inflammatory markers"
+      ],
+      "answer": 2,
+      "explanation": "Correct answer: C) Beta-thalassemia minor; elevated HbA2 >3.5% and normal HbF."
+    },
+    {
+      "id": "ped-all-206",
+      "origin": "Self Assessment",
+      "tags": [
+        "Self Assessment",
+        "Hematology",
+        "Thalassemia | H. Spherocytosis | Sickle CD"
+      ],
+      "stem": "A 4-year-old boy presents with jaundice and fatigue. His mother reports he had a recent viral illness and now appears \"very pale.\" Exam reveals mild splenomegaly. Labs: Hb 5.8 g/dL (baseline 10 g/dL), reticulocyte count 1%, indirect bilirubin 5.2 mg/dL MCHC 38 g/dL. Peripheral smear shows microspherocytes. What is the most likely cause of his acute anemia?",
+      "choices": [
+        "Iron deficiency",
+        "Glucose-6-phosphate dehydrogenase deficiency",
+        "Parvovirus B19-induced aplastic crisis",
+        "Autoimmune hemolytic anemia",
+        "Acute blood loss"
+      ],
+      "answer": 2,
+      "explanation": "Correct answer: C) Parvovirus B19-induced aplastic crisis."
+    },
+    {
+      "id": "ped-all-207",
+      "origin": "Self Assessment",
+      "tags": [
+        "Self Assessment",
+        "Hematology",
+        "Thalassemia | H. Spherocytosis | Sickle CD"
+      ],
+      "stem": "A newborn develops severe jaundice on day 2 of life requiring phototherapy. Family history reveals the father had \"gallstones as a child.\" Labs show indirect hyperbilirubinemia and spherocytes on blood smear. Which test is most confirmatory for hereditary spherocytosis in this infant?",
+      "choices": [
+        "Direct Coombs test",
+        "Osmotic fragility test",
+        "Hemoglobin electrophoresis",
+        "G6PD enzyme assay",
+        "Serum haptoglobin"
+      ],
+      "answer": 1,
+      "explanation": "Correct answer: B) Osmotic fragility test."
+    },
+    {
+      "id": "ped-all-208",
+      "origin": "Self Assessment",
+      "tags": [
+        "Self Assessment",
+        "Hematology",
+        "Thalassemia | H. Spherocytosis | Sickle CD"
+      ],
+      "stem": "A 8-year-old child with beta-thalassemia major develops severe abdominal pain, vomiting, and lethargy after missing several doses of deferasirox. Physical examination reveals icterus, hepatomegaly, and scleral jaundice. Laboratory studies show ALT 450 U/L, AST 380 U/L, total bilirubin 8.5 mg/dL and INR 1.8. Which therapeutic intervention represents the MOST appropriate initial management?",
+      "choices": [
+        "Immediate discontinuation of deferasirox and initiation of deferoxamine",
+        "Dose reduction of deferasirox with continued monitoring",
+        "Switch to combination chelation therapy",
+        "Temporary chelation cessation with supportive care",
+        "Liver transplantation evaluation"
+      ],
+      "answer": 3,
+      "explanation": "Correct answer: D) Temporary chelation cessation with supportive care."
+    },
+    {
+      "id": "ped-all-209",
+      "origin": "Self Assessment",
+      "tags": [
+        "Self Assessment",
+        "Hematology",
+        "Thalassemia | H. Spherocytosis | Sickle CD"
+      ],
+      "stem": "A 10-year-old child with sickle cell anemia presents with severe abdominal pain, vomiting, and distension. Physical examination reveals diffuse tenderness with guarding. Laboratory studies show Hb 7.5 g/dL, reticulocyte count 12%, and elevated lactate dehydrogenase. Abdominal X-ray shows multiple air-fluid levels. Which complication represents the MOST likely diagnosis?",
+      "choices": [
+        "Acute vaso-occlusive crisis affecting splanchnic circulation",
+        "Acute appendicitis with secondary sickling",
+        "Mesenteric ischemia from thrombosis",
+        "Volvulus with mechanical obstruction",
+        "Splenic sequestration crisis"
+      ],
+      "answer": 0,
+      "explanation": "Correct answer: A) Acute vaso-occlusive crisis affecting splanchnic circulation."
+    },
+    {
+      "id": "ped-all-210",
+      "origin": "Self Assessment",
+      "tags": [
+        "Self Assessment",
+        "Hematology",
+        "Thalassemia | H. Spherocytosis | Sickle CD"
+      ],
+      "stem": "A 5-year-old with sickle cell anemia presents with severe bone pain in hands and feet (dactylitis). Examination shows swelling and tenderness. This represents which pathological process?",
+      "choices": [
+        "Bone marrow necrosis from infarction",
+        "Vaso-occlusion of small vessels causing ischemia",
+        "Septic arthritis from osteomyelitis",
+        "Autoimmune inflammation of joints",
+        "Growth plate injury from chronic hypoxia"
+      ],
+      "answer": 1,
+      "explanation": "Correct answer: B) Vaso-occlusion of small vessels causing ischemia."
+    },
+    {
+      "id": "ped-all-211",
+      "origin": "Self Assessment",
+      "tags": [
+        "Self Assessment",
+        "Hematology",
+        "Thalassemia | H. Spherocytosis | Sickle CD"
+      ],
+      "stem": "A 10-year-old with sickle cell anemia has had 4 vaso-occlusive crises in the past year requiring hospitalization. Laboratory values: Hb 7.2 g/dL, reticulocytes 12%, HbF 3%. What is the appropriate starting dose of hydroxyurea?",
+      "choices": [
+        "10 mg/kg/day",
+        "15 mg/kg/day",
+        "20 mg/kg/day",
+        "25 mg/kg/day",
+        "30 mg/kg/day"
+      ],
+      "answer": 2,
+      "explanation": "Correct answer: C) 20 mg/kg/day."
+    },
+    {
+      "id": "ped-all-212",
+      "origin": "Wizary 2024",
+      "tags": [
+        "Wizary 2024",
+        "Hematology",
+        "ITP | Hemophilia | VWD"
+      ],
+      "stem": "A 7-year-old girl presents with petechiae on arms and legs, ecchymosis on trunk without mucous membrane bleeding, and appears healthy. Laboratory findings: hemoglobin 12 g/dl, WBC 4,000/cmm, platelet count 50,000/cmm, with giant platelets present. What intervention would be most suitable?",
+      "choices": [
+        "Oral prednisolone",
+        "Surgical splenectomy",
+        "Platelet transfusions",
+        "Intravenous immunoglobulin administration",
+        "Watchful waiting policy"
+      ],
+      "answer": 4,
+      "explanation": "Correct answer: E) Watchful waiting policy."
+    },
+    {
+      "id": "ped-all-213",
+      "origin": "Wizary 2025",
+      "tags": [
+        "Wizary 2025",
+        "Hematology",
+        "ITP | Hemophilia | VWD"
+      ],
+      "stem": "A 6-year-old girl is evaluated for recurrent episodes of easy bruising, as well as occasional nosebleeds and gum bleeding that typically resolve on their own or with simple local care. Her younger brother has similar bleeding tendencies. Lab tests showed normal complete blood count. Which of the following is the most likely diagnosis",
+      "choices": [
+        "Hemophilia A",
+        "Hemophilia B",
+        "Immune thrombocytopenia",
+        "Disseminated intravascular coagulation",
+        "Von Willebrand disease"
+      ],
+      "answer": 4,
+      "explanation": "Correct answer: E) Von Willebrand disease."
+    },
+    {
+      "id": "ped-all-214",
+      "origin": "Wizary 2025",
+      "tags": [
+        "Wizary 2025",
+        "Hematology",
+        "ITP | Hemophilia | VWD"
+      ],
+      "stem": "A healthy 2-month-old boy is brought in for easy bruising noticed over the past week. No bleeding, joint swelling, or mucosal bleeding is reported. Urine and stool are normal. He has not received any injections since birth. Laboratory tests show a normal complete blood count, but both PT and aPTT are prolonged. What is the MOST likely diagnosis?",
+      "choices": [
+        "Hemophilia A",
+        "Immune thrombocytopenia",
+        "Von Willebrand disease",
+        "Factor VII deficiency",
+        "Vitamin K deficiency bleeding"
+      ],
+      "answer": 4,
+      "explanation": "Correct answer: E) Vitamin K deficiency bleeding."
+    },
+    {
+      "id": "ped-all-215",
+      "origin": "Self Assessment",
+      "tags": [
+        "Self Assessment",
+        "Hematology",
+        "ITP | Hemophilia | VWD"
+      ],
+      "stem": "A 5-year-old boy presented to the emergency department with sudden onset of skin ecchymoses and single attack of epistaxis, the history is negative for any significant event except for preceding upper respiratory tract infection. The examination showed an active healthy looking boy with diffuse skin petechial rash and ecchymoses over both lower and upper limbs, no lymphadenopathy and no organomegaly. The initial CBC is as follows: Hb 12.3 gm/dl, WBC 7.600/cmm N 45%, L 51%, plt 17.000/cmm, and normal looking film except for rarely seen platelets. The most likely diagnosis is:",
+      "choices": [
+        "immune thrombocytopenia",
+        "acute leukemia",
+        "aplastic anemia",
+        "hemophilia A",
+        "von-Willebrand disease"
+      ],
+      "answer": 0,
+      "explanation": "Correct answer: A) immune thrombocytopenia."
+    },
+    {
+      "id": "ped-all-216",
+      "origin": "Self Assessment",
+      "tags": [
+        "Self Assessment",
+        "Hematology",
+        "ITP | Hemophilia | VWD"
+      ],
+      "stem": "A healthy 5-day-old male neonate develops bruising and melena. The pregnancy, and delivery course were unremarkable. The mother received heparin therapy for recurrent abortions secondary to lupus anticoagulants. The infant is vigorously breastfeeding. Examination reveals only multiple bruises. Lab tests reveals: hemoglobin, 8.4 g/dL; WBC, 8600/mm3; platelets count, 200000/mm3; PTT, 74 seconds; PT, 28 seconds; serum fibrinogen is normal. Of the following, the MOST likely cause of this bleeding is:",
+      "choices": [
+        "disseminated intravascular coagulopathy (DIC)",
+        "hemophilia",
+        "vitamin K deficiency",
+        "heparin therapy",
+        "lupus anticoagulants"
+      ],
+      "answer": 2,
+      "explanation": "Correct answer: C) vitamin K deficiency."
+    },
+    {
+      "id": "ped-all-217",
+      "origin": "Self Assessment",
+      "tags": [
+        "Self Assessment",
+        "Hematology",
+        "ITP | Hemophilia | VWD"
+      ],
+      "stem": "You are evaluating a 5-year-old male child with multiple ecchymoses distributed all over the extremities and trunk; examination reveal a palpable spleen 3 cm below the left costal margin. Lab findings include: hemoglobin, 11.3 g/dL; white blood cell count, 8700/mm3; platelets count, 21000/mm3. Of the following, the most proper NEXT step is:",
+      "choices": [
+        "bleeding time",
+        "coagulation profile",
+        "platelets aggregation test",
+        "abdominal ultrasonography",
+        "bone marrow study"
+      ],
+      "answer": 4,
+      "explanation": "Correct answer: E) bone marrow study."
+    },
+    {
+      "id": "ped-all-218",
+      "origin": "Self Assessment",
+      "tags": [
+        "Self Assessment",
+        "Hematology",
+        "ITP | Hemophilia | VWD"
+      ],
+      "stem": "You are going to explain the role of anti-D therapy to the parents of a 4-year-old boy with acute immune thrombocytopenia (ITP) who has several ecchymotic lesions located over extremities and trunk. There is no mucosal bleeding. An important statement that should be included during the discussion is:",
+      "choices": [
+        "anti-D therapy is more effective than IVIG therapy in acute ITP",
+        "anti-D therapy is very effective to all children with ITP",
+        "when anti-D therapy is given, monitoring of hemoglobin concentration is recommended",
+        "anti-D therapy is used in acute ITP only",
+        "anti-D therapy can be used as initial treatment for children with acute ITP"
+      ],
+      "answer": 2,
+      "explanation": "Correct answer: C) when anti-D therapy is given, monitoring of hemoglobin concentration is recommended."
+    },
+    {
+      "id": "ped-all-219",
+      "origin": "Self Assessment",
+      "tags": [
+        "Self Assessment",
+        "Hematology",
+        "ITP | Hemophilia | VWD"
+      ],
+      "stem": "A 5-year-old child has multiple bruises on her extremities and oral mucosal bleeding of 3 days duration; she had a mild respiratory tract infection 2 weeks before; physical examination was normal apart from multiple ecchymoses and petechiae. Of the following, the NEXT diagnostic step is:",
+      "choices": [
+        "complete blood count",
+        "prothrombin time",
+        "bleeding time",
+        "partial thromboplastin time",
+        "antinuclear antibody titer"
+      ],
+      "answer": 0,
+      "explanation": "Correct answer: A) complete blood count."
+    },
+    {
+      "id": "ped-all-220",
+      "origin": "Self Assessment",
+      "tags": [
+        "Self Assessment",
+        "Hematology",
+        "ITP | Hemophilia | VWD"
+      ],
+      "stem": "A 5-year-old child, with hemophilia A of severe type, presents to the emergency unit with a groin pain after a minor trauma to his back; his blood pressure is 60/30 mm Hg; his pulse rate is 180/min; he holds his right hip in a flexion position with internal rotation. Of the following, the NEXT step in the management of this child is:",
+      "choices": [
+        "factor VIII replacement therapy",
+        "intravenous 1-deamino-8-d-arginine vasopressin (DDAVP)",
+        "factor VIII assay",
+        "abdominal ultrasonography",
+        "abdominal computed tomography (CT) scan"
+      ],
+      "answer": 0,
+      "explanation": "Correct answer: A) factor VIII replacement therapy."
+    },
+    {
+      "id": "ped-all-221",
+      "origin": "Self Assessment",
+      "tags": [
+        "Self Assessment",
+        "Hematology",
+        "ITP | Hemophilia | VWD"
+      ],
+      "stem": "A 3-year-old boy presents with sudden onset of generalized petechiae and purpura for the last two days, he is otherwise healthy and playful. Parents deny any previous similar episodes and family illnesses. His general examination showed active boy with normal vitals and no abnormality in general exam apart from these skin lesions. His heart exam is normal, chest note is normal and abdominal exam fails to identify organ enlargement. Of the following, the MOST likely diagnosis is:",
+      "choices": [
+        "aplastic anemia",
+        "immune thrombocytopenia",
+        "acute leukemia",
+        "Glanzmann thrombasthenia",
+        "von Willebrand disease"
+      ],
+      "answer": 1,
+      "explanation": "Correct answer: B) immune thrombocytopenia."
+    },
+    {
+      "id": "ped-all-222",
+      "origin": "Self Assessment",
+      "tags": [
+        "Self Assessment",
+        "Hematology",
+        "ITP | Hemophilia | VWD"
+      ],
+      "stem": "A 3-year-old boy presents with skin bleeding (ecchymosis and petechial rash) over the lower and upper limbs for two-days, no other site of bleeding and no constitutional symptoms. His mother denies any similar illness in his history and in the family. Examination of this child was normal. CBC film shows isolated thrombocytopenia (33.000/mm3). Of the following, the MOST appropriate initial treatment is:",
+      "choices": [
+        "observation",
+        "steroid",
+        "IVIG",
+        "rituximab",
+        "thrombopoietin receptor agonist"
+      ],
+      "answer": 0,
+      "explanation": "Correct answer: A) observation."
+    },
+    {
+      "id": "ped-all-223",
+      "origin": "Self Assessment",
+      "tags": [
+        "Self Assessment",
+        "Hematology",
+        "ITP | Hemophilia | VWD"
+      ],
+      "stem": "Two weeks after a viral syndrome, a 2-year-old child develops bruising and generalized petechiae, more prominent over the legs. No hepatosplenomegaly or lymph node enlargement is noted. The examination is otherwise unremarkable. Laboratory testing shows the patient to have a normal hemoglobin, hematocrit, and white blood cell (WBC) count and differential. The platelet count is 15,000/μL. Which of the following is the most likely diagnosis?",
+      "choices": [
+        "Von Willebrand disease (vWD)",
+        "Acute leukemia",
+        "Idiopathic (immune) thrombocytopenic purpura (ITP)",
+        "Aplastic anemia",
+        "Thrombotic thrombocytopenic purpura"
+      ],
+      "answer": 2,
+      "explanation": "Correct answer: C) Idiopathic (immune) thrombocytopenic purpura (ITP)."
+    },
+    {
+      "id": "ped-all-224",
+      "origin": "Self Assessment",
+      "tags": [
+        "Self Assessment",
+        "Hematology",
+        "ITP | Hemophilia | VWD"
+      ],
+      "stem": "A 4-year-old boy presents with sudden-onset petechiae and purpura 2 weeks after a viral upper respiratory infection. He is otherwise well, with no hepatosplenomegaly. Platelet count is 8,000/μL; Hb and WBC are normal. Peripheral smear shows large platelets. Bone marrow is not performed. What is the most appropriate initial management?",
+      "choices": [
+        "Platelet transfusion",
+        "IVIG",
+        "Observation alone",
+        "Splenectomy",
+        "Rituximab"
+      ],
+      "answer": 2,
+      "explanation": "Correct answer: C) Observation alone."
+    },
+    {
+      "id": "ped-all-225",
+      "origin": "Self Assessment",
+      "tags": [
+        "Self Assessment",
+        "Hematology",
+        "ITP | Hemophilia | VWD"
+      ],
+      "stem": "A 2-year-old is brought to the ED after being found playing with a rodenticide. His INR is 3.5 and you suspect that he has ingested a vitamin K antagonist commonly used in rodenticides. Which of the following factors is expected to be normal?",
+      "choices": [
+        "Factor II",
+        "Factor V",
+        "Factor VII",
+        "Factor IX",
+        "Factor X"
+      ],
+      "answer": 1,
+      "explanation": "Correct answer: B) Factor V."
+    },
+    {
+      "id": "ped-all-226",
+      "origin": "Self Assessment",
+      "tags": [
+        "Self Assessment",
+        "Hematology",
+        "ITP | Hemophilia | VWD"
+      ],
+      "stem": "A 5-year-old child presents with sudden onset of generalized petechiae and purpura. The parents report the child had a viral upper respiratory infection 2 weeks ago. Examination reveals widespread petechiae but otherwise normal findings. Platelet count is 15,000/μL. What is the most likely diagnosis and mechanism?",
+      "choices": [
+        "Idiopathic thrombocytopenic purpura; antiplatelet antibodies against platelet surface proteins",
+        "Leukemia with bone marrow infiltration; abnormal cell proliferation",
+        "Aplastic anemia; decreased bone marrow production",
+        "Drug-induced thrombocytopenia; sulfonamide toxicity",
+        "Disseminated intravascular coagulation; factor consumption"
+      ],
+      "answer": 0,
+      "explanation": "Correct answer: A) Idiopathic thrombocytopenic purpura; antiplatelet antibodies against platelet surface proteins."
+    },
+    {
+      "id": "ped-all-227",
+      "origin": "Self Assessment",
+      "tags": [
+        "Self Assessment",
+        "Hematology",
+        "ITP | Hemophilia | VWD"
+      ],
+      "stem": "A 6-year-old girl presented with recurrent mucocutaneous bleeding episodes since early childhood that was usually stopped spontaneously or by local measures. Her brother also complained from the same problem, initial CBC was normal. Of the following, the MOST likely diagnosis is:",
+      "choices": [
+        "hemophilia A",
+        "hemophilia B",
+        "von-Willebrand disease",
+        "disseminated intravascular coagulation",
+        "immune thrombocytopenia"
+      ],
+      "answer": 2,
+      "explanation": "Correct answer: C) von-Willebrand disease."
+    },
+    {
+      "id": "ped-all-228",
+      "origin": "Self Assessment",
+      "tags": [
+        "Self Assessment",
+        "Hematology",
+        "ITP | Hemophilia | VWD"
+      ],
+      "stem": "A 6-year-old child with ITP is being treated with prednisone at 2 mg/kg/day. His platelet count has increased from 8,000/μL to 45,000/μL after 1 week of therapy. However, his parents report increased appetite, mood changes, and difficulty sleeping. What is the most appropriate management strategy for this treatment response?",
+      "choices": [
+        "Discontinue prednisone immediately due to side effects",
+        "Continue treatment despite significant side effects",
+        "Switch to dexamethasone for better side effect profile",
+        "Add IVIG for faster response and steroid-sparing effect",
+        "Maintain current dose for 3-4 weeks then gradually taper"
+      ],
+      "answer": 4,
+      "explanation": "Correct answer: E) Maintain current dose for 3-4 weeks then gradually taper."
+    },
+    {
+      "id": "ped-all-229",
+      "origin": "Self Assessment",
+      "tags": [
+        "Self Assessment",
+        "Hematology",
+        "ITP | Hemophilia | VWD"
+      ],
+      "stem": "A 3-year-old child with ITP presents to the emergency department with severe headache, vomiting, and confusion. Platelet count is 5,000/μL. The parents report the child fell from a chair yesterday but seemed fine at the time. What is the most appropriate immediate management?",
+      "choices": [
+        "Oral acetaminophen and observation",
+        "IVIG therapy and urgent CT scan",
+        "Platelet transfusion and emergent neurosurgical consultation",
+        "High-dose methylprednisolone",
+        "Discharge with follow-up if symptoms improve"
+      ],
+      "answer": 2,
+      "explanation": "Correct answer: C) Platelet transfusion and emergent neurosurgical consultation."
+    },
+    {
+      "id": "ped-all-230",
+      "origin": "Self Assessment",
+      "tags": [
+        "Self Assessment",
+        "Hematology",
+        "ITP | Hemophilia | VWD"
+      ],
+      "stem": "A 4-year-old child with ITP has been treated with multiple rounds of IVIG. The current course is given at 2 g/kg divided over 2 days. The child develops headache, neck stiffness, and fever 12 hours after completing the infusion. What is the most likely diagnosis and management approach?",
+      "choices": [
+        "Aseptic meningitis from IVIG; discontinue therapy and monitor",
+        "Bacterial meningitis; start broad-spectrum antibiotics immediately",
+        "Increased intracranial pressure; urgent neurosurgical consultation",
+        "Medication side effect; continue with antihistamine premedication",
+        "Serum sickness reaction; switch to alternative therapy"
+      ],
+      "answer": 0,
+      "explanation": "Correct answer: A) Aseptic meningitis from IVIG; discontinue therapy and monitor."
+    },
+    {
+      "id": "ped-all-231",
+      "origin": "Self Assessment",
+      "tags": [
+        "Self Assessment",
+        "Hematology",
+        "ITP | Hemophilia | VWD"
+      ],
+      "stem": "A 6-year-old child with ITP has been receiving oral prednisone for 4 weeks with good platelet response. However, the parents report significant behavioral changes including aggression, irritability, and mood swings. The child has gained 4 pounds and appears Cushingoid. What is the most appropriate management strategy?",
+      "choices": [
+        "Discontinue prednisone immediately and switch to IVIG",
+        "Maintain current dose but add mood stabilizers",
+        "Begin gradual tapering while monitoring platelet count and behavioral symptoms",
+        "Switch to dexamethasone with similar tapering schedule",
+        "Continue treatment despite side effects as they are temporary"
+      ],
+      "answer": 2,
+      "explanation": "Correct answer: C) Begin gradual tapering while monitoring platelet count and behavioral symptoms."
+    },
+    {
+      "id": "ped-all-232",
+      "origin": "Self Assessment",
+      "tags": [
+        "Self Assessment",
+        "Hematology",
+        "ITP | Hemophilia | VWD"
+      ],
+      "stem": "A 4-year-old child with ITP develops severe abdominal pain, vomiting, and melena. Platelet count is 8,000/μL. The child has been having intermittent black stools for 2 days. Physical examination reveals abdominal distension and decreased bowel sounds. What is the most likely gastrointestinal complication and appropriate management?",
+      "choices": [
+        "Peptic ulcer disease; start proton pump inhibitors and H. pylori testing",
+        "Meckel's diverticulum; surgical consultation and Technetium-99m scan",
+        "Gastrointestinal bleeding from thrombocytopenia; IVIG and factor VIIa",
+        "Intussusception; urgent surgical consultation and contrast enema",
+        "Severe constipation; stool softeners and dietary management"
+      ],
+      "answer": 2,
+      "explanation": "Correct answer: C) Gastrointestinal bleeding from thrombocytopenia; IVIG and factor VIIa."
+    },
+    {
+      "id": "ped-all-233",
+      "origin": "Self Assessment",
+      "tags": [
+        "Self Assessment",
+        "Hematology",
+        "ITP | Hemophilia | VWD"
+      ],
+      "stem": "A 6-year-old child presents with frequent nosebleeds, easy bruising, and prolonged bleeding after dental extraction. Family history reveals similar bleeding symptoms in the mother and maternal grandmother. Initial screening shows prolonged bleeding time and normal platelet count. What is the most likely diagnosis and inheritance pattern?",
+      "choices": [
+        "Factor XI deficiency; autosomal recessive",
+        "Hemophilia A; X-linked recessive",
+        "Hemophilia B; X-linked recessive",
+        "Von Willebrand Disease; autosomal dominant",
+        "Platelet function disorder; autosomal dominant"
+      ],
+      "answer": 3,
+      "explanation": "Correct answer: D) Von Willebrand Disease; autosomal dominant."
+    },
+    {
+      "id": "ped-all-234",
+      "origin": "Self Assessment",
+      "tags": [
+        "Self Assessment",
+        "Hematology",
+        "ITP | Hemophilia | VWD"
+      ],
+      "stem": "A 5-year-old child with severe VWD (type 3) requires surgical intervention for appendicitis. Factor VIII activity is 8% and vWF antigen is undetectable. The surgical team wants to know the most appropriate hemostatic agent. What is the most appropriate treatment for major surgery in severe VWD type 3?",
+      "choices": [
+        "Desmopressin (DDAVP) infusion for 2-3 days",
+        "Cryoprecipitate containing vWF and factor VIII",
+        "Recombinant factor VIII concentrate",
+        "Fresh frozen plasma transfusion",
+        "Tranexamic acid alone"
+      ],
+      "answer": 1,
+      "explanation": "Correct answer: B) Cryoprecipitate containing vWF and factor VIII."
+    },
+    {
+      "id": "ped-all-235",
+      "origin": "Self Assessment",
+      "tags": [
+        "Self Assessment",
+        "Hematology",
+        "ITP | Hemophilia | VWD"
+      ],
+      "stem": "A 9-year-old child with VWD presents with recurrent epistaxis lasting more than 30 minutes that doesn't respond to local pressure. Previous treatments with DDAVP and tranexamic acid have been ineffective. Laboratory results: vWF antigen 15%, factor VIII activity 25%, platelet count 200,000/μL. What is the most appropriate next step in management?",
+      "choices": [
+        "Increase DDAVP dose frequency to every 8 hours",
+        "Combine DDAVP with epsilon-aminocaproic acid",
+        "Perform nasal cautery for definitive treatment",
+        "Switch to recombinant factor VIII concentrate",
+        "Administer plasma-derived vWF concentrate with factor VIII"
+      ],
+      "answer": 4,
+      "explanation": "Correct answer: E) Administer plasma-derived vWF concentrate with factor VIII."
+    },
+    {
+      "id": "ped-all-236",
+      "origin": "Self Assessment",
+      "tags": [
+        "Self Assessment",
+        "Hematology",
+        "ITP | Hemophilia | VWD"
+      ],
+      "stem": "A 8-year-old child with suspected VWD is being evaluated. The parents ask what tests will help confirm the diagnosis and determine severity. Which combination of laboratory tests is most appropriate for initial VWD evaluation?",
+      "choices": [
+        "Bleeding time, platelet count, PTT, factor VIII activity",
+        "Bleeding time, platelet count, PT, factor VII activity",
+        "Platelet function assay, PT, PTT, fibrinogen",
+        "PT, PTT, factor V activity, factor X activity",
+        "Platelet aggregation studies, factor XI activity, factor XII activity"
+      ],
+      "answer": 0,
+      "explanation": "Correct answer: A) Bleeding time, platelet count, PTT, factor VIII activity."
+    },
+    {
+      "id": "ped-all-237",
+      "origin": "Self Assessment",
+      "tags": [
+        "Self Assessment",
+        "Hematology",
+        "ITP | Hemophilia | VWD"
+      ],
+      "stem": "A 2-year-old boy presents with extensive bruising and prolonged bleeding after minor trauma. Family history reveals his maternal uncle had similar bleeding problems. Laboratory results show prolonged PTT, normal PT, normal platelet count, and normal bleeding time. What is the most likely diagnosis and inheritance pattern?",
+      "choices": [
+        "Platelet function disorder; autosomal dominant",
+        "Hemophilia B (Factor IX deficiency); autosomal recessive",
+        "Von Willebrand Disease; autosomal dominant",
+        "Factor XI deficiency; autosomal recessive",
+        "Hemophilia A (Factor VIII deficiency); X-linked recessive"
+      ],
+      "answer": 4,
+      "explanation": "Correct answer: E) Hemophilia A (Factor VIII deficiency); X-linked recessive."
+    },
+    {
+      "id": "ped-all-238",
+      "origin": "Self Assessment",
+      "tags": [
+        "Self Assessment",
+        "Hematology",
+        "ITP | Hemophilia | VWD"
+      ],
+      "stem": "A 8-year-old boy with severe hemophilia A presents with severe headache, vomiting, and confusion after hitting his head during sports. Platelet count is normal, but coagulation studies cannot be obtained immediately. What is the most appropriate immediate management?",
+      "choices": [
+        "Observe for 6 hours then reassess if symptoms persist",
+        "Start heparin infusion for potential thrombosis",
+        "Administer factor VIII concentrate to achieve 100% activity immediately",
+        "Perform lumbar puncture to rule out intracranial bleeding",
+        "Give desmopressin (DDAVP) if factor VIII levels are borderline"
+      ],
+      "answer": 2,
+      "explanation": "Correct answer: C) Administer factor VIII concentrate to achieve 100% activity immediately."
+    },
+    {
+      "id": "ped-all-239",
+      "origin": "Self Assessment",
+      "tags": [
+        "Self Assessment",
+        "Hematology",
+        "ITP | Hemophilia | VWD"
+      ],
+      "stem": "A 6-year-old boy with hemophilia A has been receiving factor VIII concentrate for 3 years. Recently, his bleeding episodes have required higher doses and longer treatment duration for resolution. Mixing study shows no correction of prolonged PTT. What is the most likely explanation for this change in clinical response?",
+      "choices": [
+        "Development of factor VIII inhibitors",
+        "Progression to hemophilia B",
+        "Development of von Willebrand disease",
+        "Factor VIII consumption from increased bleeding",
+        "Antibody development against platelets"
+      ],
+      "answer": 0,
+      "explanation": "Correct answer: A) Development of factor VIII inhibitors."
+    },
+    {
+      "id": "ped-all-240",
+      "origin": "Self Assessment",
+      "tags": [
+        "Self Assessment",
+        "Hematology",
+        "ITP | Hemophilia | VWD"
+      ],
+      "stem": "A 3-year-old boy with mild hemophilia A (factor VIII activity 25%) is being evaluated for his first major bleeding episode. He fell from playground equipment and developed a large elbow hematoma. The parents ask about treatment options. What is the most appropriate treatment approach for major bleeding in mild hemophilia A?",
+      "choices": [
+        "Platelet transfusion",
+        "Factor VIII concentrate infusion to raise levels to 50-80%",
+        "Fresh frozen plasma transfusion",
+        "Desmopressin (DDAVP) 0.3 μg/kg IV for 3-5 days",
+        "Tranexamic acid alone"
+      ],
+      "answer": 3,
+      "explanation": "Correct answer: D) Desmopressin (DDAVP) 0.3 μg/kg IV for 3-5 days."
+    },
+    {
+      "id": "ped-all-241",
+      "origin": "Self Assessment",
+      "tags": [
+        "Self Assessment",
+        "Hematology",
+        "ITP | Hemophilia | VWD"
+      ],
+      "stem": "A 16-year-old girl presents with heavy menstrual bleeding since menarche, frequent nosebleeds, and easy bruising. She required prolonged pressure after dental extraction. Platelet count, PT, and thrombin time are normal, but PTT is mildly prolonged. Ristocetin cofactor activity is low. What is the most likely diagnosis?",
+      "choices": [
+        "Hemophilia A",
+        "Immune thrombocytopenic purpura (ITP)",
+        "Von Willebrand disease (VWD)",
+        "Factor XIII deficiency",
+        "Bernard-Soulier syndrome"
+      ],
+      "answer": 2,
+      "explanation": "Correct answer: C) Von Willebrand disease (VWD)."
+    },
+    {
+      "id": "ped-all-242",
+      "origin": "Self Assessment",
+      "tags": [
+        "Self Assessment",
+        "Hematology",
+        "ITP | Hemophilia | VWD"
+      ],
+      "stem": "A 22-year-old woman with known Type 1 VWD requires dental extraction. Her vWF antigen and ristocetin cofactor levels are 30% of normal. What is the most appropriate pre-procedural treatment?",
+      "choices": [
+        "Platelet transfusion",
+        "Fresh frozen plasma (FFP)",
+        "Recombinant factor VIII",
+        "Cryoprecipitate",
+        "Desmopressin (DDAVP)"
+      ],
+      "answer": 4,
+      "explanation": "Correct answer: E) Desmopressin (DDAVP)."
+    },
+    {
+      "id": "ped-all-243",
+      "origin": "Self Assessment",
+      "tags": [
+        "Self Assessment",
+        "Hematology",
+        "ITP | Hemophilia | VWD"
+      ],
+      "stem": "A 5-year-old boy presents with sudden onset of petechiae and purpura after a viral upper respiratory infection 2 weeks ago. He is otherwise well, with no hepatosplenomegaly or lymphadenopathy. Platelet count is 15,000/μL; hemoglobin and WBC are normal. Peripheral smear shows large platelets. What is the most likely diagnosis?",
+      "choices": [
+        "Acute lymphoblastic leukemia",
+        "Immune thrombocytopenic purpura (ITP)",
+        "Hemophilia A",
+        "Disseminated intravascular coagulation (DIC)",
+        "Von Willebrand disease"
+      ],
+      "answer": 1,
+      "explanation": "Correct answer: B) Immune thrombocytopenic purpura (ITP)."
+    },
+    {
+      "id": "ped-all-244",
+      "origin": "Wizary 2024",
+      "tags": [
+        "Wizary 2024",
+        "Hematology",
+        "Leukemias | Aplastic Anemia"
+      ],
+      "stem": "A 12-year-old boy presents with prolonged fever, bone pain, chest X-ray showing mediastinal widening, WBC count 200,000/cmm and hemoglobin 5 g/dl. Which of the following represents the LEAST accepted idea in his management?",
+      "choices": [
+        "Bone marrow aspiration is indicated",
+        "Aggressive hydration is indicated",
+        "High risk of hyperuricemia",
+        "Packed RBC is indicated immediately as a first line",
+        "Hyperkalemia is a possible complication"
+      ],
+      "answer": 3,
+      "explanation": "Correct answer: D) Packed RBC is indicated immediately as a first line."
+    },
+    {
+      "id": "ped-all-245",
+      "origin": "Wizary 2025",
+      "tags": [
+        "Wizary 2025",
+        "Hematology",
+        "Leukemias | Aplastic Anemia"
+      ],
+      "stem": "A 5-year-old boy is admitted to hospital with fatigue, pallor, and bruising. Examination reveals petechiae over the trunk and hepatosplenomegaly. Lab. tests show WBC 180,000/mm³, Hb 6.8 g/dL, platelets 28,000/mm³, uric acid 10.5 mg/dL and creatinine 1.3 mg/dL. A peripheral smear reveals lymphoblasts. While awaiting diagnostic confirmation, what is the MOST appropriate initial step in management",
+      "choices": [
+        "Restrict fluids and monitor for tumor lysis",
+        "Administer sodium bicarbonate to alkalinize urine",
+        "Transfuse platelets and start antibiotics immediately",
+        "Administer high-dose corticosteroids to lower the WBC count",
+        "Start intravenous hydration and administer allopurinol"
+      ],
+      "answer": 4,
+      "explanation": "Correct answer: E) Start intravenous hydration and administer allopurinol."
+    },
+    {
+      "id": "ped-all-246",
+      "origin": "Self Assessment",
+      "tags": [
+        "Self Assessment",
+        "Hematology",
+        "Leukemias | Aplastic Anemia"
+      ],
+      "stem": "A 4-year-old male develops recurrent epistaxis and easy bruising.. The patient was the first child of unrelated healthy parents born after 41 weeks of pregnancy. Physical examination of the patient reveal short stature, clinodactyly with brachy mesophalangia on bilateral 5th fingers, multiple café-au-lait spots on both thighs and right buttock. He has no other abnormalities. His initial complete blood cell count results are as follows: white blood cell, 5.0×10^9/L; hemoglobin 9.5 g/dL; platelets 80×10^9/L. Of the following, the MOST likely diagnosis is:",
+      "choices": [
+        "megaloblastic anemia",
+        "Pearson syndrome",
+        "congenital Amegakaryocytic Thrombocytopenia",
+        "Fanconi anemia",
+        "Diamond-Blackfan anemia"
+      ],
+      "answer": 3,
+      "explanation": "Correct answer: D) Fanconi anemia."
+    },
+    {
+      "id": "ped-all-247",
+      "origin": "Self Assessment",
+      "tags": [
+        "Self Assessment",
+        "Hematology",
+        "Leukemias | Aplastic Anemia"
+      ],
+      "stem": "In examining a 4-year-old girl who is new to your practice, you discover that she has rudimentary thumbs and is well below the 5th percentile for both weight and height. You also observe irregular hyperpigmentation on the trunk and anogenital areas. Of the following, the MOST likely hematologic disorder associated with these findings is :",
+      "choices": [
+        "acute lymphoblastic leukemia",
+        "Bloom syndrome",
+        "Diamond-Blackfan anemia",
+        "Fanconi anemia",
+        "thrombocytopenia and absent radii (TAR) syndrome"
+      ],
+      "answer": 3,
+      "explanation": "Correct answer: D) Fanconi anemia."
+    },
+    {
+      "id": "ped-all-248",
+      "origin": "Self Assessment",
+      "tags": [
+        "Self Assessment",
+        "Hematology",
+        "Leukemias | Aplastic Anemia"
+      ],
+      "stem": "A 14-yrs-old girl presents with bilateral cervical lymphadenopathy that has progressed over the past 4 wk. It is slowly worsening despite antibiotic therapy with cephalexin, which was prescribed 2 wk ago. On physical examination, the lymph nodes are enlarged, matted, and nontender. There is mild splenomegaly. The most likely diagnosis is:",
+      "choices": [
+        "Human immunodeficiency virus infection",
+        "Infectious mononucleosis (Epstein-Barr virus infection)",
+        "Tuberculosis",
+        "Methicillin-resistant Staphylococcus aureus infection",
+        "Acute lymphocytic leukemia"
+      ],
+      "answer": 4,
+      "explanation": "Correct answer: E) Acute lymphocytic leukemia."
+    },
+    {
+      "id": "ped-all-249",
+      "origin": "Self Assessment",
+      "tags": [
+        "Self Assessment",
+        "Hematology",
+        "Leukemias | Aplastic Anemia"
+      ],
+      "stem": "An older child experiences weight loss and night sweats and has a white blood cell count of 80,000/mm3 and a platelet count of 600,000/mm3. Chromosomal analysis of bone marrow cells reveals a clonal disorder of stem cells with the specific translocation, t(9;22)(q34;q11), which is also known as the Philadelphia chromosome. The diagnosis is:",
+      "choices": [
+        "Acute myelocytic leukemia",
+        "Acute megakaryocytic leukemia",
+        "Chronic myelogenous leukemia",
+        "Juvenile chronic myelogenous leukemia",
+        "Hodgkin disease"
+      ],
+      "answer": 2,
+      "explanation": "Correct answer: C) Chronic myelogenous leukemia."
+    },
+    {
+      "id": "ped-all-250",
+      "origin": "Self Assessment",
+      "tags": [
+        "Self Assessment",
+        "Hematology",
+        "Leukemias | Aplastic Anemia"
+      ],
+      "stem": "A 3-year-old male comes to your clinic to establish care. He is well appearing and does not have abnormal physical examination findings. His growth and development have been excellent. However, his mother tells you that he has been diagnosed with Fanconi:",
+      "choices": [
+        "No additional follow-up is needed other than genetic counseling when he is older, unless he develops symptoms.",
+        "Diagnostic testing for Fanconi anemia includes measurement of telomere length.",
+        "He may need frequent electrolyte replacement therapy to make up for his urinary losses.",
+        "Patients with bone marrow failure can undergo treatment with oxymetholone, but many patients eventually become resistant to androgen therapy.",
+        "Once he undergoes stem cell transplant, his risk of cancer will decrease to that of the normal population."
+      ],
+      "answer": 3,
+      "explanation": "Correct answer: D) Patients with bone marrow failure can undergo treatment with oxymetholone, but many patients eventually become resistant to androgen therapy.."
+    },
+    {
+      "id": "ped-all-251",
+      "origin": "Self Assessment",
+      "tags": [
+        "Self Assessment",
+        "Hematology",
+        "Leukemias | Aplastic Anemia"
+      ],
+      "stem": "A 10-year-old child presents with fatigue, pallor, easy bruising, and recurrent infections. Laboratory results show hemoglobin 8.5 g/dL, WBC count 2,500/μL and platelet count 25,000/μL. The family reports no recent medication exposure or toxin exposure. What is the most likely diagnosis and characteristic finding on bone marrow examination?",
+      "choices": [
+        "Aplastic anemia; hypocellular bone marrow with fat replacement",
+        "Leukemia; hypercellular marrow with >20% blasts",
+        "Myelodysplastic syndrome; dysplastic changes in cell lines",
+        "Bone marrow metastasis; abnormal cell infiltrates",
+        "Iron deficiency anemia; decreased iron stores"
+      ],
+      "answer": 0,
+      "explanation": "Correct answer: A) Aplastic anemia; hypocellular bone marrow with fat replacement."
+    }
+  ]
+}
