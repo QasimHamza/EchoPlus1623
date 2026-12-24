@@ -3633,7 +3633,7 @@
           appId: appId,
           allowLocalhostAsSecureOrigin: true,
           serviceWorkerParam: { scope: "./" },
-          serviceWorkerPath: "OneSignalSDKWorker.js"
+          serviceWorkerPath: "sw.js"
         });
       });
     }
@@ -3644,10 +3644,27 @@
         showToast("Add your OneSignal App ID in index.html (APP_CONFIG.oneSignalAppId) first.");
         return;
       }
+      if (!("Notification" in window)) {
+        showToast("On iPhone/iPad, tap Share → Add to Home Screen first to enable notifications.");
+        return;
+      }
+      if (Notification.permission === "denied") {
+        showToast("Notifications are blocked — allow them in your browser/device settings.");
+        return;
+      }
+      if (Notification.permission === "granted") {
+        showToast("Notifications are already enabled on this device!");
+        return;
+      }
+      showToast("Opening notification prompt...");
       window.OneSignalDeferred.push(async function (OneSignal) {
         try {
           await OneSignal.Notifications.requestPermission();
-          showToast("Notification preference saved!");
+          showToast(
+            Notification.permission === "granted"
+              ? "Notifications enabled!"
+              : "Permission not granted."
+          );
         } catch {
           showToast("Enable notifications in your browser/device settings.");
         }
