@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T07:43:09Z",
+  "generatedAt": "2026-12-24T07:52:35Z",
   "version": "v1.0.0",
   "banks": [
     {
@@ -96,20 +96,6 @@
       "path": "./data/pediatrics/bucom29-paediatrics-final-2026.json"
     },
     {
-      "id": "test-notification-bank",
-      "subject": "pediatrics",
-      "subtopic": "Test",
-      "title": "Test Notification Set",
-      "description": "Temporary 1-question bank to verify GitHub Actions and OneSignal push notifications.",
-      "tags": [
-        "Test"
-      ],
-      "version": "1.0.0",
-      "updatedAt": "2026-12-24T10:41:00Z",
-      "questionCount": 1,
-      "path": "./data/pediatrics/gemini-code-1798097939873.json"
-    },
-    {
       "id": "rad-cxr-essentials",
       "subject": "radiology",
       "subtopic": "Chest Radiology",
@@ -126,14 +112,6 @@
     }
   ],
   "updates": [
-    {
-      "id": "upd-test-notification-bank-1.0.0-1",
-      "type": "ADDED",
-      "title": "Pediatrics: Test Notification Set (1 Qs)",
-      "date": "2026-12-24",
-      "version": "v1.0.0",
-      "bankId": "test-notification-bank"
-    },
     {
       "id": "upd-bucom29-paediatrics-final-2026-1.0.0-53",
       "type": "ADDED",
