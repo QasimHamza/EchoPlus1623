@@ -4153,33 +4153,55 @@
     }
 
     function collectSubjectTagList(subjectId, banks) {
-      const map = new Map(); // lower -> display label
+      const map = new Map(); // lower -> { label, count }
+      const addCount = (raw, inc = 1) => {
+        const s = String(raw || "").trim();
+        if (!s) return;
+        const low = s.toLowerCase();
+        if (!map.has(low)) map.set(low, { label: s, count: 0 });
+        map.get(low).count += inc;
+      };
       (banks || []).forEach(b => {
-        (b.tags || []).forEach(t => {
-          const s = String(t || "").trim();
-          if (s && !map.has(s.toLowerCase())) map.set(s.toLowerCase(), s);
-        });
         const cached = BANK_CACHE[b.id];
         if (cached && Array.isArray(cached.questions)) {
-          cached.questions.forEach(q => {
-            if (q && typeof q.origin === "string" && q.origin.trim()) {
-              const s = q.origin.trim();
-              if (!map.has(s.toLowerCase())) map.set(s.toLowerCase(), s);
-            }
-            if (q && Array.isArray(q.tags)) {
-              q.tags.forEach(t => {
-                const s = String(t || "").trim();
-                if (s && !map.has(s.toLowerCase())) map.set(s.toLowerCase(), s);
-              });
-            }
+          // Deep scan EVERY individual MCQ inside the JSON file
+          cached.questions.filter(isValidMcq).forEach(q => {
+            const qTags = getQuestionTags(q, b.tags);
+            qTags.forEach(t => addCount(t, 1));
           });
+        } else {
+          // Fallback until file is fetched
+          (b.tags || []).forEach(t => addCount(t, b.questionCount || 0));
         }
       });
-      return [...map.entries()].sort((a, b) => a[1].localeCompare(b[1]));
+      return [...map.entries()]
+        .map(([low, info]) => [low, info.label, info.count])
+        .sort((a, b) => b[2] - a[2] || a[1].localeCompare(b[1]));
     }
 
     let subjectFilterDrawerOpen = false;
     let subjectTagSearchQuery = "";
+    let subjectTagScanState = {}; // { [subjectId]: "idle" | "loading" | "done" }
+
+    async function ensureSubjectBanksLoaded(subjectId) {
+      if (!MANIFEST || !Array.isArray(MANIFEST.banks)) return;
+      const banks = MANIFEST.banks.filter(b => b.subject === subjectId);
+      const missing = banks.filter(b => !BANK_CACHE[b.id]).map(b => b.id);
+      if (!missing.length) {
+        subjectTagScanState[subjectId] = "done";
+        return;
+      }
+      subjectTagScanState[subjectId] = "loading";
+      // Update drawer immediately so user sees "Scanning..."
+      if (currentRoute.view === "subject" && currentRoute.subjectId === subjectId) {
+        renderCurrentView();
+      }
+      await fetchBanksParallel(missing);
+      subjectTagScanState[subjectId] = "done";
+      if (currentRoute.view === "subject" && currentRoute.subjectId === subjectId) {
+        renderCurrentView();
+      }
+    }
 
     function toggleSubjectFilterDrawer(forceState) {
       subjectFilterDrawerOpen = typeof forceState === "boolean" ? forceState : !subjectFilterDrawerOpen;
@@ -4187,6 +4209,11 @@
       const b = document.getElementById("subjectFilterBackdrop");
       if (d) d.classList.toggle("open", subjectFilterDrawerOpen);
       if (b) b.classList.toggle("open", subjectFilterDrawerOpen);
+      if (subjectFilterDrawerOpen && currentRoute.view === "subject" && currentRoute.subjectId) {
+        if (subjectTagScanState[currentRoute.subjectId] !== "done" && subjectTagScanState[currentRoute.subjectId] !== "loading") {
+          ensureSubjectBanksLoaded(currentRoute.subjectId);
+        }
+      }
     }
 
     function filterSubjectDrawerTags(val) {
@@ -4203,17 +4230,20 @@
       const selectedCount = selSet.size;
       const q = subjectTagSearchQuery;
 
+      const scanStatus = subjectTagScanState[subjectId] || "idle";
       const pillsHtml = tagEntries.length
-        ? tagEntries.map(([low, label]) => {
+        ? tagEntries.map(([low, label, cnt]) => {
             const isAct = selSet.has(low);
             const hide = q && !low.includes(q) ? 'style="display:none;"' : "";
-            return `<button type="button" class="subj-tag-pill ${isAct ? "active" : ""}" data-tag-label="${escapeHtml(low)}" ${hide} onclick="toggleSubjectTag('${escapeHtml(subjectId)}', '${escapeHtml(low).replace(/'/g, "\'")}')">${escapeHtml(label)}</button>`;
+            return `<button type="button" class="subj-tag-pill ${isAct ? "active" : ""}" data-tag-label="${escapeHtml(low)}" ${hide} onclick="toggleSubjectTag('${escapeHtml(subjectId)}', '${escapeHtml(low).replace(/'/g, "\'")}')">${escapeHtml(label)}${cnt ? ` (${cnt})` : ""}</button>`;
           }).join("")
-        : `<span class="helper-text">No tags found yet for this subject.</span>`;
+        : `<span class="helper-text">${scanStatus === "loading" ? "Scanning JSON files for tags..." : "No tags found yet for this subject."}</span>`;
 
-      const statusText = selectedCount
-        ? `${selectedCount} tag${selectedCount === 1 ? "" : "s"} selected`
-        : `${tagEntries.length} tag${tagEntries.length === 1 ? "" : "s"} available`;
+      const statusText = scanStatus === "loading"
+        ? "Scanning all JSON files..."
+        : selectedCount
+          ? `${selectedCount} tag${selectedCount === 1 ? "" : "s"} selected`
+          : `${tagEntries.length} tag${tagEntries.length === 1 ? "" : "s"} found`;
 
       return `
         <div class="player-drawer-backdrop ${subjectFilterDrawerOpen ? "open" : ""}" id="subjectFilterBackdrop" onclick="toggleSubjectFilterDrawer(false)"></div>
