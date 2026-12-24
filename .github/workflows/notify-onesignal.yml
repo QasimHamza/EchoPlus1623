@@ -1,0 +1,34 @@
+name: Notify Students via OneSignal
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'data/**/*.json'
+      - '!data/manifest.json'
+
+jobs:
+  send-push:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send OneSignal Push Notification
+        env:
+          ONESIGNAL_APP_ID: ${{ secrets.ONESIGNAL_APP_ID }}
+          ONESIGNAL_REST_API_KEY: ${{ secrets.ONESIGNAL_REST_API_KEY }}
+          SITE_URL: ${{ secrets.ECHO_PLUS_SITE_URL }}
+        run: |
+          if [ -z "$ONESIGNAL_APP_ID" ] || [ -z "$ONESIGNAL_REST_API_KEY" ]; then
+            echo "OneSignal secrets not configured yet. Skipping push."
+            exit 0
+          fi
+          curl --request POST \
+            --url https://api.onesignal.com/notifications \
+            --header "Authorization: Key $ONESIGNAL_REST_API_KEY" \
+            --header "Content-Type: application/json" \
+            --data "{
+              \"app_id\": \"$ONESIGNAL_APP_ID\",
+              \"included_segments\": [\"All\"],
+              \"headings\": {\"en\": \"Echo Plus — New MCQs Dropped!\"},
+              \"contents\": {\"en\": \"New question banks were just added. Tap to practice now.\"},
+              \"url\": \"${SITE_URL:-https://qasimhamza.github.io/EchoPlusV1.github.io/}\"
+            }"
