@@ -1,0 +1,873 @@
+{
+  "id": "6th-stage-exam-1",
+  "subject": "pediatrics",
+  "subtopic": "6th Stage Exam 1",
+  "title": "6th Stage Exam 1",
+  "description": "43 verified, course-relevant Paediatrics MCQs from 6th Stage Exam 1 with corrected answer keys, explanations, and course tags.",
+  "tags": [
+    "6th Stage Exam 1",
+    "Paediatrics",
+    "Past Paper"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-25T10:07:00Z",
+  "questions": [
+    {
+      "id": "6th-stage-exam1-ped-001",
+      "origin": "6th Stage Exam 1",
+      "tags": [
+        "6th Stage Exam 1",
+        "Respiratory",
+        "Childhood Asthma",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "Which of the following statements is NOT true regarding bronchial asthma in children?",
+      "choices": [
+        "The prognosis in general is good in children",
+        "Respiratory syncytial virus and parainfluenza virus are the most common viral triggers in young children",
+        "Severe exacerbations can be associated with combined metabolic and respiratory acidosis",
+        "Extrinsic (allergic) asthma is mostly triggered by viral infections",
+        "Intrinsic asthma commonly occurs in the first 2 years of life, while extrinsic asthma occurs after 2 years of age"
+      ],
+      "answer": 3,
+      "explanation": "Extrinsic (atopic/allergic) asthma is primarily triggered by IgE-mediated aeroallergens (dust mites, pollens, animal dander), whereas intrinsic (non-allergic) wheezing in the first 2 years of life is predominantly triggered by viral infections."
+    },
+    {
+      "id": "6th-stage-exam1-ped-002",
+      "origin": "6th Stage Exam 1",
+      "tags": [
+        "6th Stage Exam 1",
+        "Respiratory",
+        "Pleural Diseases",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "Which of the following statements is WRONG regarding pneumothorax in children?",
+      "choices": [
+        "The severity of chest pain does not directly reflect the degree of lung collapse",
+        "Evidence of circulatory collapse is suggestive of tension pneumothorax",
+        "Mild and small-to-moderate simple pneumothoraces may resolve spontaneously",
+        "Recurrent pneumothorax may require pleurodesis",
+        "Pneumothorax occurs in approximately 12% of children with asthma"
+      ],
+      "answer": 4,
+      "explanation": "Pneumothorax is a rare complication of pediatric asthma (occurring in <1–2% of hospitalized asthma exacerbations, not 12%)."
+    },
+    {
+      "id": "6th-stage-exam1-ped-003",
+      "origin": "6th Stage Exam 1",
+      "tags": [
+        "6th Stage Exam 1",
+        "Respiratory",
+        "Upper Respiratory Tract Disorders",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "Which of the following statements regarding acute epiglottitis is WRONG?",
+      "choices": [
+        "The classic age of presentation is 2–7 years",
+        "Usually no other members of the family are ill",
+        "A cherry-red, swollen epiglottis is seen on laryngoscopy",
+        "The \"thumb sign\" is a classic lateral neck X-ray finding",
+        "Patients only usually require hospital admission"
+      ],
+      "answer": 4,
+      "explanation": "Acute epiglottitis is a life-threatening airway emergency; ALL patients (not merely \"usually\") strictly require immediate hospital/ICU admission and controlled airway stabilization regardless of the initial degree of distress."
+    },
+    {
+      "id": "6th-stage-exam1-ped-004",
+      "origin": "6th Stage Exam 1",
+      "tags": [
+        "6th Stage Exam 1",
+        "Respiratory",
+        "Management of Asthma",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "A 3-year-old overactive boy playing with paint toys and pens develops sudden-onset shortness of breath worsening over a few hours, associated with difficulty walking and talking (able to speak only in short phrases or partial sentences). He has a positive family history of the same condition. On examination: temperature 37.3°C, pulse rate 140 beats/min, BP 100/60 mmHg, respiratory rate 59 breaths/min. Chest examination reveals inspiratory and expiratory rhonchi, scattered crepitations, chest indrawing, and grunting. What is the diagnosis and severity of distress?",
+      "choices": [
+        "Acute asthma with severe distress",
+        "Acute asthma with moderate distress",
+        "Chronic asthma with moderate distress",
+        "Bronchiolitis with severe distress",
+        "Bronchiolitis with moderate distress"
+      ],
+      "answer": 0,
+      "explanation": "Marked tachypnea (RR 59/min), tachycardia (HR 140/min), chest indrawing, grunting, and difficulty walking/talking in a 3-year-old with a family history of asthma indicate an acute asthma exacerbation with severe respiratory distress."
+    },
+    {
+      "id": "6th-stage-exam1-ped-005",
+      "origin": "6th Stage Exam 1",
+      "tags": [
+        "6th Stage Exam 1",
+        "Respiratory",
+        "Pleural Diseases",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "Which of the following statements regarding pediatric respiratory diseases is WRONG?",
+      "choices": [
+        "Staphylococcus aureus is a common cause of purulent pleural effusion (empyema)",
+        "Bacterial pneumonia is the most common cause of pleural effusion in children",
+        "Subcutaneous emphysema is a diagnostic feature of congenital lobar emphysema",
+        "A WBC count of less than 5,000/mm3 is a poor prognostic sign in staphylococcal pneumonia",
+        "Recurrent croup commonly occurs in spasmodic croup"
+      ],
+      "answer": 2,
+      "explanation": "Subcutaneous emphysema results from air dissecting into subcutaneous tissues (e.g., from pneumothorax or pneumomediastinum) and is NOT a diagnostic feature of congenital lobar emphysema, which is localized hyperinflation of a pulmonary lobe. (Note: The original student key marked B, which is imprecise because bacterial pneumonia is indeed the most common cause of childhood pleural effusion, whereas C is definitively false.)"
+    },
+    {
+      "id": "6th-stage-exam1-ped-006",
+      "origin": "6th Stage Exam 1",
+      "tags": [
+        "6th Stage Exam 1",
+        "Hematology",
+        "Thalassemia",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "Which of the following statements is NOT true regarding beta-thalassemia?",
+      "choices": [
+        "Clinical anemia commonly presents after 6 months of age",
+        "Anemia is caused by both hemolysis and ineffective erythropoiesis",
+        "It is associated with an elevated reticulocyte count of more than 8%",
+        "Iron chelation therapy is initiated when serum ferritin exceeds 1000 ng/mL in thalassemia major",
+        "HbF of less than 50% is compatible with beta-thalassemia intermedia"
+      ],
+      "answer": 2,
+      "explanation": "Because ineffective erythropoiesis destroys erythroid precursors within the bone marrow before release, beta-thalassemia classically shows an inappropriately low-to-modest reticulocyte count (typically <8%), not >8%."
+    },
+    {
+      "id": "6th-stage-exam1-ped-007",
+      "origin": "6th Stage Exam 1",
+      "tags": [
+        "6th Stage Exam 1",
+        "Hematology & Oncology",
+        "Leukemia (ALL & AML)",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "Tumor lysis syndrome (TLS) is a common complication during the treatment of pediatric malignancies. Which of the following malignancies is MOST likely to manifest this complication?",
+      "choices": [
+        "Acute myelogenous leukemia (AML)",
+        "Chronic myelogenous leukemia (CML)",
+        "Neuroblastoma",
+        "Burkitt lymphoma",
+        "Hodgkin lymphoma"
+      ],
+      "answer": 3,
+      "explanation": "Burkitt lymphoma has the highest cellular proliferation rate and shortest doubling time of any human malignancy, making it (along with high-count ALL) the most frequent cause of severe tumor lysis syndrome."
+    },
+    {
+      "id": "6th-stage-exam1-ped-008",
+      "origin": "6th Stage Exam 1",
+      "tags": [
+        "6th Stage Exam 1",
+        "Hematology & Oncology",
+        "Leukemia (ALL & AML)",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "You are meeting with the parents of a 10-year-old child who recently developed acute lymphoblastic leukemia (ALL), and the mother is concerned about the risk of central nervous system (CNS) relapse. Which of the following is LEAST likely to directly increase the risk of CNS relapse in children with ALL?",
+      "choices": [
+        "First traumatic lumbar puncture (LP)",
+        "T-cell leukemia immunophenotype",
+        "Cranial nerve involvement at the time of diagnosis",
+        "Presence of lymphoblasts in the CSF at any time during treatment",
+        "Age of more than 10 years at the time of diagnosis"
+      ],
+      "answer": 4,
+      "explanation": "Traumatic initial LP, T-cell immunophenotype, cranial nerve palsies, and CSF lymphoblasts are direct risk factors for CNS relapse. Age >10 years is a general high-risk systemic factor rather than a specific driver of CNS relapse compared to the others."
+    },
+    {
+      "id": "6th-stage-exam1-ped-009",
+      "origin": "6th Stage Exam 1",
+      "tags": [
+        "6th Stage Exam 1",
+        "Hematology",
+        "SCA, Thalassemia & Hereditary Spherocytosis",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "Which of the following is an established risk factor for bacteremia in a febrile child with sickle cell anemia?",
+      "choices": [
+        "WBC count of less than 5,000/mm3",
+        "Temperature of 38.2°C",
+        "Hemoglobin between 5 and 8 g/dL",
+        "Mild to moderate pain",
+        "Hypertension"
+      ],
+      "answer": 0,
+      "explanation": "Risk factors for bacteremia requiring hospitalization in febrile sickle cell anemia include WBC <5,000/mm3 or >30,000/mm3, hypotension, capillary refill >4 seconds, temperature >40°C, Hb <5 g/dL, platelets <100,000/mm3, dehydration, and severe pain. (Note: The original student checkmark on E/hypertension was incorrect—hypotension, not hypertension, is the risk factor.)"
+    },
+    {
+      "id": "6th-stage-exam1-ped-010",
+      "origin": "6th Stage Exam 1",
+      "tags": [
+        "6th Stage Exam 1",
+        "Hematology",
+        "G6PD & Autoimmune Hemolytic Anemia",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "Which of the following statements is WRONG regarding glucose-6-phosphate dehydrogenase (G6PD) deficiency?",
+      "choices": [
+        "It is associated with elevation of reduced glutathione",
+        "It presents suddenly with dark/red urine, jaundice, and anemia after oxidative stress",
+        "Hemolysis may be precipitated by infections such as viral hepatitis",
+        "G6PD enzyme assay may be falsely normal during an acute severe hemolytic attack",
+        "It causes a normochromic, normocytic hemolytic anemia"
+      ],
+      "answer": 0,
+      "explanation": "G6PD generates NADPH required to maintain reduced glutathione. In G6PD deficiency, reduced glutathione is DEPLETED (not elevated), leaving red blood cells vulnerable to oxidative damage and acute intravascular hemolysis."
+    },
+    {
+      "id": "6th-stage-exam1-ped-011",
+      "origin": "6th Stage Exam 1",
+      "tags": [
+        "6th Stage Exam 1",
+        "Hematology & Oncology",
+        "Leukemia (ALL & AML)",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "Acute Myelogenous Leukemia (AML) in children can present with all of the following EXCEPT:",
+      "choices": [
+        "Any or all of the findings associated with bone marrow failure",
+        "Subcutaneous nodules (leukemia cutis)",
+        "Infiltration of the gingiva does not occur",
+        "Signs and laboratory findings of disseminated intravascular coagulation (DIC)",
+        "Discrete extramedullary masses known as chloromas or granulocytic sarcomas"
+      ],
+      "answer": 2,
+      "explanation": "Gingival hyperplasia/infiltration is a classic presenting sign of AML (especially the monocytic subtypes M4 and M5), alongside marrow failure, DIC (especially M3), subcutaneous nodules, and chloromas."
+    },
+    {
+      "id": "6th-stage-exam1-ped-012",
+      "origin": "6th Stage Exam 1",
+      "tags": [
+        "6th Stage Exam 1",
+        "Hematology & Oncology",
+        "Leukemia (ALL & AML)",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "In childhood Acute Lymphoblastic Leukemia (ALL), high-risk features and characteristics that adversely affect prognosis include all of the following EXCEPT:",
+      "choices": [
+        "Children younger than 1 year of age",
+        "Initial leukocyte count >50,000/µL",
+        "T-cell immunophenotype",
+        "A slow response to initial induction therapy",
+        "Hyperdiploidy (>50 chromosomes)"
+      ],
+      "answer": 4,
+      "explanation": "Hyperdiploidy (>50 chromosomes) is a favorable prognostic cytogenetic feature in pediatric ALL, whereas infant age (<1 year), WBC >50,000/µL, T-cell immunophenotype, and slow early response carry an adverse prognosis."
+    },
+    {
+      "id": "6th-stage-exam1-ped-013",
+      "origin": "6th Stage Exam 1",
+      "tags": [
+        "6th Stage Exam 1",
+        "Hematology",
+        "Hemophilia & VWD",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "Regarding hemophilia A and B, all of the following statements are true EXCEPT:",
+      "choices": [
+        "Severe hemophilia is characterized by <1% clotting factor activity, and bleeding is often spontaneous",
+        "Moderate hemophilia has factor levels of 6–10%",
+        "Mild hemophilia has factor levels >5% and may go many years before diagnosis",
+        "Hemostatic levels are >30–40% for Factor VIII and >25–30% for Factor IX",
+        "The lower limit of normal for Factor VIII and Factor IX levels is approximately 50%"
+      ],
+      "answer": 1,
+      "explanation": "Moderate hemophilia is defined by clotting factor activity between 1% and 5% (not 6–10%). Severe is <1%, and mild is >5% to <40–50%."
+    },
+    {
+      "id": "6th-stage-exam1-ped-014",
+      "origin": "6th Stage Exam 1",
+      "tags": [
+        "6th Stage Exam 1",
+        "Hematology",
+        "IDA & Hemolytic Anemia",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "Which of the following statements is NOT true regarding iron deficiency anemia (IDA) in children?",
+      "choices": [
+        "It is associated with low serum ferritin and increased total iron-binding capacity (TIBC)",
+        "It is associated with reactive thrombocytosis",
+        "It is a hypochromic, microcytic anemia",
+        "Improvement in mood and irritability occurs within the first day of starting iron therapy",
+        "Blood transfusion is routinely given if hemoglobin is less than 7 g/dL"
+      ],
+      "answer": 4,
+      "explanation": "Because children adapt well to chronic iron deficiency anemia, blood transfusion is generally reserved for severe anemia (typically Hb <4 g/dL) or Hb <5–6 g/dL with signs of cardiac failure or severe hypoxia—not routinely at <7 g/dL."
+    },
+    {
+      "id": "6th-stage-exam1-ped-015",
+      "origin": "6th Stage Exam 1",
+      "tags": [
+        "6th Stage Exam 1",
+        "Hematology",
+        "Hemophilia & VWD",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "Regarding neonatal and early childhood hemophilia, all of the following statements are true EXCEPT:",
+      "choices": [
+        "Factor VIII does not cross the placenta",
+        "Factor IX crosses the placenta",
+        "Bleeding symptoms may be present from birth or even occur in the fetus",
+        "Only about 2% of neonates with hemophilia sustain intracranial hemorrhages",
+        "Obvious symptoms such as easy bruising, intramuscular hematomas, and hemarthroses typically begin when the child starts to cruise or walk"
+      ],
+      "answer": 1,
+      "explanation": "Neither Factor VIII nor Factor IX crosses the placenta; therefore, affected newborns are deficient from birth and can experience neonatal bleeding (such as intracranial hemorrhage or post-circumcision bleeding)."
+    },
+    {
+      "id": "6th-stage-exam1-ped-016",
+      "origin": "6th Stage Exam 1",
+      "tags": [
+        "6th Stage Exam 1",
+        "Hematology",
+        "Hemophilia & VWD",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "Regarding laboratory findings in von Willebrand Disease (vWD), all of the following statements are true EXCEPT:",
+      "choices": [
+        "There are no single, completely reliable routine screening tests for vWD",
+        "Patients with significant chronic bleeding may present with iron deficiency anemia",
+        "Some patients with type 2B vWD and platelet-type pseudo-vWD may have thrombocytopenia",
+        "The activated partial thromboplastin time (aPTT) may be prolonged",
+        "Bleeding time is a reliable diagnostic test for vWD"
+      ],
+      "answer": 4,
+      "explanation": "Bleeding time has poor sensitivity, specificity, and reproducibility and is NOT a reliable test for diagnosing vWD. Definitive diagnosis requires vWF antigen, ristocetin cofactor activity (vWF:RCo), and Factor VIII activity assays."
+    },
+    {
+      "id": "6th-stage-exam1-ped-017",
+      "origin": "6th Stage Exam 1",
+      "tags": [
+        "6th Stage Exam 1",
+        "Solid Tumors (Neuroblastoma & Wilms Tumor)",
+        "Dr. Qusay Nasser"
+      ],
+      "stem": "A 2-year-old boy has an asymptomatic right flank mass discovered incidentally by his mother while bathing, and Wilms tumor is suspected. Which of the following is the LEAST likely investigation to be performed initially?",
+      "choices": [
+        "Plain abdominal radiography",
+        "Computerized tomography (CT) scan of the abdomen",
+        "CT scan of the chest",
+        "Biopsy of the mass",
+        "Ultrasonography with Doppler imaging of the abdominal blood vessels"
+      ],
+      "answer": 3,
+      "explanation": "Preoperative biopsy of a suspected Wilms tumor is avoided because it risks tumor rupture and peritoneal spillage, which upstages the disease and worsens prognosis."
+    },
+    {
+      "id": "6th-stage-exam1-ped-018",
+      "origin": "6th Stage Exam 1",
+      "tags": [
+        "6th Stage Exam 1",
+        "Solid Tumors (Neuroblastoma & Wilms Tumor)",
+        "Dr. Qusay Nasser"
+      ],
+      "stem": "Neuroblastoma in children may present with all of the following EXCEPT:",
+      "choices": [
+        "An irregular, firm abdominal mass crossing the midline",
+        "Fever, irritability, and orbital proptosis with periorbital ecchymosis (\"raccoon eyes\")",
+        "Bone pain due to skeletal metastases",
+        "Negative test for urinary vanillylmandelic acid (VMA) in the vast majority of cases",
+        "Paraspinal tumors invading the neural foramina and causing spinal cord or nerve root compression"
+      ],
+      "answer": 3,
+      "explanation": "Over 90–95% of neuroblastomas secrete catecholamines, yielding POSITIVE (elevated) urinary vanillylmandelic acid (VMA) and homovanillic acid (HVA) levels."
+    },
+    {
+      "id": "6th-stage-exam1-ped-019",
+      "origin": "6th Stage Exam 1",
+      "tags": [
+        "6th Stage Exam 1",
+        "Hematology",
+        "Thalassemia",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "Regarding thalassemia syndromes, which of the following statements is WRONG?",
+      "choices": [
+        "Beta-thalassemia usually results from point mutations, whereas alpha-thalassemia most commonly results from gene deletions",
+        "Hemoglobin H (HbH) disease results from deletion of 3 alpha-globin genes and is associated with only mild, asymptomatic anemia",
+        "Splenectomy is considered if a patient requires more than 240 mL/kg/year of packed red blood cells",
+        "Serum ferritin should be monitored regularly (at least yearly, or every 3 months) to assess iron overload",
+        "Beta-thalassemia minor is typically associated with elevated HbA2 and normal (or mildly elevated) HbF"
+      ],
+      "answer": 1,
+      "explanation": "HbH disease (3 alpha-globin gene deletions) causes moderate-to-severe chronic hemolytic anemia (Hb typically 7–10 g/dL) with splenomegaly and jaundice, not merely mild asymptomatic anemia (which is seen in alpha-thalassemia trait with 2 gene deletions)."
+    },
+    {
+      "id": "6th-stage-exam1-ped-020",
+      "origin": "6th Stage Exam 1",
+      "tags": [
+        "6th Stage Exam 1",
+        "Hematology",
+        "Anemias & Approach",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "A 2-month-old infant presents with a 4-week history of progressive pallor and tiredness without fever or rash. Family history is negative. On examination, he has pallor without jaundice or organomegaly; temperature is 37°C and heart rate is 135 beats/min. Investigations show Hb 5.5 g/dL, reticulocyte count 0.1%, WBC 10,000/mm3, and platelet count 120,000/mm3. What is the most likely diagnosis?",
+      "choices": [
+        "Transient erythroblastopenia of childhood (TEC)",
+        "Alpha-thalassemia",
+        "Physiological anemia of infancy",
+        "Diamond-Blackfan anemia (congenital pure red cell aplasia)",
+        "Acute leukemia"
+      ],
+      "answer": 3,
+      "explanation": "Severe anemia with profound reticulocytopenia (0.1%) and preserved WBC/platelets presenting in early infancy (2–6 months) is classic for Diamond-Blackfan anemia (congenital pure red cell aplasia)."
+    },
+    {
+      "id": "6th-stage-exam1-ped-021",
+      "origin": "6th Stage Exam 1",
+      "tags": [
+        "6th Stage Exam 1",
+        "Gastroenterology & Nutrition",
+        "Chronic Diarrhea",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "All of the following are characteristic features of osmotic diarrhea EXCEPT:",
+      "choices": [
+        "It can be caused by ingestion of poorly absorbed solutes such as magnesium",
+        "It produces characteristically large-volume stools (>200 mL/kg/day)",
+        "It stops with fasting",
+        "The stool osmotic gap is greater than 50 mOsm/kg",
+        "It presents as watery diarrhea"
+      ],
+      "answer": 1,
+      "explanation": "Osmotic diarrhea produces smaller-to-moderate stool volumes that promptly stop with fasting and have an elevated stool osmotic gap (>50–100 mOsm/kg). Massive, large-volume watery diarrhea that persists despite fasting is the hallmark of secretory diarrhea."
+    },
+    {
+      "id": "6th-stage-exam1-ped-022",
+      "origin": "6th Stage Exam 1",
+      "tags": [
+        "6th Stage Exam 1",
+        "Gastroenterology & Nutrition",
+        "Chronic Diarrhea",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "A 2-year-old child has a 3-month history of watery diarrhea that sometimes contains undigested food particles. His mother reports that he consumes large amounts of apples and apple juice. On examination, his weight and height are completely normal, and stool microscopy shows no fat droplets. What is the most likely diagnosis?",
+      "choices": [
+        "Celiac disease",
+        "Congenital chloride diarrhea",
+        "Monosaccharide intolerance",
+        "Chronic nonspecific diarrhea (toddler's diarrhea)",
+        "Rotavirus diarrhea"
+      ],
+      "answer": 3,
+      "explanation": "Painless chronic watery stools with undigested food (\"peas and carrots\"), excessive fruit juice/apple intake, absence of steatorrhea, and normal growth in a toddler are classic for chronic nonspecific diarrhea (toddler's diarrhea)."
+    },
+    {
+      "id": "6th-stage-exam1-ped-023",
+      "origin": "6th Stage Exam 1",
+      "tags": [
+        "6th Stage Exam 1",
+        "Gastroenterology & Nutrition",
+        "Dehydration & Additional Therapies",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "Which of the following fluids is NOT suitable for oral rehydration in a child with acute diarrhea?",
+      "choices": [
+        "Fruit juice",
+        "Yogurt-based drink",
+        "Salted soup",
+        "Rice water",
+        "Clean water (alongside food)"
+      ],
+      "answer": 0,
+      "explanation": "Commercial fruit juices (as well as sodas and tea) have excessively high osmolality and very low sodium concentrations, which can worsen osmotic diarrhea and fail to replace electrolyte losses."
+    },
+    {
+      "id": "6th-stage-exam1-ped-024",
+      "origin": "6th Stage Exam 1",
+      "tags": [
+        "6th Stage Exam 1",
+        "Gastroenterology & Nutrition",
+        "Formula Feeding & Weaning",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "In a carbohydrate-free infant formula prescribed for glucose-galactose malabsorption, which of the following sugars can be added safely as a carbohydrate source?",
+      "choices": [
+        "Glucose",
+        "Galactose",
+        "Maltose",
+        "Sorbitol",
+        "Fructose"
+      ],
+      "answer": 4,
+      "explanation": "In congenital glucose-galactose malabsorption, the intestinal sodium-glucose cotransporter (SGLT1) is defective, whereas fructose is absorbed via a separate transporter (GLUT5) and can therefore be added safely to carbohydrate-free formula."
+    },
+    {
+      "id": "6th-stage-exam1-ped-025",
+      "origin": "6th Stage Exam 1",
+      "tags": [
+        "6th Stage Exam 1",
+        "Gastroenterology & Nutrition",
+        "Infant Feeding & Breastfeeding",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "Regarding the anatomy of the lactating breast, which of the following statements is TRUE?",
+      "choices": [
+        "The breast is the largest endocrine gland in the body",
+        "It consists of approximately 18 segments (lobes) embedded in connective tissue and fat",
+        "The primary milk-secreting unit is called the ductule",
+        "The ductules open directly onto the surface of the nipple",
+        "The myoepithelial cells surround the nipple"
+      ],
+      "answer": 1,
+      "explanation": "The breast is the largest EXOCRINE (not endocrine) gland and consists of ~18 segments/lobes. Each segment contains thousands of secretory units called ALVEOLI (not ductules), which are surrounded by contractile myoepithelial cells and drain via ductules, larger ducts, and lactiferous sinuses to the nipple. (Note: The original student checkmark on C was incorrect.)"
+    },
+    {
+      "id": "6th-stage-exam1-ped-026",
+      "origin": "6th Stage Exam 1",
+      "tags": [
+        "6th Stage Exam 1",
+        "Gastroenterology & Nutrition",
+        "Chronic Diarrhea",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "A 3-month-old infant presents with a 1-month history of chronic diarrhea and failure to gain weight. He is afebrile with some dehydration, a scaly erythematous skin rash around the mouth and anus, and alopecia. What is the most important laboratory investigation to confirm the diagnosis?",
+      "choices": [
+        "Serum creatinine",
+        "Serum calcium",
+        "Serum zinc",
+        "Blood glucose",
+        "Serum magnesium"
+      ],
+      "answer": 2,
+      "explanation": "Periorificial dermatitis (around the mouth and anus), alopecia, and chronic diarrhea with failure to thrive are diagnostic of acrodermatitis enteropathica, confirmed by a low serum zinc level."
+    },
+    {
+      "id": "6th-stage-exam1-ped-027",
+      "origin": "6th Stage Exam 1",
+      "tags": [
+        "6th Stage Exam 1",
+        "Gastroenterology & Nutrition",
+        "Infant Feeding & Breastfeeding",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "Human breast milk enhances the growth of beneficial normal flora (Lactobacillus bifidus) in the infant's intestine primarily because it contains:",
+      "choices": [
+        "Lactoperoxidase",
+        "Bifidus factor",
+        "Interferon",
+        "Lactoferrin",
+        "Bile salt-stimulated lipase"
+      ],
+      "answer": 1,
+      "explanation": "Bifidus factor (a nitrogen-containing carbohydrate/oligosaccharide in human milk) promotes the colonization of Lactobacillus bifidus, creating an acidic intestinal environment that inhibits enteric pathogens."
+    },
+    {
+      "id": "6th-stage-exam1-ped-028",
+      "origin": "6th Stage Exam 1",
+      "tags": [
+        "6th Stage Exam 1",
+        "Gastroenterology & Nutrition",
+        "Infant Feeding & Breastfeeding",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "In an exclusively breastfed infant, supplemental vitamin D (400 IU/day) is traditionally recommended starting within the:",
+      "choices": [
+        "First to second month of life (or within the first few days of life)",
+        "Second to third month of life",
+        "Third to fourth month of life",
+        "Fourth to fifth month of life",
+        "Fifth to sixth month of life"
+      ],
+      "answer": 0,
+      "explanation": "Breast milk is low in vitamin D; current pediatric guidelines recommend starting 400 IU/day of vitamin D supplementation soon after birth (within the first few days to first 1–2 months of life). (Note: Some older local lecture notes cited 2nd–3rd month, which is why B was checked in the original exam file—double-check your professor's exact slide wording if needed.)"
+    },
+    {
+      "id": "6th-stage-exam1-ped-029",
+      "origin": "6th Stage Exam 1",
+      "tags": [
+        "6th Stage Exam 1",
+        "Gastroenterology & Nutrition",
+        "Infant Feeding & Breastfeeding",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "During a typical breastfeeding session, what is the approximate maximum time within which a healthy infant empties the milk from a breast in one feeding?",
+      "choices": [
+        "10 minutes",
+        "15 minutes",
+        "20 minutes",
+        "25 minutes",
+        "30 minutes"
+      ],
+      "answer": 2,
+      "explanation": "Most infants obtain the majority of milk within the first 5–10 minutes and completely empty the breast within a maximum of about 15–20 minutes per feed."
+    },
+    {
+      "id": "6th-stage-exam1-ped-030",
+      "origin": "6th Stage Exam 1",
+      "tags": [
+        "6th Stage Exam 1",
+        "Gastroenterology & Nutrition",
+        "Dehydration & Additional Therapies",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "In the intravenous management of hypernatremic dehydration, the serum sodium concentration should be lowered at a rate NOT exceeding:",
+      "choices": [
+        "12 mEq/L per 24 hours",
+        "14 mEq/L per 24 hours",
+        "16 mEq/L per 24 hours",
+        "18 mEq/L per 24 hours",
+        "20 mEq/L per 24 hours"
+      ],
+      "answer": 0,
+      "explanation": "Rapid lowering of serum sodium (>10–12 mEq/L per 24 hours or >0.5 mEq/L/hr) causes rapid water movement into hyperosmolar brain cells, precipitating cerebral edema and seizures."
+    },
+    {
+      "id": "6th-stage-exam1-ped-031",
+      "origin": "6th Stage Exam 1",
+      "tags": [
+        "6th Stage Exam 1",
+        "Nephrology",
+        "Hematuria",
+        "Dr. Ali Althabhawi"
+      ],
+      "stem": "Which of the following laboratory findings best distinguishes IgA nephropathy from acute post-infectious (post-streptococcal) glomerulonephritis?",
+      "choices": [
+        "Gross hematuria",
+        "Proteinuria",
+        "Normal serum C3 level",
+        "Red blood cell (RBC) casts",
+        "Elevated serum IgA level in all patients"
+      ],
+      "answer": 2,
+      "explanation": "Serum C3 is characteristically NORMAL in IgA nephropathy, whereas it is transiently LOW (hypocomplementemia) in >90% of patients with acute post-streptococcal glomerulonephritis."
+    },
+    {
+      "id": "6th-stage-exam1-ped-032",
+      "origin": "6th Stage Exam 1",
+      "tags": [
+        "6th Stage Exam 1",
+        "Nephrology",
+        "Hematuria",
+        "Dr. Ali Althabhawi"
+      ],
+      "stem": "A 2-year-old toddler is admitted to the hospital with diarrhea and lethargy during a local outbreak of E. coli O157:H7. Initial blood investigations show acute renal failure and anemia. Which of the following laboratory findings would be expected?",
+      "choices": [
+        "Prolonged prothrombin time (PT)",
+        "Fragmented red blood cells (schistocytes) on peripheral smear",
+        "Thrombocytosis",
+        "Right-shift of white blood cells",
+        "Raised serum haptoglobin"
+      ],
+      "answer": 1,
+      "explanation": "E. coli O157:H7 causes Shiga toxin-associated Hemolytic Uremic Syndrome (HUS), characterized by microangiopathic hemolytic anemia (fragmented RBCs/schistocytes, low haptoglobin), thrombocytopenia, and acute kidney injury with normal coagulation studies (PT/aPTT)."
+    },
+    {
+      "id": "6th-stage-exam1-ped-033",
+      "origin": "6th Stage Exam 1",
+      "tags": [
+        "6th Stage Exam 1",
+        "Nephrology",
+        "Hematuria",
+        "Dr. Ali Althabhawi"
+      ],
+      "stem": "Which of the following substances causes red/dark urine that tests POSITIVE for heme (blood) on a urine dipstick?",
+      "choices": [
+        "Homogentisic acid",
+        "Myoglobin",
+        "Methemoglobin",
+        "Porphyrins",
+        "Urates"
+      ],
+      "answer": 1,
+      "explanation": "The urine dipstick detects the peroxidase activity of heme, so intact RBCs, free hemoglobin, and myoglobin all produce a heme-positive dipstick reaction, whereas porphyrins, urates, and homogentisic acid are heme-negative."
+    },
+    {
+      "id": "6th-stage-exam1-ped-034",
+      "origin": "6th Stage Exam 1",
+      "tags": [
+        "6th Stage Exam 1",
+        "Nephrology",
+        "Proteinuria",
+        "Dr. Ali Althabhawi"
+      ],
+      "stem": "Which of the following is the MOST appropriate initial treatment to induce remission and reduce proteinuria in a child with minimal change nephrotic syndrome?",
+      "choices": [
+        "Strict dietary protein restriction",
+        "Lipid-lowering agent (statin)",
+        "Angiotensin-converting enzyme (ACE) inhibitor",
+        "Loop diuretics",
+        "Oral prednisolone"
+      ],
+      "answer": 4,
+      "explanation": "Oral corticosteroids (prednisolone 60 mg/m2/day or 2 mg/kg/day) are the first-line definitive therapy for minimal change nephrotic syndrome, inducing remission in >90% of children."
+    },
+    {
+      "id": "6th-stage-exam1-ped-035",
+      "origin": "6th Stage Exam 1",
+      "tags": [
+        "6th Stage Exam 1",
+        "Nephrology",
+        "Hematuria",
+        "Dr. Ali Althabhawi"
+      ],
+      "stem": "A 13-year-old boy presents with progressive hematuria and proteinuria. His older brother is on regular hemodialysis, wears glasses for an ocular abnormality, and has bilateral sensorineural hearing loss. Which of the following ophthalmological findings is pathognomonic for their condition?",
+      "choices": [
+        "Macular flecks",
+        "Recurrent corneal erosions",
+        "Anterior lenticonus",
+        "Optic nerve atrophy",
+        "Retinitis pigmentosa"
+      ],
+      "answer": 2,
+      "explanation": "Hereditary nephritis progressing to ESRD with sensorineural deafness and ocular anomalies defines Alport syndrome (type IV collagen defect). Bilateral anterior lenticonus (conical protrusion of the anterior lens surface) is pathognomonic."
+    },
+    {
+      "id": "6th-stage-exam1-ped-036",
+      "origin": "6th Stage Exam 1",
+      "tags": [
+        "6th Stage Exam 1",
+        "Nephrology",
+        "Proteinuria",
+        "Dr. Ali Althabhawi"
+      ],
+      "stem": "Which of the following mechanisms directly predisposes children with nephrotic syndrome to venous thromboembolism?",
+      "choices": [
+        "Decreased platelet number",
+        "Urinary loss of antithrombin III",
+        "Hemodilution",
+        "Loss of fibrinogen",
+        "Reduced metabolism of vitamin K"
+      ],
+      "answer": 1,
+      "explanation": "Nephrotic syndrome creates a hypercoagulable state due to urinary loss of natural anticoagulants (especially antithrombin III, protein C, and protein S), increased hepatic synthesis of fibrinogen/procoagulants, thrombocytosis, and hemoconcentration."
+    },
+    {
+      "id": "6th-stage-exam1-ped-037",
+      "origin": "6th Stage Exam 1",
+      "tags": [
+        "6th Stage Exam 1",
+        "Nephrology",
+        "Hematuria",
+        "Dr. Ali Althabhawi"
+      ],
+      "stem": "A 7-year-old boy presents with sudden-onset gross hematuria and periorbital edema. Blood pressure is 130/90 mmHg. Investigations reveal blood urea 160 mg/dL, low serum C3 level, and urinalysis showing RBC casts. He has a recent history of acute tonsillitis treated with penicillin for 10 days. What is the MOST likely diagnosis?",
+      "choices": [
+        "IgA nephropathy",
+        "Alport syndrome",
+        "Essential mixed cryoglobulinemia",
+        "Post-infectious (post-streptococcal) glomerulonephritis",
+        "Membranoproliferative glomerulonephritis"
+      ],
+      "answer": 3,
+      "explanation": "Acute nephritic syndrome (gross hematuria, RBC casts, edema, hypertension, azotemia) with low serum C3 developing 1–2 weeks after streptococcal pharyngitis/tonsillitis is classic for acute post-streptococcal glomerulonephritis (PSGN)."
+    },
+    {
+      "id": "6th-stage-exam1-ped-038",
+      "origin": "6th Stage Exam 1",
+      "tags": [
+        "6th Stage Exam 1",
+        "Nephrology",
+        "UTI & VUR",
+        "Dr. Ali Althabhawi"
+      ],
+      "stem": "What is the MOST common viral pathogen causing acute hemorrhagic cystitis in children?",
+      "choices": [
+        "Parainfluenza virus",
+        "Adenovirus",
+        "Parvovirus B19",
+        "Enterovirus",
+        "Rhinovirus"
+      ],
+      "answer": 1,
+      "explanation": "Adenovirus (particularly serotypes 11 and 21) is the most common cause of viral acute hemorrhagic cystitis in children."
+    },
+    {
+      "id": "6th-stage-exam1-ped-039",
+      "origin": "6th Stage Exam 1",
+      "tags": [
+        "6th Stage Exam 1",
+        "Nephrology",
+        "UTI & VUR",
+        "Dr. Ali Althabhawi"
+      ],
+      "stem": "In infants and young children, which of the following may be the ONLY clinical manifestation of acute pyelonephritis?",
+      "choices": [
+        "Flank pain",
+        "Fever",
+        "Malaise",
+        "Rigors",
+        "Vomiting"
+      ],
+      "answer": 1,
+      "explanation": "Unexplained fever without an obvious focus is frequently the sole presenting sign of acute pyelonephritis (febrile UTI) in infants and young children."
+    },
+    {
+      "id": "6th-stage-exam1-ped-040",
+      "origin": "6th Stage Exam 1",
+      "tags": [
+        "6th Stage Exam 1",
+        "Nephrology",
+        "UTI & VUR",
+        "Dr. Ali Althabhawi"
+      ],
+      "stem": "A 10-year-old girl presents with loin pain and hematuria. Urine dipstick demonstrates blood ++++, nitrites positive, leukocyte esterase +++, and protein ++, and urine culture grows Proteus mirabilis. KUB radiograph demonstrates a staghorn calculus in the left renal pelvis. What is the MOST likely composition of this stone?",
+      "choices": [
+        "Calcium oxalate",
+        "Xanthine",
+        "Cystine",
+        "Struvite (magnesium ammonium phosphate)",
+        "Uric acid (urate)"
+      ],
+      "answer": 3,
+      "explanation": "Urease-producing bacteria (classically Proteus mirabilis) split urea into ammonia, alkalinizing the urine and precipitating magnesium ammonium phosphate (struvite) stones, which characteristically form staghorn calculi."
+    },
+    {
+      "id": "6th-stage-exam1-ped-041",
+      "origin": "6th Stage Exam 1",
+      "tags": [
+        "6th Stage Exam 1",
+        "Nephrology",
+        "Proteinuria",
+        "Dr. Ali Althabhawi"
+      ],
+      "stem": "An 8-year-old boy with steroid-dependent nephrotic syndrome presents to the emergency department with fever and abdominal pain. Examination reveals moderate ascites and diffuse abdominal tenderness; paracentesis shows a peritoneal fluid leukocyte count of 350 cells/µL. Which of the following is the MOST likely microorganism isolated from the ascitic fluid?",
+      "choices": [
+        "Streptococcus viridans",
+        "Staphylococcus epidermidis",
+        "Escherichia coli",
+        "Streptococcus pneumoniae",
+        "Enterococcus species"
+      ],
+      "answer": 3,
+      "explanation": "Spontaneous bacterial peritonitis (SBP) is a classic infectious complication of nephrotic syndrome (due to urinary loss of IgG and complement factors B/D), and Streptococcus pneumoniae is the most common causative organism in children."
+    },
+    {
+      "id": "6th-stage-exam1-ped-042",
+      "origin": "6th Stage Exam 1",
+      "tags": [
+        "6th Stage Exam 1",
+        "Immunization 2 (Individual Vaccines)",
+        "Dr. Qusay Nasser"
+      ],
+      "stem": "Which of the following is a true CONTRAINDICATION (or reason to defer) administration of the live attenuated measles (MMR) vaccine?",
+      "choices": [
+        "History of egg allergy",
+        "History of allergy to chickens or feathers",
+        "Mild upper respiratory tract infection",
+        "High-dose IVIG given 3 months ago for the treatment of Kawasaki disease",
+        "Daily oral prednisolone 2 mg/kg for less than 1 week"
+      ],
+      "answer": 3,
+      "explanation": "High-dose IVIG (2 g/kg used for Kawasaki disease) contains passively transferred anti-measles antibodies that neutralize the live vaccine virus; MMR must be deferred for 11 months after Kawasaki IVIG therapy. Egg allergy, mild URI, and short-course (<14 days) steroids are NOT contraindications to MMR. (Note: The original student checkmark on A was incorrect per Dr. Qusay's Immunization lecture.)"
+    },
+    {
+      "id": "6th-stage-exam1-ped-043",
+      "origin": "6th Stage Exam 1",
+      "tags": [
+        "6th Stage Exam 1",
+        "Hematology",
+        "SCA, Thalassemia & Hereditary Spherocytosis",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "Which of the following conditions is inherited as an autosomal dominant disorder?",
+      "choices": [
+        "Red-green color blindness",
+        "Galactosemia",
+        "Congenital adrenal hyperplasia",
+        "Hereditary spherocytosis",
+        "Cystic fibrosis"
+      ],
+      "answer": 3,
+      "explanation": "Hereditary spherocytosis is inherited in an autosomal dominant pattern in ~75% of cases. Galactosemia, CAH, and cystic fibrosis are autosomal recessive, while color blindness is X-linked recessive."
+    }
+  ]
+}
