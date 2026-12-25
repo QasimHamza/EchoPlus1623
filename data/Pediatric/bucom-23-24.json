@@ -1,0 +1,722 @@
+{
+  "id": "bucom-23-24",
+  "subject": "pediatrics",
+  "subtopic": "BUCOM 23 & 24 (2019–2021)",
+  "title": "BUCOM 23 & 24 (2019–2021)",
+  "description": "35 course-relevant Paediatrics MCQs from BUCOM 23 & 24 (2019–2021) with verified answer keys, explanations, and course tags.",
+  "tags": [
+    "BUCOM 23 & 24 (2019–2021)",
+    "Paediatrics",
+    "Past Paper"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-25T09:58:00Z",
+  "questions": [
+    {
+      "id": "bucom23-24-ped-001",
+      "origin": "BUCOM 23 & 24 (2019–2021) / 5th Stage 2020 C2",
+      "tags": [
+        "BUCOM 23 & 24 (2019–2021)",
+        "5th Stage 2020 C2",
+        "Growth Assessment",
+        "Dr. Qusay Nasser"
+      ],
+      "stem": "Dwarfism (severe short stature) is clinically defined as a standing height below:",
+      "choices": [
+        "1 SD from the mean height for sex and chronological age",
+        "2 SD from the mean height for sex and chronological age",
+        "3 SD from the mean height for sex and chronological age",
+        "4 SD from the mean height for sex and chronological age",
+        "5 SD from the mean height for sex and chronological age"
+      ],
+      "answer": 2,
+      "explanation": "While short stature is defined as height >2 SD below the mean, dwarfism (severe short stature) is defined as height >3 SD below the mean for sex and chronological age."
+    },
+    {
+      "id": "bucom23-24-ped-002",
+      "origin": "BUCOM 23 & 24 (2019–2021) / 5th Stage 2020 C2",
+      "tags": [
+        "BUCOM 23 & 24 (2019–2021)",
+        "5th Stage 2020 C2",
+        "Growth Assessment",
+        "Dr. Qusay Nasser"
+      ],
+      "stem": "Short stature with an appropriate bone age (bone age equal to chronological age) is most characteristically seen in:",
+      "choices": [
+        "Constitutional delay of growth and puberty",
+        "Familial (genetic) short stature",
+        "Endocrine causes (e.g., hypothyroidism, GH deficiency)",
+        "Malnutrition",
+        "Chronic systemic diseases"
+      ],
+      "answer": 1,
+      "explanation": "In familial short stature, growth velocity is normal and bone age matches chronological age (BA = CA). In constitutional delay, endocrine disorders, malnutrition, and chronic disease, bone age is delayed (BA < CA)."
+    },
+    {
+      "id": "bucom23-24-ped-003",
+      "origin": "BUCOM 23 & 24 (2019–2021) / 5th Stage 2020 C2",
+      "tags": [
+        "BUCOM 23 & 24 (2019–2021)",
+        "5th Stage 2020 C2",
+        "Nephrology",
+        "Proteinuria",
+        "Dr. Ali Althabhawi"
+      ],
+      "stem": "Indications for renal biopsy in a child with nephrotic syndrome include all of the following EXCEPT:",
+      "choices": [
+        "Gross hematuria",
+        "Hypertension",
+        "Renal insufficiency",
+        "Hypercomplementemia",
+        "Age < 1 year or > 12 years"
+      ],
+      "answer": 3,
+      "explanation": "Hypocomplementemia (low C3/C4), not hypercomplementemia, is an indication for renal biopsy in nephrotic syndrome, alongside gross hematuria, hypertension, renal insufficiency, steroid resistance, and atypical age (<1 or >12 years)."
+    },
+    {
+      "id": "bucom23-24-ped-004",
+      "origin": "BUCOM 23 & 24 (2019–2021) / 5th Stage 2020 C2",
+      "tags": [
+        "BUCOM 23 & 24 (2019–2021)",
+        "5th Stage 2020 C2",
+        "Nephrology",
+        "Acute Kidney Injury (AKI)",
+        "Dr. Ali Althabhawi"
+      ],
+      "stem": "Which of the following is a common electrolyte complication of acute kidney injury (AKI) in children?",
+      "choices": [
+        "Hyponatremia",
+        "Hypercalcemia",
+        "Hypophosphatemia",
+        "Hypomagnesemia",
+        "Hypouricemia"
+      ],
+      "answer": 0,
+      "explanation": "AKI commonly causes dilutional hyponatremia, hyperkalemia, hyperphosphatemia, hypocalcemia, hypermagnesemia, and hyperuricemia."
+    },
+    {
+      "id": "bucom23-24-ped-005",
+      "origin": "BUCOM 23 & 24 (2019–2021) / 5th Stage 2020 C2",
+      "tags": [
+        "BUCOM 23 & 24 (2019–2021)",
+        "5th Stage 2020 C2",
+        "Nephrology",
+        "Hematuria",
+        "Dr. Ali Althabhawi"
+      ],
+      "stem": "A 4-year-old boy presents to the emergency department with a chief complaint of pallor. He was well until 1 week ago when he developed bloody diarrhea that resolved with oral antibiotics. He is afebrile with a blood pressure of 150/100 mmHg and a heart rate of 130 beats/min. He is alert, fundoscopic examination is normal, and examination is significant for pallor. Which test is most likely to reveal the diagnosis?",
+      "choices": [
+        "Complete blood count and blood film",
+        "Stool culture",
+        "CT scan of the head",
+        "Renal ultrasound",
+        "Urine myoglobin levels"
+      ],
+      "answer": 0,
+      "explanation": "This child has classic Hemolytic Uremic Syndrome (HUS) following bloody diarrhea. A CBC and peripheral blood film will immediately demonstrate microangiopathic hemolytic anemia (schistocytes/helmet cells) and thrombocytopenia."
+    },
+    {
+      "id": "bucom23-24-ped-006",
+      "origin": "BUCOM 23 & 24 (2019–2021) / 5th Stage 2020 C2",
+      "tags": [
+        "BUCOM 23 & 24 (2019–2021)",
+        "5th Stage 2020 C2",
+        "Nephrology",
+        "UTI & VUR",
+        "Dr. Ali Althabhawi"
+      ],
+      "stem": "Atypical features of urinary tract infection (UTI) in children include all of the following EXCEPT:",
+      "choices": [
+        "Failure to respond within 48 hours of appropriate antibiotics",
+        "Poor urine flow",
+        "Abdominal, flank, or suprapubic mass",
+        "Non-E. coli pathogen",
+        "Elevated blood urea level"
+      ],
+      "answer": 4,
+      "explanation": "Atypical UTI criteria include serious illness, poor urine flow, abdominal/bladder mass, raised serum creatinine, septicemia, failure to respond to antibiotics within 48 hours, and infection with non-E. coli organisms. An isolated elevated urea level is not a defining criterion."
+    },
+    {
+      "id": "bucom23-24-ped-007",
+      "origin": "BUCOM 23 & 24 (2019–2021) / 5th Stage 2020 C2",
+      "tags": [
+        "BUCOM 23 & 24 (2019–2021)",
+        "5th Stage 2020 C2",
+        "Nephrology",
+        "Hematuria",
+        "Dr. Ali Althabhawi"
+      ],
+      "stem": "Which of the following statements accurately characterizes Immunoglobulin A (IgA) Nephropathy (Berger Nephropathy) in children?",
+      "choices": [
+        "It is seen more often in female than in male patients",
+        "A majority of pediatric patients present solely with asymptomatic microscopic hematuria",
+        "Hematuria typically occurs 1–2 weeks after the onset of an upper respiratory infection",
+        "Serum C3 levels are characteristically elevated",
+        "Serum IgA levels are normal in approximately 85% of pediatric patients"
+      ],
+      "answer": 4,
+      "explanation": "Serum IgA is elevated in only ~15% of children with IgA nephropathy (meaning it is normal in ~85%). It is more common in males, typically presents with synpharyngitic gross hematuria within 1–2 DAYS (not weeks) of a URI, and has normal serum C3."
+    },
+    {
+      "id": "bucom23-24-ped-008",
+      "origin": "BUCOM 23 & 24 (2019–2021) / 5th Stage 2020 C2",
+      "tags": [
+        "BUCOM 23 & 24 (2019–2021)",
+        "5th Stage 2020 C2",
+        "Solid Tumors (Neuroblastoma & Wilms Tumor)",
+        "Dr. Qusay Nasser"
+      ],
+      "stem": "Neuroblastoma can be associated with paraneoplastic syndromes. All of the following are paraneoplastic features of neuroblastoma EXCEPT:",
+      "choices": [
+        "Uncontrollable jerking eye and body movements (opsoclonus-myoclonus)",
+        "Cerebellar ataxia and poor coordination",
+        "Increased sweating and hypertension (catecholamine excess)",
+        "Unilateral ptosis, miosis, and anhidrosis (Horner syndrome)",
+        "Profound secretory diarrhea (VIP secretion)"
+      ],
+      "answer": 3,
+      "explanation": "Horner syndrome (ptosis, miosis, anhidrosis) is caused by direct local mass compression of the cervical/upper thoracic sympathetic chain, whereas opsoclonus-myoclonus-ataxia, catecholamine-induced hypertension/sweating, and VIP-mediated secretory diarrhea are paraneoplastic/humoral syndromes."
+    },
+    {
+      "id": "bucom23-24-ped-009",
+      "origin": "BUCOM 23 & 24 (2019–2021) / 5th Stage 2020 C2",
+      "tags": [
+        "BUCOM 23 & 24 (2019–2021)",
+        "5th Stage 2020 C2",
+        "Solid Tumors (Neuroblastoma & Wilms Tumor)",
+        "Dr. Qusay Nasser"
+      ],
+      "stem": "A 2-year-old boy has an asymptomatic right flank mass discovered incidentally by his mother while bathing, and Wilms tumor is suspected. Which of the following is the LEAST likely investigation to be performed initially?",
+      "choices": [
+        "Plain abdominal radiography",
+        "Computerized tomography (CT) scan of the abdomen",
+        "CT scan of the chest",
+        "Biopsy of the mass",
+        "Ultrasonography with Doppler imaging of the abdominal blood vessels"
+      ],
+      "answer": 3,
+      "explanation": "Routine preoperative biopsy of a suspected Wilms tumor is avoided because it risks tumor rupture and peritoneal spillage, which automatically upstages the tumor and necessitates more aggressive chemotherapy/radiation."
+    },
+    {
+      "id": "bucom23-24-ped-010",
+      "origin": "BUCOM 23 & 24 (2019–2021) / 5th Stage 2020 C2",
+      "tags": [
+        "BUCOM 23 & 24 (2019–2021)",
+        "5th Stage 2020 C2",
+        "Hematology & Oncology",
+        "Leukemia (ALL & AML)",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "Metabolic derangements secondary to tumor lysis syndrome commonly encountered after starting chemotherapy in children with malignancy include all of the following EXCEPT:",
+      "choices": [
+        "Hyperuricemia",
+        "Hypernatremia",
+        "Hyperkalemia",
+        "Hyperphosphatemia",
+        "Hypocalcemia"
+      ],
+      "answer": 1,
+      "explanation": "Tumor lysis syndrome causes hyperuricemia, hyperkalemia, hyperphosphatemia, and secondary hypocalcemia. Hypernatremia is not a feature of TLS."
+    },
+    {
+      "id": "bucom23-24-ped-011",
+      "origin": "BUCOM 23 & 24 (2019–2021)",
+      "tags": [
+        "BUCOM 23 & 24 (2019–2021)",
+        "Hematology",
+        "Thalassemia",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "Which of the following statements is NOT true regarding beta-thalassemia?",
+      "choices": [
+        "Anemia commonly occurs before 6 months of age",
+        "Anemia is caused by both hemolysis and ineffective erythropoiesis",
+        "It is associated with an inappropriately modest reticulocyte count (usually not more than 8%)",
+        "Iron chelation therapy is initiated when serum ferritin exceeds 1000 ng/mL in thalassemia major",
+        "HbF is typically less than 50% in beta-thalassemia intermedia"
+      ],
+      "answer": 0,
+      "explanation": "In beta-thalassemia major, infants are protected during the first 6 months of life by high fetal hemoglobin (HbF) levels; clinical anemia typically manifests AFTER 6 months of age."
+    },
+    {
+      "id": "bucom23-24-ped-012",
+      "origin": "BUCOM 23 & 24 (2019–2021)",
+      "tags": [
+        "BUCOM 23 & 24 (2019–2021)",
+        "Hematology",
+        "SCA, Thalassemia & Hereditary Spherocytosis",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "Which of the following is NOT a recognized clinical risk factor for bacteremia in a febrile child with sickle cell anemia?",
+      "choices": [
+        "WBC count greater than 30,000/mm3",
+        "Dehydration",
+        "Hemoglobin between 5 and 8 g/dL",
+        "Severe pain",
+        "Hypotension"
+      ],
+      "answer": 3,
+      "explanation": "WBC >30,000/mm3, dehydration, hypotension, and low hemoglobin are established high-risk indicators for invasive bacterial infection/sepsis in febrile sickle cell patients, whereas isolated severe pain typically reflects a vaso-occlusive crisis."
+    },
+    {
+      "id": "bucom23-24-ped-013",
+      "origin": "BUCOM 23 & 24 (2019–2021)",
+      "tags": [
+        "BUCOM 23 & 24 (2019–2021)",
+        "Hematology",
+        "IDA & Hemolytic Anemia",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "Which of the following statements is NOT true regarding iron deficiency anemia (IDA) in children?",
+      "choices": [
+        "It is associated with low serum ferritin and increased total iron-binding capacity (TIBC)",
+        "It is characteristically associated with a normal platelet count",
+        "It is a microcytic, hypochromic anemia",
+        "Mood and irritability improve within the first 24 hours of starting iron therapy",
+        "Packed red blood cell transfusion is considered if hemoglobin is less than 4 g/dL"
+      ],
+      "answer": 1,
+      "explanation": "Iron deficiency anemia is classically associated with reactive thrombocytosis (elevated platelet count), not strictly a normal platelet count. Replacement of intracellular iron enzymes improves irritability/mood within 12–24 hours of starting iron."
+    },
+    {
+      "id": "bucom23-24-ped-014",
+      "origin": "BUCOM 23 & 24 (2019–2021)",
+      "tags": [
+        "BUCOM 23 & 24 (2019–2021)",
+        "Hematology",
+        "Anemias & Approach",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "A 4-month-old infant presents with a 4-week history of progressive pallor and tiredness without fever or rash. Family history is negative. On examination, he has pallor without jaundice or organomegaly; temperature is 37°C and heart rate is 135 beats/min. Investigations show Hb 5.5 g/dL, reticulocyte count 0.3%, WBC 10,000/mm3, and platelet count 120,000/mm3. What is the most likely diagnosis?",
+      "choices": [
+        "Transient erythroblastopenia of childhood (TEC)",
+        "Alpha-thalassemia",
+        "Fanconi anemia",
+        "Pure red cell aplasia (Diamond-Blackfan anemia)",
+        "Visceral leishmaniasis (Kala-azar)"
+      ],
+      "answer": 3,
+      "explanation": "Severe anemia with marked reticulocytopenia (0.3%) and preserved WBC/platelets presenting in early infancy (2–6 months) is classic for congenital pure red cell aplasia (Diamond-Blackfan anemia). TEC typically occurs in older children (>1 year)."
+    },
+    {
+      "id": "bucom23-24-ped-015",
+      "origin": "BUCOM 23 & 24 (2019–2021) / 5th Stage 2020 C2",
+      "tags": [
+        "BUCOM 23 & 24 (2019–2021)",
+        "5th Stage 2020 C2",
+        "Immunization 2 (Individual Vaccines)",
+        "Dr. Qusay Nasser"
+      ],
+      "stem": "In the post-exposure prophylaxis of measles, the measles vaccine is effective in preventing or modifying the disease if administered within:",
+      "choices": [
+        "72 hours of exposure",
+        "1 week of exposure",
+        "10 days of exposure",
+        "1 month of exposure",
+        "2 months of exposure"
+      ],
+      "answer": 0,
+      "explanation": "Live measles vaccine provides effective post-exposure prophylaxis if administered within 72 hours of exposure (immune globulin can be used up to 6 days post-exposure for high-risk individuals)."
+    },
+    {
+      "id": "bucom23-24-ped-016",
+      "origin": "BUCOM 23 & 24 (2019–2021) / 5th Stage 2020 C2",
+      "tags": [
+        "BUCOM 23 & 24 (2019–2021)",
+        "5th Stage 2020 C2",
+        "Immunization 1 (General & Iraqi Schedule)",
+        "Dr. Qusay Nasser"
+      ],
+      "stem": "According to the standard immunization schedule, the MMR (measles, mumps, rubella) vaccine is routinely given at:",
+      "choices": [
+        "2 months of age for the 1st dose and 6 months of age for the 2nd dose",
+        "6 months of age for the 1st dose and 12–15 months of age for the 2nd dose",
+        "9 months of age for the 1st dose and 15 months of age for the 2nd dose",
+        "12–15 months of age for the 1st dose and 4–6 years of age for the 2nd dose",
+        "18 months of age for the 1st dose and 4–6 years of age for the 2nd dose"
+      ],
+      "answer": 3,
+      "explanation": "The standard two-dose MMR vaccine schedule is administered at 12–15 months (1st dose) and 4–6 years of age (2nd dose)."
+    },
+    {
+      "id": "bucom23-24-ped-017",
+      "origin": "BUCOM 23 & 24 (2019–2021)",
+      "tags": [
+        "BUCOM 23 & 24 (2019–2021)",
+        "Respiratory",
+        "Bronchiolitis & Bronchiectasis",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "Which of the following statements is WRONG regarding acute viral bronchiolitis?",
+      "choices": [
+        "All patients younger than 6 months of age require hospital admission",
+        "Suctioning of nasal and oral secretions is an essential part of supportive treatment",
+        "Ribavirin aerosol may be considered in severe bronchiolitis with congenital heart disease or immunodeficiency",
+        "Profound dehydration is an important potential complication",
+        "Approximately 30% of infants with severe bronchiolitis may later develop asthma"
+      ],
+      "answer": 0,
+      "explanation": "Not all infants under 6 months with bronchiolitis require hospitalization; admission is guided by clinical severity (hypoxia, apnea, poor feeding, marked respiratory distress) or very young age (<2–3 months) and comorbidities."
+    },
+    {
+      "id": "bucom23-24-ped-018",
+      "origin": "BUCOM 23 & 24 (2019–2021)",
+      "tags": [
+        "BUCOM 23 & 24 (2019–2021)",
+        "Respiratory",
+        "Childhood Asthma",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "Which of the following statements is NOT true regarding bronchial asthma in children?",
+      "choices": [
+        "The prognosis in general is good in children",
+        "Respiratory syncytial virus and parainfluenza virus are common viral triggers in young children",
+        "Severe exacerbations can be associated with combined metabolic and respiratory acidosis",
+        "Insidious episodes are usually preceded by a viral upper respiratory infection",
+        "Extrinsic (allergic) asthma commonly occurs in the first 2 years of life"
+      ],
+      "answer": 4,
+      "explanation": "Wheezing in the first 2 years of life is predominantly non-allergic/virus-induced (intrinsic), whereas extrinsic (atopic/IgE-mediated) asthma typically manifests after 2–3 years of age."
+    },
+    {
+      "id": "bucom23-24-ped-019",
+      "origin": "BUCOM 23 & 24 (2019–2021)",
+      "tags": [
+        "BUCOM 23 & 24 (2019–2021)",
+        "Respiratory",
+        "Management of Asthma",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "A 3-year-old overactive boy playing with paint toys and pens develops sudden-onset shortness of breath worsening over a few hours, with difficulty walking and talking (speaking only in short phrases/partial sentences). He has a positive family history of asthma. On examination: temperature 37.3°C, pulse 140/min, BP 100/60 mmHg, respiratory rate 59 breaths/min. Chest examination reveals inspiratory and expiratory rhonchi, scattered crepitations, chest indrawing, and grunting. What is the diagnosis and severity?",
+      "choices": [
+        "Acute asthma with severe distress",
+        "Acute asthma with moderate distress",
+        "Chronic asthma with moderate distress",
+        "Acute asthma with mild distress",
+        "Foreign body aspiration with mild distress"
+      ],
+      "answer": 0,
+      "explanation": "Marked tachypnea (RR 59/min), tachycardia (HR 140/min), chest indrawing, grunting, and difficulty walking/talking indicate an acute asthma exacerbation with severe respiratory distress."
+    },
+    {
+      "id": "bucom23-24-ped-020",
+      "origin": "BUCOM 23 & 24 (2019–2021)",
+      "tags": [
+        "BUCOM 23 & 24 (2019–2021)",
+        "Respiratory",
+        "Upper Respiratory Tract Disorders",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "Which of the following statements regarding acute epiglottitis is WRONG?",
+      "choices": [
+        "The classic peak age is around 3.5 years (2–5 years)",
+        "Usually other members of the family are concurrently ill with a similar infection",
+        "A cherry-red, swollen epiglottis is seen on laryngoscopy",
+        "The \"thumb sign\" is a classic lateral neck X-ray finding",
+        "All patients require hospital admission"
+      ],
+      "answer": 1,
+      "explanation": "Acute epiglottitis is a sporadic, acute invasive bacterial infection (classically H. influenzae type b) and does not typically present as a concurrent household URI cluster."
+    },
+    {
+      "id": "bucom23-24-ped-021",
+      "origin": "BUCOM 23 & 24 (2019–2021)",
+      "tags": [
+        "BUCOM 23 & 24 (2019–2021)",
+        "Respiratory",
+        "Pleural Diseases",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "Which of the following statements regarding pediatric respiratory diseases is WRONG?",
+      "choices": [
+        "Staphylococcus aureus is a common cause of purulent pleural effusion (empyema)",
+        "Bacterial infection is most commonly associated with exudative/parapneumonic effusion",
+        "Subcutaneous emphysema is a diagnostic feature of congenital lobar emphysema",
+        "A WBC count of less than 5,000/mm3 is a poor prognostic sign in staphylococcal pneumonia",
+        "Recurrent croup commonly occurs in spasmodic croup"
+      ],
+      "answer": 2,
+      "explanation": "Subcutaneous emphysema results from air leaking into subcutaneous tissues (e.g., from pneumothorax or pneumomediastinum) and is NOT a diagnostic feature of congenital lobar emphysema (which is hyperinflation of a pulmonary lobe)."
+    },
+    {
+      "id": "bucom23-24-ped-022",
+      "origin": "BUCOM 23 & 24 (2019–2021)",
+      "tags": [
+        "BUCOM 23 & 24 (2019–2021)",
+        "Respiratory",
+        "Pleural Diseases",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "Which of the following statements is WRONG regarding pneumothorax in children?",
+      "choices": [
+        "Asthma is a common underlying cause of spontaneous secondary pneumothorax",
+        "It can produce severe irritability and respiratory distress in infancy",
+        "All patients require chest tube insertion",
+        "It may be associated with pleural effusion (pyopneumothorax) in staphylococcal pneumonia",
+        "It can shift the trachea to the opposite side if large/tension"
+      ],
+      "answer": 2,
+      "explanation": "Small, asymptomatic pneumothoraces do not require a chest tube and can be managed conservatively with close observation and supplemental oxygen."
+    },
+    {
+      "id": "bucom23-24-ped-023",
+      "origin": "BUCOM 23 & 24 (2019–2021)",
+      "tags": [
+        "BUCOM 23 & 24 (2019–2021)",
+        "Gastroenterology & Nutrition",
+        "Acute Diarrhea",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "Classic secretory diarrhea (\"rice-water\" stools) occurs in infection with:",
+      "choices": [
+        "Aeromonas",
+        "Salmonella",
+        "Shigella",
+        "Vibrio cholerae",
+        "Yersinia"
+      ],
+      "answer": 3,
+      "explanation": "Vibrio cholerae produces cholera toxin, which activates adenylate cyclase and increases intracellular cAMP in enterocytes, causing massive secretory diarrhea."
+    },
+    {
+      "id": "bucom23-24-ped-024",
+      "origin": "BUCOM 23 & 24 (2019–2021)",
+      "tags": [
+        "BUCOM 23 & 24 (2019–2021)",
+        "Gastroenterology & Nutrition",
+        "Acute Diarrhea",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "Which of the following enteropathogens requires a LARGE infectious inoculum to cause clinical disease?",
+      "choices": [
+        "Shigella dysenteriae",
+        "Rotavirus",
+        "Giardia lamblia",
+        "Vibrio cholerae",
+        "Entamoeba histolytica"
+      ],
+      "answer": 3,
+      "explanation": "Vibrio cholerae is acid-sensitive and requires a large inoculum (typically ≥10^8 organisms) to survive gastric acid and cause infection, whereas Rotavirus, Giardia, Entamoeba, and Shigella require very small inocula."
+    },
+    {
+      "id": "bucom23-24-ped-025",
+      "origin": "BUCOM 23 & 24 (2019–2021)",
+      "tags": [
+        "BUCOM 23 & 24 (2019–2021)",
+        "Gastroenterology & Nutrition",
+        "Chronic Diarrhea",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "Fecal elastase-1 is a sensitive, non-invasive test used to assess:",
+      "choices": [
+        "Fat malabsorption",
+        "Exocrine pancreatic function",
+        "Protein-losing enteropathy",
+        "Carbohydrate malabsorption",
+        "Gluten-sensitive enteropathy"
+      ],
+      "answer": 1,
+      "explanation": "Fecal elastase-1 is a pancreatic enzyme that is not degraded during intestinal transit; low levels are a sensitive and specific marker of exocrine pancreatic insufficiency (e.g., in cystic fibrosis)."
+    },
+    {
+      "id": "bucom23-24-ped-026",
+      "origin": "BUCOM 23 & 24 (2019–2021)",
+      "tags": [
+        "BUCOM 23 & 24 (2019–2021)",
+        "Gastroenterology & Nutrition",
+        "Chronic Diarrhea",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "On small intestinal biopsy, all of the following conditions can show shortened/blunted intestinal villi EXCEPT:",
+      "choices": [
+        "Cow's milk protein intolerance",
+        "Toddler's diarrhea (chronic nonspecific diarrhea)",
+        "Gluten-sensitive enteropathy (celiac disease)",
+        "Rotavirus enteritis",
+        "Kwashiorkor"
+      ],
+      "answer": 1,
+      "explanation": "Toddler's diarrhea is a benign functional gastrointestinal disorder with completely normal small intestinal mucosa and normal growth."
+    },
+    {
+      "id": "bucom23-24-ped-027",
+      "origin": "BUCOM 23 & 24 (2019–2021)",
+      "tags": [
+        "BUCOM 23 & 24 (2019–2021)",
+        "Gastroenterology & Nutrition",
+        "Chronic Diarrhea",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "An 18-month-old infant presents with a 3-month history of chronic diarrhea, abdominal distention, and failure to gain weight. On examination, temperature is 37.2°C, heart rate is 110/min, and he looks pale. General stool examination shows multiple fat droplets with no pus cells or RBCs, and blood film reveals microcytic hypochromic anemia. What is the most likely diagnosis?",
+      "choices": [
+        "Cystic fibrosis",
+        "Secondary lactase deficiency",
+        "Acrodermatitis enteropathica",
+        "Celiac disease",
+        "Toddler's diarrhea"
+      ],
+      "answer": 3,
+      "explanation": "Chronic diarrhea starting after weaning/gluten introduction, accompanied by abdominal distention, failure to thrive, steatorrhea (fat droplets), and iron deficiency anemia (microcytic hypochromic), is the classic presentation of celiac disease."
+    },
+    {
+      "id": "bucom23-24-ped-028",
+      "origin": "BUCOM 23 & 24 (2019–2021)",
+      "tags": [
+        "BUCOM 23 & 24 (2019–2021)",
+        "Gastroenterology & Nutrition",
+        "Malnutrition",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "In severe acute malnutrition (marasmus), subcutaneous fat loss and muscle wasting characteristically begin in the:",
+      "choices": [
+        "Arms",
+        "Deltoid muscles",
+        "Intercostal muscles",
+        "Face",
+        "Buttocks"
+      ],
+      "answer": 4,
+      "explanation": "In marasmus, wasting classically starts in the buttocks and inner thighs (\"baggy pants\" appearance), then progresses to the trunk and limbs, with the buccal fat pads of the face lost last."
+    },
+    {
+      "id": "bucom23-24-ped-029",
+      "origin": "BUCOM 23 & 24 (2019–2021)",
+      "tags": [
+        "BUCOM 23 & 24 (2019–2021)",
+        "Gastroenterology & Nutrition",
+        "Infant Feeding & Breastfeeding",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "Compared to cow's milk, mature human breast milk contains:",
+      "choices": [
+        "More whey protein than casein",
+        "More saturated than unsaturated fat",
+        "More vitamin K than cow's milk",
+        "More minerals than cow's milk",
+        "More calories than cow's milk"
+      ],
+      "answer": 0,
+      "explanation": "Human breast milk is whey-predominant (~60–70% whey to 30–40% casein), making it easier to digest than cow's milk (which is ~80% casein). Human milk has less vitamin K and fewer minerals than cow's milk."
+    },
+    {
+      "id": "bucom23-24-ped-030",
+      "origin": "BUCOM 23 & 24 (2019–2021)",
+      "tags": [
+        "BUCOM 23 & 24 (2019–2021)",
+        "Gastroenterology & Nutrition",
+        "Infant Feeding & Breastfeeding",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "Human breast milk has a protective effect against atopic eczema and food allergies primarily because it contains:",
+      "choices": [
+        "Lysozymes",
+        "Interferon",
+        "Lymphocytes",
+        "Secretory IgA",
+        "IgG"
+      ],
+      "answer": 3,
+      "explanation": "Secretory IgA in breast milk coats the infant's intestinal mucosa, blocking the absorption of foreign macromolecules and dietary allergens, thereby reducing the risk of atopic eczema."
+    },
+    {
+      "id": "bucom23-24-ped-031",
+      "origin": "BUCOM 23 & 24 (2019–2021)",
+      "tags": [
+        "BUCOM 23 & 24 (2019–2021)",
+        "Gastroenterology & Nutrition",
+        "Infant Feeding & Breastfeeding",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "Which of the following maternal medications is generally considered SAFE (not contraindicated) during breastfeeding?",
+      "choices": [
+        "Digoxin",
+        "Antineoplastic agents",
+        "Cascara (anthraquinone laxative)",
+        "Radioactive iodide / Tetracycline",
+        "Cimetidine"
+      ],
+      "answer": 0,
+      "explanation": "Digoxin is excreted in minimal amounts in breast milk and is safe for breastfeeding mothers. Antineoplastics, radioactive iodide, and certain laxatives/drugs are contraindicated or avoided."
+    },
+    {
+      "id": "bucom23-24-ped-032",
+      "origin": "BUCOM 23 & 24 (2019–2021)",
+      "tags": [
+        "BUCOM 23 & 24 (2019–2021)",
+        "Gastroenterology & Nutrition",
+        "Infant Feeding & Breastfeeding",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "Regarding breastfeeding, which of the following is a feature of a normal \"full\" breast (as opposed to an engorged breast)?",
+      "choices": [
+        "Edematous skin",
+        "Maternal fever",
+        "Milk flows easily",
+        "Tight, shiny skin",
+        "Severe pain"
+      ],
+      "answer": 2,
+      "explanation": "A full breast feels heavy and warm, but milk flows easily and there is no pain, edema, shiny skin, or fever (all of which indicate breast engorgement or mastitis)."
+    },
+    {
+      "id": "bucom23-24-ped-033",
+      "origin": "BUCOM 23 & 24 (2019–2021)",
+      "tags": [
+        "BUCOM 23 & 24 (2019–2021)",
+        "Gastroenterology & Nutrition",
+        "Infant Feeding & Breastfeeding",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "What is the approximate caloric content of 100 mL of mature human breast milk?",
+      "choices": [
+        "67 kcal",
+        "66 kcal",
+        "65 kcal",
+        "64 kcal",
+        "63 kcal"
+      ],
+      "answer": 0,
+      "explanation": "Mature human breast milk provides approximately 67 kcal per 100 mL (20 kcal/oz)."
+    },
+    {
+      "id": "bucom23-24-ped-034",
+      "origin": "BUCOM 23 & 24 (2019–2021)",
+      "tags": [
+        "BUCOM 23 & 24 (2019–2021)",
+        "Gastroenterology & Nutrition",
+        "Infant Feeding & Breastfeeding",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "Which of the following microorganisms is LEAST likely to be transmitted through the breast milk of an infected mother?",
+      "choices": [
+        "Salmonella typhi (typhoid bacilli)",
+        "Mycobacterium tuberculosis (tubercle bacilli)",
+        "Hepatitis B virus",
+        "Cytomegalovirus (CMV)",
+        "Beta-hemolytic streptococci"
+      ],
+      "answer": 1,
+      "explanation": "Mycobacterium tuberculosis is transmitted via respiratory droplets rather than breast milk (unless tuberculous mastitis is present), so expressed breast milk is safe."
+    },
+    {
+      "id": "bucom23-24-ped-035",
+      "origin": "BUCOM 23 & 24 (2019–2021)",
+      "tags": [
+        "BUCOM 23 & 24 (2019–2021)",
+        "Gastroenterology & Nutrition",
+        "Infant Feeding & Breastfeeding",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "All of the following are key features of proper positioning during breastfeeding EXCEPT:",
+      "choices": [
+        "The baby's abdomen is in contact with the mother's abdomen",
+        "The baby is held in an oblique/aligned position facing the breast",
+        "The baby's head and body are supported by the mother's forearm/elbow",
+        "The infant must be completely dry before latching",
+        "The breast is supported in a C-shaped hold"
+      ],
+      "answer": 3,
+      "explanation": "Proper breastfeeding positioning focuses on alignment (baby's head/body straight, abdomen-to-abdomen contact), head/body support, and C-hold breast support—not whether the infant is dry."
+    }
+  ]
+}
