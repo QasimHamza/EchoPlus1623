@@ -2578,6 +2578,61 @@
       return Object.entries(counts).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
     }
 
+    function normalizeStemKey(stem) {
+      return String(stem || "")
+        .toLowerCase()
+        .replace(/[^\w\s]/g, "")
+        .replace(/\s+/g, " ")
+        .trim();
+    }
+
+    function deduplicateQuestions(qs) {
+      const seen = new Map();
+      const unique = [];
+
+      for (const q of (qs || [])) {
+        const key = normalizeStemKey(q.stem);
+        if (!key) {
+          unique.push(q);
+          continue;
+        }
+        if (seen.has(key)) {
+          const existing = seen.get(key);
+          const mergedTags = new Set(existing.displayTags || []);
+          (q.displayTags || []).forEach(t => mergedTags.add(t));
+          existing.displayTags = [...mergedTags];
+          continue;
+        }
+        const clone = { ...q, displayTags: Array.isArray(q.displayTags) ? [...q.displayTags] : [] };
+        seen.set(key, clone);
+        unique.push(clone);
+      }
+      return unique;
+    }
+
+    function syncSolvedAcrossDuplicates(sourceQ, choiceIdx, isCorrect, ts) {
+      const targetKey = normalizeStemKey(sourceQ && sourceQ.stem);
+      if (!targetKey) return;
+      const chosenText = Array.isArray(sourceQ.choices) && sourceQ.choices[choiceIdx] != null
+        ? String(sourceQ.choices[choiceIdx]).trim().toLowerCase()
+        : "";
+
+      Object.values(BANK_CACHE).forEach(bank => {
+        if (!bank || !Array.isArray(bank.questions)) return;
+        bank.questions.filter(isValidMcq).forEach(otherQ => {
+          if (otherQ.id === sourceQ.id && bank.id === sourceQ.bankId) return;
+          if (normalizeStemKey(otherQ.stem) !== targetKey) return;
+          let mappedIdx = choiceIdx;
+          if (chosenText && Array.isArray(otherQ.choices)) {
+            const matchIdx = otherQ.choices.findIndex(c => String(c || "").trim().toLowerCase() === chosenText);
+            if (matchIdx !== -1) mappedIdx = matchIdx;
+            else if (isCorrect && Number.isFinite(otherQ.answer)) mappedIdx = otherQ.answer;
+          }
+          setCheckedEntry(bank.subject, bank.id, otherQ.id, mappedIdx, isCorrect, ts);
+        });
+      });
+    }
+
     /* ==========================================================================
        7. LIVE REAL-TIME CALCULATIONS AGAINST CURRENT MANIFEST
        ========================================================================== */
@@ -3724,7 +3779,10 @@
       if (!activeSession || !activeSession.questions.length) return;
       flushPendingNoteSave();
       const q = activeSession.questions[activeSession.idx];
-      setCheckedEntry(q.subject, q.bankId, q.id, choiceIdx, choiceIdx === q.answer, nowEpochSec());
+      const ts = nowEpochSec();
+      const isCorrect = choiceIdx === q.answer;
+      setCheckedEntry(q.subject, q.bankId, q.id, choiceIdx, isCorrect, ts);
+      syncSolvedAcrossDuplicates(q, choiceIdx, isCorrect, ts);
       saveState(true);
       renderCurrentView();
     }
@@ -3865,8 +3923,9 @@
           });
         });
       });
-      if (!qs.length) { showToast("No matching flagged MCQs found."); return; }
-      activeSession = { title: "Flagged MCQs Review", mode: "tutor", filter: "all", tagFilter: "all", allQuestions: qs, questions: qs, idx: 0, chunk: 0, submitted: false };
+      const uniqueQs = deduplicateQuestions(qs);
+      if (!uniqueQs.length) { showToast("No matching flagged MCQs found."); return; }
+      activeSession = { title: "Flagged MCQs Review", mode: "tutor", filter: "all", tagFilter: "all", allQuestions: uniqueQs, questions: uniqueQs, idx: 0, chunk: 0, submitted: false };
       navigateTo("player");
     }
 
@@ -3894,9 +3953,10 @@
           displayTags: getQuestionTags(q, bank.tags)
         }));
       });
-      if (!qs.length) { showToast("No MCQs available yet."); return; }
-      qs.sort(() => Math.random() - 0.5);
-      activeSession = { title: "Mixed Mock Exam", mode: "exam", filter: "all", tagFilter: "all", allQuestions: qs, questions: qs, idx: 0, chunk: 0, submitted: false };
+      const uniqueQs = deduplicateQuestions(qs);
+      if (!uniqueQs.length) { showToast("No MCQs available yet."); return; }
+      uniqueQs.sort(() => Math.random() - 0.5);
+      activeSession = { title: "Mixed Mock Exam", mode: "exam", filter: "all", tagFilter: "all", allQuestions: uniqueQs, questions: uniqueQs, idx: 0, chunk: 0, submitted: false };
       navigateTo("player");
     }
 
@@ -4133,6 +4193,7 @@
         });
       });
       closeCustomSessionModal();
+      qs = deduplicateQuestions(qs);
       if (!qs.length) { showToast("No MCQs match that filter yet!"); return; }
       if (limit > 0 && qs.length > limit) {
         qs.sort(() => Math.random() - 0.5);
@@ -4390,6 +4451,12 @@
     let subjectFilterDrawerOpen = false;
     let subjectTagSearchQuery = "";
     let subjectTagScanState = {};  // { [subjectId]: "idle" | "loading" | "done" }
+    let subjectTagSessionMode = "tutor"; // "tutor" | "exam"
+
+    function setSubjectTagSessionMode(mode) {
+      subjectTagSessionMode = mode === "exam" ? "exam" : "tutor";
+      if (currentRoute.view === "subject") renderCurrentView();
+    }
 
     function createEmptyTagSelection() {
       return { origins: new Set(), professors: new Set(), topics: new Set() };
@@ -4825,8 +4892,15 @@
           </div>
           <div class="player-drawer-section" style="margin-top:auto;padding-top:10px;border-top:1px solid var(--border-light);">
             ${matchSummaryHtml}
+            <div class="form-group" style="gap:4px;">
+              <label for="subjectTagModeSelect" class="player-drawer-label" style="margin:0;">Study Mode</label>
+              <select id="subjectTagModeSelect" class="form-control" style="padding:8px 10px;font-size:12.5px;" onchange="setSubjectTagSessionMode(this.value)">
+                <option value="tutor" ${subjectTagSessionMode === "tutor" ? "selected" : ""}>Tutor Mode (Instant Answers)</option>
+                <option value="exam" ${subjectTagSessionMode === "exam" ? "selected" : ""}>Exam Mode (Reveal After Submit)</option>
+              </select>
+            </div>
             <button type="button" class="btn btn-primary btn-sm" style="width:100%;" onclick="toggleSubjectFilterDrawer(false); startSubjectTagMock('${escSubj}')" ${selectedCount ? "" : "disabled"}>
-              Start Mock Exam${selectedCount ? ` (${selectedCount} filter${selectedCount === 1 ? "" : "s"})` : ""}
+              ${subjectTagSessionMode === "exam" ? "Start Mock Exam" : "Start Tutor Session"}${selectedCount ? ` (${selectedCount} filter${selectedCount === 1 ? "" : "s"})` : ""}
             </button>
             <button type="button" class="btn btn-danger btn-sm" style="width:100%;" onclick="toggleSubjectFilterDrawer(false); resetSubjectTagProgress('${escSubj}')" ${selectedCount ? "" : "disabled"}>
               Reset Progress (Selected Tags)
@@ -4861,16 +4935,19 @@
       const sel = getSubjectTagSelection(subjectId);
       const selCount = countSelectedTags(sel);
       if (!selCount) { showToast("Select at least one tag first."); return; }
-      showToast("Building mock exam for selected tags...");
-      const qs = await gatherMatchingSubjectQuestions(subjectId);
+      const mode = subjectTagSessionMode === "exam" ? "exam" : "tutor";
+      showToast(mode === "exam" ? "Building mock exam for selected tags..." : "Building tutor session for selected tags...");
+      let qs = await gatherMatchingSubjectQuestions(subjectId);
+      qs = deduplicateQuestions(qs);
       if (!qs.length) { showToast("No MCQs match those filters in this subject."); return; }
       qs.sort(() => Math.random() - 0.5);
       const subjName = getSubjectMeta(subjectId).name;
+      const modeLabel = mode === "exam" ? "Tag Mock" : "Tag Tutor";
       activeSession = {
-        title: `${subjName} · Tag Mock (${selCount} filter${selCount === 1 ? "" : "s"})`,
+        title: `${subjName} · ${modeLabel} (${selCount} filter${selCount === 1 ? "" : "s"})`,
         subjectId,
-        subtopicName: "Tag Mock",
-        mode: "exam",
+        subtopicName: modeLabel,
+        mode,
         filter: "all",
         tagSelection: createEmptyTagSelection(),
         tagSearch: "",
