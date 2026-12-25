@@ -1,0 +1,2884 @@
+{
+  "id": "ancient-collection-pre-2020",
+  "subject": "pediatrics",
+  "subtopic": "Ancient Collection (Pre-2020)",
+  "title": "Ancient Collection (Pre-2020)",
+  "description": "145 course-relevant Paediatrics MCQs from the Ancient Collection (Pre-2020) with verified answer keys, explanations, and course tags. Automatically chunked in navigator as 1–50, 51–100, and 101–145.",
+  "tags": [
+    "Ancient Collection (Pre-2020)",
+    "Paediatrics",
+    "Past Paper"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-25T10:13:00Z",
+  "questions": [
+    {
+      "id": "ancient-ped-001",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Respiratory",
+        "Upper Respiratory Tract Disorders",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "All of the following statements are true regarding acute epiglottitis in children EXCEPT:",
+      "choices": [
+        "Peak age of incidence is 3–5 years",
+        "The \"thumb sign\" is a classic lateral neck X-ray finding",
+        "It is associated with dysphagia and drooling",
+        "It is caused by influenza virus",
+        "All patients require hospital admission"
+      ],
+      "answer": 3,
+      "explanation": "Acute epiglottitis is a bacterial infection (classically Haemophilus influenzae type b, as well as S. pyogenes, S. pneumoniae, and S. aureus), not caused by influenza virus."
+    },
+    {
+      "id": "ancient-ped-002",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Respiratory",
+        "Pleural Diseases",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "All of the following statements are true regarding pneumothorax in children EXCEPT:",
+      "choices": [
+        "Asthma and staphylococcal pneumonia are important causes",
+        "All patients require chest tube insertion",
+        "Transillumination of the chest is important in infants for rapid diagnosis",
+        "Tension pneumothorax is characterized by circulatory collapse and an audible hiss upon decompression",
+        "Definitive treatment by chemical pleurodesis is indicated in recurrent pneumothorax and cystic fibrosis"
+      ],
+      "answer": 1,
+      "explanation": "Small, asymptomatic pneumothoraces can be managed conservatively with close observation and oxygen without inserting a chest tube."
+    },
+    {
+      "id": "ancient-ped-003",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Respiratory",
+        "Community Acquired Pneumonia",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "All of the following statements are true regarding pediatric pneumonia EXCEPT:",
+      "choices": [
+        "Bacterial causes account for approximately 10–30% of childhood pneumonia cases",
+        "Most viral pneumonias recover completely without sequelae",
+        "Staphylococcal pneumonia is a serious, rapidly progressive infection",
+        "Pneumonia in school-age children with a prominent cough is suggestive of Mycoplasma infection",
+        "Prophylactic antibiotics and corticosteroids are indicated on the first day after kerosene ingestion"
+      ],
+      "answer": 4,
+      "explanation": "Hydrocarbon (kerosene) aspiration causes chemical pneumonitis; routine prophylactic antibiotics and systemic corticosteroids are NOT indicated on day 1 unless secondary bacterial infection is proven."
+    },
+    {
+      "id": "ancient-ped-004",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Respiratory",
+        "Childhood Asthma",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "All of the following statements regarding pediatric respiratory diseases are true EXCEPT:",
+      "choices": [
+        "All patients with severe asthma require a routine chest X-ray",
+        "Bacterial tracheitis is usually preceded by viral croup",
+        "Pneumothorax is commonly unilateral, while bilateral pneumothorax is rare beyond the neonatal period",
+        "Bacterial pneumonia is the most common cause of pleural effusion in children",
+        "Stridor of laryngomalacia worsens with crying and supine positioning"
+      ],
+      "answer": 0,
+      "explanation": "Routine chest radiography is not required for all severe asthma exacerbations and is reserved for suspected complications (such as pneumothorax, atelectasis, or secondary pneumonia) or failure to respond to therapy."
+    },
+    {
+      "id": "ancient-ped-005",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Respiratory",
+        "Community Acquired Pneumonia",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "All of the following statements regarding pneumonia in children are true EXCEPT:",
+      "choices": [
+        "Most patients with viral pneumonia recover completely without sequelae",
+        "Rapid progression from bronchopneumonia to pleural effusion or pyopneumothorax suggests staphylococcal pneumonia",
+        "Pneumonia in school-age children with a prominent cough is always caused by Mycoplasma pneumoniae",
+        "Congenital lobar emphysema and tracheoesophageal fistula are anatomical disorders causing recurrent chest infections",
+        "Ninety percent of patients with aspiration pneumonia develop symptoms within 6 hours"
+      ],
+      "answer": 2,
+      "explanation": "Although Mycoplasma pneumoniae is a leading cause of pneumonia in school-age children, Streptococcus pneumoniae, Chlamydophila pneumoniae, and viruses also cause pneumonia in this age group, so it is not \"always\" Mycoplasma."
+    },
+    {
+      "id": "ancient-ped-006",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Respiratory",
+        "Upper Respiratory Tract Disorders",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "Regarding acute epiglottitis in children, all of the following statements are true EXCEPT:",
+      "choices": [
+        "The peak age of incidence is 3–5 years",
+        "It is usually associated with acute respiratory illness in other members of the family",
+        "It may be complicated by post-obstructive pulmonary edema",
+        "It is largely prevented by the Hib vaccine",
+        "The patient prefers an upright sitting (tripod) position"
+      ],
+      "answer": 1,
+      "explanation": "Unlike viral croup, acute epiglottitis is a sporadic invasive bacterial infection and is typically not associated with concurrent respiratory illness in other family members."
+    },
+    {
+      "id": "ancient-ped-007",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Respiratory",
+        "Bronchiolitis & Bronchiectasis",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "Regarding acute viral bronchiolitis in infants, all of the following statements are false EXCEPT:",
+      "choices": [
+        "Patients with congenital heart disease are less liable to develop complications",
+        "Only about 5% of affected infants require hospitalization",
+        "Amantadine is the specific antiviral therapy of choice",
+        "Approximately 70% of infants with a severe attack go on to develop asthma",
+        "Most patients obtain clear clinical benefit from routine bronchodilators"
+      ],
+      "answer": 1,
+      "explanation": "Most cases of bronchiolitis are mild and managed at home, with only a small fraction (~2–5%) requiring hospitalization; CHD increases mortality, amantadine is ineffective against RSV, and routine bronchodilators are not beneficial."
+    },
+    {
+      "id": "ancient-ped-008",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Respiratory",
+        "Pleural Diseases",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "Regarding pneumothorax in children, all of the following statements are true EXCEPT:",
+      "choices": [
+        "Transillumination of the chest in infancy helps in rapid bedside diagnosis",
+        "Circulatory collapse is a manifestation of tension pneumothorax",
+        "A chest tube is indicated if lung collapse is extensive or recurrent",
+        "Asthma and staphylococcal pneumonia are important underlying causes",
+        "It is commonly bilateral beyond the neonatal period"
+      ],
+      "answer": 4,
+      "explanation": "Pneumothorax in older infants and children is predominantly unilateral; bilateral pneumothorax is rare beyond the neonatal period."
+    },
+    {
+      "id": "ancient-ped-009",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Respiratory",
+        "Pleural Diseases",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "Regarding pleural effusion in children, all of the following statements are true EXCEPT:",
+      "choices": [
+        "Pleural fluid protein >3 g/dL and glucose <40 mg/dL indicate an exudative effusion",
+        "Bacterial pneumonia is the most common cause",
+        "Bronchopleural fistula and pyopneumothorax are important complications of empyema",
+        "Dry pleurisy may be seen during the course of an upper respiratory tract infection",
+        "A pleural friction rub is a persistent hallmark feature of a large serous effusion"
+      ],
+      "answer": 4,
+      "explanation": "A pleural friction rub is heard during dry (plastic) pleurisy and characteristically disappears once serous fluid accumulates and separates the visceral and parietal pleura."
+    },
+    {
+      "id": "ancient-ped-010",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Respiratory",
+        "Upper Respiratory Tract Disorders",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "All of the following statements regarding pediatric airway disorders are true EXCEPT:",
+      "choices": [
+        "Laryngomalacia is the most common cause of chronic airway obstruction in infants, while croup is the most common acute cause in toddlers",
+        "Dysphagia is associated with supraglottic obstruction, while barking cough is associated with subglottic obstruction",
+        "Insertion of a chest tube is indicated in pneumothorax if lung collapse is extensive or symptomatic",
+        "Up to 50% of infants with severe bronchiolitis may later develop recurrent wheezing/asthma",
+        "Stridor of laryngomalacia occurs during both inspiration and expiration, whereas subglottic stenosis produces inspiratory stridor only"
+      ],
+      "answer": 4,
+      "explanation": "Laryngomalacia (supraglottic) produces inspiratory stridor, whereas fixed subglottic narrowing (subglottic stenosis) produces biphasic (inspiratory and expiratory) stridor."
+    },
+    {
+      "id": "ancient-ped-011",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Respiratory",
+        "Pleural Diseases",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "All of the following statements are true EXCEPT:",
+      "choices": [
+        "Severe chest pain and irritability characteristically reflect the exact extent of collapse in moderate pneumothorax",
+        "Viral croup may be complicated by secondary bacterial tracheitis",
+        "Acute epiglottitis commonly occurs after 2–3 years of age",
+        "Acute bronchiolitis is caused by RSV in more than 50% of cases",
+        "Staphylococcal pneumonia most commonly occurs in the first year of life"
+      ],
+      "answer": 0,
+      "explanation": "In pneumothorax, the severity of chest pain does not directly correlate with the degree of lung collapse, and moderate pneumothorax often causes minimal displacement or mild symptoms."
+    },
+    {
+      "id": "ancient-ped-012",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Respiratory",
+        "Pleural Diseases",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "All of the following statements are true about pleural effusion in children EXCEPT:",
+      "choices": [
+        "Bacterial pneumonia is the most common cause",
+        "Any child with unexplained pleurisy and pneumonia should be screened for tuberculosis",
+        "Pyopneumothorax and bronchopleural fistula are complications of empyema",
+        "Specific gravity <1.015, protein <2.5 g/dL, and normal glucose suggest a serous (transudative) effusion",
+        "Drainage by chest tube is indicated in all patients with serous effusion"
+      ],
+      "answer": 4,
+      "explanation": "Uncomplicated serous (transudative) effusions resolve with treatment of the underlying disease and do not require routine chest tube drainage."
+    },
+    {
+      "id": "ancient-ped-013",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Respiratory",
+        "Upper Respiratory Tract Disorders",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "All of the following statements are true in the management of croup EXCEPT:",
+      "choices": [
+        "Most patients with mild spasmodic croup can be safely treated at home",
+        "Any patient with progressive stridor at rest requires hospital admission",
+        "Sedation is contraindicated because it may mask worsening hypoxia and depress respiration",
+        "Nebulized racemic epinephrine is an accepted treatment in moderate or severe croup",
+        "Direct laryngoscopy is routinely indicated in all children under 1 year of age during the first episode"
+      ],
+      "answer": 4,
+      "explanation": "Croup is a clinical diagnosis; laryngoscopy is reserved for atypical cases, infants under 4–6 months, or stridor persisting beyond 2 weeks—not routinely performed in all infants under 1 year."
+    },
+    {
+      "id": "ancient-ped-014",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Respiratory",
+        "Upper Respiratory Tract Disorders",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "All of the following statements regarding pediatric respiratory disorders are true EXCEPT:",
+      "choices": [
+        "More than 50% of bronchiolitis cases are caused by RSV",
+        "Up to 50% of infants with severe bronchiolitis may later develop asthma",
+        "Stridor due to laryngomalacia is typically loudest in the supine position and during feeding",
+        "Dysphagia is a hallmark feature suggestive of subglottic airway obstruction",
+        "Approximately 58% of aspirated airway foreign bodies lodge in the right main bronchus"
+      ],
+      "answer": 3,
+      "explanation": "Dysphagia and drooling are classic features of SUPRAGLOTTIC obstruction (such as epiglottitis or retropharyngeal abscess), not subglottic obstruction."
+    },
+    {
+      "id": "ancient-ped-015",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Respiratory",
+        "Pleural Diseases",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "A 4-year-old boy with known cystic fibrosis presents with cough. On chest examination, crepitations (crackles) are heard. All of the following could cause crepitations in this child EXCEPT:",
+      "choices": [
+        "Pneumonia",
+        "Cor pulmonale (right heart failure)",
+        "Bronchiectasis",
+        "Bronchiolitis",
+        "Pneumothorax"
+      ],
+      "answer": 4,
+      "explanation": "Pneumothorax produces diminished or absent breath sounds and hyperresonance to percussion rather than crepitations."
+    },
+    {
+      "id": "ancient-ped-016",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Respiratory",
+        "Upper Respiratory Tract Disorders",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "Viral croup (acute laryngotracheobronchitis) is characterized by all of the following EXCEPT:",
+      "choices": [
+        "Commonly occurs between 3 months and 5 years of age",
+        "Parainfluenza virus is the causative agent in ~75% of cases",
+        "The \"steeple sign\" is a classic neck X-ray finding",
+        "It has a progressive course preceded by an upper respiratory tract infection",
+        "Hospital admission is indicated in most patients"
+      ],
+      "answer": 4,
+      "explanation": "The vast majority of children with viral croup have mild disease and are managed effectively as outpatients without hospital admission."
+    },
+    {
+      "id": "ancient-ped-017",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Respiratory",
+        "Bronchiolitis & Bronchiectasis",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "All of the following statements are true regarding acute viral bronchiolitis EXCEPT:",
+      "choices": [
+        "Respiratory syncytial virus (RSV) is the causative agent in >50% of cases",
+        "WBC count is usually normal or shows mild lymphocytosis/lymphopenia",
+        "Risk of mortality is increased if associated with congenital heart disease",
+        "Systemic corticosteroids are strongly indicated in all patients",
+        "It commonly occurs in the first 2 years of life"
+      ],
+      "answer": 3,
+      "explanation": "Systemic and inhaled corticosteroids are NOT recommended in acute viral bronchiolitis because they do not reduce hospitalization rates or length of stay."
+    },
+    {
+      "id": "ancient-ped-018",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Respiratory",
+        "Pleural Diseases",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "Regarding pneumothorax in children, all of the following statements are true EXCEPT:",
+      "choices": [
+        "It occurs in up to ~5% of severe hospitalized asthma cases",
+        "Transillumination of the chest wall helps in rapid bedside diagnosis in infants",
+        "Chest tube drainage is indicated if collapse is large, symptomatic, or under tension",
+        "Chemical pleurodesis is indicated for recurrent pneumothorax or underlying cystic fibrosis/malignancy",
+        "Severe chest pain is always present in moderate pneumothorax"
+      ],
+      "answer": 4,
+      "explanation": "Moderate pneumothorax often causes little mediastinal displacement and few or no symptoms, and pain severity does not correlate directly with the extent of collapse."
+    },
+    {
+      "id": "ancient-ped-019",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Respiratory",
+        "Upper Respiratory Tract Disorders",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "All of the following statements regarding infectious croup are true EXCEPT:",
+      "choices": [
+        "Approximately 75% of cases are caused by parainfluenza virus",
+        "It commonly occurs between 3 months and 5 years of age with peak incidence in the 2nd year of life",
+        "The \"steeple sign\" is a classic anteroposterior neck X-ray finding",
+        "Bronchopneumonia is the most common complication",
+        "Antibiotics are not indicated for uncomplicated viral croup"
+      ],
+      "answer": 3,
+      "explanation": "Uncomplicated croup resolves within a week; when complications occur (~15%), extension to the middle ear (otitis media) or secondary bacterial tracheitis is typical rather than bronchopneumonia being the most common outcome."
+    },
+    {
+      "id": "ancient-ped-020",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Respiratory",
+        "Bronchiolitis & Bronchiectasis",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "All of the following statements are true regarding acute bronchiolitis EXCEPT:",
+      "choices": [
+        "It is usually preceded by an upper respiratory tract infection a few days before respiratory distress appears",
+        "Apnea may be more prominent than wheezing early in the course in very young infants (<2 months)",
+        "Up to 50% of infants with severe bronchiolitis may later develop recurrent wheezing or asthma",
+        "Young infants with hypoxia or feeding difficulty require hospital admission",
+        "The overall mortality rate is approximately 10–15%"
+      ],
+      "answer": 4,
+      "explanation": "The overall mortality rate of acute bronchiolitis is <1% in healthy infants, not 10–15%."
+    },
+    {
+      "id": "ancient-ped-021",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Respiratory",
+        "Community Acquired Pneumonia",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "All of the following statements are true regarding childhood pneumonia EXCEPT:",
+      "choices": [
+        "Approximately 45% of children admitted to hospital with pneumonia under 5 years have viral infections",
+        "The presence of lobar consolidation and pleural effusion strongly suggests bacterial infection",
+        "Uncomplicated bacterial pneumonia usually shows clinical response to antibiotics within 2–4 days",
+        "Drainage (chest tube/VATS) is indicated in purulent empyema",
+        "Over 50% of viral pneumonias have a coexisting bacterial pathogen"
+      ],
+      "answer": 4,
+      "explanation": "Viral-bacterial coinfection occurs in roughly 20–30% of pediatric community-acquired pneumonia cases, not >50%."
+    },
+    {
+      "id": "ancient-ped-022",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Respiratory",
+        "Community Acquired Pneumonia",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "All of the following are standard indications for hospital admission in a child with pneumonia EXCEPT:",
+      "choices": [
+        "Toxic appearance",
+        "Dehydration or inability to tolerate oral fluids",
+        "Family non-compliance or inability to ensure follow-up",
+        "Any child below one year of age regardless of mild clinical status",
+        "Failure to respond to outpatient oral antibiotic therapy"
+      ],
+      "answer": 3,
+      "explanation": "Mandatory age-based hospitalization for pneumonia applies to young infants (typically <3–6 months), not automatically all infants up to 1 year of age if the illness is mild and oxygen saturation is normal."
+    },
+    {
+      "id": "ancient-ped-023",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Respiratory",
+        "Community Acquired Pneumonia",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "All of the following are classic underlying causes of recurrent bacterial pneumonia in children EXCEPT:",
+      "choices": [
+        "Cystic fibrosis",
+        "Chronic granulomatous disease",
+        "Severe combined immunodeficiency (SCID)",
+        "Uncomplicated bronchial asthma",
+        "Retained airway foreign body or sickle cell disease"
+      ],
+      "answer": 3,
+      "explanation": "Cystic fibrosis, primary immunodeficiencies (CGD, SCID), sickle cell disease, and retained foreign bodies predispose to recurrent bacterial pneumonia, whereas asthma is primarily a cause of recurrent wheezing/atelectasis often misdiagnosed as pneumonia."
+    },
+    {
+      "id": "ancient-ped-024",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Respiratory",
+        "Upper Respiratory Tract Disorders",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "All of the following statements regarding pediatric respiratory conditions are true EXCEPT:",
+      "choices": [
+        "Approximately 30% of staphylococcal pneumonia cases occur in the first 3 months of life",
+        "Up to 70% of pneumonia cases between 9 and 18 years of age are caused by Mycoplasma pneumoniae",
+        "Stridor of laryngomalacia is increased by supine position and neck flexion, while diminished during quiet sleep",
+        "Up to 50% of infants with severe bronchiolitis may later develop asthma",
+        "Congenital lobar emphysema is most commonly located in the right upper lobe"
+      ],
+      "answer": 4,
+      "explanation": "Congenital lobar emphysema most commonly involves the LEFT upper lobe (~40–50%), followed by the right middle lobe—not the right upper lobe."
+    },
+    {
+      "id": "ancient-ped-025",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Respiratory",
+        "Community Acquired Pneumonia",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "All of the following statements regarding pediatric pneumonia are true EXCEPT:",
+      "choices": [
+        "The peak age of viral pneumonia is 2–3 years, whereas bronchiolitis peaks in the first year",
+        "Recurrent pneumonia can be caused by cystic fibrosis, sickle cell anemia, and airway foreign body",
+        "Abdominal pain can be associated with lower lobe pneumonia, while neck rigidity (meningismus) can occur with upper lobe pneumonia",
+        "Pleural effusion, lobar consolidation, and high fever suggest bacterial pneumonia",
+        "Complete clinical improvement in uncomplicated bacterial pneumonia routinely occurs within 24 hours (1 day)"
+      ],
+      "answer": 4,
+      "explanation": "Clinical improvement in uncomplicated bacterial pneumonia typically requires 48–72 hours (2–4 days) of appropriate antibiotic therapy."
+    },
+    {
+      "id": "ancient-ped-026",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Respiratory",
+        "Community Acquired Pneumonia",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "All of the following statements regarding pneumonia are true EXCEPT:",
+      "choices": [
+        "Neonatal pneumonia is commonly caused by Group B Streptococcus, Listeria monocytogenes, and E. coli",
+        "Empyema in infants is commonly caused by Staphylococcus aureus",
+        "Oral zinc supplementation may be used as adjunct therapy in severe pneumonia in malnourished children",
+        "More than 50% of viral pneumonias have a coexisting bacterial infection",
+        "Approximately 45% of children under 5 years admitted with pneumonia have viral infections"
+      ],
+      "answer": 3,
+      "explanation": "Coexisting bacterial infection occurs in roughly 20–30% of viral pneumonia cases, not more than 50%."
+    },
+    {
+      "id": "ancient-ped-027",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Respiratory",
+        "Bronchiolitis & Bronchiectasis",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "A 2-year-old boy with a history of chronic recurrent otitis media and sinusitis presents with 4 weeks of persistent wet cough and purulent sputum production. What is the most likely diagnosis?",
+      "choices": [
+        "Cystic fibrosis",
+        "Severe combined immunodeficiency",
+        "Bronchial asthma",
+        "Primary ciliary dyskinesia",
+        "Foreign body aspiration"
+      ],
+      "answer": 3,
+      "explanation": "The combination of chronic recurrent otitis media, rhinosinusitis, and chronic wet purulent cough (early bronchiectasis) from early childhood is classic for primary ciliary dyskinesia (Kartagener syndrome if accompanied by situs inversus)."
+    },
+    {
+      "id": "ancient-ped-028",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Respiratory",
+        "Upper Respiratory Tract Disorders",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "All of the following are recognized causes of stridor in a 2-year-old child EXCEPT:",
+      "choices": [
+        "Viral croup",
+        "Laryngomalacia",
+        "Airway foreign body",
+        "Bacterial tracheitis",
+        "Adenoid hypertrophy"
+      ],
+      "answer": 4,
+      "explanation": "Adenoid hypertrophy causes nasopharyngeal obstruction manifesting as mouth breathing, snoring, and low-pitched stertor—not laryngeal/tracheal stridor."
+    },
+    {
+      "id": "ancient-ped-029",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Respiratory",
+        "Pleural Diseases",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "All of the following statements regarding pneumothorax are true EXCEPT:",
+      "choices": [
+        "Asthma is an underlying cause in ~5% of pediatric spontaneous pneumothorax cases",
+        "Chemical pleurodesis is indicated if recurrent or caused by cystic fibrosis",
+        "Moderate pneumothorax often causes little mediastinal displacement with few or no symptoms",
+        "Severity of chest pain directly reflects the extent of lung collapse",
+        "Bilateral pneumothorax is rare beyond the neonatal period"
+      ],
+      "answer": 3,
+      "explanation": "The severity of chest pain in pneumothorax does NOT directly reflect the extent of lung collapse."
+    },
+    {
+      "id": "ancient-ped-030",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Respiratory",
+        "Pleural Diseases",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "All of the following statements regarding pleural effusion in children are true EXCEPT:",
+      "choices": [
+        "Bacterial pneumonia is the most common cause",
+        "Specific gravity <1.015 and protein <2.5 g/dL with a low cell count indicate a serous (transudative) effusion",
+        "A pleural friction rub appears only in the early (dry) stage",
+        "Purulent effusion (empyema) rarely appears during infancy",
+        "Chest tube drainage is indicated in patients with purulent effusion (empyema)"
+      ],
+      "answer": 3,
+      "explanation": "Purulent pleural effusion (empyema), especially secondary to Staphylococcus aureus pneumonia, is actually most common in infants and young children—not rare during infancy."
+    },
+    {
+      "id": "ancient-ped-031",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Respiratory",
+        "Management of Asthma",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "All of the following statements regarding chronic childhood asthma management are true EXCEPT:",
+      "choices": [
+        "Daytime symptoms >2 days/week (3–6/week) and nighttime awakenings 3–4 times/month indicate mild persistent asthma",
+        "Leukotriene receptor antagonists (e.g., montelukast) are an alternative controller in mild persistent asthma",
+        "Low-to-medium dose inhaled corticosteroids are used in persistent asthma",
+        "Exercise-induced bronchospasm is prevented by pre-exercise inhaled albuterol (salbutamol)",
+        "Daily inhaled corticosteroids are routinely indicated in mild intermittent asthma"
+      ],
+      "answer": 4,
+      "explanation": "Mild intermittent asthma is managed with as-needed short-acting beta-agonists (SABA) alone and does not require daily controller corticosteroid therapy."
+    },
+    {
+      "id": "ancient-ped-032",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Behavioral Disturbances (Autism, ADHD, Enuresis)",
+        "Dr. Qusay Nasser"
+      ],
+      "stem": "All of the following statements regarding Autism Spectrum Disorder (ASD) are true EXCEPT:",
+      "choices": [
+        "It is the most common pervasive neurodevelopmental disorder in children",
+        "It may be associated with genetic conditions such as tuberous sclerosis",
+        "Symptoms usually develop after the age of 36 months",
+        "It has no causal association with administration of the MMR vaccine",
+        "Lack of joint attention and delayed response to name are characteristic early signs"
+      ],
+      "answer": 2,
+      "explanation": "By diagnostic criteria, symptoms of autism spectrum disorder begin in the early developmental period, typically BEFORE 36 months (3 years) of age."
+    },
+    {
+      "id": "ancient-ped-033",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Behavioral Disturbances (Autism, ADHD, Enuresis)",
+        "Dr. Qusay Nasser"
+      ],
+      "stem": "All of the following statements regarding Attention-Deficit/Hyperactivity Disorder (ADHD) are true EXCEPT:",
+      "choices": [
+        "Prenatal maternal smoking is an associated risk factor",
+        "Psychodepressant drugs (e.g., methylphenidate) are widely used as first-line treatment",
+        "It is associated with dysregulation of dopamine and norepinephrine in frontostriatal pathways",
+        "Symptoms classically begin in childhood (before age 7–12 years)",
+        "Overt hyperactive behavior commonly decreases with advancing age into adolescence"
+      ],
+      "answer": 1,
+      "explanation": "Methylphenidate is a central nervous system psychoSTIMULANT (not a psychodepressant), which increases synaptic dopamine and norepinephrine to improve attention and impulse control."
+    },
+    {
+      "id": "ancient-ped-034",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Gastroenterology & Nutrition",
+        "Infant Feeding & Breastfeeding",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "All of the following represent the normal composition of 100 mL of mature human breast milk EXCEPT:",
+      "choices": [
+        "Fat: ~4 g/100 mL",
+        "Protein: 3 g/100 mL",
+        "Lactose: ~7 g/100 mL",
+        "Calories: ~67 kcal/100 mL",
+        "Minerals: ~0.2 g/100 mL"
+      ],
+      "answer": 1,
+      "explanation": "Mature human breast milk contains approximately 1.0–1.1 g/100 mL of protein; ~3.3 g/100 mL is the protein concentration of cow's milk."
+    },
+    {
+      "id": "ancient-ped-035",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Gastroenterology & Nutrition",
+        "Malnutrition",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "All of the following are characteristic clinical features of marasmus EXCEPT:",
+      "choices": [
+        "Severe muscle wasting",
+        "Hypotonia",
+        "Loose, wrinkled skin",
+        "Abdominal distention (or scaphoid abdomen)",
+        "Severe anorexia (loss of appetite)"
+      ],
+      "answer": 4,
+      "explanation": "Children with marasmus typically remain alert and have a good or voracious appetite, whereas severe anorexia and apathy are hallmark features of kwashiorkor."
+    },
+    {
+      "id": "ancient-ped-036",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Gastroenterology & Nutrition",
+        "Formula Feeding & Weaning",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "All of the following principles apply to complementary feeding (weaning) EXCEPT:",
+      "choices": [
+        "Introduction of solid foods should be gradual",
+        "Weaning should not be initiated during an acute illness or convalescent period",
+        "Complementary foods are typically introduced around 6 months of age",
+        "New foods should be introduced one at a time every 1–2 weeks to detect allergies",
+        "New weaning foods should be heavily diluted with water"
+      ],
+      "answer": 4,
+      "explanation": "Weaning foods should be thick, soft, and energy-dense rather than diluted, because diluted foods have low caloric density and predispose infants to malnutrition."
+    },
+    {
+      "id": "ancient-ped-037",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Gastroenterology & Nutrition",
+        "Infant Feeding & Breastfeeding",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "In establishing successful breastfeeding, all of the following practices are recommended EXCEPT:",
+      "choices": [
+        "Breastfeeding should be delayed until 4 hours after a normal vaginal delivery",
+        "Rooming-in of mother and infant together 24 hours a day",
+        "Exclusive breastfeeding for the first 4–6 months of life",
+        "Nighttime feeding helps stimulate and maintain prolactin secretion",
+        "Approximately 85% of milk is emptied within the first 5 minutes of feeding"
+      ],
+      "answer": 0,
+      "explanation": "Breastfeeding should be initiated as soon as possible—ideally within the first 30 to 60 minutes after a normal vaginal delivery—not delayed for 4 hours."
+    },
+    {
+      "id": "ancient-ped-038",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Gastroenterology & Nutrition",
+        "Infant Feeding & Breastfeeding",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "Comparing mature human breast milk and unmodified cow's milk, all of the following statements are true EXCEPT:",
+      "choices": [
+        "Cow's milk is low in vitamin C",
+        "Breast milk contains adequate vitamin D to prevent rickets without supplementation",
+        "Cow's milk contains more vitamin K than human breast milk",
+        "Breast milk has higher vitamin A content than cow's milk",
+        "Cow's milk contains adequate vitamin B complex"
+      ],
+      "answer": 1,
+      "explanation": "Human breast milk is deficient in vitamin D (and vitamin K), which is why exclusively breastfed infants require 400 IU/day of vitamin D supplementation."
+    },
+    {
+      "id": "ancient-ped-039",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Gastroenterology & Nutrition",
+        "Acute Diarrhea",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "Regarding acute diarrhea and dehydration in children, all of the following statements are true EXCEPT:",
+      "choices": [
+        "Diarrhea is defined objectively as stool output >10 g/kg/24 hours in infants",
+        "Rotavirus is the most common viral cause of severe childhood gastroenteritis",
+        "Isonatremic dehydration is the most common type (~75%)",
+        "Vibrio cholerae commonly causes hyponatremic dehydration due to high stool sodium loss",
+        "Osmotic diarrhea persists even after fasting"
+      ],
+      "answer": 4,
+      "explanation": "Osmotic diarrhea promptly STOPS with fasting once the unabsorbed osmotic solute is cleared from the gut; persistence during fasting is the hallmark of secretory diarrhea."
+    },
+    {
+      "id": "ancient-ped-040",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Gastroenterology & Nutrition",
+        "Infant Feeding & Breastfeeding",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "To establish and maintain successful breastfeeding, all of the following should be done EXCEPT:",
+      "choices": [
+        "Rooming-in of both mother and baby",
+        "Early initiation of breastfeeding soon after birth",
+        "Feeding the infant strictly on a rigid timed schedule",
+        "Exclusive breastfeeding for the first 4–6 months of life",
+        "Ensuring the mother consumes a balanced, nutritious diet"
+      ],
+      "answer": 2,
+      "explanation": "Breastfeeding should be given ON DEMAND (whenever the baby shows hunger cues), not restricted to a rigid clock schedule."
+    },
+    {
+      "id": "ancient-ped-041",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Gastroenterology & Nutrition",
+        "Chronic Diarrhea",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "All of the following are characteristic features of osmotic diarrhea EXCEPT:",
+      "choices": [
+        "Stool output is characteristically massive/large volume (>200 mL/kg/day)",
+        "Diarrhea stops with fasting",
+        "It can occur following sorbitol or magnesium ingestion",
+        "Stool osmotic gap is greater than 50 mOsm/L",
+        "It can follow rotavirus infection due to secondary lactase deficiency"
+      ],
+      "answer": 0,
+      "explanation": "Osmotic diarrhea produces small-to-moderate stool volumes that stop with fasting, whereas large-volume watery diarrhea continuing despite fasting is characteristic of secretory diarrhea."
+    },
+    {
+      "id": "ancient-ped-042",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Gastroenterology & Nutrition",
+        "Malnutrition",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "All of the following measures are appropriate in the initial management of severe acute malnutrition EXCEPT:",
+      "choices": [
+        "Detailed inquiry about a history of diarrhea and vomiting",
+        "Urinalysis to evaluate for urinary tract infection",
+        "Thorough screening for occult infections",
+        "Rapid introduction of a high-calorie, high-protein diet from day 1",
+        "Using vegetable oils rather than cow's milk fat for better absorption"
+      ],
+      "answer": 3,
+      "explanation": "Rapidly introducing a high-calorie, high-protein diet during the initial stabilization phase precipitates fatal refeeding syndrome (hypophosphatemia, hypokalemia, heart failure); cautious F-75 starter feeds must be used first."
+    },
+    {
+      "id": "ancient-ped-043",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Gastroenterology & Nutrition",
+        "Malnutrition",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "All of the following function as nutritional antioxidants that protect against oxidative stress in malnutrition EXCEPT:",
+      "choices": [
+        "Vitamin A",
+        "Fava bean",
+        "Protein (glutathione precursors)",
+        "Vitamin E",
+        "Zinc"
+      ],
+      "answer": 1,
+      "explanation": "Vitamins A, C, E, zinc, selenium, and sulfur-containing amino acids/proteins act as antioxidants, whereas fava beans contain oxidant glycosides (vicine/convicine) that trigger oxidative stress."
+    },
+    {
+      "id": "ancient-ped-044",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Gastroenterology & Nutrition",
+        "Chronic Diarrhea",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "Celiac disease is characterized by all of the following EXCEPT:",
+      "choices": [
+        "The mucosal lesion is greatest in the distal small bowel and extends proximally",
+        "Sensitivity to dietary gluten is lifelong",
+        "Treatment requires strict exclusion of wheat, rye, and barley from the diet",
+        "The asymptomatic/silent form is more common than the classic symptomatic form",
+        "It has a high prevalence in populations of European and Middle Eastern descent"
+      ],
+      "answer": 0,
+      "explanation": "The mucosal villous atrophy in celiac disease is most severe in the PROXIMAL small intestine (duodenum and proximal jejunum) and decreases distally."
+    },
+    {
+      "id": "ancient-ped-045",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Gastroenterology & Nutrition",
+        "Formula Feeding & Weaning",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "All of the following are true regarding the nutritional contents of 100 mL of cow's milk EXCEPT:",
+      "choices": [
+        "Fat is approximately 4 g/100 mL",
+        "Protein is approximately 3.3 g/100 mL (80% casein)",
+        "Lactose (carbohydrate) is approximately 4.5 g/100 mL",
+        "Mineral content is 0.5 g/100 mL",
+        "Calories are approximately 67 kcal/100 mL"
+      ],
+      "answer": 3,
+      "explanation": "Unmodified cow's milk has a higher mineral (ash) content of approximately 0.7 g/100 mL (compared to 0.2 g/100 mL in human milk), not 0.5 g/100 mL."
+    },
+    {
+      "id": "ancient-ped-046",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Gastroenterology & Nutrition",
+        "Chronic Diarrhea",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "Regarding the treatment of celiac disease, all of the following statements are true EXCEPT:",
+      "choices": [
+        "The gluten-free diet must be maintained lifelong",
+        "All wheat, barley, and rye products must be eliminated from the diet",
+        "Systemic corticosteroids are useful in life-threatening celiac crisis",
+        "Complete histological recovery of intestinal villi occurs within 1 month",
+        "Compliance with dietary therapy can be monitored using serological markers (anti-tTG IgA)"
+      ],
+      "answer": 3,
+      "explanation": "While clinical symptoms often improve within 1–2 weeks of starting a gluten-free diet, complete histological recovery of intestinal villi takes 6–12 months or longer."
+    },
+    {
+      "id": "ancient-ped-047",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Gastroenterology & Nutrition",
+        "Infant Feeding & Breastfeeding",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "All of the following are recognized causes of blocked milk ducts and mastitis during breastfeeding EXCEPT:",
+      "choices": [
+        "Compressing the breast with fingers in a \"scissor hold\" during feeding",
+        "Blunt breast trauma",
+        "Nipple fissures allowing bacterial entry",
+        "Tight, restrictive clothing or bras",
+        "Frequent, complete emptying of the breast during feeds"
+      ],
+      "answer": 4,
+      "explanation": "Infrequent feeding, poor drainage (tight clothing or finger pressure), trauma, and nipple fissures cause milk stasis and mastitis; frequent complete emptying prevents and treats blocked ducts."
+    },
+    {
+      "id": "ancient-ped-048",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Gastroenterology & Nutrition",
+        "Dehydration & Additional Therapies",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "All of the following occur in hypernatremic dehydration EXCEPT:",
+      "choices": [
+        "Water moves from the extracellular space into the intracellular space",
+        "Children initially appear less severely dehydrated than those with an equivalent degree of isonatremic dehydration",
+        "Tachycardia and shock appear relatively late",
+        "Urine output is preserved for a longer period",
+        "Fever, irritability, doughy skin, and hypertonicity are characteristic"
+      ],
+      "answer": 0,
+      "explanation": "In hypernatremic dehydration, high extracellular sodium osmolality pulls water OUT of cells (from the INTRACELLULAR to the EXTRACELLULAR space), leading to intracellular dehydration and preserved intravascular volume."
+    },
+    {
+      "id": "ancient-ped-049",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Gastroenterology & Nutrition",
+        "Chronic Diarrhea",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "Serological markers of celiac disease (such as anti-tTG IgA and anti-EMA) are useful for all of the following EXCEPT:",
+      "choices": [
+        "Initial diagnostic workup of suspected new cases",
+        "Screening asymptomatic high-risk groups (e.g., T1DM, Down syndrome, first-degree relatives)",
+        "Monitoring during a supervised gluten rechallenge test",
+        "Predicting the development of intestinal malignancy (lymphoma)",
+        "Following patient compliance with a gluten-free diet"
+      ],
+      "answer": 3,
+      "explanation": "Celiac serologies are used for diagnosis, screening, gluten challenge, and monitoring dietary adherence, but they cannot predict the development of enteropathy-associated T-cell lymphoma or GI cancer."
+    },
+    {
+      "id": "ancient-ped-050",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Gastroenterology & Nutrition",
+        "Infant Feeding & Breastfeeding",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "All of the following are classic contraindications (or major restrictions) to breastfeeding EXCEPT:",
+      "choices": [
+        "Infant with classic galactosemia",
+        "Infant with physiological neonatal jaundice",
+        "Mother with severe decompensated heart failure",
+        "Mother receiving toxic/radioactive antithyroid or cytotoxic drugs",
+        "Infant with phenylketonuria (requiring specialized phenylalanine-free formula)"
+      ],
+      "answer": 1,
+      "explanation": "Physiological neonatal jaundice is NOT a contraindication to breastfeeding; frequent breastfeeding is encouraged to promote bilirubin excretion."
+    },
+    {
+      "id": "ancient-ped-051",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Gastroenterology & Nutrition",
+        "Infant Feeding & Breastfeeding",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "All of the following are features of mature human breast milk EXCEPT:",
+      "choices": [
+        "It contains higher vitamin D than unfortified cow's milk (though still insufficient alone)",
+        "It has much higher iron bioavailability than cow's milk",
+        "Its calcium-to-phosphate ratio is 3:1",
+        "It is approximately equal to cow's milk in caloric density (~67 kcal/100 mL)",
+        "It contains adequate vitamin C"
+      ],
+      "answer": 2,
+      "explanation": "The calcium-to-phosphate ratio in mature human breast milk is 2:1 (ideal for intestinal calcium absorption), not 3:1."
+    },
+    {
+      "id": "ancient-ped-052",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Gastroenterology & Nutrition",
+        "Malnutrition",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "All of the following statements regarding pediatric malnutrition are true EXCEPT:",
+      "choices": [
+        "Severe malnutrition is almost always associated with zinc deficiency",
+        "Malnourished children are highly susceptible to pneumonia and other infections",
+        "Marasmus is defined as weight-for-age below -4 SD accompanied by pitting edema",
+        "Maternal undernutrition is an important etiological factor for infant malnutrition",
+        "Acute nutritional insults primarily affect weight-for-height and weight-for-age before height"
+      ],
+      "answer": 2,
+      "explanation": "Marasmus is NON-edematous severe wasting; the presence of nutritional pitting edema defines kwashiorkor (or marasmic-kwashiorkor)."
+    },
+    {
+      "id": "ancient-ped-053",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Gastroenterology & Nutrition",
+        "Chronic Diarrhea",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "All of the following are clinical or laboratory features of acrodermatitis enteropathica EXCEPT:",
+      "choices": [
+        "Alopecia",
+        "Periorificial and acral crusted skin rash",
+        "Low serum zinc level",
+        "High serum alkaline phosphatase (ALP) level",
+        "Failure to thrive and chronic diarrhea"
+      ],
+      "answer": 3,
+      "explanation": "Alkaline phosphatase is a zinc-dependent metalloenzyme; therefore, serum ALP is characteristically LOW (not high) in acrodermatitis enteropathica and zinc deficiency."
+    },
+    {
+      "id": "ancient-ped-054",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Gastroenterology & Nutrition",
+        "Acute Diarrhea",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "All of the following are features of cholera (Vibrio cholerae infection) EXCEPT:",
+      "choices": [
+        "It causes invasive, inflammatory bloody diarrhea",
+        "Epidemic cholera is caused by Vibrio cholerae serogroups O1 and O139",
+        "Humans are the primary host/reservoir",
+        "Asymptomatic carriers play a role in transmission",
+        "Colonization occurs in the upper small bowel"
+      ],
+      "answer": 0,
+      "explanation": "Cholera produces a classic NON-inflammatory, toxin-mediated secretory watery diarrhea (\"rice-water\" stools) without mucosal invasion, blood, or fecal leukocytes."
+    },
+    {
+      "id": "ancient-ped-055",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Gastroenterology & Nutrition",
+        "Acute Diarrhea",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "All of the following enteric pathogens classically cause invasive/inflammatory diarrhea EXCEPT:",
+      "choices": [
+        "Yersinia enterocolitica",
+        "Enteropathogenic Escherichia coli (EPEC)",
+        "Campylobacter jejuni",
+        "Salmonella species",
+        "Shigella species (or Shiga toxin-producing E. coli)"
+      ],
+      "answer": 1,
+      "explanation": "Enteropathogenic E. coli (EPEC) adheres to and effaces microvilli causing watery, non-inflammatory diarrhea, whereas Shigella, Salmonella, Campylobacter, Yersinia, and EIEC/EHEC cause inflammatory or bloody diarrhea."
+    },
+    {
+      "id": "ancient-ped-056",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Gastroenterology & Nutrition",
+        "Malnutrition",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "All of the following statements regarding malnutrition are true EXCEPT:",
+      "choices": [
+        "Wasting is defined as low weight-for-length (or weight-for-height)",
+        "A mid-upper arm circumference (MUAC) <110–115 mm indicates severe acute malnutrition",
+        "Skin changes in kwashiorkor characteristically affect sunlight-exposed areas",
+        "Iron supplementation should be avoided during the initial stabilization phase of treatment",
+        "Fatal hypophosphatemia may complicate rapid nutritional rehabilitation"
+      ],
+      "answer": 2,
+      "explanation": "Kwashiorkor (\"flaky paint\") dermatosis affects areas of pressure, friction, and the perineum/groin; photosensitive dermatitis in sunlight-exposed areas is characteristic of pellagra (niacin deficiency)."
+    },
+    {
+      "id": "ancient-ped-057",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Gastroenterology & Nutrition",
+        "Chronic Diarrhea",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "All of the following are Phase 3 (invasive/specialized imaging) investigations in the staged evaluation of chronic diarrhea EXCEPT:",
+      "choices": [
+        "Endoscopic study and biopsy of the small bowel",
+        "Colonoscopy with colonic biopsy",
+        "Barium meal and follow-through",
+        "Barium enema",
+        "Sweat chloride test"
+      ],
+      "answer": 4,
+      "explanation": "The sweat chloride test is a non-invasive Phase 2 screening investigation for cystic fibrosis, whereas endoscopy, mucosal biopsies, and contrast barium studies belong to Phase 3."
+    },
+    {
+      "id": "ancient-ped-058",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Gastroenterology & Nutrition",
+        "Chronic Diarrhea",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "All of the following are recognized features of celiac disease EXCEPT:",
+      "choices": [
+        "The asymptomatic (silent) form is more common than classic symptomatic disease",
+        "Its prevalence is increased in children with Type 1 diabetes mellitus",
+        "The associated anemia is predominantly megaloblastic (vitamin B12 deficiency)",
+        "Mucosal pathology primarily affects the proximal small bowel",
+        "There is a strong genetic predisposition (HLA-DQ2 / HLA-DQ8)"
+      ],
+      "answer": 2,
+      "explanation": "Because celiac disease primarily damages the duodenum and proximal jejunum (the site of iron absorption), the associated anemia is predominantly microcytic hypochromic IRON deficiency anemia, not megaloblastic B12 deficiency."
+    },
+    {
+      "id": "ancient-ped-059",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Gastroenterology & Nutrition",
+        "Acute Diarrhea",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "Non-typhoidal Salmonella food poisoning is characterized by all of the following EXCEPT:",
+      "choices": [
+        "Transmission from improperly stored cooked food, meat, eggs, and dairy products",
+        "The organism is heat-labile and destroyed by thorough cooking",
+        "Incubation period is typically 6–72 hours (mean ~24 hours)",
+        "Moderate fever with diarrhea and abdominal cramps",
+        "Routine antibiotic therapy is indicated in all healthy children"
+      ],
+      "answer": 4,
+      "explanation": "Uncomplicated non-typhoidal Salmonella gastroenteritis in healthy children is self-limiting and managed supportively; antibiotics are avoided because they prolong fecal carriage (reserved for infants <3 months, immunocompromised, or invasive bacteremia)."
+    },
+    {
+      "id": "ancient-ped-060",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Gastroenterology & Nutrition",
+        "Infant Feeding & Breastfeeding",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "All of the following statements are true regarding mature human breast milk EXCEPT:",
+      "choices": [
+        "It protects against allergy primarily because it contains high levels of IgG",
+        "It is similar to cow's milk in total fat concentration (~3.5–4 g/100 mL)",
+        "It promotes a low (acidic) intestinal pH",
+        "It has an optimal calcium-to-phosphate ratio of 2:1",
+        "It provides much better iron absorption than cow's milk"
+      ],
+      "answer": 0,
+      "explanation": "The primary protective immunoglobulin in human breast milk that prevents mucosal allergen entry and infection is secretory IgA, not IgG."
+    },
+    {
+      "id": "ancient-ped-061",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Gastroenterology & Nutrition",
+        "Malnutrition",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "All of the following statements regarding the management of severe acute malnutrition are true EXCEPT:",
+      "choices": [
+        "The rehabilitation phase lasts for only one week",
+        "F-100 catch-up formula is preferred during the rehabilitation phase",
+        "The final follow-up phase of treatment can be carried out at home",
+        "Sudden death can occur from refeeding hypophosphatemia",
+        "Hypoalbuminemia can occur in both edematous and non-edematous severe malnutrition"
+      ],
+      "answer": 0,
+      "explanation": "The initial STABILIZATION phase lasts about 1 week (days 1–7); the REHABILITATION (catch-up growth) phase lasts 2–6 weeks."
+    },
+    {
+      "id": "ancient-ped-062",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Gastroenterology & Nutrition",
+        "Infant Feeding & Breastfeeding",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "Exclusive breastfeeding provides well-established protection against all of the following acute childhood infections EXCEPT:",
+      "choices": [
+        "Otitis media",
+        "Urinary tract infection (least classically emphasized compared to GI/respiratory)",
+        "Pneumonia",
+        "Neonatal septicemia",
+        "Acute infectious diarrhea"
+      ],
+      "answer": 1,
+      "explanation": "Breastfeeding's strongest, most direct mucosal protection is against acute diarrhea, respiratory infections (pneumonia, otitis media), and neonatal sepsis, though some studies also note modest reduction in UTI."
+    },
+    {
+      "id": "ancient-ped-063",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Gastroenterology & Nutrition",
+        "Chronic Diarrhea",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "What is the MOST common extraintestinal manifestation of celiac disease in children?",
+      "choices": [
+        "Arthritis",
+        "Alopecia",
+        "Hypothyroidism",
+        "Hyperthyroidism",
+        "Iron deficiency anemia"
+      ],
+      "answer": 4,
+      "explanation": "Iron deficiency anemia (often refractory to oral iron) is the single most common extraintestinal manifestation of celiac disease."
+    },
+    {
+      "id": "ancient-ped-064",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Gastroenterology & Nutrition",
+        "Acute Diarrhea",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "The global decline in childhood diarrheal mortality over recent decades is attributed to all of the following factors EXCEPT:",
+      "choices": [
+        "Introduction of rotavirus vaccination",
+        "Improved clinical case management of diarrhea",
+        "A dramatic decline in the overall global incidence of diarrheal episodes",
+        "Widespread home- and hospital-based oral rehydration therapy (ORT)",
+        "Improved nutritional management and zinc supplementation during diarrhea"
+      ],
+      "answer": 2,
+      "explanation": "Diarrheal mortality fell dramatically thanks to ORT, zinc, rotavirus vaccines, and better nutritional/case management, whereas the overall incidence of diarrheal episodes per child has changed much less substantially."
+    },
+    {
+      "id": "ancient-ped-065",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Gastroenterology & Nutrition",
+        "Infant Feeding & Breastfeeding",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "All of the following are normal features of a \"full\" lactating breast (as opposed to an engorged breast) EXCEPT:",
+      "choices": [
+        "Milk does not flow easily",
+        "No maternal fever",
+        "The breast feels heavy and warm",
+        "The overlying skin is not tight or shiny",
+        "The breast is not painful"
+      ],
+      "answer": 0,
+      "explanation": "In a normal full breast, milk flows easily; difficulty expressing milk alongside pain, shiny edematous skin, and fever indicates breast engorgement."
+    },
+    {
+      "id": "ancient-ped-066",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Gastroenterology & Nutrition",
+        "Dehydration & Additional Therapies",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "All of the following are components of 1 liter of WHO reduced-osmolarity oral rehydration solution (ORS) EXCEPT:",
+      "choices": [
+        "Glucose: 111 mmol/L",
+        "Sodium: 75 mmol/L",
+        "Chloride: 65 mmol/L",
+        "Potassium: 20 mmol/L",
+        "Citrate: 10 mmol/L"
+      ],
+      "answer": 0,
+      "explanation": "WHO reduced-osmolarity ORS contains 75 mmol/L of glucose (total osmolarity 245 mOsm/L); 111 mmol/L of glucose was in the older standard ORS (311 mOsm/L)."
+    },
+    {
+      "id": "ancient-ped-067",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Gastroenterology & Nutrition",
+        "Chronic Diarrhea",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "Regarding chronic diarrhea in children, all of the following statements are true EXCEPT:",
+      "choices": [
+        "Congenital chloride diarrhea is characterized by hypochloremic metabolic alkalosis",
+        "Growth parameters (weight and height) are severely decreased in toddler's diarrhea",
+        "Oral zinc sulfate is the treatment of choice in acrodermatitis enteropathica",
+        "Watery osmotic diarrhea occurs in disaccharidase (e.g., lactase) deficiency",
+        "Oral human immunoglobulin may be considered in severe rotavirus-induced protracted diarrhea in immunocompromised infants"
+      ],
+      "answer": 1,
+      "explanation": "Toddler's diarrhea (chronic nonspecific diarrhea) is a benign functional condition in which weight, height, and nutritional status remain completely normal."
+    },
+    {
+      "id": "ancient-ped-068",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Gastroenterology & Nutrition",
+        "Infant Feeding & Breastfeeding",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "Mature human breast milk provides adequate amounts of all of the following vitamins EXCEPT:",
+      "choices": [
+        "Vitamin B complex",
+        "Vitamin A",
+        "Vitamin D",
+        "Vitamin C",
+        "Vitamin E"
+      ],
+      "answer": 2,
+      "explanation": "Human breast milk is notably low in vitamin D (and vitamin K), necessitating routine vitamin D supplementation (400 IU/day) for breastfed infants."
+    },
+    {
+      "id": "ancient-ped-069",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Gastroenterology & Nutrition",
+        "Chronic Diarrhea",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "All of the following are diagnostic investigations used to evaluate carbohydrate malabsorption EXCEPT:",
+      "choices": [
+        "Clinitest reagent (stool reducing substances)",
+        "Breath hydrogen test",
+        "Stool pH measurement",
+        "Stool alpha-1 antitrypsin",
+        "Small bowel mucosal biopsy (for disaccharidase assay)"
+      ],
+      "answer": 3,
+      "explanation": "Stool alpha-1 antitrypsin is the diagnostic test for protein-losing enteropathy, not carbohydrate malabsorption."
+    },
+    {
+      "id": "ancient-ped-070",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Gastroenterology & Nutrition",
+        "Formula Feeding & Weaning",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "All of the following traditional weaning guidelines are true EXCEPT:",
+      "choices": [
+        "Offer one new food at a time for 1–2 weeks to observe tolerance",
+        "Egg white is introduced first, followed later by egg yolk with caution for allergy",
+        "Rice cereal and soft bread are added around 6–8 months of age",
+        "Fish is often introduced later in infancy/after 1 year in traditional schedules",
+        "Citrus fruits are often delayed until after 1 year in traditional schedules"
+      ],
+      "answer": 1,
+      "explanation": "Egg YOLK is introduced first (around 6–8 months) because it is iron-rich and less allergenic, whereas egg WHITE is more allergenic and traditionally delayed until 1 year of age."
+    },
+    {
+      "id": "ancient-ped-071",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Hematology",
+        "SCA, Thalassemia & Hereditary Spherocytosis",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "Regarding congenital (hereditary) spherocytosis, all of the following statements are true EXCEPT:",
+      "choices": [
+        "Mean corpuscular hemoglobin concentration (MCHC) is typically increased to 36–38 g/dL",
+        "It results from congenital defects in RBC membrane proteins such as spectrin and ankyrin",
+        "Splenectomy is indicated if Hb is >10 g/dL, reticulocyte count is <10%, and the child is 4 years old",
+        "The incubated osmotic fragility test is classically positive",
+        "Patients may present with pigmented gallstones due to chronic hemolysis"
+      ],
+      "answer": 2,
+      "explanation": "Mild hereditary spherocytosis (Hb >10 g/dL, reticulocytes <10%) does not require splenectomy, and when splenectomy is needed for moderate-to-severe disease, it is generally delayed until after 5–6 years of age to reduce the risk of overwhelming post-splenectomy sepsis."
+    },
+    {
+      "id": "ancient-ped-072",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Solid Tumors (Neuroblastoma & Wilms Tumor)",
+        "Dr. Qusay Nasser"
+      ],
+      "stem": "Medical evaluation of a child with Wilms tumor (nephroblastoma) may reveal an association with all of the following congenital anomalies EXCEPT:",
+      "choices": [
+        "Aniridia",
+        "Hypospadias",
+        "Congenital cataract",
+        "Horseshoe kidney",
+        "Hemihypertrophy or cryptorchidism"
+      ],
+      "answer": 2,
+      "explanation": "Wilms tumor is associated with WAGR syndrome (aniridia, genitourinary anomalies such as hypospadias/cryptorchidism), Beckwith-Wiedemann syndrome (hemihypertrophy), and horseshoe kidney, but not specifically congenital cataract."
+    },
+    {
+      "id": "ancient-ped-073",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Hematology",
+        "Normal Hemostasis",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "Which of the following statements is TRUE regarding primary hemostasis?",
+      "choices": [
+        "It leads directly to the creation of a cross-linked fibrin network",
+        "It depends exclusively on blood vessel vasoconstriction",
+        "It depends primarily on natural circulating anticoagulants",
+        "It depends on the interaction of platelets, blood vessels, and von Willebrand factor (vWF)",
+        "Its defect characteristically results in delayed deep tissue and joint bleeding"
+      ],
+      "answer": 3,
+      "explanation": "Primary hemostasis forms the initial platelet plug through vascular constriction, platelet adhesion/aggregation, and vWF; defects cause immediate mucocutaneous bleeding (petechiae, epistaxis), whereas secondary hemostasis forms the fibrin network."
+    },
+    {
+      "id": "ancient-ped-074",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Hematology & Oncology",
+        "Leukemia (ALL & AML)",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "All of the following are antineoplastic chemotherapeutic agents used in the treatment of pediatric leukemia EXCEPT:",
+      "choices": [
+        "Vincristine",
+        "Methotrexate",
+        "L-asparaginase",
+        "Allopurinol",
+        "Cytarabine"
+      ],
+      "answer": 3,
+      "explanation": "Allopurinol is a xanthine oxidase inhibitor used as supportive care to prevent hyperuricemia in tumor lysis syndrome—not an antineoplastic chemotherapeutic drug."
+    },
+    {
+      "id": "ancient-ped-075",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Hematology",
+        "Anemias & Approach",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "All of the following statements regarding pediatric anemias are true EXCEPT:",
+      "choices": [
+        "Clinical pallor often does not become obvious until hemoglobin falls below 7–8 g/dL",
+        "Reticulocytosis typically occurs in patients with ongoing hemolytic anemia",
+        "Macrocytosis with hypersegmented neutrophils is characteristic of pure red cell aplasia",
+        "In physiological anemia of prematurity, hemoglobin may fall to 7–9 g/dL at 3–6 weeks of age",
+        "In transient erythroblastopenia of childhood (TEC), the anemia is normocytic with a low reticulocyte count"
+      ],
+      "answer": 2,
+      "explanation": "Macrocytosis with hypersegmented neutrophils is the hallmark of megaloblastic anemia (vitamin B12 or folate deficiency), not pure red cell aplasia (Diamond-Blackfan anemia)."
+    },
+    {
+      "id": "ancient-ped-076",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Hematology",
+        "SCA, Thalassemia & Hereditary Spherocytosis",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "Regarding sickle cell anemia in children, all of the following statements are true EXCEPT:",
+      "choices": [
+        "Clinical features commonly appear during the neonatal period",
+        "Dactylitis (hand-foot syndrome) is frequently the first manifestation, occurring in up to 50% by 2 years of age",
+        "All affected patients are at increased risk of invasive bacterial infections",
+        "Acute splenic sequestration crisis presents with sudden severe anemia and a rapidly enlarging tender spleen",
+        "A blood culture should be obtained in all febrile patients with sickle cell anemia"
+      ],
+      "answer": 0,
+      "explanation": "Newborns with sickle cell anemia are protected during the first 4–6 months of life by high levels of fetal hemoglobin (HbF), so clinical manifestations rarely appear in the neonatal period."
+    },
+    {
+      "id": "ancient-ped-077",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Rheumatology",
+        "Connective Tissue Diseases (CTD)",
+        "Dr. Ali Althabhawi"
+      ],
+      "stem": "All of the following are classic clinical features of Henoch-Schönlein purpura (IgA vasculitis) EXCEPT:",
+      "choices": [
+        "Colicky abdominal pain",
+        "Target skin lesions",
+        "Arthralgia or arthritis",
+        "Microscopic hematuria",
+        "Palpable non-thrombocytopenic purpuric rash"
+      ],
+      "answer": 1,
+      "explanation": "Target skin lesions are characteristic of erythema multiforme, whereas Henoch-Schönlein purpura presents with palpable purpura (predominantly on the buttocks and lower extremities), arthritis, abdominal pain, and renal involvement."
+    },
+    {
+      "id": "ancient-ped-078",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Hematology",
+        "G6PD & Autoimmune Hemolytic Anemia",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "Regarding glucose-6-phosphate dehydrogenase (G6PD) deficiency, all of the following statements are true EXCEPT:",
+      "choices": [
+        "Episodic acute hemolysis is triggered by infections, fava beans, and oxidant drugs",
+        "The severity of hemolysis varies with the inciting agent, dose, and degree of enzyme deficiency",
+        "Supravital staining of red blood cells reveals Heinz bodies",
+        "G6PD enzyme assay may be falsely normal during an acute severe hemolytic attack",
+        "It is associated with an increased intracellular level of reduced glutathione"
+      ],
+      "answer": 4,
+      "explanation": "G6PD deficiency impairs NADPH generation, leading to DECREASED (depleted) reduced glutathione and oxidative denaturation of hemoglobin (Heinz bodies)."
+    },
+    {
+      "id": "ancient-ped-079",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Hematology",
+        "IDA & Hemolytic Anemia",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "Regarding iron deficiency anemia (IDA) in children, all of the following statements are true EXCEPT:",
+      "choices": [
+        "Pagophagia (craving and chewing ice) is a recognized symptom",
+        "It is associated with an increased serum ferritin level",
+        "It is commonly associated with an increased platelet count (reactive thrombocytosis)",
+        "Packed RBC transfusion is considered if hemoglobin is <4 g/dL",
+        "It presents as a hypochromic, microcytic anemia"
+      ],
+      "answer": 1,
+      "explanation": "Serum ferritin reflects body iron stores and is characteristically LOW (decreased) in iron deficiency anemia."
+    },
+    {
+      "id": "ancient-ped-080",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Hematology",
+        "Hemophilia & VWD",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "Regarding von Willebrand disease (vWD), all of the following statements are true EXCEPT:",
+      "choices": [
+        "Factor VIII activity level may be reduced",
+        "It is inherited as an X-linked recessive disorder",
+        "Platelet aggregation in response to ristocetin is abnormal",
+        "The usual clinical presentation is mucocutaneous bleeding",
+        "Routine coagulation screening tests (PT, aPTT, platelet count) may be normal"
+      ],
+      "answer": 1,
+      "explanation": "von Willebrand disease is inherited as an autosomal dominant trait in most types (and autosomal recessive in type 3), not X-linked recessive."
+    },
+    {
+      "id": "ancient-ped-081",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Hematology",
+        "Normal Hemostasis",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "Regarding Glanzmann thrombasthenia (a platelet function disorder), all of the following statements are true EXCEPT:",
+      "choices": [
+        "The platelet count is usually normal",
+        "It is an autosomal recessive disorder of platelet GPIIb/IIIa receptors",
+        "Bleeding time / PFA-100 closure time is prolonged",
+        "Intravenous immunoglobulin (IVIG) is the standard first-line treatment",
+        "Clinical symptoms are those of primary hemostasis (mucocutaneous bleeding)"
+      ],
+      "answer": 3,
+      "explanation": "Glanzmann thrombasthenia is a congenital qualitative platelet defect with normal platelet count and prolonged bleeding time; treatment is supportive with antifibrinolytics, platelet transfusions, or recombinant Factor VIIa—not IVIG (which is used for immune thrombocytopenia)."
+    },
+    {
+      "id": "ancient-ped-082",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Hematology",
+        "Normal Hemostasis",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "Regarding the reptilase time coagulation test, all of the following statements are FALSE EXCEPT:",
+      "choices": [
+        "It differentiates between maternal blood and fetal blood",
+        "It is of no value in the evaluation of a child with a hemostatic disorder",
+        "It primarily assesses platelet aggregation function",
+        "It is highly sensitive to heparin contamination",
+        "It is not sensitive to heparin"
+      ],
+      "answer": 4,
+      "explanation": "Reptilase cleaves fibrinogen to fibrin independently of antithrombin III, so unlike thrombin time (TT), the reptilase time is NOT prolonged by heparin—making it useful to distinguish heparin contamination from true fibrinogen defects."
+    },
+    {
+      "id": "ancient-ped-083",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Hematology",
+        "ITP & Fanconi Anemia",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "Regarding acute immune thrombocytopenia (ITP) in children, all of the following statements are true EXCEPT:",
+      "choices": [
+        "The onset of mucocutaneous bleeding is usually acute",
+        "The child otherwise appears generally healthy",
+        "Pharmacologic therapy (steroids or IVIG) alters the long-term natural history of the disease",
+        "Chronic ITP develops in approximately 20% of children",
+        "Spontaneous resolution occurs in 70–80% of children, and splenectomy is reserved for severe refractory cases"
+      ],
+      "answer": 2,
+      "explanation": "Corticosteroids and IVIG accelerate platelet count recovery to reduce acute bleeding risk, but they do NOT change the long-term natural history or prevent progression to chronic ITP."
+    },
+    {
+      "id": "ancient-ped-084",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Solid Tumors (Neuroblastoma & Wilms Tumor)",
+        "Dr. Qusay Nasser"
+      ],
+      "stem": "Regarding nephroblastoma (Wilms tumor), all of the following statements are FALSE EXCEPT:",
+      "choices": [
+        "Osteolytic bone metastasis is a characteristic feature on skeletal survey",
+        "The abdominal tumor classically crosses the midline",
+        "Stippled calcification is seen in 80–85% of cases on plain abdominal X-ray",
+        "Urinary vanillylmandelic acid (VMA) levels are markedly elevated",
+        "The lung is the most common site for distant metastasis"
+      ],
+      "answer": 4,
+      "explanation": "The lungs are the most common site of distant metastasis in Wilms tumor. Bone metastases, crossing the midline, frequent calcifications, and elevated urinary VMA are classic features of neuroblastoma."
+    },
+    {
+      "id": "ancient-ped-085",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Hematology",
+        "Hemophilia & VWD",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "Regarding hemophilia A, all of the following statements are true EXCEPT:",
+      "choices": [
+        "It is the most common severe inherited coagulation factor deficiency",
+        "It is treated with recombinant Factor VIII administered by intramuscular (IM) injection",
+        "Management strategies include regular prophylaxis as well as on-demand treatment",
+        "Activated partial thromboplastin time (aPTT) is prolonged",
+        "The plasma level of Factor VIIIc directly reflects clinical severity"
+      ],
+      "answer": 1,
+      "explanation": "Factor VIII concentrates are administered INTRAVENOUSLY; intramuscular injections are strictly avoided in hemophilia because they cause large, painful intramuscular hematomas."
+    },
+    {
+      "id": "ancient-ped-086",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Solid Tumors (Neuroblastoma & Wilms Tumor)",
+        "Dr. Qusay Nasser"
+      ],
+      "stem": "Which of the following is a classic presenting feature of neuroblastoma in children?",
+      "choices": [
+        "An irregular, firm abdominal mass that often crosses the midline",
+        "Isolated painless gross hematuria as the primary presentation",
+        "Lowered vanillylmandelic acid (VMA) levels in urine",
+        "Congenital hemihypertrophy",
+        "Aniridia"
+      ],
+      "answer": 0,
+      "explanation": "Neuroblastoma classically presents as a firm, irregular abdominal mass crossing the midline with elevated (not lowered) urinary VMA/HVA, whereas hematuria, hemihypertrophy, and aniridia are associated with Wilms tumor."
+    },
+    {
+      "id": "ancient-ped-087",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Hematology",
+        "SCA, Thalassemia & Hereditary Spherocytosis",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "Regarding sickle cell anemia, all of the following statements are true EXCEPT:",
+      "choices": [
+        "It results from a point mutation replacing glutamic acid with valine at position 6 of the beta-globin chain",
+        "Acute splenic sequestration crisis presents mostly between 6 months and 3 years of age",
+        "Retinopathy is a recognized vascular complication",
+        "Acute chest syndrome occurs exclusively in the first 2 years of life",
+        "Hydroxyurea may be used to increase HbF and reduce vaso-occlusive crises"
+      ],
+      "answer": 3,
+      "explanation": "While dactylitis occurs primarily in the first 2 years of life, acute chest syndrome affects children of all ages (peaking around 2–4 years) as well as adolescents and adults."
+    },
+    {
+      "id": "ancient-ped-088",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Hematology",
+        "Normal Hemostasis",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "All of the following are Vitamin K-dependent coagulation proteins EXCEPT:",
+      "choices": [
+        "Protein S",
+        "Factor VII",
+        "Factor XII",
+        "Factor IX",
+        "Factor II (prothrombin)"
+      ],
+      "answer": 2,
+      "explanation": "Vitamin K-dependent factors are Factors II, VII, IX, and X, along with natural anticoagulants Protein C and Protein S. Factor XII is not vitamin K-dependent."
+    },
+    {
+      "id": "ancient-ped-089",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Solid Tumors (Neuroblastoma & Wilms Tumor)",
+        "Dr. Qusay Nasser"
+      ],
+      "stem": "Which of the following statements is TRUE regarding nephroblastoma (Wilms tumor)?",
+      "choices": [
+        "It is sometimes bilateral (5–10% of cases)",
+        "It is associated with hemihypertrophy",
+        "It is associated with congenital aniridia",
+        "It metastasizes predominantly to the lungs and liver",
+        "All of the above"
+      ],
+      "answer": 4,
+      "explanation": "Wilms tumor can be bilateral (~5–10%), is linked to hemihypertrophy and aniridia, and metastasizes primarily to the lungs and liver."
+    },
+    {
+      "id": "ancient-ped-090",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Hematology",
+        "Anemias & Approach",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "Macrocytosis (elevated MCV) is characteristically seen in all of the following conditions EXCEPT:",
+      "choices": [
+        "Vitamin B12 and folate deficiency",
+        "Bone marrow failure syndromes (e.g., Fanconi anemia, aplastic anemia)",
+        "Congenital pure red cell aplasia (Diamond-Blackfan anemia)",
+        "Transient erythroblastopenia of childhood (TEC)",
+        "Down syndrome (Trisomy 21)"
+      ],
+      "answer": 3,
+      "explanation": "Transient erythroblastopenia of childhood (TEC) presents with a NORMOCYTIC anemia (normal MCV), which helps differentiate it from Diamond-Blackfan anemia (macrocytic with elevated HbF and RBC ADA)."
+    },
+    {
+      "id": "ancient-ped-091",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Hematology",
+        "IDA & Hemolytic Anemia",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "Spherocytes are characteristically seen on the peripheral blood smear in all of the following conditions EXCEPT:",
+      "choices": [
+        "Severe thermal injury (burns)",
+        "Congenital (hereditary) spherocytosis",
+        "Autoimmune hemolytic anemia (AIHA)",
+        "Clostridium perfringens septicemia",
+        "Hemolytic uremic syndrome (HUS)"
+      ],
+      "answer": 4,
+      "explanation": "Hemolytic uremic syndrome is a microangiopathic hemolytic anemia characterized by fragmented red blood cells (schistocytes/helmet cells), not spherocytes."
+    },
+    {
+      "id": "ancient-ped-092",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Hematology",
+        "Thalassemia",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "Regarding thalassemia syndromes, all of the following statements are true EXCEPT:",
+      "choices": [
+        "Beta-thalassemia usually results from point mutations, whereas alpha-thalassemia typically results from gene deletions",
+        "Hemoglobin H (HbH) disease results from deletion of 2 alpha-globin genes and causes only mild anemia",
+        "Splenectomy is considered if a patient requires >240 mL/kg/year of packed red blood cells",
+        "Iron chelation therapy is indicated when serum ferritin exceeds 1000 ng/mL",
+        "Hemoglobin in beta-thalassemia intermedia is typically maintained between 6 and 9 g/dL without regular transfusions"
+      ],
+      "answer": 1,
+      "explanation": "HbH disease results from deletion of THREE alpha-globin genes (not 2) and produces moderate-to-severe chronic hemolytic anemia; deletion of 2 genes produces mild alpha-thalassemia trait."
+    },
+    {
+      "id": "ancient-ped-093",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Hematology",
+        "Anemias & Approach",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "All of the following statements regarding pediatric anemias are true EXCEPT:",
+      "choices": [
+        "Chronic anemia leads to an increased RBC level of 2,3-DPG to enhance oxygen unloading",
+        "Acute blood loss exceeding 25% of total blood volume is an indication for blood transfusion",
+        "Hypersegmented neutrophils occur in folate and vitamin B12 deficiency",
+        "Corticosteroids (and transfusion if severe) are mainstays of treatment in warm autoimmune hemolytic anemia",
+        "Sudden acute onset of severe anemia is the typical routine presentation of uncomplicated congenital spherocytosis"
+      ],
+      "answer": 4,
+      "explanation": "Congenital spherocytosis typically presents as a chronic, compensated or mild-to-moderate hemolytic anemia (sudden severe anemia occurs only during an intercurrent parvovirus B19 aplastic crisis)."
+    },
+    {
+      "id": "ancient-ped-094",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Hematology",
+        "Hemophilia & VWD",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "Regarding von Willebrand disease (vWD), all of the following statements are true EXCEPT:",
+      "choices": [
+        "Hemarthrosis may occur in the severe form (Type 3 vWD)",
+        "Physical stress or inflammation can transiently increase plasma vWF levels",
+        "Platelet count is usually normal, though it may be decreased in Type 2B vWD",
+        "Desmopressin (DDAVP) is used as first-line treatment in mild Type 1 vWD",
+        "Routine pediatric replacement therapy relies exclusively on recombinant vWF"
+      ],
+      "answer": 4,
+      "explanation": "In standard pediatric management, vWD replacement therapy uses plasma-derived vWF-containing Factor VIII concentrates (or desmopressin in responsive Type 1), not exclusively recombinant vWF."
+    },
+    {
+      "id": "ancient-ped-095",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Nephrology",
+        "Hematuria",
+        "Dr. Ali Althabhawi"
+      ],
+      "stem": "Regarding acute post-streptococcal glomerulonephritis (PSGN), all of the following statements are FALSE EXCEPT:",
+      "choices": [
+        "It occurs predominantly in pre-school children under 3 years of age",
+        "It follows 1–2 weeks after a Streptococcus pneumoniae infection",
+        "It is classically associated with massive generalized edema (anasarca)",
+        "It requires strict confinement to bed for at least 4 weeks",
+        "It is a rare cause of end-stage renal failure in children"
+      ],
+      "answer": 4,
+      "explanation": "Over 95% of children with acute PSGN recover completely, making ESRD very rare. It peaks in school-aged children (5–12 years), follows Group A beta-hemolytic Streptococcus (not S. pneumoniae), causes mild/periorbital edema, and does not require prolonged bed rest."
+    },
+    {
+      "id": "ancient-ped-096",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Nephrology",
+        "Proteinuria",
+        "Dr. Ali Althabhawi"
+      ],
+      "stem": "All of the following are expected urinalysis findings in a child with minimal change nephrotic syndrome EXCEPT:",
+      "choices": [
+        "Frothy appearance due to heavy proteinuria",
+        "Small urine volume (oliguria) during relapse",
+        "Highly selective proteinuria (predominantly albumin)",
+        "Excess white blood cells (marked pyuria)",
+        "Microscopic hematuria in approximately 20% of cases"
+      ],
+      "answer": 3,
+      "explanation": "Marked pyuria (excess WBCs) is not a feature of uncomplicated nephrotic syndrome and instead suggests a concurrent urinary tract infection."
+    },
+    {
+      "id": "ancient-ped-097",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Nephrology",
+        "UTI & VUR",
+        "Dr. Ali Althabhawi"
+      ],
+      "stem": "All of the following statements regarding pediatric urinary tract infection (UTI) are true EXCEPT:",
+      "choices": [
+        "During infancy (first year of life), UTI is more common in males than females",
+        "Hematogenous spread is the most common route of infection across childhood",
+        "Escherichia coli accounts for approximately 75–90% of pathogens",
+        "Uncomplicated lower UTI (cystitis) is typically not associated with high fever",
+        "Uncomplicated cystitis does not cause renal parenchymal scarring"
+      ],
+      "answer": 1,
+      "explanation": "Beyond the neonatal period, the ASCENDING route from perineal/fecal flora via the urethra is the most common route of pediatric UTI, not hematogenous spread."
+    },
+    {
+      "id": "ancient-ped-098",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Nephrology",
+        "Hematuria",
+        "Dr. Ali Althabhawi"
+      ],
+      "stem": "All of the following statements regarding hereditary nephritis (Alport syndrome) are true EXCEPT:",
+      "choices": [
+        "It occurs due to a mutation in the gene encoding Type III collagen",
+        "Approximately 85% of cases are X-linked",
+        "Bilateral sensorineural deafness occurs in up to 90% of affected males",
+        "Ocular manifestations (such as anterior lenticonus) occur in 30–40% of patients",
+        "There is no curative specific therapy (ACE inhibitors slow progression)"
+      ],
+      "answer": 0,
+      "explanation": "Alport syndrome is caused by mutations in genes encoding Type IV (not Type III) collagen chains in the glomerular basement membrane, cochlea, and ocular lens."
+    },
+    {
+      "id": "ancient-ped-099",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Nephrology",
+        "Proteinuria",
+        "Dr. Ali Althabhawi"
+      ],
+      "stem": "All of the following statements regarding secondary nephrotic syndrome in children are true EXCEPT:",
+      "choices": [
+        "It accounts for approximately 10% of pediatric nephrotic syndrome cases",
+        "It can be caused by medications such as penicillamine or NSAIDs",
+        "It can be associated with malignancies such as lymphoma",
+        "Infections such as malaria can be an underlying cause",
+        "Hepatitis A virus infection is a recognized cause"
+      ],
+      "answer": 4,
+      "explanation": "Chronic viral infections such as Hepatitis B, Hepatitis C, and HIV can cause secondary nephrotic syndrome, whereas acute Hepatitis A does not."
+    },
+    {
+      "id": "ancient-ped-100",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Nephrology",
+        "UTI & VUR",
+        "Dr. Ali Althabhawi"
+      ],
+      "stem": "Regarding the antimicrobial management of urinary tract infection (UTI) in children, which of the following statements is WRONG?",
+      "choices": [
+        "Co-trimoxazole (TMP-SMX) may be used for uncomplicated cystitis when local susceptibility permits",
+        "Parenteral antibiotics are indicated in toxic infants or severe acute pyelonephritis",
+        "Ciprofloxacin is routinely indicated as a first-line antibiotic for childhood UTI",
+        "Oral 3rd-generation cephalosporins (e.g., cefixime) are effective for pediatric UTI",
+        "Acidification (not alkalinization) of urine helps inhibit Proteus-induced struvite stone formation"
+      ],
+      "answer": 2,
+      "explanation": "Fluoroquinolones such as ciprofloxacin are generally avoided as routine first-line therapy in children due to potential cartilage/arthropathy toxicity and are reserved only for multidrug-resistant organisms (e.g., Pseudomonas) with no safer alternative."
+    },
+    {
+      "id": "ancient-ped-101",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Nephrology",
+        "UTI & VUR",
+        "Dr. Ali Althabhawi"
+      ],
+      "stem": "Regarding urinary tract infection (UTI) in children, which of the following statements is WRONG?",
+      "choices": [
+        "Escherichia coli is identified in 75–90% of cases",
+        "Males are affected more often than females during the first year of life",
+        "UTI (specifically hemorrhagic cystitis) can be caused by a virus",
+        "Recurrent febrile UTI with VUR can contribute to renal scarring and ESRD",
+        "UTI occurs with the same frequency in breastfed and formula-fed infants"
+      ],
+      "answer": 4,
+      "explanation": "Exclusive breastfeeding provides a protective effect against infantile UTI (via secretory IgA and oligosaccharides that block bacterial adherence to uroepithelium)."
+    },
+    {
+      "id": "ancient-ped-102",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Nephrology",
+        "UTI & VUR",
+        "Dr. Ali Althabhawi"
+      ],
+      "stem": "All of the following statements regarding the laboratory diagnosis of UTI in children are true EXCEPT:",
+      "choices": [
+        "≥10,000–50,000 CFU/mL of a single uropathogen in a catheterized urine sample is significant",
+        "Any bacterial growth in urine obtained by suprapubic bladder aspiration is significant",
+        "Pyuria is mandatory to establish the diagnosis of UTI",
+        "Blood culture may be positive in young infants with febrile UTI",
+        "Marked leukocytosis (WBC >20,000/mm3) may suggest a complicated UTI such as renal abscess"
+      ],
+      "answer": 2,
+      "explanation": "While pyuria supports the diagnosis of UTI, it is neither 100% sensitive nor specific; a positive quantitative urine culture is the diagnostic gold standard."
+    },
+    {
+      "id": "ancient-ped-103",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Nephrology",
+        "Proteinuria",
+        "Dr. Ali Althabhawi"
+      ],
+      "stem": "All of the following statements regarding proteinuria in children are true EXCEPT:",
+      "choices": [
+        "Urine dipstick provides a qualitative assessment of protein excretion, primarily detecting albumin",
+        "Normal spot urinary protein-to-creatinine ratio is <0.5 in children <2 years and <0.2 in children >2 years",
+        "Normal timed 12–24 hour urine protein excretion is <4 mg/m2/day, while nephrotic range is >40 mg/m2/hour",
+        "Up to 10% of school-aged children (8–10 years) may have transient positive dipstick proteinuria",
+        "In gross hematuria, the urine dipstick may yield a false-positive protein result"
+      ],
+      "answer": 2,
+      "explanation": "Normal timed urine protein excretion is <4 mg/m2/HOUR (approximately <100 mg/m2/day), not 4 mg/m2/day; nephrotic-range proteinuria is >40 mg/m2/hour."
+    },
+    {
+      "id": "ancient-ped-104",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Nephrology",
+        "UTI & VUR",
+        "Dr. Ali Althabhawi"
+      ],
+      "stem": "Regarding urinary tract infection (UTI) in children, all of the following statements are FALSE EXCEPT:",
+      "choices": [
+        "Proteus mirabilis is the most common causative agent overall",
+        "Infection is mainly due to hematogenous spread in older children",
+        "Viruses (such as adenovirus) can be a causative agent",
+        "Males are affected more frequently than females across all pediatric age groups",
+        "Amoxicillin is the drug of choice for long-term antibiotic prophylaxis"
+      ],
+      "answer": 2,
+      "explanation": "Adenovirus (and BK virus) can cause viral hemorrhagic cystitis. E. coli is the most common pathogen, ascending spread predominates, females predominate after infancy, and TMP-SMX or nitrofurantoin is used for prophylaxis."
+    },
+    {
+      "id": "ancient-ped-105",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Nephrology",
+        "Hematuria",
+        "Dr. Ali Althabhawi"
+      ],
+      "stem": "All of the following statements regarding hematuria in children are true EXCEPT:",
+      "choices": [
+        "Urinary tract infection is a common cause of gross hematuria",
+        "IgA nephropathy is a leading glomerular cause of recurrent gross hematuria",
+        "Hematuria accompanied by renal colic suggests nephrolithiasis (renal stone)",
+        "Hematuria accompanied by sensorineural hearing loss suggests Alport syndrome",
+        "Isolated microscopic hematuria is always benign and requires no further investigation even if persisting >2 weeks"
+      ],
+      "answer": 4,
+      "explanation": "While transient microscopic hematuria is often benign, microscopic hematuria persisting >2 weeks requires systematic laboratory and imaging evaluation (including C3, renal function, urine Ca/Cr, and renal ultrasound)."
+    },
+    {
+      "id": "ancient-ped-106",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Nephrology",
+        "Hematuria",
+        "Dr. Ali Althabhawi"
+      ],
+      "stem": "Regarding Hemolytic Uremic Syndrome (HUS) in children, all of the following statements are FALSE EXCEPT:",
+      "choices": [
+        "It is primarily a cause of acute renal failure in older adolescents",
+        "Its clinical and hematological picture can closely mimic Thrombotic Thrombocytopenic Purpura (TTP)",
+        "The non-diarrheal (atypical) type is the most common form in children",
+        "No long-term renal sequelae or residual complications have been reported",
+        "Severe CNS complications occur in over 40% of uncomplicated cases"
+      ],
+      "answer": 1,
+      "explanation": "HUS and TTP are both thrombotic microangiopathies sharing microangiopathic hemolytic anemia and thrombocytopenia, so they can closely mimic each other. In children, diarrhea-associated (Shiga toxin) HUS is the most common type and peaks in young children (<4–5 years)."
+    },
+    {
+      "id": "ancient-ped-107",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Nephrology",
+        "Proteinuria",
+        "Dr. Ali Althabhawi"
+      ],
+      "stem": "Regarding proteinuria in children, all of the following statements are true EXCEPT:",
+      "choices": [
+        "Up to 10% of children aged 8–12 years may test positive on a single random dipstick",
+        "Diluted urine gives a false-positive result for proteinuria on dipstick",
+        "Nephrotic-range proteinuria is defined as >40 mg/m2/hour",
+        "Spot urine protein-to-creatinine ratio is a precise and convenient quantification method",
+        "Fever and vigorous exercise can cause transient proteinuria"
+      ],
+      "answer": 1,
+      "explanation": "Dilute urine causes a false-NEGATIVE dipstick result for proteinuria; concentrated or strongly alkaline urine causes a false-POSITIVE result."
+    },
+    {
+      "id": "ancient-ped-108",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Nephrology",
+        "Proteinuria",
+        "Dr. Ali Althabhawi"
+      ],
+      "stem": "Regarding idiopathic nephrotic syndrome in children, which of the following statements is TRUE?",
+      "choices": [
+        "The most common age of presentation is less than 1 year",
+        "Gross hematuria is a classic hallmark of minimal change nephrotic syndrome (MCNS)",
+        "Approximately 90% of children with minimal change nephrotic syndrome respond to corticosteroids",
+        "Serum C3 level is characteristically low in minimal change nephrotic syndrome",
+        "Hepatitis E virus is a classic cause of secondary nephrotic syndrome"
+      ],
+      "answer": 2,
+      "explanation": "Roughly 90% of children with minimal change nephrotic syndrome achieve complete remission with oral prednisolone. Peak age is 2–6 years, gross hematuria is uncommon, and C3 is normal in MCNS."
+    },
+    {
+      "id": "ancient-ped-109",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Rickets",
+        "Dr. Qusay Nasser"
+      ],
+      "stem": "The clinical symptoms of vitamin D toxicity (hypervitaminosis D) include all of the following EXCEPT:",
+      "choices": [
+        "Anorexia",
+        "Diarrhea",
+        "Polyuria",
+        "Polydipsia",
+        "Nausea and vomiting"
+      ],
+      "answer": 1,
+      "explanation": "Vitamin D excess causes hypercalcemia, which produces anorexia, nausea, vomiting, polyuria, polydipsia, and CONSTIPATION—not diarrhea."
+    },
+    {
+      "id": "ancient-ped-110",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Rickets",
+        "Dr. Qusay Nasser"
+      ],
+      "stem": "All of the following statements are true regarding vitamin D deficiency rickets EXCEPT:",
+      "choices": [
+        "It represents failure of mineralization of growing bone and epiphyseal cartilage",
+        "Intestinal vitamin D absorption depends on normal dietary fat absorption",
+        "Calcitriol (1,25-dihydroxyvitamin D) is the biologically active form of vitamin D",
+        "Radiologic healing is usually demonstrated within 2–4 days of starting vitamin D therapy",
+        "Serum alkaline phosphatase (ALP) is markedly elevated"
+      ],
+      "answer": 3,
+      "explanation": "Radiologic evidence of healing (appearance of a provisional zone of calcification) typically appears after 2–4 WEEKS (not 2–4 days) of vitamin D therapy."
+    },
+    {
+      "id": "ancient-ped-111",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Rickets",
+        "Dr. Qusay Nasser"
+      ],
+      "stem": "Early osseous (skeletal) signs of nutritional vitamin D deficiency rickets in infancy include all of the following EXCEPT:",
+      "choices": [
+        "Craniotabes",
+        "Rachitic rosary (costochondral beading)",
+        "Widening of the wrists and ankles",
+        "Bow legs (genu varum)",
+        "Frontal bossing"
+      ],
+      "answer": 3,
+      "explanation": "Bow legs (genu varum) is a LATE skeletal deformity of rickets that develops only after the child begins standing and bearing weight on softened lower-extremity bones."
+    },
+    {
+      "id": "ancient-ped-112",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Growth Assessment",
+        "Dr. Qusay Nasser"
+      ],
+      "stem": "Regarding skeletal bone age assessment in children, all of the following statements are true EXCEPT:",
+      "choices": [
+        "Bone age is characteristically delayed in familial short stature",
+        "Bone age is delayed in constitutional delay of growth and puberty",
+        "Bone age maturation is normally more advanced in girls than in boys of the same chronological age",
+        "Bone age may be retarded in chronic renal failure",
+        "Bone age combined with current height predicts final adult height better than chronological age alone"
+      ],
+      "answer": 0,
+      "explanation": "In familial (genetic) short stature, bone age is NORMAL (equal to chronological age), whereas bone age is delayed in constitutional delay, endocrine deficiencies, and chronic systemic diseases."
+    },
+    {
+      "id": "ancient-ped-113",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Growth Assessment",
+        "Dr. Qusay Nasser"
+      ],
+      "stem": "Retardation (delay) of bone age is a recognized feature of all of the following conditions EXCEPT:",
+      "choices": [
+        "Psychosocial deprivation",
+        "Hypothyroidism",
+        "Constitutional growth delay",
+        "Genetic (familial) short stature",
+        "Isolated growth hormone deficiency"
+      ],
+      "answer": 3,
+      "explanation": "Genetic (familial) short stature is characterized by a normal bone age matching chronological age (BA = CA)."
+    },
+    {
+      "id": "ancient-ped-114",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Rickets",
+        "Dr. Qusay Nasser"
+      ],
+      "stem": "Recognized features of Vitamin D-resistant rickets (X-linked hypophosphatemic rickets) include all of the following EXCEPT:",
+      "choices": [
+        "It is usually inherited as an X-linked dominant trait",
+        "Markedly increased urinary phosphate excretion (hyperphosphaturia)",
+        "The primary metabolic abnormality is severe hypocalcemia",
+        "The primary metabolic abnormality is hypophosphatemia",
+        "It is the most common genetic form of rickets in developed countries"
+      ],
+      "answer": 2,
+      "explanation": "In X-linked hypophosphatemic rickets, elevated FGF-23 causes renal phosphate wasting and severe hypophosphatemia while serum calcium remains NORMAL."
+    },
+    {
+      "id": "ancient-ped-115",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Rickets",
+        "Dr. Qusay Nasser"
+      ],
+      "stem": "Which of the following laboratory findings is UNUSUAL in a child with nutritional vitamin D deficiency rickets?",
+      "choices": [
+        "Decreased serum 25-hydroxyvitamin D (25-OHD)",
+        "Hyperphosphatemia",
+        "Elevated serum alkaline phosphatase (ALP)",
+        "Hyperphosphaturia (secondary to elevated PTH)",
+        "Normal serum calcium (in early/compensated stage)"
+      ],
+      "answer": 1,
+      "explanation": "Nutritional rickets causes HYPOphosphatemia (due to secondary hyperparathyroidism promoting renal phosphate wasting), not hyperphosphatemia."
+    },
+    {
+      "id": "ancient-ped-116",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Rickets",
+        "Dr. Qusay Nasser"
+      ],
+      "stem": "Recognized causes of bow legs (genu varum) in children include all of the following EXCEPT:",
+      "choices": [
+        "Epiphyseal trauma",
+        "Physiologic normal variation (in toddlers <2 years)",
+        "Poliomyelitis",
+        "Nutritional rickets",
+        "Renal osteodystrophy"
+      ],
+      "answer": 2,
+      "explanation": "Physiologic genu varum, rickets, renal osteodystrophy, Blount disease, and growth plate trauma cause bow legs; poliomyelitis causes asymmetric flaccid paralysis and limb atrophy rather than bilateral genu varum."
+    },
+    {
+      "id": "ancient-ped-117",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Rickets",
+        "Dr. Qusay Nasser"
+      ],
+      "stem": "All of the following groups of children are particularly at high risk for developing rickets EXCEPT:",
+      "choices": [
+        "Dark-skinned children (reduced cutaneous vitamin D synthesis)",
+        "Children with epilepsy taking long-term phenytoin or phenobarbital",
+        "Healthy school-aged children aged 5–10 years",
+        "Children with chronic renal insufficiency",
+        "Premature infants"
+      ],
+      "answer": 2,
+      "explanation": "Nutritional rickets predominantly affects infants and toddlers (rapid growth phase, 3–24 months) and adolescents, rather than healthy school-aged children aged 5–10 years."
+    },
+    {
+      "id": "ancient-ped-118",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Growth Assessment",
+        "Dr. Qusay Nasser"
+      ],
+      "stem": "Regarding genetic (familial) short stature, all of the following statements are true EXCEPT:",
+      "choices": [
+        "It is a common normal-variant cause of short stature in children",
+        "Bone age is normal (matches chronological age)",
+        "Annual linear growth velocity is normal",
+        "Expected final adult height is below the 3rd percentile (consistent with mid-parental height)",
+        "Onset of puberty is characteristically delayed"
+      ],
+      "answer": 4,
+      "explanation": "Puberty begins at a normal chronological age in familial short stature; delayed onset of puberty with delayed bone age characterizes constitutional delay of growth and puberty."
+    },
+    {
+      "id": "ancient-ped-119",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Immunization 1 (General & Iraqi Schedule)",
+        "Dr. Qusay Nasser"
+      ],
+      "stem": "All of the following pediatric vaccines are live attenuated EXCEPT:",
+      "choices": [
+        "Measles vaccine",
+        "BCG vaccine",
+        "Rubella vaccine",
+        "Oral polio vaccine (OPV / Sabin)",
+        "Haemophilus influenzae type b (Hib) vaccine"
+      ],
+      "answer": 4,
+      "explanation": "Hib is a capsular polysaccharide-protein conjugate (inactivated/subunit) vaccine, whereas measles, rubella, BCG, and OPV are live attenuated vaccines."
+    },
+    {
+      "id": "ancient-ped-120",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Immunization 1 (General & Iraqi Schedule)",
+        "Dr. Qusay Nasser"
+      ],
+      "stem": "All of the following scenarios are NOT true contraindications to the paired vaccine EXCEPT:",
+      "choices": [
+        "History of simple febrile convulsion — Measles (MMR) vaccine",
+        "Cystic fibrosis — Pertussis (DTaP) vaccine",
+        "Functional or anatomic asplenia — Pneumococcal vaccine",
+        "Concurrent oral antibiotic therapy — DTP/DTaP vaccine",
+        "Severely immunocompromised child — Oral polio vaccine (OPV)"
+      ],
+      "answer": 4,
+      "explanation": "Live oral polio vaccine (OPV) is strictly CONTRAINDICATED in immunocompromised children (and their household contacts) due to the risk of vaccine-associated paralytic poliomyelitis (VAPP); IPV must be used instead."
+    },
+    {
+      "id": "ancient-ped-121",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Immunization 2 (Individual Vaccines)",
+        "Dr. Qusay Nasser"
+      ],
+      "stem": "All of the following statements regarding the BCG vaccine are true EXCEPT:",
+      "choices": [
+        "It can be given at birth or during infancy",
+        "It prevents approximately 50–80% of severe TB meningitis and miliary TB in young children",
+        "It routinely causes high fever and febrile convulsions",
+        "It can cause regional axillary lymphadenitis as a side effect",
+        "It can cause a positive tuberculin skin test (PPD)"
+      ],
+      "answer": 2,
+      "explanation": "BCG produces a local papule/ulcer/scar and occasionally regional lymphadenitis, but it does NOT typically cause systemic high fever or convulsions."
+    },
+    {
+      "id": "ancient-ped-122",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Immunization 2 (Individual Vaccines)",
+        "Dr. Qusay Nasser"
+      ],
+      "stem": "All of the following statements regarding the Sabin polio vaccine (OPV) are true EXCEPT:",
+      "choices": [
+        "It is a killed (inactivated) vaccine",
+        "It is administered orally",
+        "It is widely used in mass immunization campaigns",
+        "It must not be given to immunocompromised children",
+        "It carries a rare risk of vaccine-associated paralytic poliomyelitis (VAPP)"
+      ],
+      "answer": 0,
+      "explanation": "Sabin vaccine (OPV) is a LIVE ATTENUATED viral vaccine; Salk vaccine (IPV) is the killed/inactivated parenteral vaccine."
+    },
+    {
+      "id": "ancient-ped-123",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Immunization 2 (Individual Vaccines)",
+        "Dr. Qusay Nasser"
+      ],
+      "stem": "All of the following statements regarding the BCG vaccine are correct EXCEPT:",
+      "choices": [
+        "It is a live attenuated vaccine derived from Mycobacterium bovis",
+        "It is administered subcutaneously (SC)",
+        "It can be administered during infancy",
+        "Its efficacy against adult pulmonary TB is variable (~50%)",
+        "It is not given routinely in low-incidence developed countries"
+      ],
+      "answer": 1,
+      "explanation": "BCG is administered strictly INTRADERMALLY (usually over the left deltoid), not subcutaneously (subcutaneous injection increases the risk of abscess and lymphadenitis)."
+    },
+    {
+      "id": "ancient-ped-124",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Immunization 2 (Individual Vaccines)",
+        "Dr. Qusay Nasser"
+      ],
+      "stem": "All of the following statements regarding the MMR vaccine are true EXCEPT:",
+      "choices": [
+        "It is administered subcutaneously (SC)",
+        "It is routinely administered during the first 6 months of life",
+        "It is a live attenuated viral vaccine",
+        "Transient thrombocytopenia occurs in approximately 1 in 30,000–40,000 doses",
+        "A second dose is routinely given at 4–6 years of age"
+      ],
+      "answer": 1,
+      "explanation": "MMR is not given in the first 6 months of life because transplacental maternal antibodies neutralize the live vaccine viruses; routine immunization begins at 12–15 months."
+    },
+    {
+      "id": "ancient-ped-125",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Immunization 2 (Individual Vaccines)",
+        "Dr. Qusay Nasser"
+      ],
+      "stem": "Regarding the Sabin oral polio vaccine (OPV), all of the following statements are FALSE EXCEPT:",
+      "choices": [
+        "It is a parenteral injectable vaccine",
+        "It is less immunogenic in the gut than IPV",
+        "It is very costly compared to IPV",
+        "It induces strong intestinal mucosal (IgA) immunity",
+        "It carries zero risk of vaccine-associated paralytic poliomyelitis (VAPP)"
+      ],
+      "answer": 3,
+      "explanation": "Because OPV replicates in the gut, it induces robust intestinal secretory IgA mucosal immunity (preventing wild poliovirus shedding and transmission), is inexpensive, and is given orally."
+    },
+    {
+      "id": "ancient-ped-126",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Immunization 1 (General & Iraqi Schedule)",
+        "Dr. Qusay Nasser"
+      ],
+      "stem": "Regarding general principles of pediatric immunization, which of the following statements is WRONG?",
+      "choices": [
+        "Live attenuated vaccines are generally contraindicated in severely immunodeficient children",
+        "Premature infants require reduced fractional vaccine doses and delayed schedules based on corrected gestational age",
+        "T-helper-dependent (protein/conjugate) antigens induce strong immunologic memory",
+        "Multiple routine vaccines can be safely administered simultaneously at different anatomical sites",
+        "Transplacental maternal IgG antibodies provide passive protection for the first few months of life"
+      ],
+      "answer": 1,
+      "explanation": "Premature infants should receive full standard vaccine doses according to their CHRONOLOGICAL age (with the main exception of deferring the birth dose of HBV if birth weight is <2 kg and the mother is HBsAg-negative)."
+    },
+    {
+      "id": "ancient-ped-127",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Immunization 1 (General & Iraqi Schedule)",
+        "Dr. Qusay Nasser"
+      ],
+      "stem": "Regarding pediatric vaccination, all of the following statements are true EXCEPT:",
+      "choices": [
+        "OPV, Hepatitis A (HAV), and parenteral cholera vaccines are all killed (inactivated) vaccines",
+        "Age, sex, and genetic factors influence the host immune response to vaccines",
+        "The original RotaShield rotavirus vaccine was withdrawn due to an association with intussusception",
+        "A seizure occurring within 3 days after a previous DTP/DTaP dose is a precaution for subsequent doses",
+        "The birth dose of Hepatitis B vaccine is delayed until 1 month of age if birth weight is <2 kg (in HBsAg-negative mothers)"
+      ],
+      "answer": 0,
+      "explanation": "OPV is a LIVE ATTENUATED vaccine, not a killed/inactivated vaccine."
+    },
+    {
+      "id": "ancient-ped-128",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Immunization 1 (General & Iraqi Schedule)",
+        "Dr. Qusay Nasser"
+      ],
+      "stem": "Regarding the Iraqi national childhood immunization program, all of the following statements are true EXCEPT:",
+      "choices": [
+        "Pentavalent (Penta) vaccine is given at 2 months of age",
+        "Tetravalent (Tetra) vaccine is given as a booster dose at 18 months of age",
+        "Rotavirus vaccine (RotaTeq) can be given as 3 doses starting at 9 months of age",
+        "BCG vaccine is given within the first days (72 hours) after birth",
+        "MMR vaccine is given as a booster dose at 4–6 years of age"
+      ],
+      "answer": 2,
+      "explanation": "Rotavirus vaccine (RotaTeq) is given at 2, 4, and 6 months of age; it must NOT be initiated or administered at 9 months of age due to an increased risk of intussusception."
+    },
+    {
+      "id": "ancient-ped-129",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Growth Assessment",
+        "Dr. Qusay Nasser"
+      ],
+      "stem": "All of the following statements regarding normal physical growth parameters in children are true EXCEPT:",
+      "choices": [
+        "Birth weight is approximately doubled by 4–6 months of age",
+        "Birth weight is tripled at 18 months of age",
+        "Birth length is doubled by 4 years of age",
+        "Birth length is tripled by 13 years of age",
+        "The average total increment in head circumference (OFC) during the first year of life is ~12 cm"
+      ],
+      "answer": 1,
+      "explanation": "Normal birth weight TRIPLES by 12 months (1 year) of age, not 18 months, and quadruples by 2–2.5 years."
+    },
+    {
+      "id": "ancient-ped-130",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Failure to Thrive (FTT)",
+        "Dr. Qusay Nasser"
+      ],
+      "stem": "Regarding the prognosis and outcomes of failure to thrive (FTT) and childhood undernutrition, all of the following statements are true EXCEPT:",
+      "choices": [
+        "Two-thirds of patients with psychosocial FTT suffer permanent severe developmental delay despite treatment",
+        "Severe undernutrition/FTT carries a >8-fold increased risk of mortality compared to normal children",
+        "Mild undernutrition/FTT carries a 2- to 3-fold increased risk of mortality",
+        "FTT occurring in the first year of life is an ominous sign due to rapid postnatal brain growth",
+        "Moderate undernutrition/FTT carries an approximately 5-fold increased risk of mortality"
+      ],
+      "answer": 0,
+      "explanation": "While early FTT impairs brain growth and carries steep mortality gradients (~2.5× mild, ~5× moderate, >8× severe), developmental delay occurs in roughly one-third (not two-thirds) of children with psychosocial FTT and often improves with timely nutritional and psychosocial intervention."
+    },
+    {
+      "id": "ancient-ped-131",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Growth Assessment",
+        "Dr. Qusay Nasser"
+      ],
+      "stem": "Regarding normal growth in children, all of the following statements are FALSE EXCEPT:",
+      "choices": [
+        "Increments in weight rather than height provide a better indicator of long-term chronic health",
+        "The best predictor of a child's eventual adult height is the mid-parental target height",
+        "Normal head circumference (OFC) at 2 years of age is 52 cm",
+        "A body mass index (BMI) between 25 and 30 kg/m2 is normal",
+        "Teething is considered delayed if no tooth has erupted by 10 months of age"
+      ],
+      "answer": 1,
+      "explanation": "Mid-parental height is the best genetic predictor of eventual adult height. At 2 years, normal OFC is ~49 cm; BMI 25–30 is overweight; delayed teething is defined as no teeth by 13–15 months."
+    },
+    {
+      "id": "ancient-ped-132",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Hematology & Oncology",
+        "Leukemia (ALL & AML)",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "Children with Acute Lymphoblastic Leukemia (ALL) who carry a poor prognosis include all of the following EXCEPT:",
+      "choices": [
+        "Age younger than 1 year or older than 10 years",
+        "T-cell immunophenotype",
+        "Hyperdiploidy chromosomal abnormality",
+        "Initial leukocyte count greater than 50,000/mm3",
+        "Poor response to initial induction therapy"
+      ],
+      "answer": 2,
+      "explanation": "Hyperdiploidy (>50 chromosomes) is a favorable cytogenetic prognostic marker in childhood ALL."
+    },
+    {
+      "id": "ancient-ped-133",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Hematology & Oncology",
+        "Leukemia (ALL & AML)",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "Acute Myelogenous Leukemia (AML) in children can present with all of the following EXCEPT:",
+      "choices": [
+        "Any or all of the findings associated with bone marrow failure",
+        "Subcutaneous nodules (leukemia cutis)",
+        "Infiltration of the gingiva does not occur",
+        "Signs and laboratory findings of disseminated intravascular coagulation (DIC)",
+        "Discrete extramedullary masses known as chloromas or granulocytic sarcomas"
+      ],
+      "answer": 2,
+      "explanation": "Gingival hyperplasia/infiltration is a classic presenting feature of AML (particularly M4 and M5 subtypes)."
+    },
+    {
+      "id": "ancient-ped-134",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Solid Tumors (Neuroblastoma & Wilms Tumor)",
+        "Dr. Qusay Nasser"
+      ],
+      "stem": "Stage 4S neuroblastoma refers to disease in infants younger than 1 year of age characterized by all of the following EXCEPT:",
+      "choices": [
+        "Widespread subcutaneous tumor nodules",
+        "Massive liver involvement",
+        "Limited bone marrow disease (<10%)",
+        "A small localized primary tumor",
+        "Cortical bone involvement and other distant metastases"
+      ],
+      "answer": 4,
+      "explanation": "Stage 4S neuroblastoma excludes cortical bone metastases (which classify the disease as Stage 4) and is restricted to skin, liver, and/or limited (<10%) bone marrow involvement."
+    },
+    {
+      "id": "ancient-ped-135",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Hematology & Oncology",
+        "Leukemia (ALL & AML)",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "You are meeting with the parents of a 10-year-old child who recently developed Acute Lymphoblastic Leukemia (ALL), and the mother is concerned about CNS relapse. Which of the following is LEAST likely to directly increase the risk of CNS relapse?",
+      "choices": [
+        "First traumatic lumbar puncture (LP)",
+        "T-cell leukemia immunophenotype",
+        "Cranial nerve involvement at the time of diagnosis",
+        "Presence of lymphoblasts in the CSF at any time during treatment",
+        "Age of more than 10 years at the time of diagnosis"
+      ],
+      "answer": 4,
+      "explanation": "Traumatic initial LP, T-cell ALL, cranial nerve palsies, and CSF blasts directly drive CNS relapse risk, whereas age >10 years is a general systemic high-risk feature."
+    },
+    {
+      "id": "ancient-ped-136",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Hematology & Oncology",
+        "Leukemia (ALL & AML)",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "All of the following statements regarding relapse in childhood Acute Lymphoblastic Leukemia (ALL) are true EXCEPT:",
+      "choices": [
+        "CNS relapse is never discovered on a routine lumbar puncture in an asymptomatic patient",
+        "The incidence of CNS relapse has decreased to <5% since the introduction of preventive CNS-directed therapy",
+        "Relapse occurs in the bone marrow in approximately 15–20% of patients with ALL",
+        "The diagnosis of CNS relapse is confirmed by demonstrating leukemic blasts in the CSF",
+        "Testicular relapse occurs in less than 2% of boys with ALL, usually after completion of therapy"
+      ],
+      "answer": 0,
+      "explanation": "CNS relapse is frequently clinically silent and IS commonly detected during routine surveillance lumbar puncture in asymptomatic patients."
+    },
+    {
+      "id": "ancient-ped-137",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Hematology & Oncology",
+        "Leukemia (ALL & AML)",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "Metabolic derangements secondary to tumor lysis syndrome commonly encountered after initiating chemotherapy include all of the following EXCEPT:",
+      "choices": [
+        "Hyperuricemia",
+        "Hypernatremia",
+        "Hyperkalemia",
+        "Hyperphosphatemia",
+        "Hypocalcemia"
+      ],
+      "answer": 1,
+      "explanation": "Tumor lysis syndrome produces hyperuricemia, hyperkalemia, hyperphosphatemia, and secondary hypocalcemia—not hypernatremia."
+    },
+    {
+      "id": "ancient-ped-138",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Nephrology",
+        "Hematuria",
+        "Dr. Ali Althabhawi"
+      ],
+      "stem": "Which of the following is NOT an indication for renal biopsy in a child with acute post-streptococcal glomerulonephritis (PSGN)?",
+      "choices": [
+        "Rapidly progressive renal failure",
+        "Nephrotic syndrome",
+        "Absence of evidence of recent streptococcal infection",
+        "Transiently low serum C3 level at presentation",
+        "Gross hematuria persisting >8 weeks after onset"
+      ],
+      "answer": 3,
+      "explanation": "A transiently low serum C3 level is an expected diagnostic hallmark of acute PSGN; biopsy is only indicated if C3 fails to normalize within 8–12 weeks."
+    },
+    {
+      "id": "ancient-ped-139",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Nephrology",
+        "Proteinuria",
+        "Dr. Ali Althabhawi"
+      ],
+      "stem": "In a child with steroid-sensitive nephrotic syndrome, treatment of a relapse is started with:",
+      "choices": [
+        "Prednisolone 60 mg/m2/day in a single daily dose until the child enters remission",
+        "Prednisolone 40 mg/m2/day in a single daily dose until the child enters remission",
+        "Prednisolone 60 mg/m2/day in divided doses until the child enters remission",
+        "Prednisolone 40 mg/m2/day in divided doses until the child enters remission",
+        "Prednisolone 60 mg/m2/day every other day in a single dose until the child enters remission"
+      ],
+      "answer": 0,
+      "explanation": "Relapses of nephrotic syndrome are treated with oral prednisolone 60 mg/m2/day as a single morning dose until urine is protein-free for 3 consecutive days (remission), followed by alternate-day tapering."
+    },
+    {
+      "id": "ancient-ped-140",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Nephrology",
+        "UTI & VUR",
+        "Dr. Ali Althabhawi"
+      ],
+      "stem": "In children with recurrent urinary tract infections (UTIs), long-term prophylactic antibiotics are NOT indicated solely for:",
+      "choices": [
+        "Neurogenic bladder",
+        "Urinary stasis due to anatomical obstruction",
+        "Vesicoureteral reflux (VUR)",
+        "High blood urea level",
+        "Presence of urinary tract stones"
+      ],
+      "answer": 3,
+      "explanation": "Antibiotic prophylaxis is considered for structural/functional urinary abnormalities (VUR, neurogenic bladder, obstruction, stones), not for an isolated elevated blood urea level."
+    },
+    {
+      "id": "ancient-ped-141",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Nephrology",
+        "Acute Kidney Injury (AKI)",
+        "Dr. Ali Althabhawi"
+      ],
+      "stem": "Classic laboratory findings in a child with acute renal failure (acute kidney injury) include:",
+      "choices": [
+        "Hyperkalemia",
+        "Hypernatremia",
+        "Hypercalcemia",
+        "Metabolic alkalosis",
+        "Prolonged prothrombin time (PT)"
+      ],
+      "answer": 0,
+      "explanation": "Acute kidney injury classically causes hyperkalemia, dilutional hyponatremia, hypocalcemia, hyperphosphatemia, and metabolic acidosis."
+    },
+    {
+      "id": "ancient-ped-142",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Nephrology",
+        "Hematuria",
+        "Dr. Ali Althabhawi"
+      ],
+      "stem": "A 4-year-old boy presents with fever and bloody diarrhea. Over the past 24 hours, he developed pallor, lethargy, and markedly decreased urine output. Laboratory evaluation reveals a hematocrit of 28% and a platelet count of 72,000/µL. What is the most likely diagnosis?",
+      "choices": [
+        "Hemolytic uremic syndrome (HUS)",
+        "Systemic lupus erythematosus (SLE)",
+        "Post-streptococcal glomerulonephritis (PSGN)",
+        "Renal vein thrombosis",
+        "Ectopic kidney"
+      ],
+      "answer": 0,
+      "explanation": "Microangiopathic hemolytic anemia, thrombocytopenia, and acute oliguric renal failure following bloody diarrhea constitute the classic triad of Hemolytic Uremic Syndrome (HUS)."
+    },
+    {
+      "id": "ancient-ped-143",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Nephrology",
+        "Acute Kidney Injury (AKI)",
+        "Dr. Ali Althabhawi"
+      ],
+      "stem": "Nutritional advice for a child with acute kidney injury (AKI) includes all of the following EXCEPT:",
+      "choices": [
+        "Decrease sodium intake",
+        "Decrease phosphate intake",
+        "Decrease potassium intake",
+        "Decrease protein intake",
+        "Decrease calorie intake"
+      ],
+      "answer": 4,
+      "explanation": "Adequate or increased caloric intake must be maintained in AKI to prevent tissue catabolism, which worsens uremia, hyperkalemia, and acidosis."
+    },
+    {
+      "id": "ancient-ped-144",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Growth Assessment",
+        "Dr. Qusay Nasser"
+      ],
+      "stem": "What is the single most important parameter in the clinical assessment of a child with short stature?",
+      "choices": [
+        "Weight",
+        "Growth velocity",
+        "Bone age",
+        "Thyroid function tests (TFT)",
+        "Fasting IGF-1"
+      ],
+      "answer": 1,
+      "explanation": "Linear growth velocity (cm/year) is the single most sensitive and important parameter to distinguish normal-variant short stature from pathological growth disorders."
+    },
+    {
+      "id": "ancient-ped-145",
+      "origin": "Ancient Collection (Pre-2020)",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Immunization 1 (General & Iraqi Schedule)",
+        "Dr. Qusay Nasser"
+      ],
+      "stem": "According to the standard immunization schedule, the MMR (measles, mumps, rubella) vaccine is routinely given at:",
+      "choices": [
+        "2 months of age for the 1st dose and 6 months of age for the 2nd dose",
+        "6 months of age for the 1st dose and 12–15 months of age for the 2nd dose",
+        "9 months of age for the 1st dose and 15 months of age for the 2nd dose",
+        "12–15 months of age for the 1st dose and 4–6 years of age for the 2nd dose",
+        "18 months of age for the 1st dose and 4–6 years of age for the 2nd dose"
+      ],
+      "answer": 3,
+      "explanation": "The routine two-dose MMR schedule is given at 12–15 months (1st dose) and 4–6 years of age (2nd dose)."
+    }
+  ]
+}
