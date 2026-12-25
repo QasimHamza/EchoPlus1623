@@ -1,0 +1,1971 @@
+{
+  "id": "wizari-2025",
+  "subject": "pediatrics",
+  "subtopic": "Wizari 2025 (First & Second Rounds)",
+  "title": "Wizari 2025 — Paediatrics (First & Second Rounds)",
+  "description": "96 course-relevant Paediatrics MCQs combined from Wizari 2025 First Round (Q1–Q47) and Wizari 2025 Second Round (Q48–Q96) with verified answer keys, explanations, and course tags.",
+  "tags": [
+    "Wizari",
+    "Wizari 2025",
+    "Paediatrics",
+    "Past Paper"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-25T10:54:00Z",
+  "questions": [
+    {
+      "id": "wizari-2025-ped-001",
+      "origin": "Wizari 2025 First Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Immunization 1 (General & Iraqi Schedule)",
+        "Dr. Qusay Nasser"
+      ],
+      "stem": "A healthy 2-month-old infant with breast-milk jaundice is brought for routine immunization. What should be done regarding his scheduled vaccines?",
+      "choices": [
+        "Delay vaccines until jaundice resolves",
+        "Stop breastfeeding first",
+        "Proceed with scheduled vaccination",
+        "Administer IVIG first"
+      ],
+      "answer": 2,
+      "explanation": "Benign breast-milk jaundice in an otherwise healthy infant is not a contraindication to routine childhood vaccines, so immunizations should proceed on schedule."
+    },
+    {
+      "id": "wizari-2025-ped-002",
+      "origin": "Wizari 2025 First Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Behavioral Disturbances (Autism, ADHD, Enuresis)",
+        "Dr. Qusay Nasser"
+      ],
+      "stem": "Which of the following is a hallmark diagnostic feature of autism spectrum disorder?",
+      "choices": [
+        "Hyperactivity",
+        "Repetitive behaviors",
+        "Tics",
+        "Visual hallucinations"
+      ],
+      "answer": 1,
+      "explanation": "Autism spectrum disorder is defined by persistent deficits in social communication/interaction alongside restricted, repetitive patterns of behavior, interests, or activities."
+    },
+    {
+      "id": "wizari-2025-ped-003",
+      "origin": "Wizari 2025 First Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Rheumatology",
+        "Connective Tissue Diseases (CTD)",
+        "Dr. Ali Althabhawi"
+      ],
+      "stem": "What is the most important cardiac complication of Kawasaki disease?",
+      "choices": [
+        "Myocarditis",
+        "Coronary artery aneurysm",
+        "Valvular regurgitation",
+        "Pericardial effusion"
+      ],
+      "answer": 1,
+      "explanation": "Kawasaki disease is a medium-vessel vasculitis whose most significant complication is coronary artery aneurysm formation (occurring in up to 20–25% of untreated children)."
+    },
+    {
+      "id": "wizari-2025-ped-004",
+      "origin": "Wizari 2025 First Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Respiratory",
+        "Upper Respiratory Tract Disorders",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "A young child presents with acute respiratory distress and a history of peanut ingestion (foreign body aspiration). Which of the following chest X-ray findings can result from complete bronchial obstruction?",
+      "choices": [
+        "Hyperinflation",
+        "Consolidation",
+        "Pneumothorax",
+        "Lobar collapse (atelectasis)"
+      ],
+      "answer": 3,
+      "explanation": "Complete occlusion of a bronchus by an aspirated foreign body (such as a peanut) causes distal air resorption and lobar collapse/atelectasis (whereas partial ball-valve obstruction causes unilateral hyperinflation)."
+    },
+    {
+      "id": "wizari-2025-ped-005",
+      "origin": "Wizari 2025 First Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Respiratory",
+        "Community Acquired Pneumonia",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "Which of the following is an important extra-abdominal differential diagnosis of acute appendicitis in a child?",
+      "choices": [
+        "Urinary tract infection",
+        "Lower lobe pneumonia",
+        "Diabetic ketoacidosis",
+        "Constipation"
+      ],
+      "answer": 1,
+      "explanation": "Right lower lobe pneumonia irritates the diaphragmatic pleura (innervated by T6–T12), referring pain to the right lower quadrant and closely mimicking acute appendicitis."
+    },
+    {
+      "id": "wizari-2025-ped-006",
+      "origin": "Wizari 2025 First Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Respiratory",
+        "Bronchiolitis & Bronchiectasis",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "A 4-month-old infant presents with clinical signs of acute viral bronchiolitis. What is the most appropriate initial management?",
+      "choices": [
+        "Intravenous antibiotics",
+        "Systemic steroids",
+        "Supportive care with oxygen and fluids",
+        "Nebulized salbutamol"
+      ],
+      "answer": 2,
+      "explanation": "Management of acute bronchiolitis is primarily supportive, focusing on supplemental oxygen for hypoxemia, adequate hydration, and gentle nasal suctioning; routine bronchodilators, steroids, and antibiotics are not indicated."
+    },
+    {
+      "id": "wizari-2025-ped-007",
+      "origin": "Wizari 2025 First Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Respiratory",
+        "Upper Respiratory Tract Disorders",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "What is the priority initial management for a child presenting with acute epiglottitis?",
+      "choices": [
+        "Intravenous antibiotics first",
+        "Intravenous steroids",
+        "Airway management and notifying ENT/anesthesia",
+        "Nebulized epinephrine"
+      ],
+      "answer": 2,
+      "explanation": "Acute epiglottitis can rapidly progress to complete airway obstruction; securing the airway in a controlled setting with ENT/anesthesia takes absolute priority over all other interventions."
+    },
+    {
+      "id": "wizari-2025-ped-008",
+      "origin": "Wizari 2025 First Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Respiratory",
+        "Bronchiolitis & Bronchiectasis",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "What is the gold-standard diagnostic investigation for confirming bronchiectasis?",
+      "choices": [
+        "Chest X-ray",
+        "Sputum culture",
+        "High-resolution CT (HRCT) of the chest",
+        "Bronchoscopy"
+      ],
+      "answer": 2,
+      "explanation": "High-resolution computed tomography (HRCT) of the chest is the gold standard for diagnosing bronchiectasis, showing bronchial dilation, wall thickening, and lack of tapering."
+    },
+    {
+      "id": "wizari-2025-ped-009",
+      "origin": "Wizari 2025 First Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Respiratory",
+        "Pleural Diseases",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "A child with pneumonia has been on intravenous antibiotics for 7 days and remains unwell. A repeat chest X-ray shows a well-defined pleural fluid collection adjacent to the consolidation. What is the next best step?",
+      "choices": [
+        "Continue intravenous antibiotics alone",
+        "Chest tube drainage",
+        "Bronchoscopy",
+        "Switch oral antibiotics"
+      ],
+      "answer": 1,
+      "explanation": "Persistent symptoms with a well-defined parapneumonic pleural fluid collection after 7 days of IV antibiotics indicate a complicated effusion or empyema requiring chest tube drainage."
+    },
+    {
+      "id": "wizari-2025-ped-010",
+      "origin": "Wizari 2025 First Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Respiratory",
+        "Pleural Diseases",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "A child with poorly controlled asthma develops sudden shortness of breath and unilateral chest pain. What is the most urgent next step?",
+      "choices": [
+        "Step up inhaled corticosteroids",
+        "Add a long-acting beta-agonist",
+        "Urgent chest X-ray (to evaluate for pneumothorax)",
+        "Arterial blood gas"
+      ],
+      "answer": 2,
+      "explanation": "Sudden dyspnea and unilateral chest pain in an asthmatic child raise immediate concern for pneumothorax, which must be promptly confirmed with a chest X-ray."
+    },
+    {
+      "id": "wizari-2025-ped-011",
+      "origin": "Wizari 2025 First Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Respiratory",
+        "Bronchiolitis & Bronchiectasis",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "A 6-year-old child presents with recurrent chest infections, digital clubbing, copious morning sputum, and bilateral coarse crackles. Which of the following is the LEAST likely cause?",
+      "choices": [
+        "Cystic fibrosis",
+        "Bronchiectasis",
+        "Epiglottitis",
+        "Primary ciliary dyskinesia"
+      ],
+      "answer": 2,
+      "explanation": "Recurrent infections, morning purulent sputum, clubbing, and coarse crackles represent chronic suppurative lung disease/bronchiectasis (seen in CF or PCD), whereas epiglottitis is an acute upper airway infection."
+    },
+    {
+      "id": "wizari-2025-ped-012",
+      "origin": "Wizari 2025 First Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Respiratory",
+        "Management of Asthma",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "A child with moderate persistent asthma presents with an acute exacerbation and has received initial inhaled short-acting beta-agonist (SABA) therapy. What is the next best step?",
+      "choices": [
+        "Ipratropium nebulizer",
+        "Oral systemic corticosteroid",
+        "Intravenous magnesium sulfate",
+        "Intravenous aminophylline"
+      ],
+      "answer": 1,
+      "explanation": "Early administration of oral systemic corticosteroids (e.g., prednisolone) is essential in moderate-to-severe acute asthma exacerbations to suppress airway inflammation and reduce hospitalization/relapse."
+    },
+    {
+      "id": "wizari-2025-ped-013",
+      "origin": "Wizari 2025 First Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Respiratory",
+        "Upper Respiratory Tract Disorders",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "Which of the following is the LEAST likely cause of a barking cough in a young child?",
+      "choices": [
+        "Croup",
+        "Bronchiolitis",
+        "Upper airway foreign body",
+        "Bacterial tracheitis"
+      ],
+      "answer": 1,
+      "explanation": "A barking cough arises from subglottic/upper airway inflammation or obstruction (croup, tracheitis, upper airway foreign body), whereas bronchiolitis affects the small lower airways and causes wheezing and fine crackles."
+    },
+    {
+      "id": "wizari-2025-ped-014",
+      "origin": "Wizari 2025 First Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Gastroenterology & Nutrition",
+        "Dehydration & Additional Therapies",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "What is the appropriate initial fluid management for a young child presenting with moderate (\"some\") dehydration due to acute gastroenteritis?",
+      "choices": [
+        "Intravenous fluids at 100 mL/kg",
+        "Oral rehydration solution (ORS, e.g., 75 mL/kg / ~750 mL over 4 hours) and monitor",
+        "Nasogastric fluids only",
+        "Discharge home with dietary advice only"
+      ],
+      "answer": 1,
+      "explanation": "WHO Plan B for \"some\" (moderate) dehydration consists of administering oral rehydration solution (75 mL/kg over 4 hours) with close clinical reassessment."
+    },
+    {
+      "id": "wizari-2025-ped-015",
+      "origin": "Wizari 2025 First Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Gastroenterology & Nutrition",
+        "Malnutrition",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "A malnourished child presents with hypopigmented hair and pitting edema (features of kwashiorkor) along with a weight-for-age at 50% of expected ideal body weight. What is the diagnosis?",
+      "choices": [
+        "Marasmus",
+        "Pure kwashiorkor",
+        "Marasmic-kwashiorkor",
+        "Failure to thrive"
+      ],
+      "answer": 2,
+      "explanation": "According to the Wellcome classification, weight <60% of expected weight-for-age combined with nutritional edema defines marasmic-kwashiorkor."
+    },
+    {
+      "id": "wizari-2025-ped-016",
+      "origin": "Wizari 2025 First Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Gastroenterology & Nutrition",
+        "Malnutrition",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "A child with severe acute malnutrition is conscious but refuses to eat and is found to have hypoglycemia. What is the first-line step in management?",
+      "choices": [
+        "Administer 10% dextrose via nasogastric (NG) tube (followed by F-75 starter feeds)",
+        "Start routine IV maintenance fluids",
+        "Wait for confirmatory laboratory results",
+        "Administer intramuscular glucagon"
+      ],
+      "answer": 0,
+      "explanation": "In severe acute malnutrition with hypoglycemia in a child who refuses oral feeds (without shock or coma), 50 mL of 10% glucose is given via NG tube immediately, followed by frequent F-75 feeds; IV fluids are avoided unless in shock."
+    },
+    {
+      "id": "wizari-2025-ped-017",
+      "origin": "Wizari 2025 First Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Gastroenterology & Nutrition",
+        "Dehydration & Additional Therapies",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "A 10-kg child (older than 12 months) presents with severe dehydration from acute diarrhea. What is the appropriate initial intravenous fluid bolus according to WHO Plan C?",
+      "choices": [
+        "IV normal saline 100 mL over 30 minutes",
+        "IV normal saline 300 mL over 30 minutes",
+        "Oral rehydration solution 700 mL",
+        "IV 5% dextrose 200 mL"
+      ],
+      "answer": 1,
+      "explanation": "Under WHO Plan C for children ≥12 months with severe dehydration, the initial bolus is 30 mL/kg of Ringer's lactate or normal saline over 30 minutes (10 kg × 30 mL/kg = 300 mL), followed by 70 mL/kg over 2.5 hours."
+    },
+    {
+      "id": "wizari-2025-ped-018",
+      "origin": "Wizari 2025 First Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Gastroenterology & Nutrition",
+        "Infant Feeding & Breastfeeding",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "Which of the following is NOT a permanent contraindication to breastfeeding?",
+      "choices": [
+        "Maternal HIV infection (where replacement formula is safe and feasible)",
+        "Galactosemia in the infant",
+        "Active untreated maternal tuberculosis",
+        "Maternal mastitis"
+      ],
+      "answer": 3,
+      "explanation": "Maternal mastitis is NOT a contraindication to breastfeeding; in fact, continued frequent breastfeeding and emptying of the affected breast is an essential part of treatment."
+    },
+    {
+      "id": "wizari-2025-ped-019",
+      "origin": "Wizari 2025 First Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Gastroenterology & Nutrition",
+        "Chronic Diarrhea",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "A child presents with pale, bulky, foul-smelling stools, weight loss, and abdominal distension despite an adequate diet. What is the most likely diagnosis?",
+      "choices": [
+        "Inflammatory bowel disease",
+        "Lactose intolerance",
+        "Celiac disease",
+        "Tropical sprue"
+      ],
+      "answer": 2,
+      "explanation": "Steatorrhea (pale, bulky stools), abdominal distension, and poor weight gain despite adequate intake are classic features of malabsorption due to celiac disease."
+    },
+    {
+      "id": "wizari-2025-ped-020",
+      "origin": "Wizari 2025 First Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Gastroenterology & Nutrition",
+        "Acute Diarrhea",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "Which of the following enteric pathogens does NOT typically cause bloody diarrhea (dysentery)?",
+      "choices": [
+        "Salmonella",
+        "Shigella",
+        "Giardia lamblia",
+        "Campylobacter"
+      ],
+      "answer": 2,
+      "explanation": "Giardia lamblia is a non-invasive protozoan that causes foul-smelling, greasy, non-bloody stools, whereas Shigella, Salmonella, and Campylobacter are invasive bacteria causing bloody diarrhea."
+    },
+    {
+      "id": "wizari-2025-ped-021",
+      "origin": "Wizari 2025 First Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Rickets",
+        "Dr. Qusay Nasser"
+      ],
+      "stem": "Which of the following is NOT a clinical or radiologic complication of nutritional rickets?",
+      "choices": [
+        "Craniotabes",
+        "Bow legs (genu varum)",
+        "Intracranial calcification",
+        "Rachitic rosary"
+      ],
+      "answer": 2,
+      "explanation": "Craniotabes, rachitic rosary, and bow legs are hallmark skeletal features of rickets, whereas intracranial calcification is not a feature of rickets (it is seen in congenital TORCH infections or hypoparathyroidism)."
+    },
+    {
+      "id": "wizari-2025-ped-022",
+      "origin": "Wizari 2025 First Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Hematology",
+        "IDA & Hemolytic Anemia",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "Cow's milk protein allergy (and excessive cow's milk intake) in infants classically causes which type of anemia?",
+      "choices": [
+        "Megaloblastic anemia",
+        "Iron-deficiency anemia",
+        "Hemolytic anemia",
+        "Sideroblastic anemia"
+      ],
+      "answer": 1,
+      "explanation": "Cow's milk protein allergy induces allergic colitis with occult or overt gastrointestinal blood loss, resulting in microcytic, hypochromic iron-deficiency anemia."
+    },
+    {
+      "id": "wizari-2025-ped-023",
+      "origin": "Wizari 2025 First Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Gastroenterology & Nutrition",
+        "Chronic Diarrhea",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "An infant recovers from acute gastroenteritis but develops persistent watery diarrhea occurring immediately after milk feeds. What is the most likely diagnosis?",
+      "choices": [
+        "Cow's milk protein allergy",
+        "Celiac disease",
+        "Secondary lactose intolerance",
+        "Giardiasis"
+      ],
+      "answer": 2,
+      "explanation": "Damage to small intestinal villous tips during acute viral gastroenteritis causes transient loss of brush-border lactase, resulting in secondary lactose intolerance."
+    },
+    {
+      "id": "wizari-2025-ped-024",
+      "origin": "Wizari 2025 First Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Gastroenterology & Nutrition",
+        "Acute Diarrhea",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "A child presents with high fever, colicky abdominal pain, vomiting, and bloody mucoid diarrhea. What is the most appropriate diagnostic investigation?",
+      "choices": [
+        "Abdominal ultrasound",
+        "Stool examination and culture",
+        "Colonoscopy",
+        "Blood culture alone"
+      ],
+      "answer": 1,
+      "explanation": "Acute febrile dysentery (bloody, mucoid stools) indicates invasive bacterial gastroenteritis; stool microscopy (for leukocytes/RBCs/ova) and stool culture identify the causative pathogen and guide antibiotic therapy."
+    },
+    {
+      "id": "wizari-2025-ped-025",
+      "origin": "Wizari 2025 First Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Nephrology",
+        "Hematuria",
+        "Dr. Ali Althabhawi"
+      ],
+      "stem": "A child presents with acute kidney injury, hematuria, proteinuria, and schistocytes on the peripheral blood smear. What is the most likely diagnosis?",
+      "choices": [
+        "Henoch-Schönlein purpura nephritis",
+        "Post-streptococcal glomerulonephritis",
+        "Hemolytic uremic syndrome (HUS)",
+        "Minimal change disease"
+      ],
+      "answer": 2,
+      "explanation": "Schistocytes (microangiopathic hemolytic anemia) combined with renal injury, hematuria, and proteinuria are diagnostic of Hemolytic Uremic Syndrome (HUS)."
+    },
+    {
+      "id": "wizari-2025-ped-026",
+      "origin": "Wizari 2025 First Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Nephrology",
+        "UTI & VUR",
+        "Dr. Ali Althabhawi"
+      ],
+      "stem": "What is the most appropriate initial management for a child presenting with a severe febrile urinary tract infection (acute pyelonephritis)?",
+      "choices": [
+        "Oral antibiotics as an outpatient",
+        "Hospital admission, intravenous antibiotics, and renal ultrasound",
+        "Immediate renal biopsy",
+        "Wait for urine culture results before starting therapy"
+      ],
+      "answer": 1,
+      "explanation": "Severe febrile UTI requires hospital admission, prompt empirical IV antibiotics (after obtaining urine culture), and renal/bladder ultrasonography to exclude obstruction or anatomic anomalies."
+    },
+    {
+      "id": "wizari-2025-ped-027",
+      "origin": "Wizari 2025 First Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Nephrology",
+        "Hematuria",
+        "Dr. Ali Althabhawi"
+      ],
+      "stem": "What is the priority first clinical action when evaluating a child with acute post-streptococcal glomerulonephritis (PSGN)?",
+      "choices": [
+        "Perform an urgent renal biopsy",
+        "Start systemic corticosteroids",
+        "Check blood pressure and assess for hypertensive emergency",
+        "Start empirical broad-spectrum IV antibiotics"
+      ],
+      "answer": 2,
+      "explanation": "Acute volume overload and hypertension in PSGN can rapidly cause life-threatening hypertensive encephalopathy or heart failure, making blood pressure measurement and stabilization the immediate priority."
+    },
+    {
+      "id": "wizari-2025-ped-028",
+      "origin": "Wizari 2025 First Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Nephrology",
+        "Acute Kidney Injury (AKI)",
+        "Dr. Ali Althabhawi"
+      ],
+      "stem": "A child with acute kidney injury has hyperphosphatemia. Which of the following management/dietary recommendations is INCORRECT?",
+      "choices": [
+        "Administer oral phosphate binders",
+        "Provide calcium supplementation if hypocalcemic",
+        "Increase dietary intake of milk and cheese",
+        "Follow a low-phosphate diet"
+      ],
+      "answer": 2,
+      "explanation": "Dairy products such as milk and cheese are very high in phosphorus and must be restricted—not increased—in patients with hyperphosphatemia and renal failure."
+    },
+    {
+      "id": "wizari-2025-ped-029",
+      "origin": "Wizari 2025 First Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Nephrology",
+        "Proteinuria",
+        "Dr. Ali Althabhawi"
+      ],
+      "stem": "A child with nephrotic syndrome and ascites develops spontaneous bacterial peritonitis (SBP). What is the most common causative organism?",
+      "choices": [
+        "Escherichia coli",
+        "Streptococcus pneumoniae",
+        "Staphylococcus aureus",
+        "Klebsiella pneumoniae"
+      ],
+      "answer": 1,
+      "explanation": "Streptococcus pneumoniae is the leading cause of spontaneous bacterial peritonitis in children with nephrotic syndrome due to urinary loss of IgG and complement opsonins."
+    },
+    {
+      "id": "wizari-2025-ped-030",
+      "origin": "Wizari 2025 First Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Nephrology",
+        "Hematuria",
+        "Dr. Ali Althabhawi"
+      ],
+      "stem": "What is the classic serum complement profile in acute post-infectious (post-streptococcal) glomerulonephritis?",
+      "choices": [
+        "Low C3, normal C4",
+        "Low C3, low C4",
+        "Normal C3, low C4",
+        "Normal C3 and normal C4"
+      ],
+      "answer": 0,
+      "explanation": "Acute PSGN activates the alternative complement pathway, resulting in a transiently low serum C3 with a normal serum C4 (in contrast to SLE nephritis, which lowers both C3 and C4)."
+    },
+    {
+      "id": "wizari-2025-ped-031",
+      "origin": "Wizari 2025 First Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Nephrology",
+        "Acute Kidney Injury (AKI)",
+        "Dr. Ali Althabhawi"
+      ],
+      "stem": "A child with acute kidney injury develops refractory metabolic acidosis, uremia, and progressively rising serum creatinine despite conservative medical management. What is the definitive management?",
+      "choices": [
+        "Intravenous fluids only",
+        "Furosemide infusion",
+        "Peritoneal dialysis (renal replacement therapy)",
+        "Renal biopsy first"
+      ],
+      "answer": 2,
+      "explanation": "Refractory metabolic acidosis, symptomatic uremia, hyperkalemia, and fluid overload unresponsive to medical management are definitive indications for renal replacement therapy (peritoneal dialysis in young children)."
+    },
+    {
+      "id": "wizari-2025-ped-032",
+      "origin": "Wizari 2025 First Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Nephrology",
+        "Acute Kidney Injury (AKI)",
+        "Dr. Ali Althabhawi"
+      ],
+      "stem": "A child with severe diarrhea and vomiting presents with elevated blood urea and serum creatinine that rapidly normalize following intravenous fluid resuscitation. What is the classification of his kidney injury?",
+      "choices": [
+        "Acute tubular necrosis",
+        "Prerenal acute kidney injury",
+        "Postrenal acute kidney injury",
+        "Acute interstitial nephritis"
+      ],
+      "answer": 1,
+      "explanation": "Prerenal AKI is caused by reversible renal hypoperfusion (e.g., dehydration) without structural tubular damage, so renal function normalizes promptly once intravascular volume is restored."
+    },
+    {
+      "id": "wizari-2025-ped-033",
+      "origin": "Wizari 2025 First Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Nephrology",
+        "Proteinuria",
+        "Dr. Ali Althabhawi"
+      ],
+      "stem": "If a renal biopsy were performed on a child with classic steroid-sensitive idiopathic nephrotic syndrome (minimal change disease), what would light microscopy show?",
+      "choices": [
+        "Crescentic glomerulonephritis",
+        "Marked mesangial proliferation",
+        "Normal glomeruli",
+        "Diffuse global glomerulosclerosis"
+      ],
+      "answer": 2,
+      "explanation": "In minimal change nephrotic syndrome (MCNS), glomeruli appear completely normal on light microscopy (only foot process effacement is visible on electron microscopy)."
+    },
+    {
+      "id": "wizari-2025-ped-034",
+      "origin": "Wizari 2025 First Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Hematology",
+        "Thalassemia",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "What is the appropriate management for an asymptomatic child diagnosed with beta-thalassemia trait (minor)?",
+      "choices": [
+        "Regular packed RBC transfusions",
+        "Routine oral iron supplementation",
+        "Daily high-dose folic acid routinely",
+        "Regular monitoring; no specific treatment is required"
+      ],
+      "answer": 3,
+      "explanation": "Beta-thalassemia trait is a benign carrier state requiring no medical therapy—only reassurance, avoidance of unnecessary iron supplementation, and future genetic counseling."
+    },
+    {
+      "id": "wizari-2025-ped-035",
+      "origin": "Wizari 2025 First Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Hematology",
+        "IDA & Hemolytic Anemia",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "In a child receiving oral iron therapy for iron-deficiency anemia, when should oral iron be stopped (among the given exam options)?",
+      "choices": [
+        "Immediately when hemoglobin normalizes",
+        "1 week after hemoglobin normalizes",
+        "After continued therapy (1–3 months) beyond hemoglobin normalization",
+        "Continued lifelong"
+      ],
+      "answer": 2,
+      "explanation": "Stopping iron immediately or 1 week after hemoglobin normalizes leaves iron stores depleted and causes relapse; therapy must be continued after hemoglobin normalization (standard guidelines recommend 2–3 months; C is the keyed exam choice)."
+    },
+    {
+      "id": "wizari-2025-ped-036",
+      "origin": "Wizari 2025 First Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Hematology",
+        "SCA, Thalassemia & Hereditary Spherocytosis",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "A child presents with chronic hemolytic anemia, elevated MCHC, splenomegaly, and a positive family history of similar anemia. What is the most likely diagnosis?",
+      "choices": [
+        "G6PD deficiency",
+        "Sickle cell disease",
+        "Hereditary spherocytosis",
+        "Beta-thalassemia major"
+      ],
+      "answer": 2,
+      "explanation": "Chronic hemolysis with splenomegaly, autosomal dominant family history, and an elevated MCHC (>36 g/dL) due to RBC membrane loss and dehydration is classic for hereditary spherocytosis."
+    },
+    {
+      "id": "wizari-2025-ped-037",
+      "origin": "Wizari 2025 First Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Hematology",
+        "Hemophilia & VWD",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "A child presents with recurrent epistaxis and easy bruising, and his brother has the same mucocutaneous bleeding symptoms. What is the most likely diagnosis?",
+      "choices": [
+        "Hemophilia A",
+        "Immune thrombocytopenia (ITP)",
+        "von Willebrand disease (vWD)",
+        "Vitamin K deficiency"
+      ],
+      "answer": 2,
+      "explanation": "Inherited mucocutaneous bleeding (epistaxis, easy bruising) affecting siblings is the classic presentation of von Willebrand disease, the most common inherited bleeding disorder (whereas hemophilia A presents with deep joint/muscle bleeds)."
+    },
+    {
+      "id": "wizari-2025-ped-038",
+      "origin": "Wizari 2025 First Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Hematology",
+        "Normal Hemostasis",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "A child presents with hemorrhagic symptoms. Laboratory evaluation shows normal platelet count and fibrinogen, with both PT and aPTT prolonged. What is the most likely diagnosis?",
+      "choices": [
+        "Hemophilia A",
+        "Vitamin K deficiency",
+        "Disseminated intravascular coagulation (DIC)",
+        "Liver failure"
+      ],
+      "answer": 1,
+      "explanation": "Vitamin K deficiency impairs synthesis of Factors II, VII, IX, and X, prolonging both PT and aPTT while leaving the platelet count and fibrinogen normal (whereas DIC lowers platelets and fibrinogen)."
+    },
+    {
+      "id": "wizari-2025-ped-039",
+      "origin": "Wizari 2025 First Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Hematology",
+        "G6PD & Autoimmune Hemolytic Anemia",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "A young boy presents with tea-colored urine following a viral flu. Labs show elevated indirect bilirubin and Hb 7.5 g/dL, but he is active, eating well, and hemodynamically stable. What is the most appropriate next step?",
+      "choices": [
+        "Urgent blood transfusion",
+        "Intravenous corticosteroids",
+        "Observe with supportive care and monitor hemoglobin",
+        "Splenectomy"
+      ],
+      "answer": 2,
+      "explanation": "In a stable, active child with suspected G6PD hemolytic crisis and Hb 7.5 g/dL, supportive care with hydration, avoiding oxidant triggers, and monitoring hemoglobin is preferred over transfusion."
+    },
+    {
+      "id": "wizari-2025-ped-040",
+      "origin": "Wizari 2025 First Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Hematology",
+        "SCA, Thalassemia & Hereditary Spherocytosis",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "A young child presents with mild pallor, splenomegaly, and a history of painful swollen hands and feet. Which feature best differentiates his condition (sickle cell disease) from other chronic hemolytic anemias?",
+      "choices": [
+        "Pallor",
+        "Splenomegaly",
+        "Painful swollen hands and feet (dactylitis)",
+        "Mild anemia"
+      ],
+      "answer": 2,
+      "explanation": "Dactylitis (hand-foot syndrome) results from vaso-occlusion of the small metacarpal and metatarsal bones and is pathognomonic for sickle cell disease in infants and young children."
+    },
+    {
+      "id": "wizari-2025-ped-041",
+      "origin": "Wizari 2025 First Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Growth Assessment",
+        "Dr. Qusay Nasser"
+      ],
+      "stem": "A child presents with a persistently decreased linear growth velocity falling progressively below the 3rd percentile over the past 2 years. Which of the following is the most likely diagnosis?",
+      "choices": [
+        "Constitutional growth delay",
+        "Familial short stature",
+        "Growth hormone deficiency",
+        "Normal variant growth"
+      ],
+      "answer": 2,
+      "explanation": "Subnormal growth velocity with progressive downward crossing of height percentiles indicates a pathological/endocrine cause such as growth hormone deficiency (whereas familial short stature and constitutional delay maintain normal growth velocity)."
+    },
+    {
+      "id": "wizari-2025-ped-042",
+      "origin": "Wizari 2025 First Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Growth Assessment",
+        "Dr. Qusay Nasser"
+      ],
+      "stem": "A school-aged child has grown only 4 cm over the past 18 months (<3 cm/year). His father is 165 cm and his mother is 150 cm. What is the most appropriate next step?",
+      "choices": [
+        "Reassure as simple familial short stature",
+        "Order a karyotype immediately",
+        "Perform bone age assessment and GH evaluation (GH provocation test)",
+        "Start growth hormone therapy empirically"
+      ],
+      "answer": 2,
+      "explanation": "A growth velocity of 4 cm over 18 months (~2.7 cm/year) is clearly subnormal (<5 cm/year), ruling out benign familial short stature and warranting bone age radiography and endocrine/GH workup."
+    },
+    {
+      "id": "wizari-2025-ped-043",
+      "origin": "Wizari 2025 First Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Rheumatology",
+        "Connective Tissue Diseases (CTD)",
+        "Dr. Ali Althabhawi"
+      ],
+      "stem": "A child presents with persistent swelling of both knees lasting 6 weeks without fever or other systemic manifestations. What is the most likely diagnosis?",
+      "choices": [
+        "Septic arthritis",
+        "Acute rheumatic fever",
+        "Juvenile idiopathic (rheumatoid) arthritis",
+        "Lyme arthritis"
+      ],
+      "answer": 2,
+      "explanation": "Chronic arthritis persisting for ≥6 weeks in a child under 16 years of age (after excluding other causes) fulfills the diagnostic criteria for Juvenile Idiopathic Arthritis (JIA)."
+    },
+    {
+      "id": "wizari-2025-ped-044",
+      "origin": "Wizari 2025 First Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Respiratory",
+        "Community Acquired Pneumonia",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "A young child presents with recurrent bacterial respiratory infections (pneumonia), frequent otitis media, and chronic eczema. What is the most appropriate next diagnostic test?",
+      "choices": [
+        "HIV test",
+        "Allergy skin testing",
+        "Quantitative serum immunoglobulin levels",
+        "Chest CT scan"
+      ],
+      "answer": 2,
+      "explanation": "Recurrent sinopulmonary bacterial infections paired with chronic eczema strongly suggest a primary humoral immunodeficiency, making quantitative serum immunoglobulins (IgG, IgA, IgM, IgE) the best initial test."
+    },
+    {
+      "id": "wizari-2025-ped-045",
+      "origin": "Wizari 2025 First Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Hematology & Oncology",
+        "Leukemia (ALL & AML)",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "What is the mainstay initial measure to prevent tumor lysis syndrome in a child newly diagnosed with acute leukemia?",
+      "choices": [
+        "Intravenous calcium infusion",
+        "Aggressive intravenous hydration and allopurinol",
+        "Rasburicase alone without fluids",
+        "Sodium bicarbonate alone"
+      ],
+      "answer": 1,
+      "explanation": "Aggressive potassium-free IV hydration (to promote renal clearance of uric acid and phosphate) combined with allopurinol (to block uric acid synthesis) is the standard prophylaxis against tumor lysis syndrome."
+    },
+    {
+      "id": "wizari-2025-ped-046",
+      "origin": "Wizari 2025 First Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Immunization 1 (General & Iraqi Schedule)",
+        "Dr. Qusay Nasser"
+      ],
+      "stem": "A 15-month-old child presents for catch-up immunization having received no prior vaccines. Which of the following vaccines should you NOT administer at this age?",
+      "choices": [
+        "MMR vaccine",
+        "Rotavirus vaccine",
+        "DTP/DTaP vaccine",
+        "Hib vaccine"
+      ],
+      "answer": 1,
+      "explanation": "Rotavirus vaccine must not be initiated after 14 weeks 6 days of age (and must be completed by 8 months) due to the increased risk of intussusception; MMR, DTaP, and Hib are all appropriate for catch-up at 15 months."
+    },
+    {
+      "id": "wizari-2025-ped-047",
+      "origin": "Wizari 2025 First Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Immunization 1 (General & Iraqi Schedule)",
+        "Dr. Qusay Nasser"
+      ],
+      "stem": "A 4-month-old infant presents for a routine immunization visit with a mild runny nose and no fever. What is the most appropriate action?",
+      "choices": [
+        "Delay immunization for 2 weeks",
+        "Reassure the parents and administer the scheduled immunizations",
+        "Treat with oral antibiotics first",
+        "Postpone vaccination for 1 week"
+      ],
+      "answer": 1,
+      "explanation": "Mild acute upper respiratory illness without fever (or with low-grade fever) is NOT a contraindication to vaccination; delaying vaccines leads to missed opportunities and under-immunization."
+    },
+    {
+      "id": "wizari-2025-ped-048",
+      "origin": "Wizari 2025 Second Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Gastroenterology & Nutrition",
+        "Infant Feeding & Breastfeeding",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "A 4-week-old breastfed infant has 6 wet diapers and 3 yellow stools daily, nurses 10–12 times per day, and is above birth weight. The mother is worried the baby is not getting enough milk. What should you advise?",
+      "choices": [
+        "Begin formula once daily",
+        "Feed only every 3–4 hours",
+        "Offer water between feeds to reduce feeding frequency",
+        "Frequent breastfeeding is expected at this age",
+        "Switch to formula feeding"
+      ],
+      "answer": 3,
+      "explanation": "Good weight gain (above birth weight), ≥6 wet diapers/day, and frequent yellow stools confirm adequate milk intake; nursing 8–12 times daily is completely normal in a 4-week-old breastfed infant."
+    },
+    {
+      "id": "wizari-2025-ped-049",
+      "origin": "Wizari 2025 Second Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Gastroenterology & Nutrition",
+        "Malnutrition",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "A 2-year-old child from a low-income background presents with generalized edema, irritability, dermatitis, and an enlarged fatty liver. His diet consists mainly of diluted cooked cereals. Which diagnosis best explains these findings?",
+      "choices": [
+        "Marasmus",
+        "Zinc deficiency",
+        "Vitamin A deficiency",
+        "Kwashiorkor",
+        "Nephrotic syndrome"
+      ],
+      "answer": 3,
+      "explanation": "A protein-deficient, carbohydrate-predominant diet causing generalized pitting edema, irritability, \"flaky paint\" dermatitis, and fatty hepatomegaly is the classic presentation of kwashiorkor."
+    },
+    {
+      "id": "wizari-2025-ped-050",
+      "origin": "Wizari 2025 Second Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Gastroenterology & Nutrition",
+        "Chronic Diarrhea",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "A 14-month-old child has persistent watery stools following an episode of severe gastroenteritis. The diarrhea worsens after milk intake, and the stool pH is low. What is the most likely underlying mechanism?",
+      "choices": [
+        "Immune-mediated villous atrophy",
+        "Crypt hyperplasia",
+        "Pancreatic insufficiency",
+        "Motility disorder",
+        "Loss of brush border enzymes"
+      ],
+      "answer": 4,
+      "explanation": "Acute gastroenteritis damages small intestinal villous tips, causing transient loss of brush-border lactase (secondary lactose intolerance); unabsorbed lactose is fermented by colonic bacteria into organic acids, lowering stool pH."
+    },
+    {
+      "id": "wizari-2025-ped-051",
+      "origin": "Wizari 2025 Second Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Hematology",
+        "ITP & Fanconi Anemia",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "A previously healthy 2-year-old girl presents 3 weeks after a viral infection with extensive dry purpura and scattered petechiae, but no mucosal bleeding or epistaxis. Her platelet count is 38,000/µL, and her Hb and WBC counts are normal. She is active, playful, and has no systemic symptoms. What is the most appropriate initial management for this child?",
+      "choices": [
+        "Immediate platelet transfusion",
+        "Intravenous immunoglobulin",
+        "High-dose oral corticosteroids",
+        "Observation and reassurance alone",
+        "Emergency splenectomy"
+      ],
+      "answer": 3,
+      "explanation": "Children with newly diagnosed acute ITP who have only cutaneous bleeding (petechiae/purpura) and no mucosal hemorrhage are managed conservatively with observation, reassurance, and activity precautions."
+    },
+    {
+      "id": "wizari-2025-ped-052",
+      "origin": "Wizari 2025 Second Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Respiratory",
+        "Bronchiolitis & Bronchiectasis",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "A 5-year-old boy presents with poor weight gain, greasy stools, and a chronic wet cough. He has had three episodes of pneumonia since the age of 2. His respiratory symptoms are strongly suggestive of bronchiectasis. Which single underlying condition is the most common inherited cause of bronchiectasis in his case?",
+      "choices": [
+        "Primary ciliary dyskinesia",
+        "Recurrent aspiration syndrome",
+        "Cystic fibrosis",
+        "Common variable immunodeficiency",
+        "Alpha-1 antitrypsin deficiency"
+      ],
+      "answer": 2,
+      "explanation": "Cystic fibrosis is the most common inherited cause of childhood bronchiectasis, classically presenting with recurrent pneumonia, chronic wet cough, steatorrhea (greasy stools), and failure to thrive."
+    },
+    {
+      "id": "wizari-2025-ped-053",
+      "origin": "Wizari 2025 Second Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Hematology",
+        "SCA, Thalassemia & Hereditary Spherocytosis",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "A 10-year-old girl presents with a \"slapped cheek\" rash followed two days later by a lace-like rash on her trunk and limbs. She has no fever and appears well. Her classmate has hereditary spherocytosis. Which risk is most relevant if her classmate becomes infected?",
+      "choices": [
+        "Aplastic crisis",
+        "Acute rheumatic fever",
+        "Acute cerebellitis",
+        "Kawasaki disease",
+        "Post-streptococcal glomerulonephritis"
+      ],
+      "answer": 0,
+      "explanation": "Parvovirus B19 (erythema infectiosum) selectively infects and temporarily arrests erythroid precursors in the bone marrow, precipitating a severe transient aplastic crisis in children with chronic hemolytic anemias such as hereditary spherocytosis."
+    },
+    {
+      "id": "wizari-2025-ped-054",
+      "origin": "Wizari 2025 Second Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Immunization 2 (Individual Vaccines)",
+        "Dr. Qusay Nasser"
+      ],
+      "stem": "A 7-year-old boy recently sustained a deep cut on his leg after falling onto a dirty metal fence. The wound is thoroughly cleanable. His vaccination records are complete and show that he received his last tetanus booster at age 5. What is the most appropriate next step in tetanus prevention?",
+      "choices": [
+        "Give a tetanus toxoid booster only",
+        "Give tetanus immune globulin only",
+        "Give tetanus toxoid booster and tetanus immune globulin",
+        "No intervention is needed",
+        "Start IV metronidazole prophylactically"
+      ],
+      "answer": 3,
+      "explanation": "For a tetanus-prone (dirty) wound in a fully immunized child (≥3 prior doses), a booster is only indicated if ≥5 years have elapsed since the last dose; because his booster was 2 years ago, no vaccine or TIG is needed."
+    },
+    {
+      "id": "wizari-2025-ped-055",
+      "origin": "Wizari 2025 Second Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Gastroenterology & Nutrition",
+        "Dehydration & Additional Therapies",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "A 1-year-old child with acute gastroenteritis remains playful and alert, tolerating breastfeeding and small amounts of oral rehydration solution (ORS). On examination, he has no dehydration. The parents ask how to prevent dehydration at home. What is the most appropriate advice?",
+      "choices": [
+        "Avoid ORS until stools decrease",
+        "Restrict feeding for 12 hours",
+        "Give plain water freely to prevent dehydration",
+        "Provide ORS after each loose stool",
+        "Offer fruit juices to maintain calorie intake"
+      ],
+      "answer": 3,
+      "explanation": "Under WHO Plan A (no dehydration), parents should continue breastfeeding/age-appropriate feeding and give supplemental ORS (50–100 mL for <2 years) after each loose stool to replace ongoing fluid and electrolyte losses."
+    },
+    {
+      "id": "wizari-2025-ped-056",
+      "origin": "Wizari 2025 Second Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Respiratory",
+        "Community Acquired Pneumonia",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "A 10-year-old child presents with a persistent dry cough for a week, mild fever, headaches, and progressive fatigue. Examination shows scattered crackles with minimal respiratory distress, and chest X-ray demonstrates bilateral patchy interstitial infiltrates without consolidation. Several classmates have similar prolonged illnesses. Which pathogen most likely explains this presentation?",
+      "choices": [
+        "Streptococcus pneumoniae",
+        "Mycoplasma pneumoniae",
+        "Respiratory syncytial virus",
+        "Adenovirus infection",
+        "Haemophilus influenzae infection"
+      ],
+      "answer": 1,
+      "explanation": "Subacute dry cough, headache, low-grade fever, bilateral interstitial infiltrates, and school-age clustering are classic for atypical pneumonia caused by Mycoplasma pneumoniae."
+    },
+    {
+      "id": "wizari-2025-ped-057",
+      "origin": "Wizari 2025 Second Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Respiratory",
+        "Upper Respiratory Tract Disorders",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "A 5-year-old child presents with sudden high fever, drooling, muffled voice, and prefers sitting leaning forward. Examination is limited due to distress. Which is the most critical immediate action?",
+      "choices": [
+        "Obtain throat culture",
+        "Start IV steroids",
+        "Give IM ceftriaxone",
+        "Order a lateral neck X-ray",
+        "Secure the airway"
+      ],
+      "answer": 4,
+      "explanation": "High fever, drooling, muffled voice, and tripod posture indicate acute epiglottitis; securing the airway in a controlled setting is the absolute first priority to prevent sudden fatal obstruction."
+    },
+    {
+      "id": "wizari-2025-ped-058",
+      "origin": "Wizari 2025 Second Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Immunization 2 (Individual Vaccines)",
+        "Dr. Qusay Nasser"
+      ],
+      "stem": "A healthy term newborn boy is examined in the postnatal ward, and the nurse asks you to supervise administration of the BCG vaccine. Which of the following best describes the correct route and site for BCG in an infant?",
+      "choices": [
+        "Intradermal injection on the anterior thigh",
+        "Intramuscular injection into the anterolateral thigh",
+        "Subcutaneous injection into the gluteal region",
+        "Intradermal injection over the upper deltoid region",
+        "Subcutaneous injection over the deltoid region"
+      ],
+      "answer": 3,
+      "explanation": "BCG vaccine must be administered strictly intradermally over the upper deltoid region (classically the left arm) to produce a small wheal and minimize local abscess or lymphadenitis."
+    },
+    {
+      "id": "wizari-2025-ped-059",
+      "origin": "Wizari 2025 Second Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Rheumatology",
+        "Connective Tissue Diseases (CTD)",
+        "Dr. Ali Althabhawi"
+      ],
+      "stem": "A previously healthy 6-year-old boy presents with 4 days of colicky abdominal pain, painful swelling of the ankles and knees, and palpable purpuric lesions over the buttocks and lower extremities 2 weeks after a mild URI. He is afebrile and hemodynamically stable. Urinalysis shows microscopic hematuria and mild proteinuria. What is the most appropriate initial management plan?",
+      "choices": [
+        "Start broad-spectrum intravenous antibiotics",
+        "Give high-dose intravenous methylprednisolone",
+        "Provide supportive care with close follow-up and urinalysis monitoring",
+        "Administer platelet transfusion",
+        "Start long-term low-dose aspirin"
+      ],
+      "answer": 2,
+      "explanation": "Uncomplicated Henoch-Schönlein purpura (IgA vasculitis) is self-limiting and managed with supportive care (hydration, analgesia) plus regular blood pressure and urinalysis follow-up for 6 months to detect delayed nephritis."
+    },
+    {
+      "id": "wizari-2025-ped-060",
+      "origin": "Wizari 2025 Second Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Hematology",
+        "Thalassemia",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "A 6-month-old infant who has not yet received any blood transfusions is confirmed to have beta-thalassemia major. Despite no transfusions, his baseline serum ferritin is already elevated (800 ng/mL) and transferrin saturation is high. What is the primary physiological mechanism leading to this non-transfusion-related iron loading?",
+      "choices": [
+        "Diminished production of erythropoietin",
+        "Reduced splenic sequestration of senescent red blood cells",
+        "Hepatomegaly leading to reduced iron storage capacity",
+        "Increased intestinal absorption of dietary iron",
+        "A primary genetic defect in the hepcidin gene"
+      ],
+      "answer": 3,
+      "explanation": "Severe ineffective erythropoiesis suppresses hepcidin production (via erythroferrone), causing markedly increased intestinal absorption of dietary iron even before transfusions begin."
+    },
+    {
+      "id": "wizari-2025-ped-061",
+      "origin": "Wizari 2025 Second Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Nephrology",
+        "Hematuria",
+        "Dr. Ali Althabhawi"
+      ],
+      "stem": "A 7-year-old boy presents with oliguria, gross hematuria, and Grade 1 hypertension (95th percentile) 14 days after Group A streptococcal pharyngitis. Urinalysis shows RBC casts and proteinuria, with mild azotemia and low C3. He is clinically stable with no respiratory distress. What is the most appropriate initial management step?",
+      "choices": [
+        "Start oral penicillin to eradicate colonization",
+        "Begin salt and fluid restriction with close monitoring of urine output",
+        "Administer a loop diuretic to relieve edema",
+        "Order an urgent renal biopsy",
+        "Start high-dose oral corticosteroids"
+      ],
+      "answer": 1,
+      "explanation": "Uncomplicated acute post-streptococcal glomerulonephritis is managed supportively by restricting salt and fluid intake and closely monitoring urine output and blood pressure to prevent volume overload and hypertensive crisis."
+    },
+    {
+      "id": "wizari-2025-ped-062",
+      "origin": "Wizari 2025 Second Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Respiratory",
+        "Management of Asthma",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "A 10-year-old boy with a severe asthma exacerbation fails to improve after nebulized beta-agonists, ipratropium, IV methylprednisolone, and IV magnesium sulfate. He becomes progressively drowsy, and auscultation reveals minimal-to-absent wheezing despite ongoing distress. Which finding is the most serious indicator of impending respiratory arrest requiring urgent airway intervention?",
+      "choices": [
+        "A \"silent chest\" from critically reduced airflow and muscle fatigue",
+        "Fever of 38.5°C",
+        "New-onset petechiae on the trunk",
+        "Respiratory alkalosis on arterial blood gas",
+        "Persistent tachycardia and hypertension"
+      ],
+      "answer": 0,
+      "explanation": "A \"silent chest\" (loss of audible wheezing due to critically diminished air movement) accompanied by drowsiness signals severe fatigue and impending respiratory arrest, requiring immediate intubation."
+    },
+    {
+      "id": "wizari-2025-ped-063",
+      "origin": "Wizari 2025 Second Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Respiratory",
+        "Pleural Diseases",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "A full-term infant on CPAP becomes acutely hypotensive with severe desaturation and tracheal deviation to the left. Breath sounds are absent on the right. What is the most immediate life-saving intervention?",
+      "choices": [
+        "Insert a chest tube in the right side of the chest",
+        "Give intravenous fluids",
+        "Intubate and reduce ventilator pressure",
+        "Right-sided needle thoracostomy",
+        "Obtain a chest X-ray"
+      ],
+      "answer": 3,
+      "explanation": "Acute hypotension, hypoxia, absent right breath sounds, and contralateral tracheal deviation indicate a right-sided tension pneumothorax; immediate needle decompression (thoracostomy) is life-saving before placing a definitive chest tube."
+    },
+    {
+      "id": "wizari-2025-ped-064",
+      "origin": "Wizari 2025 Second Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Hematology",
+        "Thalassemia",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "A couple has a 2-year-old boy diagnosed with beta-thalassemia major, and both parents are heterozygous carriers (beta-thalassemia minor/trait). What is the recurrence risk of having another child affected with beta-thalassemia major in each future pregnancy?",
+      "choices": [
+        "10%",
+        "25%",
+        "50%",
+        "75%",
+        "100%"
+      ],
+      "answer": 1,
+      "explanation": "Beta-thalassemia is inherited in an autosomal recessive pattern; when both parents are carriers, each pregnancy carries a 25% chance of an affected child (major), 50% carrier (trait), and 25% unaffected."
+    },
+    {
+      "id": "wizari-2025-ped-065",
+      "origin": "Wizari 2025 Second Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Immunization 2 (Individual Vaccines)",
+        "Dr. Qusay Nasser"
+      ],
+      "stem": "A healthy 3-month-old boy is brought for routine vaccinations, which normally include oral polio vaccine (OPV). His 6-year-old sister lives in the same household and is on maintenance chemotherapy for acute lymphoblastic leukemia. What is the most appropriate polio vaccination strategy for this infant today?",
+      "choices": [
+        "Give OPV as usual; household contacts do not influence vaccine choice",
+        "Withhold all polio vaccines until the sister completes chemotherapy",
+        "Give inactivated polio vaccine (IPV) instead of OPV",
+        "Give both OPV and IPV to ensure maximum protection",
+        "Avoid polio vaccination permanently"
+      ],
+      "answer": 2,
+      "explanation": "Live oral polio vaccine (OPV) is shed in the stool and can cause vaccine-associated paralytic poliomyelitis (VAPP) in immunocompromised household contacts; IPV must be used instead."
+    },
+    {
+      "id": "wizari-2025-ped-066",
+      "origin": "Wizari 2025 Second Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Rickets",
+        "Dr. Qusay Nasser"
+      ],
+      "stem": "A 6-month-old exclusively breastfed infant is brought to the clinic by his mother, who asks about his daily vitamin D requirement to prevent rickets. What is the recommended daily vitamin D intake for this age group?",
+      "choices": [
+        "200 IU per day",
+        "400 IU per day",
+        "600 IU per day",
+        "800 IU per day",
+        "1,000 IU per day"
+      ],
+      "answer": 1,
+      "explanation": "All infants under 1 year of age (especially exclusively breastfed infants) should receive 400 IU/day of vitamin D supplementation to prevent nutritional rickets."
+    },
+    {
+      "id": "wizari-2025-ped-067",
+      "origin": "Wizari 2025 Second Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Gastroenterology & Nutrition",
+        "Chronic Diarrhea",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "A 14-month-old boy presents with chronic loose stools, abdominal distension, irritability, poor weight gain, muscle wasting, and microcytic anemia, with negative infectious stool studies. What is the most appropriate initial test to confirm the suspected diagnosis?",
+      "choices": [
+        "Stool fat estimation",
+        "IgG anti-gliadin antibodies",
+        "Upper GI contrast series",
+        "Total serum IgE",
+        "IgA anti-tissue transglutaminase (tTG-IgA)"
+      ],
+      "answer": 4,
+      "explanation": "Chronic diarrhea, abdominal distension, failure to thrive, and iron deficiency anemia strongly suggest celiac disease; serum IgA anti-tissue transglutaminase (with total serum IgA) is the preferred first-line diagnostic screen."
+    },
+    {
+      "id": "wizari-2025-ped-068",
+      "origin": "Wizari 2025 Second Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Respiratory",
+        "Bronchiolitis & Bronchiectasis",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "A 5-month-old infant presents with 3 days of cough, reduced feeding, wheezing, and subcostal retractions. He is afebrile with diffuse crackles and an oxygen saturation of 92% on room air. What is the best initial management?",
+      "choices": [
+        "Nebulized epinephrine to attempt bronchodilation",
+        "Empiric antibiotics for possible early pneumonia",
+        "Scheduled bronchodilators to reduce airway obstruction",
+        "Systemic corticosteroids to decrease airway inflammation",
+        "Supportive care with hydration and oxygen only if needed"
+      ],
+      "answer": 4,
+      "explanation": "Management of acute viral bronchiolitis is purely supportive (hydration, nasal suctioning, and supplemental oxygen if SpO2 falls below threshold); routine bronchodilators, steroids, and antibiotics are not indicated."
+    },
+    {
+      "id": "wizari-2025-ped-069",
+      "origin": "Wizari 2025 Second Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Gastroenterology & Nutrition",
+        "Infant Feeding & Breastfeeding",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "A mother worries that her 2-month-old exclusively breastfed infant (feeding 8–10 times/day) may not be receiving enough milk. Which of the following is the MOST reliable physical sign that the infant's intake is adequate?",
+      "choices": [
+        "The infant appears calm and sleeps for several hours after most feeds",
+        "The mother consistently experiences a strong let-down reflex during feeds",
+        "The infant has produced at least 3–4 wet diapers over the past 24 hours",
+        "The infant's weight has increased adequately for his age",
+        "The stools have changed from meconium to yellow, loose, and seedy"
+      ],
+      "answer": 3,
+      "explanation": "Consistent, age-appropriate weight gain plotted on a growth chart is the single most objective and reliable indicator of adequate breast milk intake."
+    },
+    {
+      "id": "wizari-2025-ped-070",
+      "origin": "Wizari 2025 Second Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Rheumatology",
+        "Connective Tissue Diseases (CTD)",
+        "Dr. Ali Althabhawi"
+      ],
+      "stem": "A 10-year-old girl presents with a 3-month history of painless right knee swelling and morning stiffness. ESR is mildly elevated and ANA is positive. She is diagnosed with oligoarticular juvenile idiopathic arthritis (JIA) and started on an NSAID. What is the most important additional step at this stage?",
+      "choices": [
+        "Order an X-ray of the knee to look for erosions",
+        "Send the patient for a slit-lamp examination",
+        "Request an ASO titer and throat swab",
+        "Start oral prednisolone 1–2 mg/kg/day immediately",
+        "Reassure the family that no further investigations are required"
+      ],
+      "answer": 1,
+      "explanation": "ANA-positive oligoarticular JIA carries a high risk of asymptomatic chronic anterior uveitis, which can cause blindness; urgent and regular slit-lamp ophthalmologic screening is mandatory."
+    },
+    {
+      "id": "wizari-2025-ped-071",
+      "origin": "Wizari 2025 Second Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Nephrology",
+        "UTI & VUR",
+        "Dr. Ali Althabhawi"
+      ],
+      "stem": "A 3-year-old girl presents with fever, dysuria, suprapubic discomfort, and foul-smelling urine. Urinalysis demonstrates 2+ leukocyte esterase and positive nitrites. This is her first documented urinary tract infection. What is the most appropriate immediate management?",
+      "choices": [
+        "Initiate intravenous ceftriaxone as initial therapy",
+        "Perform an immediate voiding cystourethrogram",
+        "Obtain a urine culture and begin oral antibiotic therapy",
+        "Order an abdominal ultrasound first before treating",
+        "Provide observation with antipyretics only"
+      ],
+      "answer": 2,
+      "explanation": "A well-appearing 3-year-old with a first uncomplicated UTI should have a urine culture collected prior to starting empiric oral antibiotic therapy."
+    },
+    {
+      "id": "wizari-2025-ped-072",
+      "origin": "Wizari 2025 Second Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Gastroenterology & Nutrition",
+        "Dehydration & Additional Therapies",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "A 4-year-old boy presents with 3 days of vomiting and severe diarrhea. He appears severely dehydrated with a rising BUN, though still producing small amounts of concentrated urine. What is the most appropriate immediate step?",
+      "choices": [
+        "Give antiemetics first to stop the vomiting",
+        "Start a vasopressor drip to improve blood pressure",
+        "Give an IV bolus of 30 mL/kg normal saline over 30 minutes",
+        "Restrict fluids because blood urea is elevated",
+        "Give a loop diuretic to improve urine output"
+      ],
+      "answer": 2,
+      "explanation": "Severe dehydration with prerenal azotemia in a child >12 months requires immediate intravascular resuscitation per WHO Plan C: 30 mL/kg of isotonic normal saline (or Ringer's lactate) over 30 minutes."
+    },
+    {
+      "id": "wizari-2025-ped-073",
+      "origin": "Wizari 2025 Second Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Nephrology",
+        "Acute Kidney Injury (AKI)",
+        "Dr. Ali Althabhawi"
+      ],
+      "stem": "A 12-year-old girl who recently completed a prolonged course of IV antibiotics develops new-onset oliguria and rising serum creatinine. She is clinically euvolemic with low urine osmolality, consistent with drug-induced intrinsic AKI (acute tubular necrosis). Which immediate management step is recommended?",
+      "choices": [
+        "Administer a 20 mL/kg fluid bolus to improve renal perfusion",
+        "Discontinue the potentially nephrotoxic intravenous antibiotic immediately",
+        "Start an ACE inhibitor to counteract renal vasoconstriction",
+        "Initiate high-dose corticosteroids to reduce renal inflammation",
+        "Recommend a low-protein diet as the primary intervention"
+      ],
+      "answer": 1,
+      "explanation": "In drug-induced nephrotoxic intrinsic AKI, immediately discontinuing the offending nephrotoxic agent (and adjusting doses of other renally cleared drugs) is the primary urgent step."
+    },
+    {
+      "id": "wizari-2025-ped-074",
+      "origin": "Wizari 2025 Second Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Respiratory",
+        "Management of Asthma",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "A 7-year-old boy with moderate persistent asthma presents to the emergency room with worsening wheezing, tachypnea, accessory muscle use, speaking in short phrases, and SpO2 89% on room air. What is the most appropriate initial bronchodilator treatment?",
+      "choices": [
+        "Begin oral prednisone alone",
+        "Administer nebulized short-acting beta-agonist immediately",
+        "Give IV magnesium sulfate as first-line therapy",
+        "Start high-dose inhaled corticosteroids alone",
+        "Provide continuous oxygen only"
+      ],
+      "answer": 1,
+      "explanation": "Rapidly acting inhaled short-acting beta-2 agonists (nebulized salbutamol/albuterol, alongside supplemental oxygen and early systemic steroids) are the first-line bronchodilator therapy for acute asthma exacerbations."
+    },
+    {
+      "id": "wizari-2025-ped-075",
+      "origin": "Wizari 2025 Second Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Hematology",
+        "G6PD & Autoimmune Hemolytic Anemia",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "A peripheral blood smear from a patient with G6PD deficiency experiencing an acute hemolytic episode is examined. Which characteristic red cell abnormality is most likely to be seen?",
+      "choices": [
+        "Red cells containing Howell-Jolly bodies",
+        "Spherocytic red blood cells with increased MCHC",
+        "Fragmented red cells consistent with schistocytes",
+        "Erythrocytes with \"bite\" cell deformities",
+        "Target cells with central staining and peripheral ring"
+      ],
+      "answer": 3,
+      "explanation": "Splenic macrophages pluck precipitated denatured hemoglobin (Heinz bodies) out of G6PD-deficient red blood cells, leaving characteristic \"bite cells\" (degmacytes) on the routine peripheral smear."
+    },
+    {
+      "id": "wizari-2025-ped-076",
+      "origin": "Wizari 2025 Second Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Respiratory",
+        "Upper Respiratory Tract Disorders",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "A 3-year-old child chokes while eating a piece of fruit and develops stridor and chest retractions, though still able to speak in short phrases. Per the provided exam key, what is the best initial intervention?",
+      "choices": [
+        "Age-appropriate back blows and chest/abdominal thrusts",
+        "Immediate blind finger sweep or laryngoscopy",
+        "Nebulized racemic epinephrine",
+        "Supplemental oxygen only",
+        "Start antibiotics for presumed pneumonia"
+      ],
+      "answer": 0,
+      "explanation": "Per the official Wizari 2025 R2 key, age-appropriate choking maneuvers (back blows/thrusts) are selected to relieve acute foreign body airway obstruction (note: if the child is actively coughing/speaking effectively, encourage coughing and arrange urgent bronchoscopy)."
+    },
+    {
+      "id": "wizari-2025-ped-077",
+      "origin": "Wizari 2025 Second Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Gastroenterology & Nutrition",
+        "Chronic Diarrhea",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "A 7-month-old girl presents with persistent watery diarrhea for 2 weeks following a documented rotavirus infection, with severe diaper dermatitis and abdominal distension after feeds. Growth parameters are stable. Which test best supports the diagnosis?",
+      "choices": [
+        "Celiac serology",
+        "Serum electrolytes",
+        "Stool calprotectin",
+        "Stool reducing substances",
+        "Abdominal ultrasound"
+      ],
+      "answer": 3,
+      "explanation": "Post-rotavirus secondary lactose intolerance presents with acidic watery stools and perianal excoriation; positive stool reducing substances (Clinitest) and stool pH <5.5 support carbohydrate malabsorption."
+    },
+    {
+      "id": "wizari-2025-ped-078",
+      "origin": "Wizari 2025 Second Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Hematology",
+        "SCA, Thalassemia & Hereditary Spherocytosis",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "A 7-year-old girl with sickle cell disease presents with severe fatigue and dizziness 1 week after a mild flu-like illness. Her Hb is 3.5 g/dL (baseline 8.0 g/dL), her spleen is not palpable, and her reticulocyte count is 0.1%. Which acute complication best explains her condition?",
+      "choices": [
+        "Acute chest syndrome",
+        "Vaso-occlusive crisis",
+        "Splenic sequestration crisis",
+        "Parvovirus B19-induced aplastic crisis",
+        "Hyperhemolytic crisis"
+      ],
+      "answer": 3,
+      "explanation": "A sudden steep drop in hemoglobin accompanied by profound reticulocytopenia (0.1%) and no splenic enlargement after a viral illness is diagnostic of parvovirus B19-induced transient aplastic crisis."
+    },
+    {
+      "id": "wizari-2025-ped-079",
+      "origin": "Wizari 2025 Second Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Gastroenterology & Nutrition",
+        "Chronic Diarrhea",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "A 2-year-old boy has chronic loose daytime stools for 3 months. He remains playful, well-hydrated, and maintains normal growth percentiles, with an unremarkable exam and no blood or mucus in the stools. Which diagnosis is most consistent with this presentation?",
+      "choices": [
+        "Cystic fibrosis",
+        "Celiac disease",
+        "Lactose intolerance",
+        "Giardia infection",
+        "Toddler's diarrhea"
+      ],
+      "answer": 4,
+      "explanation": "Chronic painless daytime loose stools without blood, steatorrhea, or growth faltering in a healthy toddler are classic for toddler's diarrhea (chronic nonspecific diarrhea)."
+    },
+    {
+      "id": "wizari-2025-ped-080",
+      "origin": "Wizari 2025 Second Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Immunization 1 (General & Iraqi Schedule)",
+        "Dr. Qusay Nasser"
+      ],
+      "stem": "A 9-month-old boy is brought for his first measles-containing vaccine per the local schedule. He has a 2-day history of runny nose and low-grade fever, but is feeding well and playful with mild nasal congestion. What is the most appropriate action today?",
+      "choices": [
+        "Postpone the vaccine until asymptomatic for 2 weeks",
+        "Give the measles vaccine today as scheduled",
+        "Withhold the vaccine until afebrile for 24 hours",
+        "Give paracetamol and rebook after 1 month",
+        "Give half the vaccine dose to reduce reactions"
+      ],
+      "answer": 1,
+      "explanation": "Mild acute upper respiratory illness with or without low-grade fever is NOT a contraindication to live or inactivated vaccines; administer the scheduled measles vaccine today."
+    },
+    {
+      "id": "wizari-2025-ped-081",
+      "origin": "Wizari 2025 Second Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Hematology",
+        "IDA & Hemolytic Anemia",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "A 9-month-old infant given cow's milk since 4 months of age presents with progressive pallor. CBC shows Hb 8 g/dL, microcytic anemia, and low reticulocytes. Ferritin is borderline low with a slightly elevated CRP from a recent viral illness. What is the next management action?",
+      "choices": [
+        "Send for serum iron concentration",
+        "Do bone marrow iron stain",
+        "Arrange for hemoglobin electrophoresis",
+        "Measure serum transferrin saturation alone",
+        "Give a trial of oral iron with repeat CBC in 2 weeks"
+      ],
+      "answer": 4,
+      "explanation": "Because ferritin is an acute-phase reactant, a borderline-low ferritin during mild inflammation still indicates depleted iron stores; a therapeutic trial of oral iron with a repeat CBC/reticulocyte check confirms IDA."
+    },
+    {
+      "id": "wizari-2025-ped-082",
+      "origin": "Wizari 2025 Second Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Immunization 2 (Individual Vaccines)",
+        "Dr. Qusay Nasser"
+      ],
+      "stem": "Which of the following public health measures is most effective in preventing congenital rubella syndrome?",
+      "choices": [
+        "Giving the infant the MMR vaccine at birth",
+        "Administering the rubella vaccine to the mother during early pregnancy",
+        "Giving routine immunoglobulin to all pregnant women exposed to rash illnesses",
+        "Performing universal newborn screening for congenital infections",
+        "Ensuring rubella vaccination of all girls before childbearing age"
+      ],
+      "answer": 4,
+      "explanation": "Universal rubella/MMR immunization of children and susceptible females prior to childbearing age prevents maternal rubella infection during pregnancy (live rubella vaccine is contraindicated during pregnancy)."
+    },
+    {
+      "id": "wizari-2025-ped-083",
+      "origin": "Wizari 2025 Second Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Hematology",
+        "SCA, Thalassemia & Hereditary Spherocytosis",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "A 5-year-old boy with a family history of lifelong anemia and early cholecystectomy presents with pallor and mild jaundice. Labs show microcytosis, MCHC 37 g/dL, reticulocytosis, and a negative direct Coombs test. Which specialized laboratory test is classically used to confirm hereditary spherocytosis?",
+      "choices": [
+        "Hemoglobin electrophoresis",
+        "G6PD enzyme activity assay",
+        "Flow cytometry for CD55/CD59",
+        "Osmotic fragility test",
+        "Heinz body stain for oxidant sensitivity"
+      ],
+      "answer": 3,
+      "explanation": "Spherocytes have a reduced surface-area-to-volume ratio and lyse prematurely in hypotonic saline solutions, producing a positive (increased) osmotic fragility test."
+    },
+    {
+      "id": "wizari-2025-ped-084",
+      "origin": "Wizari 2025 Second Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Nephrology",
+        "Proteinuria",
+        "Dr. Ali Althabhawi"
+      ],
+      "stem": "A 2-year-old child presents with fever, severe abdominal pain, abdominal distension, repeated vomiting, generalized edema, heavy proteinuria, and hypoalbuminemia. Which complication is most likely?",
+      "choices": [
+        "Acute kidney injury",
+        "Bacterial peritonitis",
+        "Pulmonary embolism",
+        "Viral gastroenteritis",
+        "Intestinal obstruction"
+      ],
+      "answer": 1,
+      "explanation": "Fever, severe abdominal pain, and distension in a child with nephrotic syndrome and ascites strongly indicate spontaneous bacterial peritonitis (most commonly caused by S. pneumoniae)."
+    },
+    {
+      "id": "wizari-2025-ped-085",
+      "origin": "Wizari 2025 Second Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Nephrology",
+        "Proteinuria",
+        "Dr. Ali Althabhawi"
+      ],
+      "stem": "A 5-year-old boy with steroid-sensitive nephrotic syndrome is started on high-dose oral prednisone. Which single daily parameter best indicates the patient is responding to initial steroid therapy?",
+      "choices": [
+        "Daily measurement of serum albumin and cholesterol",
+        "Blood pressure recordings",
+        "Monitoring for reduction in peripheral edema",
+        "Daily urine protein assessment using dipstick or laboratory testing",
+        "White blood cell counts"
+      ],
+      "answer": 3,
+      "explanation": "Remission in nephrotic syndrome is defined by urine protein becoming trace or negative on daily dipstick testing for 3 consecutive days, making daily urine protein monitoring the primary measure of steroid response."
+    },
+    {
+      "id": "wizari-2025-ped-086",
+      "origin": "Wizari 2025 Second Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Gastroenterology & Nutrition",
+        "Acute Diarrhea",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "A 2-year-old girl presents with 3 days of fever, abdominal cramps, and frequent loose stools containing visible blood and mucus, with numerous fecal leukocytes on microscopy. Which pathogen is NOT causing this presentation?",
+      "choices": [
+        "Shigella",
+        "Salmonella",
+        "Campylobacter jejuni",
+        "Giardia lamblia",
+        "Enterohemorrhagic E. coli"
+      ],
+      "answer": 3,
+      "explanation": "Giardia lamblia is a non-invasive protozoan causing greasy, foul-smelling, non-bloody stools without fecal leukocytes, unlike invasive bacterial pathogens."
+    },
+    {
+      "id": "wizari-2025-ped-087",
+      "origin": "Wizari 2025 Second Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Rickets",
+        "Dr. Qusay Nasser"
+      ],
+      "stem": "A 10-month-old exclusively breastfed girl is brought after an episode of limb twitching (hypocalcemic tetany). Examination shows frontal bossing and a wide anterior fontanelle. Which additional physical finding would you most likely expect?",
+      "choices": [
+        "Hyperreflexia",
+        "Nuchal rigidity",
+        "Papilledema",
+        "Prominent costochondral junctions (rachitic rosary)",
+        "Absent red pupillary reflex"
+      ],
+      "answer": 3,
+      "explanation": "Frontal bossing, wide anterior fontanelle, and hypocalcemic tetany in an exclusively breastfed infant indicate nutritional rickets, which classically features beading of the costochondral junctions (\"rachitic rosary\")."
+    },
+    {
+      "id": "wizari-2025-ped-088",
+      "origin": "Wizari 2025 Second Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Respiratory",
+        "Upper Respiratory Tract Disorders",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "A 2-year-old boy presents with a few hours of barking cough, inspiratory stridor, hoarse voice, and mild suprasternal retractions. He is afebrile and maintains good oxygen saturation. Which treatment is most appropriate?",
+      "choices": [
+        "Immediate endotracheal intubation",
+        "Nebulized racemic epinephrine as sole first-line therapy",
+        "Empiric antibiotics for presumed bacterial infection",
+        "Oral bronchodilator to relieve airway obstruction",
+        "A single dose of dexamethasone (oral or parenteral)"
+      ],
+      "answer": 4,
+      "explanation": "A single dose of dexamethasone (0.6 mg/kg PO/IM/IV) reduces subglottic airway edema and prevents progression/hospitalization in all severities of croup."
+    },
+    {
+      "id": "wizari-2025-ped-089",
+      "origin": "Wizari 2025 Second Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Respiratory",
+        "Upper Respiratory Tract Disorders",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "A previously healthy 2-year-old boy suddenly starts coughing and choking while eating peanuts. He is alert with persistent cough, right-sided unilateral wheeze, SpO2 95%, and mild right-sided hyperinflation on chest X-ray. What is the most appropriate next step in management?",
+      "choices": [
+        "CT scan of the chest",
+        "Trial of nebulized bronchodilators",
+        "Rigid bronchoscopy under general anesthesia",
+        "Start broad-spectrum IV antibiotics",
+        "Perform Heimlich maneuver repeatedly in the emergency room"
+      ],
+      "answer": 2,
+      "explanation": "Choking on peanuts with unilateral wheeze and ipsilateral hyperinflation (ball-valve air trapping) is diagnostic of bronchial foreign body aspiration; rigid bronchoscopy is both diagnostic and therapeutic."
+    },
+    {
+      "id": "wizari-2025-ped-090",
+      "origin": "Wizari 2025 Second Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Gastroenterology & Nutrition",
+        "Malnutrition",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "A 14-month-old boy with severe acute malnutrition is profoundly wasted, hypothermic, bradycardic, and lethargic. He has watery diarrhea but can still drink small amounts. What is the most appropriate initial feeding/management step?",
+      "choices": [
+        "Start cautious feeding with a low-osmolar starter formula (F-75)",
+        "Begin high-protein feeding and advance calories rapidly",
+        "Give rapid IV fluids to correct possible dehydration",
+        "Provide routine vitamin A and begin high-energy rehabilitation feeds",
+        "Administer diuretics to manage presumed fluid overload"
+      ],
+      "answer": 0,
+      "explanation": "During the initial stabilization phase of severe acute malnutrition, cautious small-volume feeding with low-protein, low-sodium F-75 starter formula prevents fatal refeeding syndrome and fluid overload."
+    },
+    {
+      "id": "wizari-2025-ped-091",
+      "origin": "Wizari 2025 Second Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Respiratory",
+        "Bronchiolitis & Bronchiectasis",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "A 7-year-old girl is diagnosed with non-cystic fibrosis bronchiectasis following severe Mycoplasma pneumonia 4 years ago. She is stable but coughs up daily sputum. What is the most critical component of long-term medical management?",
+      "choices": [
+        "Lobectomy for the most affected lobe to prevent spread",
+        "Aggressive airway clearance therapy and inhaled mucolytics",
+        "Monthly intravenous immunoglobulin (IVIG) infusions",
+        "Scheduled, rotating courses of broad-spectrum oral antibiotics",
+        "Long-term prophylactic oral corticosteroids"
+      ],
+      "answer": 1,
+      "explanation": "Daily chest physiotherapy/airway clearance techniques (and inhaled mucolytics/hypertonic saline) are the cornerstone of long-term bronchiectasis management to mobilize secretions and break the cycle of infection and inflammation."
+    },
+    {
+      "id": "wizari-2025-ped-092",
+      "origin": "Wizari 2025 Second Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Nephrology",
+        "Hematuria",
+        "Dr. Ali Althabhawi"
+      ],
+      "stem": "A 3-year-old girl is hospitalized with hemolytic uremic syndrome (HUS) following Shiga toxin-producing E. coli diarrhea. She is anemic and thrombocytopenic and now has established oliguria with rising BUN and creatinine. Which fluid strategy is most appropriate?",
+      "choices": [
+        "Give aggressive IV fluid boluses to improve urine output",
+        "Keep the child on a high positive fluid balance to \"wash out\" toxins",
+        "Restrict fluids to keep a neutral or slightly negative balance",
+        "Give IV albumin to pull extra fluid back into the circulation",
+        "Start loop diuretics right away"
+      ],
+      "answer": 2,
+      "explanation": "Once oliguric/anuric AKI is established in HUS, fluids must be restricted to insensible losses plus urine/GI output to prevent severe hypertension, pulmonary edema, and hyponatremia."
+    },
+    {
+      "id": "wizari-2025-ped-093",
+      "origin": "Wizari 2025 Second Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Gastroenterology & Nutrition",
+        "Formula Feeding & Weaning",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "A 7-month-old infant develops a cough, and a relative recommends giving raw honey mixed with warm water. What is the primary and most serious risk associated with giving honey to an infant under 12 months of age?",
+      "choices": [
+        "Severe allergic reaction leading to anaphylaxis",
+        "Rapid dental caries in emerging teeth",
+        "Development of lactose intolerance due to increased sugar load",
+        "Impairment of nutrient absorption due to high fructose content",
+        "Exposure to Clostridium botulinum spores leading to infant botulism"
+      ],
+      "answer": 4,
+      "explanation": "Honey may contain Clostridium botulinum spores, which can germinate in the immature infant gut (<12 months) and produce neurotoxin causing flaccid paralysis (infant botulism)."
+    },
+    {
+      "id": "wizari-2025-ped-094",
+      "origin": "Wizari 2025 Second Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Hematology",
+        "ITP & Fanconi Anemia",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "A 12-year-old girl presents with fatigue, epistaxis, recurrent infections, and petechiae. CBC shows pancytopenia, bone marrow biopsy reveals <5% cellularity without malignant infiltration, and chromosomal breakage testing is negative. Which management offers the best chance of cure?",
+      "choices": [
+        "Bone marrow transplant (hematopoietic stem cell transplantation)",
+        "Steroids alone",
+        "IVIG",
+        "Erythropoietin",
+        "Splenectomy"
+      ],
+      "answer": 0,
+      "explanation": "Severe acquired aplastic anemia (<25% marrow cellularity with pancytopenia) in a child is best cured by allogeneic hematopoietic stem cell (bone marrow) transplantation from an HLA-matched sibling donor."
+    },
+    {
+      "id": "wizari-2025-ped-095",
+      "origin": "Wizari 2025 Second Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Hematology",
+        "Hemophilia & VWD",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "A male newborn presents on day 2 of life with persistent bleeding from the umbilical stump. His maternal uncle has a severe bleeding disorder. Labs show a prolonged aPTT and a normal PT. What is the most likely diagnosis?",
+      "choices": [
+        "Bernard-Soulier disease",
+        "Von Willebrand disease (autosomal dominant)",
+        "Disseminated intravascular coagulation",
+        "Factor XIII deficiency",
+        "Hemophilia A"
+      ],
+      "answer": 4,
+      "explanation": "An X-linked recessive family history (affected maternal uncle) with an isolated prolonged aPTT and normal PT in a bleeding male newborn is diagnostic of Hemophilia A (Factor VIII deficiency)."
+    },
+    {
+      "id": "wizari-2025-ped-096",
+      "origin": "Wizari 2025 Second Round",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Growth Assessment",
+        "Dr. Qusay Nasser"
+      ],
+      "stem": "An 11-year-old boy has always been short, with a normal growth velocity of 6 cm/year, height at the 5th percentile, weight at the 50th percentile, normal physical exam and labs, and a bone age of 11 years. His father is 160 cm and his mother is 150 cm. Which diagnosis best fits this profile?",
+      "choices": [
+        "Celiac disease",
+        "Constitutional growth delay",
+        "Familial short stature",
+        "Hypothyroidism",
+        "Growth hormone deficiency"
+      ],
+      "answer": 2,
+      "explanation": "Short stature in a child with short parents, normal linear growth velocity, and a bone age equal to chronological age (11 years) is classic for familial (genetic) short stature."
+    }
+  ]
+}
