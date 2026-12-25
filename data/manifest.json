@@ -1,7 +1,23 @@
 {
-  "generatedAt": "2026-12-25T07:02:55Z",
+  "generatedAt": "2026-12-25T07:09:12Z",
   "version": "v1.0.0",
   "banks": [
+    {
+      "id": "6th-stage-exam-1",
+      "subject": "pediatrics",
+      "subtopic": "6th Stage Exam 1",
+      "title": "6th Stage Exam 1",
+      "description": "43 verified, course-relevant Paediatrics MCQs from 6th Stage Exam 1 with corrected answer keys, explanations, and course tags.",
+      "tags": [
+        "6th Stage Exam 1",
+        "Paediatrics",
+        "Past Paper"
+      ],
+      "version": "1.0.0",
+      "updatedAt": "2026-12-25T10:07:00Z",
+      "questionCount": 43,
+      "path": "./data/Pediatric/6th-stage-exam-1.json"
+    },
     {
       "id": "bucom-23-24",
       "subject": "pediatrics",
@@ -144,6 +160,14 @@
     }
   ],
   "updates": [
+    {
+      "id": "upd-6th-stage-exam-1-1.0.0-43",
+      "type": "ADDED",
+      "title": "Pediatrics: 6th Stage Exam 1 (43 Qs)",
+      "date": "2026-12-25",
+      "version": "v1.0.0",
+      "bankId": "6th-stage-exam-1"
+    },
     {
       "id": "upd-bucom-25-26-1.0.0-21",
       "type": "ADDED",
