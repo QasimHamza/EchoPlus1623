@@ -1,7 +1,23 @@
 {
-  "generatedAt": "2026-12-24T18:51:09Z",
-  "version": "v1.1.9",
+  "generatedAt": "2026-12-25T06:56:45Z",
+  "version": "v1.0.0",
   "banks": [
+    {
+      "id": "bucom-29-2026-paediatrics",
+      "subject": "pediatrics",
+      "subtopic": "BUCOM 29 (2026) Final Exam",
+      "title": "BUCOM 29 (2026) — Paediatrics Final Exam",
+      "description": "50 completed and deduplicated Paediatrics MCQs from BUCOM 29 (2026) with verified answer keys, explanations, and course tags.",
+      "tags": [
+        "BUCOM 29 (2026)",
+        "Paediatrics",
+        "Past Paper"
+      ],
+      "version": "1.0.0",
+      "updatedAt": "2026-12-25T09:48:00Z",
+      "questionCount": 50,
+      "path": "./data/Pediatric/bucom-29-2026-paediatrics.json"
+    },
     {
       "id": "gyn-pcos-aub",
       "subject": "gynecology",
@@ -80,6 +96,14 @@
     }
   ],
   "updates": [
+    {
+      "id": "upd-bucom-29-2026-paediatrics-1.0.0-50",
+      "type": "ADDED",
+      "title": "Pediatrics: BUCOM 29 (2026) — Paediatrics Final Exam (50 Qs)",
+      "date": "2026-12-25",
+      "version": "v1.0.0",
+      "bankId": "bucom-29-2026-paediatrics"
+    },
     {
       "id": "upd-im-cardiology-acs-1.1.9-2",
       "type": "REVISED",
