@@ -1,0 +1,1009 @@
+{
+  "id": "bucom-29-2026-paediatrics",
+  "subject": "pediatrics",
+  "subtopic": "BUCOM 29 (2026) Final Exam",
+  "title": "BUCOM 29 (2026) — Paediatrics Final Exam",
+  "description": "50 completed and deduplicated Paediatrics MCQs from BUCOM 29 (2026) with verified answer keys, explanations, and course tags.",
+  "tags": [
+    "BUCOM 29 (2026)",
+    "Paediatrics",
+    "Past Paper"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-25T09:48:00Z",
+  "questions": [
+    {
+      "id": "bucom29-ped-001",
+      "origin": "BUCOM 29 (2026)",
+      "tags": [
+        "BUCOM 29 (2026)",
+        "Gastroenterology & Nutrition",
+        "Acute Diarrhea & Dehydration",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "A young child presents with acute onset of vomiting and watery diarrhea without visible blood. Stool microscopy reveals mucus with no fecal leukocytes. Which of the following is the most likely causative organism?",
+      "choices": [
+        "Rotavirus",
+        "Shigella dysenteriae",
+        "Campylobacter jejuni",
+        "Entamoeba histolytica",
+        "Salmonella enterica"
+      ],
+      "answer": 0,
+      "explanation": "Rotavirus is the leading cause of acute watery, non-bloody viral gastroenteritis in young children. Because it is a non-invasive viral infection, stool examination characteristically lacks blood and fecal leukocytes, though mucus may be present."
+    },
+    {
+      "id": "bucom29-ped-002",
+      "origin": "BUCOM 29 (2026)",
+      "tags": [
+        "BUCOM 29 (2026)",
+        "Gastroenterology & Nutrition",
+        "Acute Diarrhea & Dehydration",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "A 6-month-old infant presents with acute watery diarrhea. On examination, the infant has sunken eyes and drinks water eagerly, while the abdominal skin pinch goes back rapidly. According to WHO guidelines, how is this child's hydration status classified?",
+      "choices": [
+        "Some dehydration",
+        "No dehydration",
+        "Severe dehydration",
+        "Hypernatremic dehydration",
+        "Hypovolemic shock"
+      ],
+      "answer": 0,
+      "explanation": "Under WHO classification, \"some dehydration\" is diagnosed when two or more of the following signs are present: restlessness/irritability, sunken eyes, drinking eagerly/thirst, or a skin pinch returning slowly. Even with a normal skin pinch, sunken eyes plus drinking eagerly meets the criteria for some dehydration."
+    },
+    {
+      "id": "bucom29-ped-003",
+      "origin": "BUCOM 29 (2026)",
+      "tags": [
+        "BUCOM 29 (2026)",
+        "Hematology & Oncology",
+        "Leukemia (ALL & AML)",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "Which of the following is NOT a common presenting clinical feature of acute leukemia in children?",
+      "choices": [
+        "Anemia",
+        "Splenomegaly",
+        "Bleeding tendency",
+        "Central nervous system (CNS) infiltration",
+        "Lymphadenopathy"
+      ],
+      "answer": 3,
+      "explanation": "Bone marrow failure (anemia, bleeding tendency/thrombocytopenia) and reticuloendothelial infiltration (lymphadenopathy, hepatosplenomegaly) are common presenting features of pediatric leukemia. Overt CNS infiltration at initial diagnosis is uncommon (occurring in <5% of patients)."
+    },
+    {
+      "id": "bucom29-ped-004",
+      "origin": "BUCOM 29 (2026)",
+      "tags": [
+        "BUCOM 29 (2026)",
+        "Hematology",
+        "Bleeding Disorders (ITP)",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "Which of the following laboratory investigations is NOT important in the diagnostic evaluation of chronic immune thrombocytopenia (ITP)?",
+      "choices": [
+        "Antinuclear antibody (ANA)",
+        "Helicobacter pylori testing",
+        "Hepatitis B virus and HIV serology",
+        "von Willebrand factor antigen (vWF Ag)",
+        "Bleeding time"
+      ],
+      "answer": 4,
+      "explanation": "Bleeding time is an obsolete, poorly reproducible, and non-specific test that has no role in diagnosing or evaluating chronic ITP. ANA, H. pylori, HBV/HIV, and vWF studies help exclude secondary causes or mimics of chronic thrombocytopenia."
+    },
+    {
+      "id": "bucom29-ped-005",
+      "origin": "BUCOM 29 (2026)",
+      "tags": [
+        "BUCOM 29 (2026)",
+        "Gastroenterology & Nutrition",
+        "Acute Diarrhea & Dehydration",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "A 7-month-old infant presents with a history of diarrhea without vomiting, associated with fever, overt fecal blood, and large-volume stools. Which of the following is the most likely etiology?",
+      "choices": [
+        "Norovirus",
+        "Campylobacter",
+        "Cryptosporidium",
+        "Rotavirus",
+        "Giardia duodenalis"
+      ],
+      "answer": 1,
+      "explanation": "Campylobacter is an invasive bacterial pathogen that commonly causes febrile, bloody diarrhea (dysentery). Norovirus, Rotavirus, Cryptosporidium, and Giardia typically cause non-bloody watery or persistent diarrhea."
+    },
+    {
+      "id": "bucom29-ped-006",
+      "origin": "BUCOM 29 (2026)",
+      "tags": [
+        "BUCOM 29 (2026)",
+        "Gastroenterology & Nutrition",
+        "Malnutrition",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "A 3-year-old boy with a history of poor weight gain and a protein-deficient diet presents with pitting edema starting in the feet and progressing up the legs. On examination, his weight is below the 3rd percentile and he has dark, peeling skin patches (\"flaky paint\" dermatosis). Which of the following treatments should be AVOIDED?",
+      "choices": [
+        "Warm compresses for hypothermia prevention",
+        "Potassium and magnesium supplementation for 2 weeks",
+        "Iron supplementation during the rehabilitation phase",
+        "F-75 therapeutic milk during the stabilization phase",
+        "Treating the edema with diuretics"
+      ],
+      "answer": 4,
+      "explanation": "This child has severe acute malnutrition (kwashiorkor). Diuretics are strictly contraindicated because the edema results from hypoalbuminemia and electrolyte imbalances alongside intravascular depletion; diuretics can precipitate fatal hypovolemia and severe electrolyte disturbances."
+    },
+    {
+      "id": "bucom29-ped-007",
+      "origin": "BUCOM 29 (2026)",
+      "tags": [
+        "BUCOM 29 (2026)",
+        "Gastroenterology & Nutrition",
+        "Chronic Diarrhea",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "A young girl presents with chronic alternating diarrhea and constipation, accompanied by progressive pallor and poor growth. What is the most likely diagnosis?",
+      "choices": [
+        "Celiac disease",
+        "Acute viral gastroenteritis",
+        "Intussusception",
+        "Meckel diverticulum",
+        "Pyloric stenosis"
+      ],
+      "answer": 0,
+      "explanation": "Celiac disease classically presents in young children with chronic diarrhea (or alternating diarrhea and constipation), malabsorption, and iron-deficiency anemia causing pallor."
+    },
+    {
+      "id": "bucom29-ped-008",
+      "origin": "BUCOM 29 (2026)",
+      "tags": [
+        "BUCOM 29 (2026)",
+        "Gastroenterology & Nutrition",
+        "Malnutrition",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "According to WHO criteria for children aged 6–59 months, what mid-upper arm circumference (MUAC) cutoff defines severe acute malnutrition (SAM)?",
+      "choices": [
+        "Less than 11.5 cm",
+        "11.5 to 12.5 cm",
+        "12.5 to 13.5 cm",
+        "Less than 14.0 cm",
+        "Less than 15.0 cm"
+      ],
+      "answer": 0,
+      "explanation": "A mid-upper arm circumference (MUAC) of <11.5 cm indicates severe acute malnutrition (SAM) in children aged 6–59 months, whereas 11.5–12.5 cm indicates moderate acute malnutrition (MAM)."
+    },
+    {
+      "id": "bucom29-ped-009",
+      "origin": "BUCOM 29 (2026)",
+      "tags": [
+        "BUCOM 29 (2026)",
+        "Respiratory",
+        "Pneumonia & Bronchiectasis",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "A child with a history of severe pneumonia and persistent productive cough later develops shortness of breath. Chest X-ray demonstrates bronchial wall thickening and abnormal permanent dilation of the bronchi. What is the most likely diagnosis?",
+      "choices": [
+        "Bronchiectasis",
+        "Acute bronchiolitis",
+        "Pneumothorax",
+        "Pleural effusion",
+        "Pulmonary edema"
+      ],
+      "answer": 0,
+      "explanation": "Bronchiectasis is characterized by irreversible bronchial dilation and bronchial wall thickening (\"tram-track\" opacities on chest radiograph), frequently developing as a sequela of severe or recurrent pneumonia."
+    },
+    {
+      "id": "bucom29-ped-010",
+      "origin": "BUCOM 29 (2026)",
+      "tags": [
+        "BUCOM 29 (2026)",
+        "Respiratory",
+        "Upper Airway Obstruction",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "An infant presents with noisy breathing characterized by biphasic stridor (audible during both inspiration and expiration). What is the most likely diagnosis?",
+      "choices": [
+        "Subglottic stenosis",
+        "Laryngomalacia",
+        "Acute bronchiolitis",
+        "Epiglottitis",
+        "Bronchial asthma"
+      ],
+      "answer": 0,
+      "explanation": "Fixed obstruction at the level of the glottis or subglottis (such as congenital or acquired subglottic stenosis) classically produces biphasic stridor, whereas supraglottic lesions like laryngomalacia cause inspiratory stridor."
+    },
+    {
+      "id": "bucom29-ped-011",
+      "origin": "BUCOM 29 (2026)",
+      "tags": [
+        "BUCOM 29 (2026)",
+        "Hematology",
+        "Bleeding Disorders (ITP)",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "All of the following drugs are known to cause drug-induced thrombocytopenia EXCEPT:",
+      "choices": [
+        "Heparin",
+        "Valproic acid",
+        "Trimethoprim-sulfamethoxazole",
+        "Quinidine",
+        "Ferrous sulfate (oral iron)"
+      ],
+      "answer": 4,
+      "explanation": "Heparin, valproic acid, sulfonamides (trimethoprim-sulfamethoxazole), and quinidine are well-established causes of immune-mediated or marrow-suppressive drug-induced thrombocytopenia. Oral iron (ferrous sulfate) does not cause thrombocytopenia."
+    },
+    {
+      "id": "bucom29-ped-012",
+      "origin": "BUCOM 29 (2026)",
+      "tags": [
+        "BUCOM 29 (2026)",
+        "Growth & Development",
+        "Dr. Qusay Nasser"
+      ],
+      "stem": "A 6-year-old boy is brought for a growth assessment. His father's height is 175 cm and his mother's height is 165 cm. What is his calculated mid-parental target height?",
+      "choices": [
+        "176.5 cm",
+        "170.0 cm",
+        "163.5 cm",
+        "183.0 cm",
+        "172.5 cm"
+      ],
+      "answer": 0,
+      "explanation": "For a boy, mid-parental height = (Father's height + Mother's height + 13 cm) / 2 = (175 + 165 + 13) / 2 = 353 / 2 = 176.5 cm."
+    },
+    {
+      "id": "bucom29-ped-013",
+      "origin": "BUCOM 29 (2026)",
+      "tags": [
+        "BUCOM 29 (2026)",
+        "Gastroenterology & Nutrition",
+        "Infant Feeding & Nutrition",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "A healthy formula-fed infant weighs 6 kg. What is the approximate total daily volume of milk required for this infant?",
+      "choices": [
+        "900 mL/day",
+        "600 mL/day",
+        "450 mL/day",
+        "1200 mL/day",
+        "1500 mL/day"
+      ],
+      "answer": 0,
+      "explanation": "Standard daily fluid/milk requirement for healthy young infants is approximately 150 mL/kg/day. For a 6 kg infant: 6 kg × 150 mL/kg/day = 900 mL/day."
+    },
+    {
+      "id": "bucom29-ped-014",
+      "origin": "BUCOM 29 (2026)",
+      "tags": [
+        "BUCOM 29 (2026)",
+        "Rickets & Vitamin D",
+        "Dr. Qusay Nasser"
+      ],
+      "stem": "What is the recommended daily prophylactic dose of vitamin D supplementation for a healthy 3-month-old infant?",
+      "choices": [
+        "400 IU/day",
+        "200 IU/day",
+        "600 IU/day",
+        "1000 IU/day",
+        "2000 IU/day"
+      ],
+      "answer": 0,
+      "explanation": "All infants under 1 year of age (especially breastfed infants) require 400 IU/day of vitamin D supplementation to prevent nutritional rickets."
+    },
+    {
+      "id": "bucom29-ped-015",
+      "origin": "BUCOM 29 (2026)",
+      "tags": [
+        "BUCOM 29 (2026)",
+        "Gastroenterology & Nutrition",
+        "Infant Feeding & Nutrition",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "Compared to mature human breast milk, unmodified cow's milk contains:",
+      "choices": [
+        "Higher protein content",
+        "Higher lactose content",
+        "Higher vitamin C content",
+        "Higher iron bioavailability",
+        "Lower sodium and solute load"
+      ],
+      "answer": 0,
+      "explanation": "Cow's milk has roughly three times more protein (predominantly casein) and a higher renal solute load (sodium, potassium, phosphorus) than mature human milk, while having less lactose, less vitamin C, and poorly absorbed iron."
+    },
+    {
+      "id": "bucom29-ped-016",
+      "origin": "BUCOM 29 (2026)",
+      "tags": [
+        "BUCOM 29 (2026)",
+        "Gastroenterology & Nutrition",
+        "Infant Feeding & Nutrition",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "After a breastfeeding session, a caregiver advises the mother to hold her baby in an erect position for a few minutes with gentle pats on the back to burp (eructate) him, and then place him on his right side. What is the primary aim of this maneuver?",
+      "choices": [
+        "Prevent diarrhea",
+        "Prevent constipation",
+        "Prevent colic",
+        "Prevent projectile vomiting",
+        "Prevent milk regurgitation"
+      ],
+      "answer": 4,
+      "explanation": "Holding the infant upright and burping releases swallowed air from the gastric fundus, and positioning on the right side promotes gastric emptying, thereby reducing physiologic milk regurgitation (spitting up)."
+    },
+    {
+      "id": "bucom29-ped-017",
+      "origin": "BUCOM 29 (2026)",
+      "tags": [
+        "BUCOM 29 (2026)",
+        "Growth & Development",
+        "Dr. Qusay Nasser"
+      ],
+      "stem": "Which of the following is considered one of the earliest and most specific behavioral red flags of autism spectrum disorder (ASD) in infancy?",
+      "choices": [
+        "No response to name",
+        "Lack of independent walking by 18 months",
+        "Delayed toilet training",
+        "Inability to ride a tricycle",
+        "Poor pencil grip"
+      ],
+      "answer": 0,
+      "explanation": "Failure to orient or respond consistently when called by name (typically expected by 9–12 months) is one of the earliest and most specific social-communication red flags for autism spectrum disorder."
+    },
+    {
+      "id": "bucom29-ped-018",
+      "origin": "BUCOM 29 (2026)",
+      "tags": [
+        "BUCOM 29 (2026)",
+        "Hematology",
+        "Bleeding Disorders (ITP)",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "A child diagnosed with chronic immune thrombocytopenia (ITP) continues to have a severe bleeding tendency and persistent thrombocytopenia despite first-line therapy with corticosteroids and intravenous immunoglobulin (IVIG). Which of the following is an appropriate second-line treatment option?",
+      "choices": [
+        "Rituximab or thrombopoietin receptor agonists (e.g., eltrombopag)",
+        "Oral ferrous sulfate",
+        "Vitamin K injection",
+        "Fresh frozen plasma (FFP)",
+        "Aspirin therapy"
+      ],
+      "answer": 0,
+      "explanation": "In children with refractory chronic ITP who fail first-line therapies (corticosteroids, IVIG, anti-D), second-line medical options include rituximab (anti-CD20) and thrombopoietin receptor agonists (eltrombopag, romiplostim), with splenectomy reserved for severe refractory cases."
+    },
+    {
+      "id": "bucom29-ped-019",
+      "origin": "BUCOM 29 (2026)",
+      "tags": [
+        "BUCOM 29 (2026)",
+        "Rheumatology",
+        "Connective Tissue Diseases (CTD)",
+        "Dr. Ali Althabhawi"
+      ],
+      "stem": "Which of the following medications should be avoided in patients with systemic lupus erythematosus (SLE) who also have glucose-6-phosphate dehydrogenase (G6PD) deficiency?",
+      "choices": [
+        "Hydroxychloroquine",
+        "Methotrexate",
+        "Sunscreen",
+        "Calcium and Vitamin D",
+        "Corticosteroids"
+      ],
+      "answer": 0,
+      "explanation": "Antimalarial drugs such as hydroxychloroquine (and dapsone) can precipitate acute oxidative hemolysis in patients with G6PD deficiency, whereas corticosteroids, sunscreen, calcium, and vitamin D are safe."
+    },
+    {
+      "id": "bucom29-ped-020",
+      "origin": "BUCOM 29 (2026)",
+      "tags": [
+        "BUCOM 29 (2026)",
+        "Rheumatology",
+        "Connective Tissue Diseases (CTD)",
+        "Dr. Ali Althabhawi"
+      ],
+      "stem": "What is the first-line pharmacologic therapy for initial symptom control in Juvenile Idiopathic Arthritis (JIA)?",
+      "choices": [
+        "Nonsteroidal anti-inflammatory drugs (NSAIDs)",
+        "Cyclophosphamide",
+        "Intravenous immunoglobulin (IVIG)",
+        "Oral antibiotics",
+        "Colchicine"
+      ],
+      "answer": 0,
+      "explanation": "NSAIDs (such as naproxen or ibuprofen) are the first-line medications used to reduce joint pain, stiffness, and inflammation in Juvenile Idiopathic Arthritis."
+    },
+    {
+      "id": "bucom29-ped-021",
+      "origin": "BUCOM 29 (2026)",
+      "tags": [
+        "BUCOM 29 (2026)",
+        "Rickets & Vitamin D",
+        "Dr. Qusay Nasser"
+      ],
+      "stem": "What is the recommended daily prophylactic dose of vitamin D for a healthy 5-year-old child?",
+      "choices": [
+        "600 IU/day",
+        "400 IU/day",
+        "1000 IU/day",
+        "2000 IU/day",
+        "50,000 IU/day"
+      ],
+      "answer": 0,
+      "explanation": "The recommended daily prophylactic intake of vitamin D increases from 400 IU/day in infants (<1 year) to 600 IU/day for children and adolescents aged 1–18 years."
+    },
+    {
+      "id": "bucom29-ped-022",
+      "origin": "BUCOM 29 (2026)",
+      "tags": [
+        "BUCOM 29 (2026)",
+        "Gastroenterology & Nutrition",
+        "Malnutrition",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "A toddler presents with chronic diarrhea, alopecia, and an erythematous, crusted, pruritic dermatitis involving the buttocks and thighs. What is the most likely diagnosis?",
+      "choices": [
+        "Acrodermatitis enteropathica",
+        "Scabies",
+        "Atopic dermatitis",
+        "Contact diaper dermatitis",
+        "Psoriasis"
+      ],
+      "answer": 0,
+      "explanation": "Acrodermatitis enteropathica is an autosomal recessive disorder of intestinal zinc absorption presenting with the classic triad of acral/periorificial dermatitis (including buttocks/thighs), alopecia, and diarrhea."
+    },
+    {
+      "id": "bucom29-ped-023",
+      "origin": "BUCOM 29 (2026)",
+      "tags": [
+        "BUCOM 29 (2026)",
+        "Hematology",
+        "Anemias",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "The best methods for assessing iron overload in transfusion-dependent patients (such as beta-thalassemia major) include all of the following EXCEPT:",
+      "choices": [
+        "Liver iron concentration (by liver biopsy or MRI)",
+        "Tracking cumulative repeated blood transfusions",
+        "Serum iron level",
+        "Serum ferritin level",
+        "Cardiac T2* MRI"
+      ],
+      "answer": 2,
+      "explanation": "Serum iron fluctuates widely with diurnal variation, recent dietary intake, and inflammation, making it unreliable for assessing total body iron stores. Liver iron concentration (MRI/biopsy), cardiac T2* MRI, serum ferritin, and cumulative transfusion volume are the standard assessment methods."
+    },
+    {
+      "id": "bucom29-ped-024",
+      "origin": "BUCOM 29 (2026)",
+      "tags": [
+        "BUCOM 29 (2026)",
+        "Nephrology",
+        "UTI & VUR",
+        "Dr. Ali Althabhawi"
+      ],
+      "stem": "A 4-year-old child presents with recurrent urinary tract infections, and vesicoureteral reflux (VUR) is suspected. What is the investigation of choice to confirm the diagnosis?",
+      "choices": [
+        "Renal ultrasound",
+        "Intravenous urography (IVU)",
+        "DMSA renal scan",
+        "Voiding cystourethrogram (VCUG)",
+        "CT abdomen"
+      ],
+      "answer": 3,
+      "explanation": "A voiding cystourethrogram (VCUG) is the gold-standard investigation to diagnose and grade vesicoureteral reflux (VUR). DMSA scan is used to detect renal parenchymal scarring."
+    },
+    {
+      "id": "bucom29-ped-025",
+      "origin": "BUCOM 29 (2026)",
+      "tags": [
+        "BUCOM 29 (2026)",
+        "Hematology & Oncology",
+        "Pediatric Oncology",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "All of the following hematological findings may be associated with Wilms tumor (nephroblastoma) EXCEPT:",
+      "choices": [
+        "Thrombocytosis",
+        "Polycythemia",
+        "Iron deficiency anemia",
+        "Acquired von Willebrand factor (vWF) deficiency",
+        "Pancytopenia"
+      ],
+      "answer": 4,
+      "explanation": "Wilms tumor can cause polycythemia (via ectopic erythropoietin), acquired von Willebrand disease (~8% of cases), reactive thrombocytosis, and anemia (from intratumoral hemorrhage or hematuria). Unlike neuroblastoma or leukemia, Wilms tumor rarely invades the bone marrow, so pancytopenia is not a typical feature."
+    },
+    {
+      "id": "bucom29-ped-026",
+      "origin": "BUCOM 29 (2026)",
+      "tags": [
+        "BUCOM 29 (2026)",
+        "Hematology & Oncology",
+        "Pediatric Oncology",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "A 3-year-old child is diagnosed with Wilms tumor. Typical clinical findings include all of the following EXCEPT:",
+      "choices": [
+        "Asymptomatic abdominal mass",
+        "Hypertension",
+        "Abdominal mass that does not cross the midline",
+        "Mild abdominal pain",
+        "Gross painful hematuria"
+      ],
+      "answer": 4,
+      "explanation": "Wilms tumor classically presents as a smooth, firm, asymptomatic abdominal mass that does not cross the midline, often with hypertension. When hematuria occurs, it is typically painless rather than gross painful hematuria."
+    },
+    {
+      "id": "bucom29-ped-027",
+      "origin": "BUCOM 29 (2026)",
+      "tags": [
+        "BUCOM 29 (2026)",
+        "Respiratory",
+        "Bronchiolitis",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "A 6-month-old girl is referred after her first episode of wheezing. She had rhinorrhea and cough for three days, followed by breathing difficulty. Her respiratory rate is 60 breaths/min and temperature is 38.2°C. Subcostal retractions and diffuse wheezing are observed. Which of the following is the most likely diagnosis?",
+      "choices": [
+        "Mycoplasma pneumonia",
+        "Acute laryngotracheobronchitis",
+        "Airway foreign body",
+        "Acute bronchiolitis",
+        "Epiglottitis"
+      ],
+      "answer": 3,
+      "explanation": "A 6-month-old infant presenting with a viral upper respiratory prodrome (rhinorrhea, cough, low-grade fever) followed by tachypnea, retractions, and a first episode of diffuse wheezing is the classic presentation of acute viral bronchiolitis (most commonly due to RSV)."
+    },
+    {
+      "id": "bucom29-ped-028",
+      "origin": "BUCOM 29 (2026)",
+      "tags": [
+        "BUCOM 29 (2026)",
+        "Respiratory",
+        "Upper Airway Obstruction",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "A 2-year-old girl is brought to the emergency department after having a cold for five days. Her parents became concerned when she developed a barking cough and noisy breathing. Examination reveals a listless child with mild fever, inspiratory stridor, and diminished breath sounds. Which of the following is the most likely pathogen?",
+      "choices": [
+        "Bordetella pertussis",
+        "Streptococcus pneumoniae",
+        "Parainfluenza virus",
+        "Respiratory syncytial virus",
+        "Haemophilus influenzae"
+      ],
+      "answer": 2,
+      "explanation": "This child has acute laryngotracheobronchitis (croup), characterized by a viral prodrome, barking cough, and inspiratory stridor. Parainfluenza virus (especially type 1) is the most common causative agent."
+    },
+    {
+      "id": "bucom29-ped-029",
+      "origin": "BUCOM 29 (2026)",
+      "tags": [
+        "BUCOM 29 (2026)",
+        "Growth & Development",
+        "Dr. Qusay Nasser"
+      ],
+      "stem": "A 3-year-old boy presents for a follow-up visit because his mother is concerned about his growth. His weight is 15 kg, height is 75 cm, occipitofrontal circumference (OFC) is 50 cm, and his upper-to-lower (U/L) body segment ratio is 1.8. Which of the following is the most likely diagnosis?",
+      "choices": [
+        "Short-limb dwarfism (generalized)",
+        "Rickets",
+        "Achondroplasia",
+        "Hypothyroidism",
+        "Marfan syndrome"
+      ],
+      "answer": 3,
+      "explanation": "At 3 years of age, expected height is ~95 cm and normal U/L ratio is ~1.3. This child has severe short stature (75 cm) with preserved/normal weight (15 kg), normal head circumference (50 cm, unlike achondroplasia which causes macrocephaly), and persistent infantile body proportions (U/L ratio 1.8)—the classic anthropometric profile of hypothyroidism."
+    },
+    {
+      "id": "bucom29-ped-030",
+      "origin": "BUCOM 29 (2026)",
+      "tags": [
+        "BUCOM 29 (2026)",
+        "Gastroenterology & Nutrition",
+        "Chronic Diarrhea",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "A 2-year-old child presents with persistent watery diarrhea for one month following an episode of acute gastroenteritis. Stool analysis shows a stool pH of less than 5.0 and positive reducing substances. What is the most likely diagnosis?",
+      "choices": [
+        "Lactose intolerance (carbohydrate malabsorption)",
+        "Celiac disease",
+        "Cystic fibrosis",
+        "Giardiasis",
+        "Inflammatory bowel disease"
+      ],
+      "answer": 0,
+      "explanation": "Unabsorbed carbohydrates (such as lactose) are fermented by colonic bacteria into organic acids, resulting in acidic stools (pH <5.5) and positive stool reducing substances."
+    },
+    {
+      "id": "bucom29-ped-031",
+      "origin": "BUCOM 29 (2026)",
+      "tags": [
+        "BUCOM 29 (2026)",
+        "Gastroenterology & Nutrition",
+        "Chronic Diarrhea",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "A 3-year-old child presents with chronic diarrhea associated with pallor, hypoproteinemia, and iron deficiency anemia. What is the most likely diagnosis?",
+      "choices": [
+        "Celiac disease",
+        "Acute rotavirus gastroenteritis",
+        "Toddler's diarrhea (functional diarrhea)",
+        "Appendicitis",
+        "Hirschsprung disease"
+      ],
+      "answer": 0,
+      "explanation": "Celiac disease causes villous atrophy in the proximal small intestine (duodenum/jejunum), leading to chronic diarrhea, protein malabsorption (hypoproteinemia), and impaired iron absorption (iron deficiency anemia and pallor)."
+    },
+    {
+      "id": "bucom29-ped-032",
+      "origin": "BUCOM 29 (2026)",
+      "tags": [
+        "BUCOM 29 (2026)",
+        "Gastroenterology & Nutrition",
+        "Acute Diarrhea & Dehydration",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "A child who recently completed a course of broad-spectrum antibiotics presents with watery diarrhea, fever, and abdominal pain. Stool testing is positive for Clostridioides (Clostridium) difficile toxin. What is the most likely diagnosis?",
+      "choices": [
+        "Pseudomembranous colitis",
+        "Intussusception",
+        "Celiac disease",
+        "Necrotizing enterocolitis",
+        "Irritable bowel syndrome"
+      ],
+      "answer": 0,
+      "explanation": "Clostridioides difficile toxin damages the colonic mucosa, producing yellowish-white plaques (pseudomembranes) and presenting clinically as antibiotic-associated pseudomembranous colitis."
+    },
+    {
+      "id": "bucom29-ped-033",
+      "origin": "BUCOM 29 (2026)",
+      "tags": [
+        "BUCOM 29 (2026)",
+        "Gastroenterology & Nutrition",
+        "Acute Diarrhea & Dehydration",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "A child presents with diarrhea, abdominal pain, and localized tenderness in the right lower abdominal quadrant. Abdominal ultrasound shows a completely normal appendix with mesenteric lymphadenopathy. What is the most likely diagnosis?",
+      "choices": [
+        "Pseudoappendicitis",
+        "Perforated appendicitis",
+        "Pyloric stenosis",
+        "Meckel diverticulitis",
+        "Duodenal atresia"
+      ],
+      "answer": 0,
+      "explanation": "Certain enteric infections (classically Yersinia enterocolitica) cause terminal ileitis and mesenteric adenitis that closely mimic acute appendicitis (\"pseudoappendicitis\"), while ultrasound confirms a normal appendix."
+    },
+    {
+      "id": "bucom29-ped-034",
+      "origin": "BUCOM 29 (2026)",
+      "tags": [
+        "BUCOM 29 (2026)",
+        "Immunization",
+        "Dr. Qusay Nasser"
+      ],
+      "stem": "A 6-year-old girl presents to the primary health care center having never received any dose of the DTaP vaccine. How many total doses of DTaP should be administered to complete her catch-up series?",
+      "choices": [
+        "1",
+        "3",
+        "4",
+        "5",
+        "No dose is indicated"
+      ],
+      "answer": 2,
+      "explanation": "Children under 7 years of age are eligible for DTaP catch-up vaccination. For an unvaccinated child aged 4–6 years, 4 doses are given (at 0, 1 month, 2 months, and 6 months after the 3rd dose); a 5th dose is not necessary when the 4th dose is administered at ≥4 years of age."
+    },
+    {
+      "id": "bucom29-ped-035",
+      "origin": "BUCOM 29 (2026)",
+      "tags": [
+        "BUCOM 29 (2026)",
+        "Gastroenterology & Nutrition",
+        "Acute Diarrhea & Dehydration",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "A 2-year-old boy is treated at home for dehydration with improperly prepared oral rehydration solution (ORS) for 5 days. He subsequently develops a generalized seizure (fit). On examination, he has sunken eyes and hypertonicity. What is the most likely type of dehydration?",
+      "choices": [
+        "Hyponatremic dehydration",
+        "Hypernatremic dehydration",
+        "Isotonic dehydration",
+        "Hypokalemic dehydration",
+        "Hypocalcemic dehydration"
+      ],
+      "answer": 1,
+      "explanation": "Hypernatremic dehydration (often caused by overly concentrated ORS) draws water out of brain cells, causing characteristic CNS manifestations including irritability, hypertonicity, and seizures."
+    },
+    {
+      "id": "bucom29-ped-036",
+      "origin": "BUCOM 29 (2026)",
+      "tags": [
+        "BUCOM 29 (2026)",
+        "Gastroenterology & Nutrition",
+        "Acute Diarrhea & Dehydration",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "A 1-year-old girl develops watery diarrhea after having fever, cough, and rhinitis for 2 days, for which she was given paracetamol and amoxicillin. Which of the following statements regarding the possible cause of her diarrhea is NOT true?",
+      "choices": [
+        "Parenteral diarrhea secondary to upper respiratory tract infection",
+        "Antibiotic-associated diarrhea due to amoxicillin",
+        "Concurrent acute viral gastroenteritis",
+        "Osmotic diarrhea directly caused by paracetamol",
+        "Viral infection affecting both respiratory and gastrointestinal tracts"
+      ],
+      "answer": 3,
+      "explanation": "Watery diarrhea in this setting may be parenteral diarrhea (associated with URI), antibiotic-associated diarrhea (from amoxicillin), or concurrent acute gastroenteritis. Standard-dose paracetamol does not cause watery diarrhea."
+    },
+    {
+      "id": "bucom29-ped-037",
+      "origin": "BUCOM 29 (2026)",
+      "tags": [
+        "BUCOM 29 (2026)",
+        "Hematology",
+        "Anemias",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "A 6-year-old boy presents with progressive pallor over the past 2 months associated with easy fatigability and no fever. On examination, he has pallor, jaundice, and splenomegaly. Laboratory investigations show PCV 20%, reticulocyte count 11%, MCV 87 fL, and MCHC 37 g/dL. What is the most probable diagnosis?",
+      "choices": [
+        "Autoimmune hemolytic anemia",
+        "Hereditary spherocytosis",
+        "Iron deficiency anemia",
+        "Beta-thalassemia major",
+        "Aplastic anemia"
+      ],
+      "answer": 1,
+      "explanation": "Pallor, jaundice, splenomegaly, and normocytic anemia with reticulocytosis indicate hemolytic anemia. An elevated MCHC (>36 g/dL, here 37 g/dL) due to cellular dehydration is the classic laboratory hallmark of hereditary spherocytosis."
+    },
+    {
+      "id": "bucom29-ped-038",
+      "origin": "BUCOM 29 (2026)",
+      "tags": [
+        "BUCOM 29 (2026)",
+        "Hematology",
+        "Anemias",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "A 2.5-year-old boy with known sickle cell anemia presents with sudden severe pallor without fever or dark-colored urine. On examination, he has a soft abdomen with tenderness in the left hypochondrium and splenomegaly 5 cm below the costal margin. Investigations reveal Hb 4 g/dL, reticulocyte count 6%, total bilirubin 4 mg/dL, and a negative Coombs test. What is the most likely cause of this acute presentation?",
+      "choices": [
+        "Splenic sequestration crisis",
+        "Hemolytic crisis",
+        "Aplastic crisis",
+        "Anaphylactic reaction",
+        "Allergic reaction"
+      ],
+      "answer": 0,
+      "explanation": "Acute splenic sequestration crisis occurs in young children with sickle cell disease (typically <5 years) and presents with sudden severe anemia, a rapidly enlarging tender spleen, and an elevated reticulocyte count (unlike aplastic crisis, which presents with reticulocytopenia)."
+    },
+    {
+      "id": "bucom29-ped-039",
+      "origin": "BUCOM 29 (2026)",
+      "tags": [
+        "BUCOM 29 (2026)",
+        "Nephrology",
+        "Acute Kidney Injury (AKI)",
+        "Dr. Ali Althabhawi"
+      ],
+      "stem": "In the nutritional management of a child with acute kidney injury (AKI), all of the following should be restricted EXCEPT:",
+      "choices": [
+        "Sodium",
+        "Phosphorus",
+        "Potassium",
+        "Protein",
+        "Calories"
+      ],
+      "answer": 4,
+      "explanation": "In AKI, sodium, potassium, phosphorus, and excess protein are restricted to prevent fluid overload, hyperkalemia, hyperphosphatemia, and uremia. Caloric intake must NOT be restricted; adequate or increased calories are essential to prevent tissue catabolism."
+    },
+    {
+      "id": "bucom29-ped-040",
+      "origin": "BUCOM 29 (2026)",
+      "tags": [
+        "BUCOM 29 (2026)",
+        "Respiratory",
+        "Upper Airway Obstruction",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "A 2-month-old infant with mild, intermittent inspiratory stridor that worsens when supine and improves when prone is diagnosed with uncomplicated laryngomalacia. He is feeding well and gaining weight normally. What is the most appropriate management?",
+      "choices": [
+        "Observation and reassurance",
+        "Immediate tracheostomy",
+        "Intravenous broad-spectrum antibiotics",
+        "Nebulized racemic epinephrine",
+        "Systemic corticosteroids"
+      ],
+      "answer": 0,
+      "explanation": "Laryngomalacia is the most common cause of congenital stridor and is usually benign and self-limiting, resolving spontaneously by 12–24 months of age. Uncomplicated cases require only observation and parental reassurance."
+    },
+    {
+      "id": "bucom29-ped-041",
+      "origin": "BUCOM 29 (2026)",
+      "tags": [
+        "BUCOM 29 (2026)",
+        "Respiratory",
+        "Upper Airway Obstruction",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "A 3-year-old child initially diagnosed with viral croup suddenly deteriorates, becoming toxic-appearing with high fever, severe respiratory distress, and no response to nebulized racemic epinephrine. What is the most likely diagnosis?",
+      "choices": [
+        "Acute bacterial tracheitis",
+        "Laryngomalacia",
+        "Spasmodic croup",
+        "Bronchiolitis",
+        "Foreign body aspiration"
+      ],
+      "answer": 0,
+      "explanation": "Bacterial tracheitis (most commonly caused by Staphylococcus aureus) frequently develops as a secondary bacterial superinfection of viral croup, presenting with sudden clinical deterioration, high fever, toxic appearance, and poor response to croup therapy."
+    },
+    {
+      "id": "bucom29-ped-042",
+      "origin": "BUCOM 29 (2026)",
+      "tags": [
+        "BUCOM 29 (2026)",
+        "Respiratory",
+        "Upper Airway Obstruction",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "What is the priority management for a child presenting with acute epiglottitis?",
+      "choices": [
+        "Maintain/secure the airway and administer intravenous antibiotics",
+        "Perform an immediate throat swab and oral examination",
+        "Administer nebulized salbutamol and observe",
+        "Give oral amoxicillin and discharge home",
+        "Perform chest physiotherapy and postural drainage"
+      ],
+      "answer": 0,
+      "explanation": "Acute epiglottitis is a life-threatening airway emergency. The top priority is securing the airway (endotracheal intubation in a controlled setting without agitating the child) followed by IV broad-spectrum antibiotics (e.g., ceftriaxone)."
+    },
+    {
+      "id": "bucom29-ped-043",
+      "origin": "BUCOM 29 (2026)",
+      "tags": [
+        "BUCOM 29 (2026)",
+        "Respiratory",
+        "Upper Airway Obstruction",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "Which of the following is the most common causative organism of acute laryngotracheobronchitis (croup)?",
+      "choices": [
+        "Parainfluenza virus",
+        "Haemophilus influenzae type b",
+        "Staphylococcus aureus",
+        "Group A Streptococcus",
+        "Mycoplasma pneumoniae"
+      ],
+      "answer": 0,
+      "explanation": "Parainfluenza viruses (especially types 1 and 2) account for the majority of pediatric croup cases."
+    },
+    {
+      "id": "bucom29-ped-044",
+      "origin": "BUCOM 29 (2026)",
+      "tags": [
+        "BUCOM 29 (2026)",
+        "Respiratory",
+        "Asthma",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "A school-aged child with asthma experiences daily daytime symptoms requiring a short-acting beta-agonist and has persistent nighttime awakenings more than once per week (but not every night). How is this patient's asthma severity classified?",
+      "choices": [
+        "Moderate persistent asthma",
+        "Intermittent asthma",
+        "Mild persistent asthma",
+        "Severe persistent asthma",
+        "Exercise-induced bronchospasm only"
+      ],
+      "answer": 0,
+      "explanation": "Moderate persistent asthma is defined by daily daytime symptoms and nighttime awakenings occurring more than once per week (but not nightly)."
+    },
+    {
+      "id": "bucom29-ped-045",
+      "origin": "BUCOM 29 (2026)",
+      "tags": [
+        "BUCOM 29 (2026)",
+        "Nephrology",
+        "Acute Kidney Injury (AKI)",
+        "Dr. Ali Althabhawi"
+      ],
+      "stem": "When administering intravenous sodium bicarbonate to treat severe metabolic acidosis in a child with acute kidney injury, what are the target (desired) initial correction levels for blood pH and serum bicarbonate (HCO3-)?",
+      "choices": [
+        "Desired pH 7.2 and desired HCO3- 12 mEq/L",
+        "Desired pH 7.4 and desired HCO3- 24 mEq/L",
+        "Desired pH 7.35 and desired HCO3- 20 mEq/L",
+        "Desired pH 7.0 and desired HCO3- 8 mEq/L",
+        "Desired pH 7.5 and desired HCO3- 28 mEq/L"
+      ],
+      "answer": 0,
+      "explanation": "In severe metabolic acidosis, sodium bicarbonate therapy aims only for safe partial correction to a target pH of 7.2 and serum HCO3- of 12 mEq/L to avoid volume overload, hypokalemia, hypocalcemia, and paradoxical CNS acidosis."
+    },
+    {
+      "id": "bucom29-ped-046",
+      "origin": "BUCOM 29 (2026)",
+      "tags": [
+        "BUCOM 29 (2026)",
+        "Gastroenterology & Nutrition",
+        "Malnutrition",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "A 5-year-old child weighs 15 kg. Based on the percentage of expected ideal body weight for age, how is his nutritional status classified?",
+      "choices": [
+        "Severe wasting",
+        "Moderate wasting",
+        "Mild wasting",
+        "Normal weight",
+        "Overweight"
+      ],
+      "answer": 2,
+      "explanation": "Expected weight for a 5-year-old = (Age × 2) + 8 = 18 kg. Percentage of expected weight = (15 / 18) × 100 = 83.3%. Values between 80% and 89% correspond to mild wasting/malnutrition."
+    },
+    {
+      "id": "bucom29-ped-047",
+      "origin": "BUCOM 29 (2026)",
+      "tags": [
+        "BUCOM 29 (2026)",
+        "Rheumatology",
+        "Connective Tissue Diseases (CTD)",
+        "Dr. Ali Althabhawi"
+      ],
+      "stem": "What is the mainstay of initial treatment for Kawasaki disease to prevent coronary artery aneurysms?",
+      "choices": [
+        "Intravenous immunoglobulin (IVIG)",
+        "Oral penicillin",
+        "Methotrexate",
+        "Cyclophosphamide",
+        "Antihistamines"
+      ],
+      "answer": 0,
+      "explanation": "High-dose intravenous immunoglobulin (IVIG, 2 g/kg as a single infusion) given within the first 10 days of illness (alongside aspirin) is the mainstay of therapy for Kawasaki disease and dramatically reduces the risk of coronary artery aneurysms."
+    },
+    {
+      "id": "bucom29-ped-048",
+      "origin": "BUCOM 29 (2026)",
+      "tags": [
+        "BUCOM 29 (2026)",
+        "Respiratory",
+        "Bronchiolitis",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "Which of the following long-acting monoclonal antibodies is recommended for passive immunoprophylaxis to prevent severe Respiratory Syncytial Virus (RSV) lower respiratory tract disease in infants?",
+      "choices": [
+        "Nirsevimab",
+        "Rituximab",
+        "Omalizumab",
+        "Infliximab",
+        "Tocilizumab"
+      ],
+      "answer": 0,
+      "explanation": "Nirsevimab is a single-dose, long-acting monoclonal antibody targeting the RSV fusion (F) protein, recommended to protect infants against severe RSV bronchiolitis/pneumonia."
+    },
+    {
+      "id": "bucom29-ped-049",
+      "origin": "BUCOM 29 (2026)",
+      "tags": [
+        "BUCOM 29 (2026)",
+        "Hematology",
+        "Anemias",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "A child is diagnosed with hereditary spherocytosis. What is the underlying molecular pathophysiology of this disorder?",
+      "choices": [
+        "Defect in red blood cell membrane cytoskeletal proteins (ankyrin and spectrin)",
+        "Point mutation in the beta-globin gene substituting valine for glutamic acid",
+        "Deficiency of glucose-6-phosphate dehydrogenase (G6PD) enzyme",
+        "Reduced synthesis of alpha-globin chains",
+        "Autoantibodies directed against red blood cell surface antigens"
+      ],
+      "answer": 0,
+      "explanation": "Hereditary spherocytosis is caused by inherited defects in RBC membrane structural proteins—most commonly ankyrin, spectrin, band 3, or protein 4.2—leading to loss of membrane surface area, spherocyte formation, and splenic hemolysis."
+    },
+    {
+      "id": "bucom29-ped-050",
+      "origin": "BUCOM 29 (2026)",
+      "tags": [
+        "BUCOM 29 (2026)",
+        "Immunization",
+        "Dr. Qusay Nasser"
+      ],
+      "stem": "A fully immunized child who received his last dose of DTaP vaccine 4 years ago now presents with a large, dirty (tetanus-prone) wound. What is the most appropriate next step regarding tetanus prophylaxis?",
+      "choices": [
+        "No tetanus vaccine or immunoglobulin is indicated (local wound care only)",
+        "Give DTaP vaccine",
+        "Give intravenous immunoglobulin (IVIG)",
+        "Give tetanus immune globulin (TIG / anti-tetanus serum)",
+        "Give Td vaccine and IVIG"
+      ],
+      "answer": 0,
+      "explanation": "For a patient who has completed ≥3 prior doses of tetanus-containing vaccine and presents with a dirty/tetanus-prone wound, a tetanus toxoid booster (DTaP/Tdap/Td) is only indicated if ≥5 years have elapsed since the last dose (and TIG is not needed). Because the last dose was 4 years ago (<5 years), only proper wound cleaning and care are required. (Note: If the original exam question stated >5 years had elapsed, a booster dose of DTaP [<7 years] or Tdap [≥7 years] would be indicated.)"
+    }
+  ]
+}
