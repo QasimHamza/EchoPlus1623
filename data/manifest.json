@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T07:09:12Z",
+  "generatedAt": "2026-12-25T07:15:01Z",
   "version": "v1.0.0",
   "banks": [
     {
@@ -17,6 +17,22 @@
       "updatedAt": "2026-12-25T10:07:00Z",
       "questionCount": 43,
       "path": "./data/Pediatric/6th-stage-exam-1.json"
+    },
+    {
+      "id": "ancient-collection-pre-2020",
+      "subject": "pediatrics",
+      "subtopic": "Ancient Collection (Pre-2020)",
+      "title": "Ancient Collection (Pre-2020)",
+      "description": "145 course-relevant Paediatrics MCQs from the Ancient Collection (Pre-2020) with verified answer keys, explanations, and course tags. Automatically chunked in navigator as 1–50, 51–100, and 101–145.",
+      "tags": [
+        "Ancient Collection (Pre-2020)",
+        "Paediatrics",
+        "Past Paper"
+      ],
+      "version": "1.0.0",
+      "updatedAt": "2026-12-25T10:13:00Z",
+      "questionCount": 145,
+      "path": "./data/Pediatric/ancient-collection-pre-2020.json"
     },
     {
       "id": "bucom-23-24",
@@ -160,6 +176,14 @@
     }
   ],
   "updates": [
+    {
+      "id": "upd-ancient-collection-pre-2020-1.0.0-145",
+      "type": "ADDED",
+      "title": "Pediatrics: Ancient Collection (Pre-2020) (145 Qs)",
+      "date": "2026-12-25",
+      "version": "v1.0.0",
+      "bankId": "ancient-collection-pre-2020"
+    },
     {
       "id": "upd-6th-stage-exam-1-1.0.0-43",
       "type": "ADDED",
