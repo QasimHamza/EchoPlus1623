@@ -1,0 +1,979 @@
+{
+  "id": "bucom-27-2023",
+  "subject": "pediatrics",
+  "subtopic": "Bucom 27 2023",
+  "title": "Bucom 27 2023",
+  "description": "49 completed and deduplicated Paediatrics MCQs from Bucom 27 2023 with verified answer keys, explanations, and course tags.",
+  "tags": [
+    "Bucom 27 2023",
+    "Paediatrics",
+    "Past Paper"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-25T09:57:00Z",
+  "questions": [
+    {
+      "id": "bucom27-ped-001",
+      "origin": "Bucom 27 2023",
+      "tags": [
+        "Bucom 27 2023",
+        "Respiratory",
+        "Upper Airway Obstruction",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "Regarding acute supraglottitis (epiglottitis) in children, all of the following clinical features are true EXCEPT:",
+      "choices": [
+        "Quiet (soft) inspiratory stridor",
+        "Sitting up or arching posture (tripod position)",
+        "Hoarse voice",
+        "Drooling and dysphagia",
+        "Toxic appearance with high fever"
+      ],
+      "answer": 2,
+      "explanation": "Supraglottitis classically presents with a muffled (\"hot potato\") voice rather than a hoarse voice (hoarseness is characteristic of glottic/subglottic involvement such as croup). Soft stridor, tripod/sitting-up posture, drooling, and high fever are hallmark features."
+    },
+    {
+      "id": "bucom27-ped-002",
+      "origin": "Bucom 27 2023",
+      "tags": [
+        "Bucom 27 2023",
+        "Respiratory",
+        "Asthma",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "In a child presenting with a moderate acute asthma exacerbation, all of the following findings are expected EXCEPT:",
+      "choices": [
+        "Pallor",
+        "Respiratory rate 30–50% above normal",
+        "Expiratory and inspiratory wheezing",
+        "Oxygen saturation (SpO2) less than 90%",
+        "Speaking in phrases"
+      ],
+      "answer": 3,
+      "explanation": "An oxygen saturation of <90% indicates a severe or life-threatening asthma exacerbation. In a moderate exacerbation, SpO2 is typically 90–95%, and the child speaks in phrases with inspiratory/expiratory wheezing."
+    },
+    {
+      "id": "bucom27-ped-003",
+      "origin": "Bucom 27 2023",
+      "tags": [
+        "Bucom 27 2023",
+        "Respiratory",
+        "Pneumonia & Pleural Effusion",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "Regarding pleural effusion in children, all of the following statements are true EXCEPT:",
+      "choices": [
+        "Tuberculosis and bacterial pneumonia are important causes",
+        "Serous (transudative) effusions typically have a specific gravity less than 1.010",
+        "Chest tube drainage is indicated in all serous effusions",
+        "Dullness to percussion and decreased breath sounds are found on examination",
+        "Ultrasound is useful to assess fluid volume and loculations"
+      ],
+      "answer": 2,
+      "explanation": "Uncomplicated serous/transudative effusions are managed by treating the underlying cause (e.g., heart failure, nephrotic syndrome) and do not routinely require chest tube insertion. Chest tubes are reserved for empyema, complicated parapneumonic effusions, hemothorax, or large symptomatic effusions."
+    },
+    {
+      "id": "bucom27-ped-004",
+      "origin": "Bucom 27 2023",
+      "tags": [
+        "Bucom 27 2023",
+        "Respiratory",
+        "Bronchiolitis",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "Regarding acute viral bronchiolitis in infants, all of the following statements are true EXCEPT:",
+      "choices": [
+        "Respiratory Syncytial Virus (RSV) is responsible for more than 50% of cases",
+        "The mortality rate is greater than 5%",
+        "Apnea may be more prominent than wheezing early in the course in very young infants (<2 months)",
+        "White blood cell (WBC) count is usually normal",
+        "Frequent suctioning of nasal and oral secretions is essential and often relieves distress or cyanosis"
+      ],
+      "answer": 1,
+      "explanation": "The mortality rate of acute bronchiolitis in otherwise healthy infants is very low (<1%), not >5%. RSV causes >50% of cases, young infants may present with apnea, WBC count is typically normal, and gentle nasal suctioning is a mainstay of supportive care."
+    },
+    {
+      "id": "bucom27-ped-005",
+      "origin": "Bucom 27 2023",
+      "tags": [
+        "Bucom 27 2023",
+        "Respiratory",
+        "Upper Airway Obstruction",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "Regarding acute laryngotracheobronchitis (croup), all of the following statements are true EXCEPT:",
+      "choices": [
+        "Peak age of incidence is between 6 months and 3 years",
+        "Parainfluenza virus (PIV) is the causative agent in approximately 75% of cases",
+        "The course is progressive and preceded by an upper respiratory tract infection",
+        "The steeple sign is a classic neck X-ray finding",
+        "Hospital admission is required in most cases"
+      ],
+      "answer": 4,
+      "explanation": "Most cases of croup are mild and self-limiting, managed safely at home after a single dose of oral dexamethasone. Hospital admission is required only for moderate-to-severe cases with persistent stridor at rest or hypoxia."
+    },
+    {
+      "id": "bucom27-ped-006",
+      "origin": "Bucom 27 2023",
+      "tags": [
+        "Bucom 27 2023",
+        "Hematology",
+        "Blood Transfusion",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "All of the following are standard indications for blood product transfusion in pediatric patients EXCEPT:",
+      "choices": [
+        "Platelet count <20,000/µL in a stable child with bone marrow failure and no hemorrhage",
+        "Active severe hemorrhage with hemodynamic instability",
+        "Packed red blood cells for severe symptomatic anemia (e.g., Hb <5 g/dL with heart failure)",
+        "Platelet count <10,000/µL in a child with chemotherapy-induced bone marrow failure",
+        "Fresh frozen plasma for active bleeding due to multiple coagulation factor deficiencies"
+      ],
+      "answer": 0,
+      "explanation": "In stable patients with bone marrow failure and no active bleeding or fever, the prophylactic platelet transfusion threshold is <10,000/µL rather than <20,000/µL."
+    },
+    {
+      "id": "bucom27-ped-007",
+      "origin": "Bucom 27 2023",
+      "tags": [
+        "Bucom 27 2023",
+        "Hematology",
+        "Anemias",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "In pediatric hemolytic anemia, all of the following clinical and laboratory findings are true EXCEPT:",
+      "choices": [
+        "Red or dark urine (hemoglobinuria) is an important symptom in intravascular hemolysis",
+        "Elevation of unconjugated (indirect) bilirubin",
+        "Decrease in serum haptoglobin and hemopexin",
+        "Compensatory reticulocytosis",
+        "Decreased serum lactate dehydrogenase (LDH)"
+      ],
+      "answer": 4,
+      "explanation": "Destruction of red blood cells releases intracellular enzymes, causing an ELEVATION (not decrease) in serum LDH, alongside elevated unconjugated bilirubin, reticulocytosis, and depleted haptoglobin/hemopexin."
+    },
+    {
+      "id": "bucom27-ped-008",
+      "origin": "Bucom 27 2023",
+      "tags": [
+        "Bucom 27 2023",
+        "Hematology",
+        "Anemias",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "Regarding beta-thalassemia, all of the following statements are true EXCEPT:",
+      "choices": [
+        "Beta-thalassemia major typically presents clinically before 6 months of age",
+        "Beta-thalassemia intermedia maintains a hemoglobin level of 7–9 g/dL without regular transfusions",
+        "Patients commonly exhibit jaundice due to chronic hemolysis",
+        "Transfusion requirement exceeding 240 mL/kg/year is an indication for splenectomy",
+        "Extramedullary hematopoiesis leads to frontal bossing and maxillary hyperplasia"
+      ],
+      "answer": 0,
+      "explanation": "Infants with beta-thalassemia major are protected during the first 6 months of life by high levels of fetal hemoglobin (HbF, α2γ2). Clinical anemia and pallor typically appear AFTER 6 months of age as HbF declines."
+    },
+    {
+      "id": "bucom27-ped-009",
+      "origin": "Bucom 27 2023",
+      "tags": [
+        "Bucom 27 2023",
+        "Hematology",
+        "Anemias",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "Regarding sickle cell anemia in children, all of the following statements are true EXCEPT:",
+      "choices": [
+        "Hemolytic crisis is primarily triggered by acidosis and exposure to cold",
+        "Capillary refill time ≥4 seconds and Hb 5–8 g/dL are risk factors associated with bacteremia",
+        "Overt stroke occurs in approximately 11% of untreated children by age 20",
+        "Infants under 6 months seldom exhibit signs and symptoms due to high HbF levels",
+        "Functional asplenia increases susceptibility to encapsulated organisms"
+      ],
+      "answer": 0,
+      "explanation": "Acidosis, cold exposure, dehydration, and hypoxia are the classic triggers of vaso-occlusive (painful) crisis, not hemolytic crisis. Hemolytic crisis is much less common and is typically associated with concurrent G6PD deficiency or infection."
+    },
+    {
+      "id": "bucom27-ped-010",
+      "origin": "Bucom 27 2023",
+      "tags": [
+        "Bucom 27 2023",
+        "Hematology & Oncology",
+        "Leukemia (ALL & AML)",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "In tumor lysis syndrome (TLS), all of the following metabolic abnormalities are characteristically seen EXCEPT:",
+      "choices": [
+        "Hyperkalemia",
+        "Hypernatremia",
+        "Hyperuricemia",
+        "Hyperphosphatemia",
+        "Hypocalcemia"
+      ],
+      "answer": 1,
+      "explanation": "Rapid lysis of malignant cells releases intracellular potassium, phosphorus, and nucleic acids (metabolized to uric acid), while hyperphosphatemia binds calcium to cause secondary hypocalcemia. Hypernatremia is not a feature of TLS."
+    },
+    {
+      "id": "bucom27-ped-011",
+      "origin": "Bucom 27 2023",
+      "tags": [
+        "Bucom 27 2023",
+        "Hematology & Oncology",
+        "Pediatric Oncology",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "Regarding the clinical and paraneoplastic manifestations of neuroblastoma, all of the following are true EXCEPT:",
+      "choices": [
+        "It can cause ataxia (opsoclonus-myoclonus-ataxia syndrome)",
+        "It can cause sweating and hypertension due to catecholamine secretion",
+        "It can cause profound secretory diarrhea due to VIP secretion",
+        "It can cause ptosis, miosis, and anhidrosis (Horner syndrome)",
+        "It commonly causes polycythemia due to ectopic erythropoietin secretion"
+      ],
+      "answer": 4,
+      "explanation": "Neuroblastoma can present with opsoclonus-myoclonus-ataxia, catecholamine-induced hypertension/sweating, VIP-mediated secretory diarrhea, and Horner syndrome (cervical/thoracic tumors). Ectopic erythropoietin causing polycythemia is associated with Wilms tumor, not neuroblastoma."
+    },
+    {
+      "id": "bucom27-ped-012",
+      "origin": "Bucom 27 2023",
+      "tags": [
+        "Bucom 27 2023",
+        "Hematology & Oncology",
+        "Leukemia (ALL & AML)",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "All of the following are criteria for Standard-Risk Acute Lymphoblastic Leukemia (ALL) in children EXCEPT:",
+      "choices": [
+        "Children older than 10 years of age",
+        "Age between 1 and 9.9 years",
+        "Initial white blood cell (WBC) count <50,000/µL",
+        "B-cell precursor immunophenotype",
+        "Rapid early response to induction therapy"
+      ],
+      "answer": 0,
+      "explanation": "Standard-risk ALL is defined by age 1–9.9 years and initial WBC <50,000/µL. Children aged ≥10 years (or <1 year) are classified as High-Risk ALL."
+    },
+    {
+      "id": "bucom27-ped-013",
+      "origin": "Bucom 27 2023",
+      "tags": [
+        "Bucom 27 2023",
+        "Hematology & Oncology",
+        "Lymphoma",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "A 14-year-old boy is diagnosed with Hodgkin lymphoma. Staging evaluation reveals left cervical and left supraclavicular lymphadenopathy, and he reports drenching night sweats and persistent high fever. What is his Ann Arbor stage?",
+      "choices": [
+        "Stage 1A",
+        "Stage 1B",
+        "Stage 2A",
+        "Stage 2B",
+        "Stage 3B"
+      ],
+      "answer": 3,
+      "explanation": "Involvement of two or more lymph node regions (cervical and supraclavicular) on the same side of the diaphragm corresponds to Stage 2. The presence of systemic \"B\" symptoms (high fever and drenching night sweats) designates Stage 2B."
+    },
+    {
+      "id": "bucom27-ped-014",
+      "origin": "Bucom 27 2023",
+      "tags": [
+        "Bucom 27 2023",
+        "Hematology",
+        "Bleeding Disorders",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "Regarding von Willebrand factor (vWF) and von Willebrand disease (vWD), all of the following statements are true EXCEPT:",
+      "choices": [
+        "Most types are inherited as an autosomal dominant trait",
+        "vWF is a large multimeric glycoprotein",
+        "vWF serves as a carrier protein that stabilizes Factor VIII",
+        "It typically presents with mucocutaneous bleeding (epistaxis, menorrhagia)",
+        "It is inherited as an X-linked recessive disorder"
+      ],
+      "answer": 4,
+      "explanation": "von Willebrand disease is the most common inherited bleeding disorder and is usually inherited in an autosomal dominant manner (type 3 is autosomal recessive). vWF is a multimeric glycoprotein that mediates platelet adhesion and carries Factor VIII. X-linked recessive inheritance characterizes hemophilia A and B."
+    },
+    {
+      "id": "bucom27-ped-015",
+      "origin": "Bucom 27 2023",
+      "tags": [
+        "Bucom 27 2023",
+        "Hematology",
+        "Bleeding Disorders (Hemophilia)",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "Regarding hemophilia A, all of the following statements are true EXCEPT:",
+      "choices": [
+        "It is inherited as an X-linked recessive trait",
+        "The plasma level of Factor VIII directly reflects disease severity",
+        "Clot formation is delayed (prolonged aPTT)",
+        "It is treated with recombinant Factor VIII concentrates",
+        "Bleeding time and platelet count are characteristically abnormal"
+      ],
+      "answer": 4,
+      "explanation": "Hemophilia A is a secondary hemostasis (coagulation factor) disorder caused by X-linked Factor VIII deficiency; therefore, aPTT is prolonged, while platelet count, bleeding time, and PT remain normal."
+    },
+    {
+      "id": "bucom27-ped-016",
+      "origin": "Bucom 27 2023",
+      "tags": [
+        "Bucom 27 2023",
+        "Growth & Development",
+        "Dr. Qusay Nasser"
+      ],
+      "stem": "All of the following are developmental warning signs (red flags) in an infant aged 6–8 months EXCEPT:",
+      "choices": [
+        "Inability to hold his head steady",
+        "Brisk deep tendon reflexes or ankle clonus",
+        "Lack of alertness or responsiveness",
+        "Not turning toward sound",
+        "Absence of persistent primitive reflexes"
+      ],
+      "answer": 4,
+      "explanation": "Primitive reflexes (such as Moro, asymmetric tonic neck, and palmar grasp) normally disappear by 4–6 months of age. Their absence at 6–8 months is completely normal, whereas their persistence is a neurological red flag."
+    },
+    {
+      "id": "bucom27-ped-017",
+      "origin": "Bucom 27 2023",
+      "tags": [
+        "Bucom 27 2023",
+        "Infectious Diseases",
+        "Scarlet Fever"
+      ],
+      "stem": "Regarding the incidence and pathogenesis of scarlet fever, all of the following statements are true EXCEPT:",
+      "choices": [
+        "It occurs in patients who already possess antitoxin antibodies",
+        "It is caused by erythrogenic toxin-producing Group A beta-hemolytic Streptococcus",
+        "It is most common in school-aged children",
+        "It typically follows streptococcal pharyngitis",
+        "It presents with a fine, sandpaper-like erythematous rash and strawberry tongue"
+      ],
+      "answer": 0,
+      "explanation": "Scarlet fever occurs only in individuals who LACK immunity (antitoxin antibodies) to the streptococcal pyrogenic exotoxin. Patients with antitoxin antibodies may still get strep throat but will not develop the scarlet fever rash."
+    },
+    {
+      "id": "bucom27-ped-018",
+      "origin": "Bucom 27 2023",
+      "tags": [
+        "Bucom 27 2023",
+        "Infectious Diseases",
+        "Infectious Mononucleosis"
+      ],
+      "stem": "Which of the following statements is TRUE regarding glandular fever (infectious mononucleosis caused by Epstein-Barr virus)?",
+      "choices": [
+        "It is usually symptomatic in children older than 4 years and adolescents",
+        "It is caused by a Gram-negative bacillus",
+        "Amoxicillin is the drug of choice for treatment",
+        "Splenomegaly is absent in almost all cases",
+        "It is most commonly fatal in healthy children"
+      ],
+      "answer": 0,
+      "explanation": "Primary EBV infection in infants and young children (<4 years) is usually asymptomatic or presents as a mild nonspecific viral illness, whereas children older than 4 years and adolescents typically develop classic symptomatic infectious mononucleosis."
+    },
+    {
+      "id": "bucom27-ped-019",
+      "origin": "Bucom 27 2023",
+      "tags": [
+        "Bucom 27 2023",
+        "Infectious Diseases",
+        "Diphtheria"
+      ],
+      "stem": "In a developing country, you are called to evaluate an unimmunized 2-year-old child with a history of fever, dysphagia, and lethargy. On examination, a tightly adherent grayish-brown pseudomembrane is seen over the oropharynx and hypopharynx. What is the most likely diagnosis?",
+      "choices": [
+        "Diphtheria",
+        "Acute viral pharyngitis",
+        "Oral candidiasis (thrush)",
+        "Retropharyngeal abscess",
+        "Herpangina"
+      ],
+      "answer": 0,
+      "explanation": "Corynebacterium diphtheriae classically produces a thick, leathery, grayish-brown pseudomembrane over the tonsils, pharynx, and hypopharynx that bleeds when scraped, accompanied by dysphagia, low-grade fever, and toxic lethargy."
+    },
+    {
+      "id": "bucom27-ped-020",
+      "origin": "Bucom 27 2023",
+      "tags": [
+        "Bucom 27 2023",
+        "Infectious Diseases",
+        "Poliomyelitis"
+      ],
+      "stem": "Which of the following is TRUE regarding spinal paralytic poliomyelitis?",
+      "choices": [
+        "Asymmetric flaccid paralysis involving one leg is the most common presentation",
+        "It presents with symmetric ascending sensory loss",
+        "Deep tendon reflexes are markedly hyperactive",
+        "It is caused by a DNA virus transmitted by mosquitoes",
+        "Paralysis is always symmetric and involves the upper extremities first"
+      ],
+      "answer": 0,
+      "explanation": "Spinal paralytic poliomyelitis destroys anterior horn motor neurons, causing acute asymmetric flaccid paralysis with absent reflexes and intact sensation. Involvement of a single lower extremity (one leg) is the most common pattern."
+    },
+    {
+      "id": "bucom27-ped-021",
+      "origin": "Bucom 27 2023",
+      "tags": [
+        "Bucom 27 2023",
+        "Infectious Diseases",
+        "Tuberculosis"
+      ],
+      "stem": "Factors that increase the risk of transmission of Mycobacterium tuberculosis include all of the following EXCEPT:",
+      "choices": [
+        "Thick sputum",
+        "Sputum smear positive for acid-fast bacilli (AFB)",
+        "An extensive upper lobe infiltrate",
+        "Severe forceful cough",
+        "Upper lobe cavitation"
+      ],
+      "answer": 0,
+      "explanation": "Thin, watery sputum is much more easily aerosolized into infectious droplet nuclei than thick, viscous sputum. Positive AFB smear, upper lobe cavities/infiltrates, and forceful coughing all markedly increase infectivity."
+    },
+    {
+      "id": "bucom27-ped-022",
+      "origin": "Bucom 27 2023",
+      "tags": [
+        "Bucom 27 2023",
+        "Infectious Diseases",
+        "Breastfeeding & Infections"
+      ],
+      "stem": "Which of the following microorganisms is LEAST likely to be transmitted to an infant through human breast milk?",
+      "choices": [
+        "Salmonella typhi (typhoid bacilli)",
+        "Mycobacterium tuberculosis (tubercle bacilli)",
+        "Hepatitis B virus",
+        "Cytomegalovirus (CMV)",
+        "Group B Streptococcus"
+      ],
+      "answer": 1,
+      "explanation": "Mycobacterium tuberculosis is transmitted via respiratory aerosols/droplets, not via breast milk (unless the mother has active tuberculous mastitis). Therefore, expressed breast milk from a mother with pulmonary TB is safe for the infant."
+    },
+    {
+      "id": "bucom27-ped-023",
+      "origin": "Bucom 27 2023",
+      "tags": [
+        "Bucom 27 2023",
+        "Nephrology",
+        "Hemolytic Uremic Syndrome (HUS)",
+        "Dr. Ali Althabhawi"
+      ],
+      "stem": "Which of the following clinical features suggests Thrombotic Thrombocytopenic Purpura (TTP) rather than Hemolytic Uremic Syndrome (HUS)?",
+      "choices": [
+        "Microangiopathic hemolytic anemia",
+        "Thrombocytopenia",
+        "Severe renal insufficiency",
+        "Preceded by gastrointestinal infection (bloody diarrhea)",
+        "More prominent central nervous system (CNS) involvement"
+      ],
+      "answer": 4,
+      "explanation": "Both TTP and HUS share microangiopathic hemolytic anemia and thrombocytopenia, but HUS is classically preceded by bloody diarrhea with predominant renal failure, whereas TTP features more prominent fever and neurological/CNS manifestations."
+    },
+    {
+      "id": "bucom27-ped-024",
+      "origin": "Bucom 27 2023",
+      "tags": [
+        "Bucom 27 2023",
+        "Nephrology",
+        "Hemolytic Uremic Syndrome (HUS)",
+        "Dr. Ali Althabhawi"
+      ],
+      "stem": "All of the following are appropriate measures in the management of Hemolytic Uremic Syndrome (HUS) EXCEPT:",
+      "choices": [
+        "Early institution of dialysis when indicated",
+        "Packed red blood cell transfusion for severe anemia",
+        "Plasmapheresis and plasma exchange (in atypical/complement-mediated HUS)",
+        "Careful management of fluids and electrolytes",
+        "Routine use of anticoagulants, antifibrinolytics, and antiplatelet agents"
+      ],
+      "answer": 4,
+      "explanation": "Management of HUS is primarily supportive (fluid/electrolyte control, RBC transfusion, early dialysis, and plasma exchange/eculizumab in atypical HUS). Anticoagulants, antifibrinolytics, and antiplatelet agents are not beneficial and increase bleeding risk."
+    },
+    {
+      "id": "bucom27-ped-025",
+      "origin": "Bucom 27 2023",
+      "tags": [
+        "Bucom 27 2023",
+        "Nephrology",
+        "UTI & VUR",
+        "Dr. Ali Althabhawi"
+      ],
+      "stem": "Which of the following statements is TRUE regarding urinary tract infection (UTI) in children?",
+      "choices": [
+        "The hematogenous route is the most common mode of infection in older children",
+        "Gram-positive bacteria are the most common causative pathogens",
+        "Viruses can cause UTI (such as hemorrhagic cystitis)",
+        "Urine culture is unnecessary for diagnosis",
+        "The incidence is equal in both sexes across all pediatric age groups"
+      ],
+      "answer": 2,
+      "explanation": "Viruses (most notably adenovirus) can cause acute hemorrhagic cystitis. In contrast, the ascending route is most common (except in neonates), Gram-negative bacilli (E. coli) are the most common pathogens, and UTIs are more common in females after infancy."
+    },
+    {
+      "id": "bucom27-ped-026",
+      "origin": "Bucom 27 2023",
+      "tags": [
+        "Bucom 27 2023",
+        "Genetics",
+        "Chromosomal Disorders"
+      ],
+      "stem": "Chromosomal trisomy is the underlying genetic abnormality in all of the following syndromes EXCEPT:",
+      "choices": [
+        "Down syndrome",
+        "Patau syndrome",
+        "Klinefelter syndrome",
+        "Turner syndrome",
+        "Edwards syndrome"
+      ],
+      "answer": 3,
+      "explanation": "Turner syndrome is a monosomy (45,X), whereas Down (trisomy 21), Patau (trisomy 13), Edwards (trisomy 18), and Klinefelter (47,XXY sex chromosome trisomy) all involve an extra chromosome."
+    },
+    {
+      "id": "bucom27-ped-027",
+      "origin": "Bucom 27 2023",
+      "tags": [
+        "Bucom 27 2023",
+        "Toxicology",
+        "Pediatric Poisoning"
+      ],
+      "stem": "Induced emesis is strictly contraindicated in the ingestion of which of the following substances?",
+      "choices": [
+        "Strong acid (corrosive) ingestion",
+        "Acetaminophen",
+        "Lithium",
+        "Iron tablets",
+        "Calcium channel blockers"
+      ],
+      "answer": 0,
+      "explanation": "Inducing vomiting after ingesting corrosive agents (strong acids or alkalis) re-exposes the esophagus and oropharynx to severe chemical burns and risks aspiration or perforation."
+    },
+    {
+      "id": "bucom27-ped-028",
+      "origin": "Bucom 27 2023",
+      "tags": [
+        "Bucom 27 2023",
+        "Toxicology",
+        "Pediatric Poisoning"
+      ],
+      "stem": "N-Acetylcysteine (NAC) is the specific antidote used for poisoning with which of the following agents?",
+      "choices": [
+        "Salicylates",
+        "Digoxin",
+        "Acetaminophen (paracetamol)",
+        "Calcium channel blockers",
+        "Iron"
+      ],
+      "answer": 2,
+      "explanation": "N-acetylcysteine replenishes hepatic glutathione stores to detoxify NAPQI, the hepatotoxic metabolite of acetaminophen."
+    },
+    {
+      "id": "bucom27-ped-029",
+      "origin": "Bucom 27 2023",
+      "tags": [
+        "Bucom 27 2023",
+        "Toxicology",
+        "Pediatric Poisoning"
+      ],
+      "stem": "\"Pink disease\" (acrodynia), which is caused by chronic mercury poisoning in children, is named for the characteristic pink discoloration of the:",
+      "choices": [
+        "Face",
+        "Lips",
+        "Extremities (hands and feet)",
+        "Abdomen",
+        "Buttocks"
+      ],
+      "answer": 2,
+      "explanation": "Acrodynia (\"pink disease\") from mercury toxicity presents with painful, swollen, erythematous/pink hands and feet (extremities), along with desquamation, irritability, and hypertension."
+    },
+    {
+      "id": "bucom27-ped-030",
+      "origin": "Bucom 27 2023",
+      "tags": [
+        "Bucom 27 2023",
+        "Gastroenterology & Nutrition",
+        "Chronic Diarrhea",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "Which of the following food items is generally permitted in the gluten-free diet of a child with celiac disease?",
+      "choices": [
+        "Wheat",
+        "Oats (pure, uncontaminated)",
+        "Gluten",
+        "Rye",
+        "Barley"
+      ],
+      "answer": 1,
+      "explanation": "Wheat, rye, and barley contain toxic gluten prolamins and must be strictly avoided in celiac disease. Pure, uncontaminated oats are generally tolerated and permitted."
+    },
+    {
+      "id": "bucom27-ped-031",
+      "origin": "Bucom 27 2023",
+      "tags": [
+        "Bucom 27 2023",
+        "Gastroenterology & Nutrition",
+        "Infant Feeding & Nutrition",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "What is the approximate caloric content of mature human breast milk per 100 mL?",
+      "choices": [
+        "67 kcal",
+        "66 kcal",
+        "65 kcal",
+        "64 kcal",
+        "63 kcal"
+      ],
+      "answer": 0,
+      "explanation": "Mature human breast milk provides approximately 67 kcal per 100 mL (20 kcal/oz)."
+    },
+    {
+      "id": "bucom27-ped-032",
+      "origin": "Bucom 27 2023",
+      "tags": [
+        "Bucom 27 2023",
+        "Endocrinology",
+        "Type 1 Diabetes Mellitus"
+      ],
+      "stem": "Regarding the etiology and risk factors of Type 1 Diabetes Mellitus (T1DM), all of the following statements are true EXCEPT:",
+      "choices": [
+        "Early introduction of cow's milk results in a decrease in the development of autoimmunity",
+        "Genetic susceptibility is strongly linked to HLA-DR3 and HLA-DR4 alleles",
+        "Viral infections (such as enteroviruses/Coxsackie B) may act as environmental triggers",
+        "Autoimmune destruction of pancreatic beta cells is T-cell mediated",
+        "Islet cell autoantibodies are often present before clinical onset"
+      ],
+      "answer": 0,
+      "explanation": "Early exposure to cow's milk proteins in infancy has been hypothesized to INCREASE (not decrease) the risk of islet autoimmunity in genetically susceptible children."
+    },
+    {
+      "id": "bucom27-ped-033",
+      "origin": "Bucom 27 2023",
+      "tags": [
+        "Bucom 27 2023",
+        "Growth & Development",
+        "Dr. Qusay Nasser"
+      ],
+      "stem": "What is the single most important parameter in the clinical assessment of a child with short stature?",
+      "choices": [
+        "Weight",
+        "Growth velocity",
+        "Bone age",
+        "Thyroid function tests (TFT)",
+        "Fasting IGF-1"
+      ],
+      "answer": 1,
+      "explanation": "Growth velocity (height gained per year) is the most sensitive and important indicator for distinguishing normal-variant short stature (normal growth velocity) from pathological/endocrine causes (subnormal growth velocity)."
+    },
+    {
+      "id": "bucom27-ped-034",
+      "origin": "Bucom 27 2023",
+      "tags": [
+        "Bucom 27 2023",
+        "Endocrinology",
+        "Short Stature"
+      ],
+      "stem": "Which of the following conditions is NOT an approved indication for recombinant human growth hormone (GH) therapy?",
+      "choices": [
+        "Turner syndrome",
+        "Noonan syndrome",
+        "Prader-Willi syndrome",
+        "Down syndrome",
+        "SHOX gene deficiency"
+      ],
+      "answer": 3,
+      "explanation": "Turner syndrome, Noonan syndrome, Prader-Willi syndrome, and SHOX deficiency are FDA-approved indications for GH therapy. Down syndrome is not an indication for routine GH therapy."
+    },
+    {
+      "id": "bucom27-ped-035",
+      "origin": "Bucom 27 2023",
+      "tags": [
+        "Bucom 27 2023",
+        "Growth & Development",
+        "Dr. Qusay Nasser"
+      ],
+      "stem": "An infant sits momentarily without support, rolls over in both directions (front to back and back to front), babbles, and tries to hold a bottle. What is the most likely age of this infant?",
+      "choices": [
+        "3–4 months",
+        "7–8 months",
+        "10–12 months",
+        "12–15 months",
+        "15–18 months"
+      ],
+      "answer": 1,
+      "explanation": "Rolling in both directions, sitting briefly/independently, babbling, and holding a bottle are classic milestones of a 6- to 8-month-old infant."
+    },
+    {
+      "id": "bucom27-ped-036",
+      "origin": "Bucom 27 2023",
+      "tags": [
+        "Bucom 27 2023",
+        "Growth & Development",
+        "Dr. Qusay Nasser"
+      ],
+      "stem": "A normally developing 3-year-old child would be expected to perform all of the following developmental milestones EXCEPT:",
+      "choices": [
+        "Walk downstairs placing two feet per step",
+        "Copy a circle",
+        "Say more than 20 identifiable words",
+        "Skip well",
+        "Build a tower of 9–10 cubes"
+      ],
+      "answer": 3,
+      "explanation": "Skipping is an advanced gross motor milestone achieved at around 5 years of age. A 3-year-old can copy a circle, build a tower of 9–10 cubes, walk downstairs two feet per step, and speak in 3-word sentences (well over 20 words)."
+    },
+    {
+      "id": "bucom27-ped-037",
+      "origin": "Bucom 27 2023",
+      "tags": [
+        "Bucom 27 2023",
+        "Immunization",
+        "Dr. Qusay Nasser"
+      ],
+      "stem": "According to the standard immunization schedule, the Measles, Mumps, and Rubella (MMR) vaccine is routinely administered at:",
+      "choices": [
+        "2 months of age for the 1st dose and 6 months of age for the 2nd dose",
+        "6 months of age for the 1st dose and 12–15 months of age for the 2nd dose",
+        "9 months of age for the 1st dose and 15 months of age for the 2nd dose",
+        "12–15 months of age for the 1st dose and 4–6 years of age for the 2nd dose",
+        "18 months of age for the 1st dose and 4–6 years of age for the 2nd dose"
+      ],
+      "answer": 3,
+      "explanation": "The standard two-dose MMR schedule is given at 12–15 months of age (1st dose) and 4–6 years of age (2nd dose)."
+    },
+    {
+      "id": "bucom27-ped-038",
+      "origin": "Bucom 27 2023",
+      "tags": [
+        "Bucom 27 2023",
+        "Nephrology",
+        "Hematuria",
+        "Dr. Ali Althabhawi"
+      ],
+      "stem": "Which of the following is NOT an indication for renal biopsy in a child with acute post-streptococcal glomerulonephritis (PSGN)?",
+      "choices": [
+        "Rapidly progressive renal failure",
+        "Nephrotic syndrome",
+        "Absence of evidence of recent streptococcal infection",
+        "Transiently low serum C3 level at presentation",
+        "Gross hematuria persisting >8 weeks after onset"
+      ],
+      "answer": 3,
+      "explanation": "A transiently low serum C3 level is an expected, typical finding in acute PSGN and does not require a biopsy. Biopsy is only indicated if C3 remains persistently low beyond 8–12 weeks, or in the presence of renal failure, nephrotic syndrome, or lack of streptococcal evidence."
+    },
+    {
+      "id": "bucom27-ped-039",
+      "origin": "Bucom 27 2023",
+      "tags": [
+        "Bucom 27 2023",
+        "Nephrology",
+        "Proteinuria",
+        "Dr. Ali Althabhawi"
+      ],
+      "stem": "In a child with steroid-sensitive nephrotic syndrome, the treatment of a relapse is initiated with:",
+      "choices": [
+        "Prednisolone 60 mg/m2/day in a single daily dose until the child enters remission",
+        "Prednisolone 40 mg/m2/day in a single daily dose until the child enters remission",
+        "Prednisolone 60 mg/m2/day in divided doses until the child enters remission",
+        "Prednisolone 40 mg/m2/day in divided doses until the child enters remission",
+        "Prednisolone 60 mg/m2/day every other day in a single dose until the child enters remission"
+      ],
+      "answer": 0,
+      "explanation": "Relapses of nephrotic syndrome are treated with daily oral prednisolone at 60 mg/m2/day (single morning dose) until the urine is protein-free for 3 consecutive days (remission), followed by alternate-day therapy (40 mg/m2 every other day)."
+    },
+    {
+      "id": "bucom27-ped-040",
+      "origin": "Bucom 27 2023",
+      "tags": [
+        "Bucom 27 2023",
+        "Nephrology",
+        "UTI & VUR",
+        "Dr. Ali Althabhawi"
+      ],
+      "stem": "In children with recurrent urinary tract infections (UTIs), long-term prophylactic antibiotics are NOT indicated solely for:",
+      "choices": [
+        "Neurogenic bladder",
+        "Urinary stasis due to anatomical obstruction",
+        "Vesicoureteral reflux (VUR)",
+        "High blood urea level",
+        "Presence of urinary tract calculi (stones)"
+      ],
+      "answer": 3,
+      "explanation": "Prophylactic antibiotics are considered in structural/functional urinary abnormalities that predispose to recurrent UTI (VUR, neurogenic bladder, obstruction, stones). An elevated blood urea level alone is not an indication for UTI prophylaxis."
+    },
+    {
+      "id": "bucom27-ped-041",
+      "origin": "Bucom 27 2023",
+      "tags": [
+        "Bucom 27 2023",
+        "Nephrology",
+        "Acute Kidney Injury (AKI)",
+        "Dr. Ali Althabhawi"
+      ],
+      "stem": "Classic laboratory findings in a child with acute renal failure (acute kidney injury) include:",
+      "choices": [
+        "Hyperkalemia",
+        "Hypernatremia",
+        "Hypercalcemia",
+        "Metabolic alkalosis",
+        "Prolonged prothrombin time (PT)"
+      ],
+      "answer": 0,
+      "explanation": "Acute kidney injury classically causes hyperkalemia, hyponatremia (dilutional), hypocalcemia, hyperphosphatemia, and metabolic acidosis."
+    },
+    {
+      "id": "bucom27-ped-042",
+      "origin": "Bucom 27 2023",
+      "tags": [
+        "Bucom 27 2023",
+        "Nephrology",
+        "Hemolytic Uremic Syndrome (HUS)",
+        "Dr. Ali Althabhawi"
+      ],
+      "stem": "A 4-year-old boy presents with fever and bloody diarrhea. Over the past 24 hours, his mother noticed pallor, lethargy, and markedly decreased urine output. Laboratory evaluation reveals a hematocrit of 28% and a platelet count of 72,000/µL. What is the most likely diagnosis?",
+      "choices": [
+        "Hemolytic uremic syndrome (HUS)",
+        "Systemic lupus erythematosus (SLE)",
+        "Post-streptococcal glomerulonephritis (PSGN)",
+        "Renal vein thrombosis",
+        "Ectopic kidney"
+      ],
+      "answer": 0,
+      "explanation": "The classic triad of microangiopathic hemolytic anemia (pallor, low Hct), thrombocytopenia (platelets 72,000/µL), and acute kidney injury (oliguria) following bloody diarrhea is diagnostic of Hemolytic Uremic Syndrome (HUS)."
+    },
+    {
+      "id": "bucom27-ped-043",
+      "origin": "Bucom 27 2023",
+      "tags": [
+        "Bucom 27 2023",
+        "Nephrology",
+        "Acute Kidney Injury (AKI)",
+        "Dr. Ali Althabhawi"
+      ],
+      "stem": "Nutritional advice for a child with acute kidney injury (AKI) includes all of the following EXCEPT:",
+      "choices": [
+        "Decrease sodium intake",
+        "Decrease phosphate intake",
+        "Decrease potassium intake",
+        "Decrease protein intake",
+        "Decrease calorie intake"
+      ],
+      "answer": 4,
+      "explanation": "Adequate or increased caloric intake is essential in AKI to prevent endogenous protein catabolism, which would worsen uremia, hyperkalemia, and acidosis. Sodium, potassium, phosphorus, and excess protein are restricted."
+    },
+    {
+      "id": "bucom27-ped-044",
+      "origin": "Bucom 27 2023",
+      "tags": [
+        "Bucom 27 2023",
+        "Hematology & Oncology",
+        "Leukemia (ALL & AML)",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "Factors associated with a poor prognosis in children with Acute Lymphoblastic Leukemia (ALL) include all of the following EXCEPT:",
+      "choices": [
+        "Age younger than 1 year or older than 10 years",
+        "T-cell immunophenotype",
+        "Hyperdiploidy chromosomal abnormality",
+        "Initial leukocyte count greater than 50,000/µL",
+        "Poor response to initial induction therapy"
+      ],
+      "answer": 2,
+      "explanation": "Hyperdiploidy (>50 chromosomes) is a FAVORABLE prognostic cytogenetic feature in childhood ALL. Age <1 or >10 years, T-cell immunophenotype, WBC >50,000/µL, and poor initial response are all adverse prognostic factors."
+    },
+    {
+      "id": "bucom27-ped-045",
+      "origin": "Bucom 27 2023",
+      "tags": [
+        "Bucom 27 2023",
+        "Hematology & Oncology",
+        "Lymphoma",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "A 10-year-old boy is recently diagnosed with Hodgkin lymphoma. PET-CT scan shows involvement of lymph node regions on both sides of the diaphragm accompanied by involvement of the spleen. He also has a history of fever >38°C for 3 consecutive days, drenching night sweats, and unexplained loss of >10% of body weight in the preceding 6 months. Based on the Ann Arbor staging classification, how is this patient staged?",
+      "choices": [
+        "Stage 1A",
+        "Stage 2B",
+        "Stage 2A",
+        "Stage 3A",
+        "Stage 3SB"
+      ],
+      "answer": 4,
+      "explanation": "Lymph node involvement on both sides of the diaphragm = Stage 3; splenic involvement = \"S\"; presence of fever >38°C, drenching night sweats, and >10% weight loss = \"B\" symptoms. Together, this is Stage 3SB."
+    },
+    {
+      "id": "bucom27-ped-046",
+      "origin": "Bucom 27 2023",
+      "tags": [
+        "Bucom 27 2023",
+        "Hematology & Oncology",
+        "Leukemia (ALL & AML)",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "Acute Myelogenous Leukemia (AML) in children can present with all of the following EXCEPT:",
+      "choices": [
+        "Any or all of the findings associated with bone marrow failure",
+        "Subcutaneous nodules (leukemia cutis)",
+        "Infiltration of the gingiva does not occur",
+        "Signs and laboratory findings of disseminated intravascular coagulation (DIC)",
+        "Discrete extramedullary masses known as chloromas (granulocytic sarcomas)"
+      ],
+      "answer": 2,
+      "explanation": "Gingival hyperplasia/infiltration is a classic presenting feature of AML (particularly the monocytic subtypes, M4 and M5), alongside marrow failure, DIC (especially M3), subcutaneous nodules, and chloromas."
+    },
+    {
+      "id": "bucom27-ped-047",
+      "origin": "Bucom 27 2023",
+      "tags": [
+        "Bucom 27 2023",
+        "Hematology & Oncology",
+        "Pediatric Oncology",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "Stage 4S neuroblastoma refers to disease in infants younger than 1 year of age characterized by all of the following EXCEPT:",
+      "choices": [
+        "Widespread subcutaneous tumor nodules (\"blueberry muffin\" skin lesions)",
+        "Massive liver involvement",
+        "Limited bone marrow disease (<10% involvement)",
+        "A small localized primary tumor",
+        "Cortical bone involvement and other distant metastases"
+      ],
+      "answer": 4,
+      "explanation": "Stage 4S (\"special\") neuroblastoma occurs in infants <1 year with a small primary tumor and metastases strictly limited to the skin, liver, and/or <10% bone marrow. Cortical bone metastases exclude Stage 4S and classify the disease as Stage 4."
+    },
+    {
+      "id": "bucom27-ped-048",
+      "origin": "Bucom 27 2023",
+      "tags": [
+        "Bucom 27 2023",
+        "Hematology & Oncology",
+        "Leukemia (ALL & AML)",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "You are meeting with the parents of a 10-year-old child recently diagnosed with Acute Lymphoblastic Leukemia (ALL) who are concerned about central nervous system (CNS) relapse. Which of the following is LEAST likely to directly increase the risk of CNS relapse in children with ALL?",
+      "choices": [
+        "First traumatic lumbar puncture (LP)",
+        "T-cell leukemia immunophenotype",
+        "Cranial nerve involvement at the time of diagnosis",
+        "Presence of lymphoblasts in the CSF at any time during treatment",
+        "Age of more than 10 years at the time of diagnosis"
+      ],
+      "answer": 4,
+      "explanation": "Traumatic initial LP (which introduces circulating blasts into the CSF), T-cell ALL, cranial nerve palsies, and CSF blasts are all direct, established risk factors for CNS relapse. Age >10 years is a general high-risk systemic factor rather than a specific driver of CNS relapse compared to the other four."
+    },
+    {
+      "id": "bucom27-ped-049",
+      "origin": "Bucom 27 2023",
+      "tags": [
+        "Bucom 27 2023",
+        "Hematology & Oncology",
+        "Lymphoma",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "Regarding the clinical manifestations and evaluation of Hodgkin lymphoma (HL), all of the following statements are true EXCEPT:",
+      "choices": [
+        "Patients commonly present with painless, non-tender, firm, rubbery cervical or supraclavicular lymphadenopathy and usually some degree of mediastinal involvement",
+        "Clinically detectable hepatosplenomegaly is commonly encountered at diagnosis",
+        "Patients may present with symptoms and signs of airway obstruction (dyspnea, hypoxia, cough) or pleural/pericardial effusion",
+        "Disease manifesting solely below the diaphragm is rare and occurs in approximately 3% of all cases",
+        "Serum ferritin is of some prognostic significance and, if abnormal at diagnosis, serves as a baseline to evaluate treatment response"
+      ],
+      "answer": 1,
+      "explanation": "Clinically detectable hepatosplenomegaly is UNCOMMON at initial presentation of Hodgkin lymphoma. Painless rubbery cervical/supraclavicular nodes, mediastinal masses causing airway/effusion symptoms, and rare isolated infradiaphragmatic disease (~3%) are all characteristic features."
+    }
+  ]
+}
