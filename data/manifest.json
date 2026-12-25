@@ -1,7 +1,23 @@
 {
-  "generatedAt": "2026-12-25T06:56:45Z",
+  "generatedAt": "2026-12-25T06:59:28Z",
   "version": "v1.0.0",
   "banks": [
+    {
+      "id": "bucom-27-2023",
+      "subject": "pediatrics",
+      "subtopic": "Bucom 27 2023",
+      "title": "Bucom 27 2023",
+      "description": "49 completed and deduplicated Paediatrics MCQs from Bucom 27 2023 with verified answer keys, explanations, and course tags.",
+      "tags": [
+        "Bucom 27 2023",
+        "Paediatrics",
+        "Past Paper"
+      ],
+      "version": "1.0.0",
+      "updatedAt": "2026-12-25T09:57:00Z",
+      "questionCount": 49,
+      "path": "./data/Pediatric/bucom-27-2023.json"
+    },
     {
       "id": "bucom-29-2026-paediatrics",
       "subject": "pediatrics",
@@ -96,6 +112,14 @@
     }
   ],
   "updates": [
+    {
+      "id": "upd-bucom-27-2023-1.0.0-49",
+      "type": "ADDED",
+      "title": "Pediatrics: Bucom 27 2023 (49 Qs)",
+      "date": "2026-12-25",
+      "version": "v1.0.0",
+      "bankId": "bucom-27-2023"
+    },
     {
       "id": "upd-bucom-29-2026-paediatrics-1.0.0-50",
       "type": "ADDED",
