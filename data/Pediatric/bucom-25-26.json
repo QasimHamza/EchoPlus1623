@@ -1,0 +1,434 @@
+{
+  "id": "bucom-25-26",
+  "subject": "pediatrics",
+  "subtopic": "BUCOM 25 & 26 (2021–2023)",
+  "title": "BUCOM 25 & 26 (2021–2023)",
+  "description": "21 deduplicated, course-relevant Paediatrics MCQs from BUCOM 25 & 26 (2021–2023) with verified answer keys, explanations, and course tags.",
+  "tags": [
+    "BUCOM 25 & 26 (2021–2023)",
+    "Paediatrics",
+    "Past Paper"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-25T10:00:00Z",
+  "questions": [
+    {
+      "id": "bucom25-26-ped-001",
+      "origin": "BUCOM 25 & 26 (2021–2023)",
+      "tags": [
+        "BUCOM 25 & 26 (2021–2023)",
+        "Respiratory",
+        "Bronchiolitis & Bronchiectasis",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "Which of the following statements is NOT true regarding acute viral bronchiolitis?",
+      "choices": [
+        "It is associated with a normal WBC count and differential",
+        "Other members of the family are usually ill with a viral upper respiratory infection",
+        "It is usually associated with low-grade fever and no vomiting or diarrhea",
+        "Apnea is more common in the first two months of life",
+        "The most critical period is 4–5 days after the onset of cough"
+      ],
+      "answer": 4,
+      "explanation": "The most critical period of acute bronchiolitis is the first 48–72 hours (2–3 days) after the onset of cough and dyspnea, during which respiratory distress and hypoxia peak before gradually improving."
+    },
+    {
+      "id": "bucom25-26-ped-002",
+      "origin": "BUCOM 25 & 26 (2021–2023)",
+      "tags": [
+        "BUCOM 25 & 26 (2021–2023)",
+        "Respiratory",
+        "Pleural Diseases",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "Which of the following statements is WRONG regarding pneumothorax in children?",
+      "choices": [
+        "Asthma is an important underlying cause",
+        "It can produce severe irritability in infancy",
+        "All patients require chest tube insertion",
+        "An audible hiss on decompression indicates a tension pneumothorax",
+        "Pleurodesis may be indicated if recurrent pneumothorax is associated with cystic fibrosis"
+      ],
+      "answer": 2,
+      "explanation": "Small, asymptomatic pneumothoraces do not require chest tube insertion and can be managed conservatively with close observation and supplemental oxygen."
+    },
+    {
+      "id": "bucom25-26-ped-003",
+      "origin": "BUCOM 25 & 26 (2021–2023)",
+      "tags": [
+        "BUCOM 25 & 26 (2021–2023)",
+        "Respiratory",
+        "Upper Respiratory Tract Disorders",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "Which of the following statements is NOT accurate regarding acute epiglottitis in children?",
+      "choices": [
+        "The classic peak age is around 3.5 years",
+        "Usually no other members of the family are ill",
+        "It may be complicated by post-obstructive pulmonary edema",
+        "The \"thumb sign\" is a classic lateral neck X-ray finding",
+        "Patients only usually require hospital admission"
+      ],
+      "answer": 4,
+      "explanation": "Acute epiglottitis is a life-threatening airway emergency; ALL patients (not \"usually\") strictly require immediate hospital/ICU admission and controlled airway stabilization regardless of the initial degree of respiratory distress. (Note: Negative-pressure pulmonary edema is a recognized rare complication following relief of acute upper airway obstruction.)"
+    },
+    {
+      "id": "bucom25-26-ped-004",
+      "origin": "BUCOM 25 & 26 (2021–2023)",
+      "tags": [
+        "BUCOM 25 & 26 (2021–2023)",
+        "Respiratory",
+        "Upper Respiratory Tract Disorders",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "Which of the following statements regarding pediatric respiratory disorders is FALSE?",
+      "choices": [
+        "Staphylococcus aureus is the most common microorganism causing bacterial tracheitis",
+        "Haemophilus influenzae type b was classically the most common cause of acute epiglottitis",
+        "Subcutaneous emphysema is a diagnostic feature of congenital lobar emphysema",
+        "A WBC count of less than 5,000/mm3 is a poor prognostic sign in staphylococcal pneumonia",
+        "Recurrent croup commonly occurs in spasmodic croup"
+      ],
+      "answer": 2,
+      "explanation": "Subcutaneous emphysema results from air dissecting into subcutaneous tissues (e.g., from pneumothorax or pneumomediastinum) and is NOT a diagnostic feature of congenital lobar emphysema, which is localized overinflation of a pulmonary lobe."
+    },
+    {
+      "id": "bucom25-26-ped-005",
+      "origin": "BUCOM 25 & 26 (2021–2023)",
+      "tags": [
+        "BUCOM 25 & 26 (2021–2023)",
+        "Respiratory",
+        "Community Acquired Pneumonia",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "All of the following statements regarding pediatric pneumonia are true EXCEPT:",
+      "choices": [
+        "The peak age of viral pneumonia is 2–3 years of age",
+        "Group A Streptococcus is the most common bacterial cause of pneumonia in neonates",
+        "Streptococcus pneumoniae classically causes focal lobar pneumonia",
+        "Recurrent pneumonia is defined as 2 or more episodes within one year or 3 or more episodes ever",
+        "Sickle cell anemia, airway foreign body, and immunodeficiency are important causes of recurrent pneumonia"
+      ],
+      "answer": 1,
+      "explanation": "Group B Streptococcus (Streptococcus agalactiae) and Gram-negative enteric bacilli—not Group A Streptococcus—are the most common bacterial causes of neonatal pneumonia."
+    },
+    {
+      "id": "bucom25-26-ped-006",
+      "origin": "BUCOM 25 & 26 (2021–2023)",
+      "tags": [
+        "BUCOM 25 & 26 (2021–2023)",
+        "Respiratory",
+        "Pleural Diseases",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "Which of the following statements is NOT true regarding pleural effusion in children?",
+      "choices": [
+        "The specific gravity of pleural fluid in exudative effusions is greater than 1.015",
+        "Lactate dehydrogenase (LDH) of pleural fluid in transudative (serous) effusions is less than 200 IU/L",
+        "Bacterial pneumonia is the most common cause in children",
+        "Serofibrinous effusion may be preceded by dry pleurisy",
+        "Chest tube insertion is indicated in most patients with serous (transudative) effusions"
+      ],
+      "answer": 4,
+      "explanation": "Transudative (serous) pleural effusions are managed by treating the underlying systemic cause (e.g., heart failure, nephrotic syndrome) and rarely require chest tube drainage, which is reserved for empyema, complicated parapneumonic effusions, or large symptomatic collections."
+    },
+    {
+      "id": "bucom25-26-ped-007",
+      "origin": "BUCOM 25 & 26 (2021–2023)",
+      "tags": [
+        "BUCOM 25 & 26 (2021–2023)",
+        "Respiratory",
+        "Upper Respiratory Tract Disorders",
+        "Dr. Ahmed Mohsen Al-Shimary"
+      ],
+      "stem": "What is the most common cause of congenital upper airway obstruction (stridor) presenting at one month of age?",
+      "choices": [
+        "Laryngomalacia",
+        "Subglottic stenosis",
+        "Rhinitis",
+        "Tongue tumor",
+        "Vascular ring"
+      ],
+      "answer": 0,
+      "explanation": "Laryngomalacia accounts for 45–75% of congenital laryngeal anomalies and is the most common cause of stridor in infants, typically presenting within the first few weeks of life."
+    },
+    {
+      "id": "bucom25-26-ped-008",
+      "origin": "BUCOM 25 & 26 (2021–2023)",
+      "tags": [
+        "BUCOM 25 & 26 (2021–2023)",
+        "Gastroenterology & Nutrition",
+        "Dehydration & Additional Therapies",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "Delayed clinical features of dehydration (such as late-appearing shock and preserved skin turgor with a \"doughy\" feel) characteristically occur in:",
+      "choices": [
+        "Isonatremic dehydration",
+        "Hypernatremic dehydration",
+        "Hyponatremic dehydration",
+        "Secretory diarrhea",
+        "Osmotic diarrhea"
+      ],
+      "answer": 1,
+      "explanation": "In hypernatremic dehydration, elevated extracellular osmolality draws water out of cells into the extracellular/intravascular space, preserving blood volume and delaying the classic physical signs of dehydration until losses are severe."
+    },
+    {
+      "id": "bucom25-26-ped-009",
+      "origin": "BUCOM 25 & 26 (2021–2023)",
+      "tags": [
+        "BUCOM 25 & 26 (2021–2023)",
+        "Gastroenterology & Nutrition",
+        "Chronic Diarrhea",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "Fecal elastase-1 is a sensitive, non-invasive test used to assess:",
+      "choices": [
+        "Fat malabsorption",
+        "Exocrine pancreatic function",
+        "Protein-losing enteropathy",
+        "Carbohydrate malabsorption",
+        "Gluten-sensitive enteropathy"
+      ],
+      "answer": 1,
+      "explanation": "Fecal elastase-1 is a pancreas-specific enzyme that remains stable during intestinal transit; low stool levels reliably indicate exocrine pancreatic insufficiency (such as in cystic fibrosis)."
+    },
+    {
+      "id": "bucom25-26-ped-010",
+      "origin": "BUCOM 25 & 26 (2021–2023)",
+      "tags": [
+        "BUCOM 25 & 26 (2021–2023)",
+        "Gastroenterology & Nutrition",
+        "Dehydration & Additional Therapies",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "What is the total osmolarity of one liter of WHO reduced-osmolarity oral rehydration solution (ORS)?",
+      "choices": [
+        "145 mOsm/L",
+        "245 mOsm/L",
+        "345 mOsm/L",
+        "445 mOsm/L",
+        "545 mOsm/L"
+      ],
+      "answer": 1,
+      "explanation": "WHO reduced-osmolarity ORS contains 75 mmol/L sodium, 75 mmol/L glucose, 65 mmol/L chloride, 20 mmol/L potassium, and 10 mmol/L citrate, giving a total osmolarity of 245 mOsm/L."
+    },
+    {
+      "id": "bucom25-26-ped-011",
+      "origin": "BUCOM 25 & 26 (2021–2023)",
+      "tags": [
+        "BUCOM 25 & 26 (2021–2023)",
+        "Gastroenterology & Nutrition",
+        "Dehydration & Additional Therapies",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "All of the following home fluids are acceptable for preventing dehydration in mild diarrhea EXCEPT:",
+      "choices": [
+        "Tea",
+        "Yogurt-based drinks",
+        "Clean/clear water (alongside food)",
+        "Salted soup",
+        "Rice water"
+      ],
+      "answer": 0,
+      "explanation": "Tea (like sodas and commercial fruit juices) is unsuitable for rehydration or maintenance therapy because it has low sodium content, inappropriate osmolality, and mild diuretic properties."
+    },
+    {
+      "id": "bucom25-26-ped-012",
+      "origin": "BUCOM 25 & 26 (2021–2023)",
+      "tags": [
+        "BUCOM 25 & 26 (2021–2023)",
+        "Gastroenterology & Nutrition",
+        "Chronic Diarrhea",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "Which of the following food items is permitted in the diet of a child with celiac disease?",
+      "choices": [
+        "Oats (pure, uncontaminated)",
+        "Barley",
+        "Gluten",
+        "Rye",
+        "Wheat"
+      ],
+      "answer": 0,
+      "explanation": "Wheat, rye, and barley contain toxic gluten prolamins and must be strictly eliminated in celiac disease. Pure, uncontaminated oats are generally tolerated and permitted."
+    },
+    {
+      "id": "bucom25-26-ped-013",
+      "origin": "BUCOM 25 & 26 (2021–2023)",
+      "tags": [
+        "BUCOM 25 & 26 (2021–2023)",
+        "Gastroenterology & Nutrition",
+        "Acute Diarrhea",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "Which of the following enteropathogens requires a LARGE infectious inoculum to cause clinical disease?",
+      "choices": [
+        "Enterohemorrhagic Escherichia coli (EHEC)",
+        "Rotavirus",
+        "Giardia lamblia",
+        "Vibrio cholerae",
+        "Entamoeba histolytica"
+      ],
+      "answer": 3,
+      "explanation": "Vibrio cholerae is highly sensitive to gastric acid and therefore requires a very large inoculum (typically ≥10^8 organisms) to establish infection, whereas Rotavirus, Giardia, and Entamoeba require very small inocula."
+    },
+    {
+      "id": "bucom25-26-ped-014",
+      "origin": "BUCOM 25 & 26 (2021–2023)",
+      "tags": [
+        "BUCOM 25 & 26 (2021–2023)",
+        "Gastroenterology & Nutrition",
+        "Acute Diarrhea",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "Classic toxin-mediated secretory diarrhea occurs in infection with:",
+      "choices": [
+        "Aeromonas",
+        "Salmonella",
+        "Shigella",
+        "Vibrio cholerae",
+        "Yersinia"
+      ],
+      "answer": 3,
+      "explanation": "Vibrio cholerae secretes cholera toxin, which irreversibly activates adenylate cyclase in intestinal epithelial cells, elevating cAMP and driving massive watery secretory diarrhea."
+    },
+    {
+      "id": "bucom25-26-ped-015",
+      "origin": "BUCOM 25 & 26 (2021–2023)",
+      "tags": [
+        "BUCOM 25 & 26 (2021–2023)",
+        "Gastroenterology & Nutrition",
+        "Chronic Diarrhea",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "A 3-month-old infant has had chronic diarrhea for one month with failure to thrive. On examination, there is a scaly erythematous skin rash around the mouth and anus accompanied by alopecia. What is the specific treatment?",
+      "choices": [
+        "Metronidazole",
+        "Nalidixic acid",
+        "Trimethoprim-sulfamethoxazole",
+        "Oral pyridoxine",
+        "Oral zinc"
+      ],
+      "answer": 4,
+      "explanation": "Chronic diarrhea, failure to thrive, periorificial dermatitis (around the mouth and anus), and alopecia represent the classic triad of acrodermatitis enteropathica (zinc deficiency), which responds rapidly to oral zinc supplementation."
+    },
+    {
+      "id": "bucom25-26-ped-016",
+      "origin": "BUCOM 25 & 26 (2021–2023)",
+      "tags": [
+        "BUCOM 25 & 26 (2021–2023)",
+        "Hematology & Oncology",
+        "Leukemia (ALL & AML)",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "Children with Acute Lymphoblastic Leukemia (ALL) who carry a poor prognosis include all of the following EXCEPT:",
+      "choices": [
+        "Age younger than 1 year or older than 10 years",
+        "T-cell immunophenotype",
+        "Hyperdiploidy chromosomal abnormality",
+        "Initial leukocyte count greater than 50,000/mm3",
+        "Poor response to initial induction therapy"
+      ],
+      "answer": 2,
+      "explanation": "Hyperdiploidy (>50 chromosomes) is a favorable prognostic factor in pediatric ALL, whereas age <1 or >10 years, T-cell immunophenotype, initial WBC >50,000/mm3, and poor early response all predict a poorer outcome."
+    },
+    {
+      "id": "bucom25-26-ped-017",
+      "origin": "BUCOM 25 & 26 (2021–2023)",
+      "tags": [
+        "BUCOM 25 & 26 (2021–2023)",
+        "Hematology",
+        "IDA & Hemolytic Anemia",
+        "Dr. Ahmed Shemran"
+      ],
+      "stem": "Which of the following statements is NOT true regarding iron deficiency anemia (IDA) in children?",
+      "choices": [
+        "It is associated with low serum ferritin and increased total iron-binding capacity (TIBC)",
+        "It is often associated with an increased platelet count (reactive thrombocytosis)",
+        "It is a hypochromic, microcytic anemia",
+        "Mood and irritability improve only after 3–4 days of starting oral iron therapy",
+        "Blood transfusion is considered if hemoglobin is less than 4 g/dL"
+      ],
+      "answer": 3,
+      "explanation": "Replacement of intracellular iron-containing enzymes leads to rapid improvement in irritability, mood, and appetite within the first 12–24 hours (1st day) of iron therapy—before hematologic indices rise at 3–4 days."
+    },
+    {
+      "id": "bucom25-26-ped-018",
+      "origin": "BUCOM 25 & 26 (2021–2023)",
+      "tags": [
+        "BUCOM 25 & 26 (2021–2023)",
+        "Gastroenterology & Nutrition",
+        "Infant Feeding & Breastfeeding",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "All of the following are features of proper positioning during breastfeeding EXCEPT:",
+      "choices": [
+        "The baby's abdomen is in contact with the mother's abdomen",
+        "The baby is held in an oblique/aligned position facing the breast",
+        "The baby's head is supported by the mother's forearm/elbow",
+        "The infant should be completely dry",
+        "The breast is supported in a C-shaped hold"
+      ],
+      "answer": 3,
+      "explanation": "Proper breastfeeding positioning relies on body alignment, abdomen-to-abdomen contact, adequate head/body support, and C-hold breast support; whether the infant is dry is not a positioning criterion."
+    },
+    {
+      "id": "bucom25-26-ped-019",
+      "origin": "BUCOM 25 & 26 (2021–2023)",
+      "tags": [
+        "BUCOM 25 & 26 (2021–2023)",
+        "Growth Assessment",
+        "Dr. Qusay Nasser"
+      ],
+      "stem": "Which of the following primarily influences POSTNATAL linear growth rather than exclusively intrauterine (prenatal) growth?",
+      "choices": [
+        "Maternal nutrition during pregnancy",
+        "Infant's genetic background",
+        "Maternal health during pregnancy",
+        "Placental factors",
+        "Intrauterine infection"
+      ],
+      "answer": 1,
+      "explanation": "Prenatal (intrauterine) growth is predominantly governed by maternal nutrition, maternal health, placental function, and intrauterine infections, whereas postnatal linear growth is strongly driven by the infant's genetic potential (mid-parental height), nutrition, and hormones."
+    },
+    {
+      "id": "bucom25-26-ped-020",
+      "origin": "BUCOM 25 & 26 (2021–2023)",
+      "tags": [
+        "BUCOM 25 & 26 (2021–2023)",
+        "Rickets",
+        "Dr. Qusay Nasser"
+      ],
+      "stem": "All of the following conditions are inherited as X-linked recessive disorders EXCEPT:",
+      "choices": [
+        "Hunter syndrome (MPS II)",
+        "Vitamin D-resistant rickets (X-linked hypophosphatemic rickets)",
+        "Glucose-6-phosphate dehydrogenase (G6PD) deficiency",
+        "Duchenne muscular dystrophy",
+        "Hemophilia A"
+      ],
+      "answer": 1,
+      "explanation": "Vitamin D-resistant rickets (X-linked hypophosphatemic rickets) is inherited as an X-linked DOMINANT disorder, whereas Hunter syndrome, G6PD deficiency, Duchenne muscular dystrophy, and Hemophilia A are X-linked recessive."
+    },
+    {
+      "id": "bucom25-26-ped-021",
+      "origin": "BUCOM 25 & 26 (2021–2023)",
+      "tags": [
+        "BUCOM 25 & 26 (2021–2023)",
+        "Gastroenterology & Nutrition",
+        "Dehydration & Additional Therapies",
+        "Dr. Mudher Al-Aaraji"
+      ],
+      "stem": "Which of the following intravenous fluids CANNOT be administered safely via a peripheral vein?",
+      "choices": [
+        "Normal saline (0.9% NaCl)",
+        "1/2 Normal saline (0.45% NaCl)",
+        "1/4 Normal saline (0.225% NaCl) without dextrose",
+        "5% Dextrose in 1/4 Normal saline (D5 1/4 NS)",
+        "5% Dextrose in 1/5 Normal saline (D5 1/5 NS)"
+      ],
+      "answer": 2,
+      "explanation": "Plain 1/4 normal saline (0.225% NaCl) has a dangerously low osmolarity (~77 mOsm/L compared to normal plasma ~285–295 mOsm/L); infusing it peripherally causes water to shift rapidly into red blood cells, resulting in intravascular hemolysis. Adding 5% dextrose raises its osmolarity to a safe level (~355 mOsm/L)."
+    }
+  ]
+}
