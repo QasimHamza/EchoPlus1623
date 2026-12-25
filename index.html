@@ -674,6 +674,11 @@
     .dash-hero-progress { width: 100%; max-width: 380px; height: 8px; background: rgba(87, 172, 220, 0.22); border-radius: var(--radius-pill); overflow: hidden; margin: 4px 0 6px; }
     [data-theme="dark"] .dash-hero-progress { background: rgba(255, 255, 255, 0.08); }
     .dash-hero-progress-fill { height: 100%; background: #57ACDC; border-radius: var(--radius-pill); transition: width 0.35s ease; }
+    .dash-hero-actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-top: 2px; }
+    .dash-hero-actions .btn {
+      padding: 7px 12px; font-size: 12.5px; line-height: 1.25;
+      max-width: 100%; min-width: 0; overflow: hidden; text-overflow: ellipsis;
+    }
     .dash-hero-watermark {
       position: absolute; right: 24px; bottom: -18px; width: 190px; height: 190px;
       color: #57ACDC; opacity: 0.20; pointer-events: none; z-index: 1;
@@ -762,8 +767,26 @@
     }
 
     @media (max-width: 767px) {
-      .main-content { padding: 16px 14px 36px; }
+      .main-content { padding: 14px 12px 34px; }
       .page-title { font-size: 21px; }
+      .dash-hero-title { font-size: 20px; }
+      .dash-hero-watermark { width: 58px; height: 58px; right: 10px; bottom: -4px; opacity: 0.07; }
+      .dash-hero-actions { gap: 6px; }
+      .dash-hero-actions .btn { padding: 6px 10px; font-size: 11.5px; }
+      .breadcrumbs { font-size: 12px; margin-bottom: 10px; }
+      .player-shell { margin-top: 6px; }
+      .q-card { padding: 15px 14px; gap: 12px; }
+      .q-topbar { padding-bottom: 8px; gap: 8px; font-size: 13px; }
+      .q-tag-pill { padding: 2px 7px; font-size: 10.5px; }
+      .hl-toolbar { padding: 6px 9px; gap: 6px; }
+      .hl-label { font-size: 10.5px; }
+      .hl-mode-btn, .hl-swatch { padding: 3px 8px; font-size: 11.5px; }
+      .q-stem { font-size: 14.5px; line-height: 1.55; }
+      .choices-list { gap: 7px; }
+      .choice-btn { padding: 10px 12px; gap: 10px; font-size: 13.5px; line-height: 1.4; }
+      .choice-letter { width: 22px; height: 22px; font-size: 11.5px; }
+      .explanation-box { padding: 12px; font-size: 13px; line-height: 1.5; }
+      .note-box { min-height: 54px; padding: 8px 10px; font-size: 13px; }
       .header-actions { width: 100%; }
       .header-actions .btn { flex: 1; font-size: 13px; padding: 10px 12px; }
       .trackers-grid { gap: 10px; }
@@ -1931,6 +1954,7 @@
         dailyGoal: APP_CONFIG.defaultDailyGoal,
         lastSeenUpdateId: null,
         lastBankId: null,
+        lastQuestionId: null,
         lastSavedAt: null,
         lastBackupAt: null,
         changesSinceBackup: 0,
@@ -1957,6 +1981,7 @@
       base.dailyGoal = typeof src.dailyGoal === "number" && src.dailyGoal >= 5 ? Math.min(500, Math.round(src.dailyGoal)) : APP_CONFIG.defaultDailyGoal;
       base.lastSeenUpdateId = typeof src.lastSeenUpdateId === "string" ? src.lastSeenUpdateId : null;
       base.lastBankId = typeof src.lastBankId === "string" ? src.lastBankId : null;
+      base.lastQuestionId = typeof src.lastQuestionId === "string" ? src.lastQuestionId : null;
       base.lastSavedAt = typeof src.lastSavedAt === "string" ? src.lastSavedAt : null;
       base.lastBackupAt = typeof src.lastBackupAt === "string" ? src.lastBackupAt : null;
       base.changesSinceBackup = typeof src.changesSinceBackup === "number" ? src.changesSinceBackup : 0;
@@ -2243,6 +2268,7 @@
           dailyGoal: appState.dailyGoal,
           lastSeenUpdateId: appState.lastSeenUpdateId,
           lastBankId: appState.lastBankId,
+          lastQuestionId: appState.lastQuestionId,
           checked: appState.checked,
           flagged: appState.flagged,
           notes: appState.notes,
@@ -2327,6 +2353,7 @@
         if (normalized.userName) appState.userName = normalized.userName;
         if (normalized.dailyGoal) appState.dailyGoal = normalized.dailyGoal;
         if (normalized.lastBankId) appState.lastBankId = normalized.lastBankId;
+        if (normalized.lastQuestionId) appState.lastQuestionId = normalized.lastQuestionId;
         if (normalized.lastSeenUpdateId) appState.lastSeenUpdateId = normalized.lastSeenUpdateId;
         newlyChecked = incomingCount;
         newFlags = Object.keys(appState.flagged).length;
@@ -2390,6 +2417,7 @@
         });
 
         if (!appState.lastBankId && normalized.lastBankId) appState.lastBankId = normalized.lastBankId;
+        if (!appState.lastQuestionId && normalized.lastQuestionId) appState.lastQuestionId = normalized.lastQuestionId;
       }
 
       appState.lastBackupAt = new Date().toISOString();
@@ -2871,8 +2899,83 @@
         </svg>`;
     }
 
+    function truncateBtnLabel(str, maxLen = 18) {
+      const s = String(str || "").trim();
+      return s.length > maxLen ? s.slice(0, maxLen - 1).trimEnd() + "…" : s;
+    }
+
+    function getSmartResumeTarget() {
+      const banks = (MANIFEST && Array.isArray(MANIFEST.banks)) ? MANIFEST.banks : [];
+      if (!banks.length) {
+        return { bankId: null, isResume: false, left: 0, label: "Browse Banks", fullTitle: "Browse Subject Banks" };
+      }
+      const leftFor = b => Math.max(0, (b.questionCount || 0) - Math.min(getBankSolvedCount(b.subject, b.id), b.questionCount || 0));
+
+      // 1. Prefer the exact bank the student was most recently working on (if it still has undone MCQs)
+      if (appState.lastBankId) {
+        const lastBank = banks.find(b => b.id === appState.lastBankId);
+        if (lastBank) {
+          const left = leftFor(lastBank);
+          if (left > 0) {
+            return {
+              bankId: lastBank.id,
+              isResume: true,
+              left,
+              label: `Continue: ${truncateBtnLabel(lastBank.title)} (${left})`,
+              fullTitle: `Continue ${lastBank.title} (${left} left)`
+            };
+          }
+        }
+      }
+
+      // 2. Otherwise fall back to the most recently added/updated bank with undone MCQs (or newest overall)
+      const byNewest = [...banks].sort((a, b) => (Date.parse(b.updatedAt || 0) || 0) - (Date.parse(a.updatedAt || 0) || 0));
+      const latestUndone = byNewest.find(b => leftFor(b) > 0);
+      const pick = latestUndone || byNewest[0];
+      const left = leftFor(pick);
+      return {
+        bankId: pick.id,
+        isResume: false,
+        left,
+        label: left > 0
+          ? `Latest: ${truncateBtnLabel(pick.title)} (${left})`
+          : `Review: ${truncateBtnLabel(pick.title)}`,
+        fullTitle: left > 0
+          ? `Start latest bank: ${pick.title} (${left} left)`
+          : `Review latest bank: ${pick.title}`
+      };
+    }
+
+    function getIncorrectBankSummary() {
+      const banks = (MANIFEST && Array.isArray(MANIFEST.banks)) ? MANIFEST.banks : [];
+      const bankIds = new Set();
+      let count = 0;
+      banks.forEach(b => {
+        const qMap = appState.checked[b.subject]?.[b.id];
+        if (!qMap) return;
+        Object.values(qMap).forEach(tuple => {
+          if (Array.isArray(tuple) && tuple[1] === 0) {
+            count++;
+            bankIds.add(b.id);
+          }
+        });
+      });
+      return { count, bankIds: [...bankIds] };
+    }
+
     function renderDashboardView() {
       const m = getOverallMetrics();
+      const smartResume = getSmartResumeTarget();
+      const mistakes = getIncorrectBankSummary();
+      let smartReviewBtnHtml = "";
+      if (mistakes.count > 0) {
+        smartReviewBtnHtml = `<button class="btn btn-danger" title="Review ${mistakes.count} previously incorrect MCQs" onclick="launchMistakesReview()">Mistakes (${mistakes.count})</button>`;
+      } else if (m.flaggedCount > 0) {
+        smartReviewBtnHtml = `<button class="btn btn-secondary" title="Review ${m.flaggedCount} flagged MCQs" onclick="launchFlaggedReview()">Flagged (${m.flaggedCount})</button>`;
+      } else if (m.totalUndone > 0) {
+        const batchSize = Math.min(20, m.totalUndone);
+        smartReviewBtnHtml = `<button class="btn btn-secondary" title="Start ${batchSize} undone MCQs in Tutor Mode" onclick="launchQuickUndoneSet(${batchSize})">Quick ${batchSize}</button>`;
+      }
       const topSubjects = getActiveSubjectIds()
         .map(id => ({ id, name: getSubjectMeta(id).name, st: getSubjectStats(id) }))
         .sort((a, b) => b.st.pct - a.st.pct || b.st.total - a.st.total)
@@ -2893,8 +2996,9 @@
             <h2 class="dash-hero-title">${getGreeting()}, ${escapeHtml(appState.userName)}. Ready for today's set?</h2>
             <p class="dash-hero-sub">${m.totalSolved.toLocaleString()} of ${m.totalQuestions.toLocaleString()} MCQs Solved (${m.pct}%) · ${m.totalUndone.toLocaleString()} left${isOfflineFallback ? " · Local Preview" : ""}</p>
             <div class="dash-hero-progress"><div class="dash-hero-progress-fill" style="width:${Math.min(100, parseFloat(m.pct) || 0)}%"></div></div>
-            <div>
-              <button class="btn btn-primary" onclick="resumeRecentSession()">Continue Practice Set</button>
+            <div class="dash-hero-actions">
+              <button class="btn btn-primary" title="${escapeHtml(smartResume.fullTitle || smartResume.label)}" onclick="resumeRecentSession()">${escapeHtml(smartResume.label)}</button>
+              ${smartReviewBtnHtml}
             </div>
           </div>
           <svg class="dash-hero-watermark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -3065,7 +3169,7 @@
     /* ==========================================================================
        10. MCQ-ONLY PLAYER (WITH FILTERING, CHUNKED NAV & AUTO-SAVED NOTES)
        ========================================================================== */
-    async function startBankSession(bankId, mode = "tutor", initialFilter = "all") {
+    async function startBankSession(bankId, mode = "tutor", initialFilter = "all", targetQuestionId = null) {
       const bank = await fetchBank(bankId);
       if (!bank || !Array.isArray(bank.questions)) {
         showToast("Could not load MCQ bank: " + bankId);
@@ -3077,7 +3181,6 @@
         return;
       }
       appState.lastBankId = bankId;
-      saveState(false);
 
       const allQs = mcqs.map(q => ({
         ...q,
@@ -3100,6 +3203,34 @@
         submitted: false
       };
       applySessionFilter(initialFilter, false);
+
+      if (targetQuestionId && activeSession.questions.length) {
+        const hitIdx = activeSession.questions.findIndex(q => q.id === targetQuestionId);
+        if (hitIdx !== -1) {
+          const hitQ = activeSession.questions[hitIdx];
+          const alreadyDone = Boolean(getCheckedEntry(hitQ.subject, hitQ.bankId, hitQ.id));
+          if (!alreadyDone) {
+            activeSession.idx = hitIdx;
+          } else {
+            const nextUndoneAfter = activeSession.questions.findIndex((q, i) => i > hitIdx && !getCheckedEntry(q.subject, q.bankId, q.id));
+            const anyUndone = nextUndoneAfter !== -1
+              ? nextUndoneAfter
+              : activeSession.questions.findIndex(q => !getCheckedEntry(q.subject, q.bankId, q.id));
+            activeSession.idx = anyUndone !== -1 ? anyUndone : hitIdx;
+          }
+        } else {
+          const firstUndone = activeSession.questions.findIndex(q => !getCheckedEntry(q.subject, q.bankId, q.id));
+          if (firstUndone !== -1) activeSession.idx = firstUndone;
+        }
+      } else if (initialFilter === "all" && targetQuestionId === "__first_undone__" && activeSession.questions.length) {
+        const firstUndone = activeSession.questions.findIndex(q => !getCheckedEntry(q.subject, q.bankId, q.id));
+        if (firstUndone !== -1) activeSession.idx = firstUndone;
+      }
+
+      if (activeSession.questions[activeSession.idx]) {
+        appState.lastQuestionId = activeSession.questions[activeSession.idx].id;
+      }
+      saveState(false);
       navigateTo("player", bank.subject, bank.subtopic);
     }
 
@@ -3160,9 +3291,94 @@
     }
 
     function resumeRecentSession() {
-      if (appState.lastBankId) startBankSession(appState.lastBankId, "tutor", "undone");
-      else if (MANIFEST.banks.length) startBankSession(MANIFEST.banks[0].id);
-      else navigateTo("subjects");
+      const target = getSmartResumeTarget();
+      if (!target.bankId) {
+        navigateTo("subjects");
+        return;
+      }
+      if (target.isResume) {
+        startBankSession(target.bankId, "tutor", "all", appState.lastQuestionId || "__first_undone__");
+      } else {
+        startBankSession(target.bankId, "tutor", "all", target.left > 0 ? "__first_undone__" : null);
+      }
+    }
+
+    async function launchMistakesReview() {
+      const summary = getIncorrectBankSummary();
+      if (!summary.count) {
+        showToast("No previously incorrect MCQs to review!");
+        return;
+      }
+      showToast("Loading previously incorrect MCQs...");
+      const banks = await fetchBanksParallel(summary.bankIds);
+      const qs = [];
+      banks.forEach(bank => {
+        (bank.questions || []).filter(isValidMcq).forEach(q => {
+          const entry = getCheckedEntry(bank.subject, bank.id, q.id);
+          if (entry && entry[1] === 0) {
+            qs.push({
+              ...q, bankId: bank.id, subject: bank.subject,
+              bankTags: Array.isArray(bank.tags) ? bank.tags : [],
+              displayTags: getQuestionTags(q, bank.tags)
+            });
+          }
+        });
+      });
+      const uniqueQs = deduplicateQuestions(qs);
+      if (!uniqueQs.length) { showToast("No matching incorrect MCQs found."); return; }
+      uniqueQs.sort(() => Math.random() - 0.5);
+      activeSession = {
+        title: `Mistakes Review (${uniqueQs.length})`,
+        mode: "tutor",
+        filter: "all",
+        tagFilter: "all",
+        allQuestions: uniqueQs,
+        questions: uniqueQs,
+        idx: 0,
+        chunk: 0,
+        submitted: false
+      };
+      navigateTo("player");
+    }
+
+    async function launchQuickUndoneSet(limit = 20) {
+      const banksWithUndone = (MANIFEST?.banks || []).filter(b =>
+        (b.questionCount || 0) > getBankSolvedCount(b.subject, b.id)
+      );
+      if (!banksWithUndone.length) {
+        showToast("You've solved all available MCQs!");
+        return;
+      }
+      showToast("Building your quick practice set...");
+      const loaded = await fetchBanksParallel(banksWithUndone.map(b => b.id));
+      let qs = [];
+      loaded.forEach(bank => {
+        (bank.questions || []).filter(isValidMcq).forEach(q => {
+          if (!getCheckedEntry(bank.subject, bank.id, q.id)) {
+            qs.push({
+              ...q, bankId: bank.id, subject: bank.subject,
+              bankTags: Array.isArray(bank.tags) ? bank.tags : [],
+              displayTags: getQuestionTags(q, bank.tags)
+            });
+          }
+        });
+      });
+      qs = deduplicateQuestions(qs);
+      if (!qs.length) { showToast("No undone MCQs left!"); return; }
+      qs.sort(() => Math.random() - 0.5);
+      if (limit > 0 && qs.length > limit) qs = qs.slice(0, limit);
+      activeSession = {
+        title: `Quick Practice Set (${qs.length})`,
+        mode: "tutor",
+        filter: "all",
+        tagFilter: "all",
+        allQuestions: qs,
+        questions: qs,
+        idx: 0,
+        chunk: 0,
+        submitted: false
+      };
+      navigateTo("player");
     }
 
     /* ==========================================================================
@@ -3783,6 +3999,8 @@
       const isCorrect = choiceIdx === q.answer;
       setCheckedEntry(q.subject, q.bankId, q.id, choiceIdx, isCorrect, ts);
       syncSolvedAcrossDuplicates(q, choiceIdx, isCorrect, ts);
+      if (q.bankId) appState.lastBankId = q.bankId;
+      appState.lastQuestionId = q.id;
       saveState(true);
       renderCurrentView();
     }
@@ -3825,6 +4043,12 @@
       flushPendingNoteSave();
       hideHighlightBar(false);
       activeSession.idx = idx;
+      const curQ = activeSession.questions[idx];
+      if (curQ && curQ.bankId) {
+        appState.lastBankId = curQ.bankId;
+        appState.lastQuestionId = curQ.id;
+        saveState(false);
+      }
       renderCurrentView();
     }
 
