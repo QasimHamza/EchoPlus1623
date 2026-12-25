@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T07:15:01Z",
+  "generatedAt": "2026-12-25T07:59:42Z",
   "version": "v1.0.0",
   "banks": [
     {
@@ -99,6 +99,58 @@
       "path": "./data/Pediatric/bucom-29-2026-paediatrics.json"
     },
     {
+      "id": "wizari-2022-2024",
+      "subject": "pediatrics",
+      "subtopic": "Wizari 2022–2023 & 2024 (First Round)",
+      "title": "Wizari 2022–2024 — Paediatrics",
+      "description": "65 Paediatrics MCQs from Wizari 2022–2023 (Q1–Q17) and Wizari 2024 First Round (Q18–Q65) with verified answer keys, explanations, and course tags.",
+      "tags": [
+        "Wizari",
+        "Wizari 2022-2023",
+        "Wizari 2024",
+        "Paediatrics",
+        "Past Paper"
+      ],
+      "version": "1.0.0",
+      "updatedAt": "2026-12-25T10:51:00Z",
+      "questionCount": 65,
+      "path": "./data/Pediatric/wizari-2022-2024.json"
+    },
+    {
+      "id": "wizari-2025",
+      "subject": "pediatrics",
+      "subtopic": "Wizari 2025 (First & Second Rounds)",
+      "title": "Wizari 2025 — Paediatrics (First & Second Rounds)",
+      "description": "96 course-relevant Paediatrics MCQs combined from Wizari 2025 First Round (Q1–Q47) and Wizari 2025 Second Round (Q48–Q96) with verified answer keys, explanations, and course tags.",
+      "tags": [
+        "Wizari",
+        "Wizari 2025",
+        "Paediatrics",
+        "Past Paper"
+      ],
+      "version": "1.0.0",
+      "updatedAt": "2026-12-25T10:54:00Z",
+      "questionCount": 96,
+      "path": "./data/Pediatric/wizari-2025.json"
+    },
+    {
+      "id": "wizari-2026-first-round",
+      "subject": "pediatrics",
+      "subtopic": "Wizari 2026 First Round",
+      "title": "Wizari 2026 First Round — Paediatrics",
+      "description": "46 course-relevant Paediatrics MCQs from Wizari 2026 First Round with verified answer keys, explanations, and course tags.",
+      "tags": [
+        "Wizari",
+        "Wizari 2026",
+        "Paediatrics",
+        "Past Paper"
+      ],
+      "version": "1.0.0",
+      "updatedAt": "2026-12-25T10:57:00Z",
+      "questionCount": 46,
+      "path": "./data/Pediatric/wizari-2026-first-round.json"
+    },
+    {
       "id": "gyn-pcos-aub",
       "subject": "gynecology",
       "subtopic": "Reproductive Endocrinology",
@@ -176,6 +228,30 @@
     }
   ],
   "updates": [
+    {
+      "id": "upd-wizari-2026-first-round-1.0.0-46",
+      "type": "ADDED",
+      "title": "Pediatrics: Wizari 2026 First Round — Paediatrics (46 Qs)",
+      "date": "2026-12-25",
+      "version": "v1.0.0",
+      "bankId": "wizari-2026-first-round"
+    },
+    {
+      "id": "upd-wizari-2025-1.0.0-96",
+      "type": "ADDED",
+      "title": "Pediatrics: Wizari 2025 — Paediatrics (First & Second Rounds) (96 Qs)",
+      "date": "2026-12-25",
+      "version": "v1.0.0",
+      "bankId": "wizari-2025"
+    },
+    {
+      "id": "upd-wizari-2022-2024-1.0.0-65",
+      "type": "ADDED",
+      "title": "Pediatrics: Wizari 2022–2024 — Paediatrics (65 Qs)",
+      "date": "2026-12-25",
+      "version": "v1.0.0",
+      "bankId": "wizari-2022-2024"
+    },
     {
       "id": "upd-ancient-collection-pre-2020-1.0.0-145",
       "type": "ADDED",
