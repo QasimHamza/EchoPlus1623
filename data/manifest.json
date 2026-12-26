@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T08:43:02Z",
+  "generatedAt": "2026-12-26T08:53:01Z",
   "version": "v1.0.0",
   "banks": [
     {
@@ -151,6 +151,22 @@
       "path": "./data/Pediatric/wizari-2026-first-round.json"
     },
     {
+      "id": "bucom-2020-gynecology-quizzes",
+      "subject": "gynecology",
+      "subtopic": "Quizzes (2020)",
+      "title": "BUCOM 2020 Gynecology Quizzes",
+      "description": "Deduplicated Gynecology MCQs and converted True/False tables from BUCOM 2020 quiz PDFs (excluding non-gynecology Pediatrics/Mastitis/Hematuria/Immunization slides), with Professor + Lecture tags.",
+      "tags": [
+        "BUCOM 2020",
+        "Gynecology",
+        "Quizzes"
+      ],
+      "version": "1.0.0",
+      "updatedAt": "2026-12-26T00:00:00Z",
+      "questionCount": 60,
+      "path": "./data/gynecology/bucom-2020-gynecology-quizzes.json"
+    },
+    {
       "id": "bucom-2021-gynecology-midcourse-combined",
       "subject": "gynecology",
       "subtopic": "Mid-Course Exams (2021)",
@@ -259,6 +275,14 @@
     }
   ],
   "updates": [
+    {
+      "id": "upd-bucom-2020-gynecology-quizzes-1.0.0-60",
+      "type": "ADDED",
+      "title": "Gynecology: BUCOM 2020 Gynecology Quizzes (60 Qs)",
+      "date": "2026-12-26",
+      "version": "v1.0.0",
+      "bankId": "bucom-2020-gynecology-quizzes"
+    },
     {
       "id": "upd-bucom-2021-gynecology-midcourse-combined-1.0.0-35",
       "type": "ADDED",
