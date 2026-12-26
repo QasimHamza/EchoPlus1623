@@ -1,0 +1,808 @@
+{
+  "id": "bucom-2025-6th-gynecology-exam",
+  "subject": "gynecology",
+  "subtopic": "6th Year Final Exam (2025, Group C)",
+  "title": "BUCOM 6th Year 2025 Gynecology Exam (Filtered)",
+  "description": "44 Gynecology MCQs extracted from __امتحان نظري كروب C سنة 2026_.pdf (re-labeled to 2025 per user correction; excluding the 46 Obstetrics questions: Q1-Q3, Q5-Q47), with Professor + Lecture tags.",
+  "tags": [
+    "BUCOM 2025",
+    "6th Year",
+    "Gynecology"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-26T00:00:00Z",
+  "questions": [
+    {
+      "id": "bucom-2025-6th-gyn-001",
+      "origin": "BUCOM 6th Year Exam 2025 (Group C)",
+      "tags": [
+        "Dr. Ban Amer Mousa",
+        "Miscarriage"
+      ],
+      "stem": "A 27-year-old G4P0A3 woman has had three consecutive spontaneous abortions in the first trimester. As part of the initial evaluation for recurrent miscarriage, which test is most appropriate?",
+      "choices": [
+        "Hysterosalpingogram (HSG)",
+        "Chorionic villous sampling (CVS)",
+        "Luteal-phase endometrial biopsy",
+        "Postcoital test",
+        "Cervical length measurement by ultrasonography"
+      ],
+      "answer": 0,
+      "explanation": "Uterine cavity evaluation (e.g., HSG, saline infusion sonography, or hysteroscopy) is part of the anatomical workup for recurrent first-trimester miscarriage; luteal-phase biopsy is not routinely recommended."
+    },
+    {
+      "id": "bucom-2025-6th-gyn-002",
+      "origin": "BUCOM 6th Year Exam 2025 (Group C)",
+      "tags": [
+        "Dr. Hanan Al-Kadhim",
+        "Embryology & Anatomy"
+      ],
+      "stem": "Which of the following female reproductive structures is correctly matched with its embryonic origin?",
+      "choices": [
+        "Labia majora: urogenital sinus",
+        "Clitoris: genital tubercle",
+        "Fallopian tubes: coelomic epithelium",
+        "Cervix: cloacal membrane",
+        "Granulosa cells: Müllerian ducts"
+      ],
+      "answer": 1,
+      "explanation": "The clitoris develops from the genital tubercle; labia majora derive from labioscrotal folds, and Fallopian tubes/uterus/cervix derive from paramesonephric (Müllerian) ducts."
+    },
+    {
+      "id": "bucom-2025-6th-gyn-003",
+      "origin": "BUCOM 6th Year Exam 2025 (Group C)",
+      "tags": [
+        "Dr. Hanan Al-Kadhim",
+        "Vaginal Conditions"
+      ],
+      "stem": "A 56-year-old woman is diagnosed with primary vaginal carcinoma. Which of the following statements is TRUE?",
+      "choices": [
+        "Radical surgery is the primary treatment for most cases",
+        "Chemoradiation has only a limited role in management",
+        "All of the vagina drains primarily to the inguinofemoral lymph nodes",
+        "Direct tumor spread can involve the bladder, urethra, or rectum",
+        "Stage I disease includes subvaginal tissue involvement"
+      ],
+      "answer": 3,
+      "explanation": "Vaginal cancer spreads by direct extension (to bladder, urethra, or rectum) as well as lymphatics (upper vagina to pelvic nodes, lower third to inguinofemoral nodes); chemoradiation is the mainstay of treatment."
+    },
+    {
+      "id": "bucom-2025-6th-gyn-004",
+      "origin": "BUCOM 6th Year Exam 2025 (Group C)",
+      "tags": [
+        "Dr. Banan Natiq",
+        "Vulval Lesions & Cancer"
+      ],
+      "stem": "A 48-year-old married woman presents with vulval pruritus and a hyperpigmented papular lesion extending to the vagina; biopsy shows no malignancy. What is the most likely diagnosis?",
+      "choices": [
+        "Lichen sclerosus",
+        "Lichen planus",
+        "Vaginal intraepithelial neoplasia (VaIN)",
+        "Simple anogenital warts",
+        "Contact dermatitis"
+      ],
+      "answer": 1,
+      "explanation": "Vulval lichen planus can affect both skin and mucosal surfaces (including the vagina) and may present with hyperpigmentation or erosions without malignancy on biopsy."
+    },
+    {
+      "id": "bucom-2025-6th-gyn-005",
+      "origin": "BUCOM 6th Year Exam 2025 (Group C)",
+      "tags": [
+        "Dr. Banan Natiq",
+        "Amenorrhea"
+      ],
+      "stem": "A 32-year-old woman presents with 2 years of primary infertility, 6 months of amenorrhea, hot flushes, night sweats, normal HSG, and FSH 45 IU/L. Which statement is TRUE?",
+      "choices": [
+        "Donor sperm is the only option to achieve pregnancy",
+        "She benefits from hormone replacement therapy (HRT)",
+        "Müllerian agenesis explains her presentation",
+        "Her serum estradiol is expected to be elevated",
+        "Beta-agonists are first-line for her vasomotor symptoms"
+      ],
+      "answer": 1,
+      "explanation": "Elevated FSH (45 IU/L) with amenorrhea and menopausal symptoms indicates premature ovarian insufficiency (POI); HRT is strongly recommended until natural menopause age for symptom relief, bone, and cardiovascular protection."
+    },
+    {
+      "id": "bucom-2025-6th-gyn-006",
+      "origin": "BUCOM 6th Year Exam 2025 (Group C)",
+      "tags": [
+        "Dr. Hanan Al-Kadhim",
+        "Menopause & HRT"
+      ],
+      "stem": "A 52-year-old G4P4 woman presents with bone and joint aches. Compared with women in their 30s, which statement is TRUE?",
+      "choices": [
+        "Peak/current bone mineral density is higher in younger women",
+        "Accelerated bone loss occurs primarily in women in their 30s",
+        "Fracture risk is higher in young women with late menopause",
+        "Systemic steroids arrest bone loss in young women",
+        "Dietary calcium of 250 mg/day is sufficient for postmenopausal bone health"
+      ],
+      "answer": 0,
+      "explanation": "Bone density is higher in young women after peak bone mass attainment; menopause triggers an accelerated phase of estrogen-deficiency bone loss."
+    },
+    {
+      "id": "bucom-2025-6th-gyn-007",
+      "origin": "BUCOM 6th Year Exam 2025 (Group C)",
+      "tags": [
+        "Dr. Hanan Al-Kadhim",
+        "Menstrual Cycle"
+      ],
+      "stem": "In a normal ovulatory menstrual cycle, which of the following statements is TRUE?",
+      "choices": [
+        "Initial primordial/preantral follicular growth is strictly FSH-dependent",
+        "The preovulatory LH surge occurs over 24–36 hours",
+        "Fertilization is required to trigger resumption of the first meiotic division",
+        "Endometrial thickness increases from 5 mm to 15–20 mm in the proliferative phase",
+        "Only the stratum compactum is shed during menstruation"
+      ],
+      "answer": 1,
+      "explanation": "The LH surge occurs over 24–36 hours and stimulates resumption of oocyte meiosis prior to ovulation; early follicular growth is gonadotropin-independent."
+    },
+    {
+      "id": "bucom-2025-6th-gyn-008",
+      "origin": "BUCOM 6th Year Exam 2025 (Group C)",
+      "tags": [
+        "Dr. Hanan Al-Kadhim",
+        "STI & PID"
+      ],
+      "stem": "All of the following antimicrobials are correctly matched with their first-line genital infection EXCEPT:",
+      "choices": [
+        "Metronidazole: Trichomonas vaginalis",
+        "Fluconazole: Candida albicans",
+        "Penicillin: Treponema pallidum",
+        "Trimethoprim: Chlamydia trachomatis",
+        "Ceftriaxone: Neisseria gonorrhoeae"
+      ],
+      "answer": 3,
+      "explanation": "Chlamydia trachomatis is treated with doxycycline or azithromycin (not trimethoprim)."
+    },
+    {
+      "id": "bucom-2025-6th-gyn-009",
+      "origin": "BUCOM 6th Year Exam 2025 (Group C)",
+      "tags": [
+        "Dr. Hanan Al-Kadhim",
+        "STI & PID"
+      ],
+      "stem": "A 19-year-old woman married for 6 months presents with lower abdominal pain, purulent discharge, low-grade fever, and postcoital bleeding. Which statement is NOT part of her management?",
+      "choices": [
+        "Abstain from intercourse until both partners complete treatment",
+        "Perform pelvic ultrasound to exclude a tubo-ovarian abscess",
+        "Admit for inpatient therapy if there is no response to oral treatment",
+        "Mandate hormonal contraception to prevent pregnancy for 6 months",
+        "Include anaerobic coverage (e.g., metronidazole) when indicated"
+      ],
+      "answer": 3,
+      "explanation": "PID management involves STI antibiotics, partner treatment, ultrasound if a mass/TOA is suspected, and hospitalization for non-response—not a mandatory 6-month hormonal contraception rule."
+    },
+    {
+      "id": "bucom-2025-6th-gyn-010",
+      "origin": "BUCOM 6th Year Exam 2025 (Group C)",
+      "tags": [
+        "Dr. Nadia Al-Hilli",
+        "PMOS (PCOS)"
+      ],
+      "stem": "A 26-year-old nulliparous woman (BMI ~29.4 kg/m2) presents with oligomenorrhea (cycles every 2–6 months), acne, and coarse hair around the nipples, chin, and upper lip without virilization. What is the most likely diagnosis?",
+      "choices": [
+        "Idiopathic hirsutism",
+        "Polycystic ovary syndrome (PMOS/PCOS)",
+        "Late-onset congenital adrenal hyperplasia",
+        "Sertoli–Leydig cell tumor",
+        "Adrenal androgen-secreting tumor"
+      ],
+      "answer": 1,
+      "explanation": "Chronic oligo-ovulation plus clinical hyperandrogenism (hirsutism and acne) without virilization is classic for PCOS/PMOS."
+    },
+    {
+      "id": "bucom-2025-6th-gyn-011",
+      "origin": "BUCOM 6th Year Exam 2025 (Group C)",
+      "tags": [
+        "Prof. Suhaila Al-Shaikh",
+        "Cervical Benign & Premalignant (CIN)"
+      ],
+      "stem": "A 39-year-old multiparous woman on combined oral contraceptives presents with 2 weeks of postcoital bleeding and watery discharge; Pap and HPV are negative, and speculum shows a velvety red ectocervix. Most likely diagnosis?",
+      "choices": [
+        "Cervical ectropion",
+        "Cervical polyp",
+        "Cervical endometriosis",
+        "Herpes simplex cervicitis",
+        "CIN III (carcinoma in situ)"
+      ],
+      "answer": 0,
+      "explanation": "Outward migration of columnar epithelium onto the ectocervix (associated with COCPs) produces a velvety red ectropion that can bleed on contact."
+    },
+    {
+      "id": "bucom-2025-6th-gyn-012",
+      "origin": "BUCOM 6th Year Exam 2025 (Group C)",
+      "tags": [
+        "Prof. Suhaila Al-Shaikh",
+        "Cervical Benign & Premalignant (CIN)"
+      ],
+      "stem": "A patient asks how premalignant cervical lesions are detected for cancer prevention. Which modality is used for screening?",
+      "choices": [
+        "Routine speculum inspection alone",
+        "High vaginal swab microscopy",
+        "High-risk HPV testing (and/or cervical cytology)",
+        "Saline wet-mount preparation",
+        "Endocervical bacterial culture"
+      ],
+      "answer": 2,
+      "explanation": "Cervical screening relies on high-risk HPV testing (primary screening) and/or cervical cytology (Pap smear) to detect precancerous lesions."
+    },
+    {
+      "id": "bucom-2025-6th-gyn-013",
+      "origin": "BUCOM 6th Year Exam 2025 (Group C)",
+      "tags": [
+        "Prof. Suhaila Al-Shaikh",
+        "Cervical Benign & Premalignant (CIN)"
+      ],
+      "stem": "When counseling a 48-year-old woman with biopsy-proven CIN III, which statement is most accurate?",
+      "choices": [
+        "Cold coagulation is the preferred treatment for CIN III",
+        "Excisional conization/LLETZ is inadequate for CIN III",
+        "CIN III has a 10% rate of positive lymph nodes",
+        "Untreated CIN III carries a substantial risk of progression to invasive cancer (not 80%)",
+        "Spontaneous regression is the expected course of CIN III"
+      ],
+      "answer": 3,
+      "explanation": "CIN III requires excisional treatment (LLETZ/cone biopsy) because it carries a high risk of progression to invasive carcinoma (~12–30% historically, not 80%)."
+    },
+    {
+      "id": "bucom-2025-6th-gyn-014",
+      "origin": "BUCOM 6th Year Exam 2025 (Group C)",
+      "tags": [
+        "Prof. Suhaila Al-Shaikh",
+        "Cervical Cancer"
+      ],
+      "stem": "A 55-year-old woman has cervical carcinoma extending into the lower third of the vagina. What is the FIGO stage?",
+      "choices": [
+        "Stage IA",
+        "Stage IB",
+        "Stage II",
+        "Stage III",
+        "Stage IV"
+      ],
+      "answer": 3,
+      "explanation": "Extension to the lower third of the vagina corresponds to FIGO Stage IIIA cervical cancer."
+    },
+    {
+      "id": "bucom-2025-6th-gyn-015",
+      "origin": "BUCOM 6th Year Exam 2025 (Group C)",
+      "tags": [
+        "Prof. Suhaila Al-Shaikh",
+        "Gestational Trophoblastic Disease"
+      ],
+      "stem": "An 18-year-old G1P0 presents at 10 weeks gestation with vaginal bleeding, uterine size 12–14 weeks, absent fetal heart tones, and ultrasound consistent with a molar pregnancy. Best management?",
+      "choices": [
+        "Expectant management",
+        "Dilatation and suction evacuation",
+        "Hysterotomy",
+        "Misoprostol alone",
+        "Mifepristone plus misoprostol"
+      ],
+      "answer": 1,
+      "explanation": "Suction curettage (ideally ultrasound-guided) is the treatment of choice for molar pregnancy evacuation; medical termination is avoided due to higher GTN/embolism risk."
+    },
+    {
+      "id": "bucom-2025-6th-gyn-016",
+      "origin": "BUCOM 6th Year Exam 2025 (Group C)",
+      "tags": [
+        "Prof. Suhaila Al-Shaikh",
+        "Gestational Trophoblastic Disease"
+      ],
+      "stem": "During follow-up after evacuation of a complete hydatidiform mole, which finding is an indication to initiate chemotherapy for GTN?",
+      "choices": [
+        "Rising serum hCG titers across consecutive samples",
+        "A single 1-week hCG plateau",
+        "Normalization of hCG at 6 weeks post-evacuation",
+        "Liver metastasis (high-risk multi-agent indication, though also GTN)",
+        "Brain metastasis (high-risk multi-agent indication, though also GTN)"
+      ],
+      "answer": 0,
+      "explanation": "Rising hCG in two consecutive samples (or plateauing across three weekly samples) is a classic GTN trigger for chemotherapy; liver/brain metastases require multi-agent therapy."
+    },
+    {
+      "id": "bucom-2025-6th-gyn-017",
+      "origin": "BUCOM 6th Year Exam 2025 (Group C)",
+      "tags": [
+        "Dr. Nadia Al-Hilli",
+        "PMOS (PCOS)"
+      ],
+      "stem": "A 42-year-old woman with oligomenorrhea, hirsutism, BMI 40 kg/m2, mild hypertension, normal ultrasound/biopsy, and a father with type 2 diabetes needs which further test?",
+      "choices": [
+        "LH:FSH ratio",
+        "Pelvic MRI",
+        "Oral glucose tolerance test (OGTT)",
+        "Pregnancy test alone",
+        "Fasting cholesterol alone"
+      ],
+      "answer": 2,
+      "explanation": "Obesity, PCOS/PMOS, and family history of T2DM warrant glycemic screening with OGTT, fasting glucose, or HbA1c."
+    },
+    {
+      "id": "bucom-2025-6th-gyn-018",
+      "origin": "BUCOM 6th Year Exam 2025 (Group C)",
+      "tags": [
+        "Dr. Nadia Al-Hilli",
+        "Benign Ovarian Tumours"
+      ],
+      "stem": "A 17-year-old nulliparous girl presents with left lower quadrant pain and a mobile left ovarian neoplasm. Which tumor category is most common in this age group?",
+      "choices": [
+        "Germ cell tumors",
+        "Papillary serous epithelial tumors",
+        "Fibrosarcoma",
+        "Brenner tumor",
+        "Mucinous cystadenocarcinoma"
+      ],
+      "answer": 0,
+      "explanation": "Germ cell tumors (especially mature cystic teratoma/dermoid cyst) are the most common ovarian neoplasms in adolescents and young women."
+    },
+    {
+      "id": "bucom-2025-6th-gyn-019",
+      "origin": "BUCOM 6th Year Exam 2025 (Group C)",
+      "tags": [
+        "Dr. Nadia Al-Hilli",
+        "Benign Ovarian Tumours"
+      ],
+      "stem": "A 38-year-old woman has a 36 mm simple ovarian cyst on follow-up ultrasound. What is the most appropriate course of action?",
+      "choices": [
+        "Discharge with no follow-up",
+        "Pelvic MRI",
+        "Serum CA-125",
+        "Diagnostic laparoscopy",
+        "Annual ultrasound follow-up"
+      ],
+      "answer": 0,
+      "explanation": "Simple cysts <50 mm in premenopausal women are typically physiological and do not require routine follow-up."
+    },
+    {
+      "id": "bucom-2025-6th-gyn-020",
+      "origin": "BUCOM 6th Year Exam 2025 (Group C)",
+      "tags": [
+        "Dr. Nadia Al-Hilli",
+        "Malignant Ovarian Tumours"
+      ],
+      "stem": "A 67-year-old postmenopausal woman presents with bloating, weight loss, fatigue, and an 8 cm complex adnexal mass with thick irregular septations. What is the most likely management?",
+      "choices": [
+        "Chemotherapy alone",
+        "Abdominal exploration with surgical resection",
+        "Neoadjuvant chemotherapy followed by surgery",
+        "Surgical staging/debulking followed by chemotherapy",
+        "Surgery followed by radiotherapy"
+      ],
+      "answer": 3,
+      "explanation": "Suspected epithelial ovarian cancer is typically managed with surgical staging/cytoreduction followed by platinum/taxane chemotherapy (or neoadjuvant chemotherapy if unresectable)."
+    },
+    {
+      "id": "bucom-2025-6th-gyn-021",
+      "origin": "BUCOM 6th Year Exam 2025 (Group C)",
+      "tags": [
+        "Dr. Nadia Al-Hilli",
+        "Malignant Ovarian Tumours"
+      ],
+      "stem": "A 26-year-old G2P2 woman whose mother is undergoing chemotherapy for ovarian cancer and maternal aunt had breast cancer asks about her greatest risk factor for ovarian cancer.",
+      "choices": [
+        "BRCA mutation predisposition",
+        "Lynch syndrome (HNPCC) mutation",
+        "Family history of breast/ovarian cancer",
+        "Early menarche",
+        "Late childbearing"
+      ],
+      "answer": 2,
+      "explanation": "A first-degree family history of ovarian cancer (and related breast cancer) substantially elevates familial risk and warrants genetic counseling/BRCA testing."
+    },
+    {
+      "id": "bucom-2025-6th-gyn-022",
+      "origin": "BUCOM 6th Year Exam 2025 (Group C)",
+      "tags": [
+        "Dr. Nadia Al-Hilli",
+        "Infertility"
+      ],
+      "stem": "A 26-year-old nulliparous woman with regular cycles and prior Chlamydia infection at age 19 has 12 months of infertility; her husband fathered a child previously. Most likely cause?",
+      "choices": [
+        "Male factor",
+        "Premature ovarian failure",
+        "Tubal factor",
+        "PCOS / PMOS",
+        "Hyperprolactinemia"
+      ],
+      "answer": 2,
+      "explanation": "Prior Chlamydia infection with regular cycles and proven male fertility strongly points to tubal factor infertility."
+    },
+    {
+      "id": "bucom-2025-6th-gyn-023",
+      "origin": "BUCOM 6th Year Exam 2025 (Group C)",
+      "tags": [
+        "Dr. Nadia Al-Hilli",
+        "Infertility"
+      ],
+      "stem": "A 42-year-old G2P2 woman with regular cycles and normal pelvic exam wishes to conceive. Which single test best assesses her ovarian reserve/chances of conception?",
+      "choices": [
+        "Day-21 serum progesterone",
+        "Serum TSH",
+        "Anti-Müllerian hormone (AMH)",
+        "Pelvic ultrasound",
+        "Serum prolactin"
+      ],
+      "answer": 2,
+      "explanation": "AMH estimates the remaining follicular pool and is especially relevant in women over 35–40 evaluating fertility potential."
+    },
+    {
+      "id": "bucom-2025-6th-gyn-024",
+      "origin": "BUCOM 6th Year Exam 2025 (Group C)",
+      "tags": [
+        "Dr. Milal Al-Jeborry",
+        "Endometriosis & Adenomyosis"
+      ],
+      "stem": "A healthy 40-year-old woman with heavy menstrual bleeding due to suspected adenomyosis is best offered which first-line treatment?",
+      "choices": [
+        "Cyclical oral progestogen",
+        "Endometrial ablation",
+        "Levonorgestrel-releasing intrauterine system (LNG-IUS)",
+        "Total abdominal hysterectomy",
+        "Total laparoscopic hysterectomy"
+      ],
+      "answer": 2,
+      "explanation": "The 52 mg LNG-IUS (Mirena) is a first-line medical option for HMB and dysmenorrhea associated with adenomyosis."
+    },
+    {
+      "id": "bucom-2025-6th-gyn-025",
+      "origin": "BUCOM 6th Year Exam 2025 (Group C)",
+      "tags": [
+        "Dr. Milal Al-Jeborry",
+        "Endometriosis & Adenomyosis"
+      ],
+      "stem": "A 38-year-old woman with 3 years of infertility, dysmenorrhea, deep dyspareunia, and thickened tender uterosacral ligaments is evaluated. What is the gold-standard diagnosis?",
+      "choices": [
+        "Serum CA-125",
+        "Transvaginal ultrasound",
+        "Pelvic MRI",
+        "Diagnostic laparoscopy",
+        "Hormonal panel"
+      ],
+      "answer": 3,
+      "explanation": "Diagnostic laparoscopy with visualization and biopsy remains the gold standard for diagnosing endometriosis."
+    },
+    {
+      "id": "bucom-2025-6th-gyn-026",
+      "origin": "BUCOM 6th Year Exam 2025 (Group C)",
+      "tags": [
+        "Dr. Milal Al-Jeborry",
+        "Abnormal Uterine Bleeding (AUB)"
+      ],
+      "stem": "In a 38-year-old woman with 3 years of heavy vaginal bleeding, which associated feature is an indication for endometrial biopsy?",
+      "choices": [
+        "Intermenstrual bleeding (IMB)",
+        "Menstrual cramping pain",
+        "Superficial dyspareunia and low libido",
+        "Passage of clots",
+        "Symptoms of iron-deficiency anemia"
+      ],
+      "answer": 0,
+      "explanation": "HMB associated with intermenstrual bleeding (or age >45 / treatment failure) warrants endometrial biopsy to exclude hyperplasia or malignancy."
+    },
+    {
+      "id": "bucom-2025-6th-gyn-027",
+      "origin": "BUCOM 6th Year Exam 2025 (Group C)",
+      "tags": [
+        "Dr. Milal Al-Jeborry",
+        "Abnormal Uterine Bleeding (AUB)"
+      ],
+      "stem": "A 32-year-old G4P4 woman presents with 2 years of heavy menstrual bleeding. Which test should be performed in primary care before starting medical therapy?",
+      "choices": [
+        "Thyroid function tests",
+        "Coagulation profile",
+        "Full blood count (FBC/CBC)",
+        "Abdominal ultrasound",
+        "Serum ferritin"
+      ],
+      "answer": 2,
+      "explanation": "NICE guidelines recommend a full blood count for all women with HMB (routine serum ferritin is not recommended)."
+    },
+    {
+      "id": "bucom-2025-6th-gyn-028",
+      "origin": "BUCOM 6th Year Exam 2025 (Group C)",
+      "tags": [
+        "Prof. Dr. Bushra Al-Rubayae",
+        "Endometrial Hyperplasia & Cancer"
+      ],
+      "stem": "A 49-year-old woman has Pipelle biopsy-confirmed endometrial hyperplasia without atypia. What is the most appropriate management?",
+      "choices": [
+        "Expectant management",
+        "Levonorgestrel-releasing intrauterine system (LNG-IUS)",
+        "Immediate hysterectomy",
+        "Medroxyprogesterone 10–20 mg/day for 2 weeks only",
+        "Norethisterone 10–15 mg/day for 3 weeks only"
+      ],
+      "answer": 1,
+      "explanation": "Endometrial hyperplasia without atypia is primarily managed with progestogen therapy—most effectively the LNG-IUS—with follow-up surveillance."
+    },
+    {
+      "id": "bucom-2025-6th-gyn-029",
+      "origin": "BUCOM 6th Year Exam 2025 (Group C)",
+      "tags": [
+        "Dr. Milal Al-Jeborry",
+        "Contraception & Sterilization"
+      ],
+      "stem": "A healthy 47-year-old woman asks if combined hormonal contraception is automatically contraindicated due to her age. What is the correct counseling?",
+      "choices": [
+        "Age alone is not an absolute contraindication to CHC",
+        "Confirm that CHC is universally contraindicated after age 45",
+        "Limit use to 1 year regardless of eligibility",
+        "The transdermal patch is always safer than COCPs at age 47",
+        "The vaginal ring is the only eligible CHC at age 47"
+      ],
+      "answer": 0,
+      "explanation": "Chronological age alone does not preclude CHC in healthy non-smoking women; cardiovascular and VTE risk factors determine eligibility."
+    },
+    {
+      "id": "bucom-2025-6th-gyn-030",
+      "origin": "BUCOM 6th Year Exam 2025 (Group C)",
+      "tags": [
+        "Dr. Milal Al-Jeborry",
+        "Contraception & Sterilization"
+      ],
+      "stem": "A 17-year-old presents 4 days after unprotected intercourse and declines a copper IUD. Which oral emergency contraception should you offer?",
+      "choices": [
+        "Double-dose levonorgestrel",
+        "Single oral dose of 30 mg ulipristal acetate",
+        "Single IM dose of 50 mg hydroxyprogesterone",
+        "150 mg levonorgestrel single dose",
+        "Two combined oral contraceptive pills"
+      ],
+      "answer": 1,
+      "explanation": "Ulipristal acetate (30 mg) remains effective up to 120 hours (5 days) after intercourse, whereas levonorgestrel is licensed up to 72 hours."
+    },
+    {
+      "id": "bucom-2025-6th-gyn-031",
+      "origin": "BUCOM 6th Year Exam 2025 (Group C)",
+      "tags": [
+        "Dr. Asmaa Kadhim",
+        "Puberty & Disorders"
+      ],
+      "stem": "Which sequence best describes the normal progression of pubertal milestones in females?",
+      "choices": [
+        "Peak growth velocity, menarche, thelarche",
+        "Peak growth velocity, thelarche, menarche",
+        "Thelarche, peak growth velocity, menarche",
+        "Menarche, peak growth velocity, thelarche",
+        "Thelarche, menarche, peak growth velocity"
+      ],
+      "answer": 2,
+      "explanation": "Breast budding (thelarche) typically appears first, followed by the growth spurt and then menarche (2–3 years after thelarche)."
+    },
+    {
+      "id": "bucom-2025-6th-gyn-032",
+      "origin": "BUCOM 6th Year Exam 2025 (Group C)",
+      "tags": [
+        "Dr. Banan Natiq",
+        "Amenorrhea"
+      ],
+      "stem": "An 18-year-old nulliparous woman (155 cm) with primary amenorrhea has normal breasts, pubic/axillary hair, vagina, cervix, uterus, and ovaries. Best next step?",
+      "choices": [
+        "Karyotype analysis",
+        "Progesterone challenge test (after excluding pregnancy)",
+        "Serum TSH, FSH, and LH levels",
+        "Brain MRI",
+        "Diagnostic laparoscopy"
+      ],
+      "answer": 2,
+      "explanation": "With normal secondary sexual characteristics and intact outflow anatomy, baseline endocrine testing (pregnancy test, TSH, prolactin, FSH, LH) is an appropriate next step."
+    },
+    {
+      "id": "bucom-2025-6th-gyn-033",
+      "origin": "BUCOM 6th Year Exam 2025 (Group C)",
+      "tags": [
+        "Dr. Banan Natiq",
+        "Amenorrhea"
+      ],
+      "stem": "A 17-year-old nulliparous woman (130 cm) with primary amenorrhea, absent breast budding, absent pubic hair, present uterus, and elevated FSH/LH most likely has:",
+      "choices": [
+        "Congenital adrenal hyperplasia",
+        "McCune–Albright syndrome",
+        "Kallmann syndrome",
+        "Gonadal dysgenesis (e.g., Turner syndrome)",
+        "Müllerian agenesis"
+      ],
+      "answer": 3,
+      "explanation": "Short stature, delayed puberty, and hypergonadotropic hypogonadism (high FSH/LH) with a uterus are classic for gonadal dysgenesis / Turner syndrome."
+    },
+    {
+      "id": "bucom-2025-6th-gyn-034",
+      "origin": "BUCOM 6th Year Exam 2025 (Group C)",
+      "tags": [
+        "Dr. Asmaa Kadhim",
+        "Müllerian Anomalies"
+      ],
+      "stem": "A 30-year-old nulliparous woman with a bicornuate uterus evaluated for infertility is most likely to have a coexisting anomaly in which organ system?",
+      "choices": [
+        "Skeletal system",
+        "Hematopoietic system",
+        "Urinary / renal tract",
+        "Central nervous system",
+        "Tracheoesophageal tract"
+      ],
+      "answer": 2,
+      "explanation": "Müllerian duct anomalies frequently coexist with renal/urinary tract anomalies due to shared embryological development."
+    },
+    {
+      "id": "bucom-2025-6th-gyn-035",
+      "origin": "BUCOM 6th Year Exam 2025 (Group C)",
+      "tags": [
+        "Dr. Banan Natiq",
+        "Amenorrhea"
+      ],
+      "stem": "A 15-year-old competitive gymnast with menarche at 13 and 6 months of amenorrhea presents for evaluation. What should be assessed first?",
+      "choices": [
+        "Weight and BMI / energy availability",
+        "Structured screening for disordered eating",
+        "Depression screening",
+        "Menstrual calendar review alone",
+        "DEXA bone density scan"
+      ],
+      "answer": 0,
+      "explanation": "Functional hypothalamic amenorrhea in athletes is strongly linked to low energy availability; assessing weight/BMI and nutritional/training habits is foundational."
+    },
+    {
+      "id": "bucom-2025-6th-gyn-036",
+      "origin": "BUCOM 6th Year Exam 2025 (Group C)",
+      "tags": [
+        "Dr. Asmaa Kadhim",
+        "DSD (Intersex)"
+      ],
+      "stem": "A term infant with male external genitalia has bilateral cryptorchidism, pelvic testes, and a uterus on ultrasound. Most likely cause?",
+      "choices": [
+        "Lack of anti-Müllerian hormone (Müllerian-inhibiting factor)",
+        "Lack of testosterone",
+        "Excess maternal estrogen",
+        "46,XX karyotype",
+        "Early embryonic ovarian tissue"
+      ],
+      "answer": 0,
+      "explanation": "Persistent Müllerian duct syndrome results from deficient AMH/MIS or its receptor, leaving a uterus despite virilized external genitalia."
+    },
+    {
+      "id": "bucom-2025-6th-gyn-037",
+      "origin": "BUCOM 6th Year Exam 2025 (Group C)",
+      "tags": [
+        "Dr. Asmaa Kadhim",
+        "DSD (Intersex)"
+      ],
+      "stem": "A tall 16-year-old girl with primary amenorrhea, normal breasts, absent pubic/axillary hair, and a short blind-ending vagina most likely has:",
+      "choices": [
+        "Androgen insensitivity syndrome (CAIS)",
+        "Congenital adrenal hyperplasia",
+        "Turner syndrome",
+        "Deficient Müllerian-inhibiting factor",
+        "Gonadal agenesis"
+      ],
+      "answer": 0,
+      "explanation": "46,XY complete androgen insensitivity syndrome causes breast development, absent pubic/axillary hair, absent uterus, and a blind-ending vagina."
+    },
+    {
+      "id": "bucom-2025-6th-gyn-038",
+      "origin": "BUCOM 6th Year Exam 2025 (Group C)",
+      "tags": [
+        "Dr. Ban Amer Mousa",
+        "Ectopic Pregnancy"
+      ],
+      "stem": "A 29-year-old woman with abdominal pain, vaginal spotting, beta-hCG 3,500 IU/L, empty uterus, BP 110/70, PR 95, Hb 9 g/dL, WBC 3,000, platelets 100,000, and tender right adnexa is best managed with:",
+      "choices": [
+        "Dilatation and curettage",
+        "Methotrexate therapy with follow-up",
+        "Expectant observation",
+        "Diagnostic laparoscopy",
+        "Exploratory laparotomy"
+      ],
+      "answer": 3,
+      "explanation": "With hCG 3,500 IU/L, anemia, leukopenia/thrombocytopenia (contraindications to methotrexate), and adnexal tenderness, surgical evaluation (laparoscopy if stable, laparotomy if unstable) is indicated."
+    },
+    {
+      "id": "bucom-2025-6th-gyn-039",
+      "origin": "BUCOM 6th Year Exam 2025 (Group C)",
+      "tags": [
+        "Dr. Ban Amer Mousa",
+        "Miscarriage"
+      ],
+      "stem": "A 28-year-old woman at 9 weeks gestation with two prior second-trimester losses (26 and 20 weeks) and a 32-week preterm neonatal death is most appropriately offered:",
+      "choices": [
+        "Low-dose aspirin alone",
+        "Subcutaneous heparin",
+        "Cervical cerclage (when cervical insufficiency is indicated)",
+        "Prophylactic antibiotics",
+        "Progesterone supplementation"
+      ],
+      "answer": 2,
+      "explanation": "Recurrent mid-trimester pregnancy losses suggest cervical insufficiency (or APS/thrombophilia if vascular/placental criteria apply), where cervical cerclage is a mainstay."
+    },
+    {
+      "id": "bucom-2025-6th-gyn-040",
+      "origin": "BUCOM 6th Year Exam 2025 (Group C)",
+      "tags": [
+        "Dr. Ban Amer Mousa",
+        "Miscarriage"
+      ],
+      "stem": "For an Rh-negative woman who miscarries at 6 weeks gestation (Rh-positive partner), anti-D immunoglobulin is NOT strictly required in which scenario?",
+      "choices": [
+        "Medical termination with misoprostol",
+        "Elective D&C",
+        "Medical termination with mifepristone",
+        "Uncomplicated spontaneous miscarriage without intervention",
+        "Emergency D&C"
+      ],
+      "answer": 3,
+      "explanation": "Per your lecture notes, anti-D is indicated for spontaneous miscarriage >=12 weeks, any surgical/medical intervention, or repeated severe bleeding (though local guidelines vary for <12 weeks)."
+    },
+    {
+      "id": "bucom-2025-6th-gyn-041",
+      "origin": "BUCOM 6th Year Exam 2025 (Group C)",
+      "tags": [
+        "Prof. Dr. Bushra Al-Rubayae",
+        "Endometrial Hyperplasia & Cancer"
+      ],
+      "stem": "In postmenopausal women, TVUS evaluation of endometrial thickness has high accuracy for excluding endometrial pathology using a cutoff less than:",
+      "choices": [
+        "2 mm",
+        "4 mm",
+        "5 mm",
+        "6 mm",
+        "7 mm"
+      ],
+      "answer": 1,
+      "explanation": "An endometrial thickness < 4 mm (or <= 4 mm) is the standard threshold used to exclude endometrial cancer in postmenopausal bleeding."
+    },
+    {
+      "id": "bucom-2025-6th-gyn-042",
+      "origin": "BUCOM 6th Year Exam 2025 (Group C)",
+      "tags": [
+        "Prof. Dr. Bushra Al-Rubayae",
+        "Endometrial Hyperplasia & Cancer"
+      ],
+      "stem": "A 62-year-old woman with well-differentiated endometrial carcinoma confined to the uterus on MRI is best treated with:",
+      "choices": [
+        "Progestins as primary definitive therapy",
+        "Cisplatin chemotherapy alone",
+        "Hysterectomy (with BSO) and postoperative radiation if deep myometrial invasion",
+        "Preoperative radiation followed by hysterectomy",
+        "Radiation followed by chemotherapy"
+      ],
+      "answer": 2,
+      "explanation": "Surgery (TAH + BSO) is primary treatment for uterine-confined endometrial cancer, with adjuvant radiation tailored to risk factors such as deep myometrial invasion."
+    },
+    {
+      "id": "bucom-2025-6th-gyn-043",
+      "origin": "BUCOM 6th Year Exam 2025 (Group C)",
+      "tags": [
+        "Prof. Dr. Bushra Al-Rubayae",
+        "Genitourinary Prolapse"
+      ],
+      "stem": "A 70-year-old woman with procidentia, urinary incontinence, and a small cystocele who is poor surgical candidate is best offered as first-line management:",
+      "choices": [
+        "Vaginal pessary",
+        "Vaginal hysterectomy",
+        "Anterior colporrhaphy",
+        "Posterior colporrhaphy",
+        "Pelvic floor exercises alone"
+      ],
+      "answer": 0,
+      "explanation": "A vaginal pessary is first-line non-surgical management for symptomatic prolapse, especially in older or medically high-risk patients."
+    },
+    {
+      "id": "bucom-2025-6th-gyn-044",
+      "origin": "BUCOM 6th Year Exam 2025 (Group C)",
+      "tags": [
+        "Prof. Dr. Bushra Al-Rubayae",
+        "Uterine Fibroids"
+      ],
+      "stem": "A 36-year-old woman (3 prior cesarean sections) with HMB, a 20-week fibroid uterus (three intramural fibroids 3–6 cm), who refuses abdominal surgery and wants permanent relief may consider:",
+      "choices": [
+        "LNG-IUS (Mirena)",
+        "Laparoscopic hysterectomy (if feasible)",
+        "Uterine artery embolization (UAE)",
+        "Six months of depot leuprolide acetate",
+        "Vaginal myomectomy"
+      ],
+      "answer": 2,
+      "explanation": "Uterine artery embolization is a non-surgical option that reduces fibroid size and bleeding without abdominal incision (though hysterectomy is the only permanent surgical cure)."
+    }
+  ]
+}
