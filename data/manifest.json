@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T07:59:42Z",
+  "generatedAt": "2026-12-26T08:39:04Z",
   "version": "v1.0.0",
   "banks": [
     {
@@ -151,6 +151,21 @@
       "path": "./data/Pediatric/wizari-2026-first-round.json"
     },
     {
+      "id": "bucom-29-2026-gynecology-c1",
+      "subject": "gynecology",
+      "subtopic": "Final Exam C1",
+      "title": "BUCOM 29 (2026) Gynecology Final Exam - C1",
+      "description": "Processed 44 MCQs from finalExamGynaecology c1 B29.pdf (skipping blank/unusable Q42) with fillers, verified answers, explanations, and Professor + Lecture tags.",
+      "tags": [
+        "BUCOM 29 2026",
+        "Gynecology"
+      ],
+      "version": "1.0.0",
+      "updatedAt": "2026-12-26T00:00:00Z",
+      "questionCount": 44,
+      "path": "./data/gynecology/bucom-29-2026-gynecology-c1.json"
+    },
+    {
       "id": "gyn-pcos-aub",
       "subject": "gynecology",
       "subtopic": "Reproductive Endocrinology",
@@ -228,6 +243,14 @@
     }
   ],
   "updates": [
+    {
+      "id": "upd-bucom-29-2026-gynecology-c1-1.0.0-44",
+      "type": "ADDED",
+      "title": "Gynecology: BUCOM 29 (2026) Gynecology Final Exam - C1 (44 Qs)",
+      "date": "2026-12-26",
+      "version": "v1.0.0",
+      "bankId": "bucom-29-2026-gynecology-c1"
+    },
     {
       "id": "upd-wizari-2026-first-round-1.0.0-46",
       "type": "ADDED",
