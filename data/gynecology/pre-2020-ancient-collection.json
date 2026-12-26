@@ -1,0 +1,1006 @@
+{
+  "id": "pre-2020-ancient-collection",
+  "subject": "gynecology",
+  "subtopic": "Pre-2020 Ancient Collection",
+  "title": "Pre-2020 Ancient Collection",
+  "description": "55 unique, deduplicated Gynecology MCQs and converted True/False items from pre-2020 exams (1999–2014) and gyn-5thstage.pdf, excluding essays, duplicates, and obstetrics questions, with Professor + Lecture tags.",
+  "tags": [
+    "Pre-2020",
+    "Ancient Collection",
+    "Gynecology"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-26T00:00:00Z",
+  "questions": [
+    {
+      "id": "pre2020-gyn-001",
+      "origin": "Pre-2020 Ancient Collection (1999 Final)",
+      "tags": [
+        "Dr. Hanan Al-Kadhim",
+        "Menstrual Cycle"
+      ],
+      "stem": "Ovulation may be assumed to have occurred if all of the following are found in the luteal phase EXCEPT:",
+      "choices": [
+        "Sustained rise in basal body temperature",
+        "Ferning pattern when cervical mucus is dried",
+        "Normal/non-elevated serum prolactin",
+        "Low/normal serum FSH (not high)",
+        "High plasma progesterone"
+      ],
+      "answer": 1,
+      "explanation": "Ferning of dried cervical mucus is an estrogenic (preovulatory/proliferative) effect; progesterone in the luteal phase abolishes ferning."
+    },
+    {
+      "id": "pre2020-gyn-002",
+      "origin": "Pre-2020 Ancient Collection (1999 Final)",
+      "tags": [
+        "Dr. Nadia Al-Hilli",
+        "Malignant Ovarian Tumours"
+      ],
+      "stem": "Regarding ovarian cancer, all of the following statements are true EXCEPT:",
+      "choices": [
+        "It accounts for more deaths than cervical or endometrial cancer in many regions",
+        "Tumor markers (e.g., CA-125) can assist evaluation and follow-up",
+        "It can be reliably diagnosed by routine cervical cytology (Pap smear)",
+        "Stage I disease has an 80–90% 5-year survival rate",
+        "Most cases arise from epithelial tissues"
+      ],
+      "answer": 2,
+      "explanation": "Routine Pap smears/cytology do not reliably diagnose ovarian cancer; imaging, markers, and surgical histopathology are required."
+    },
+    {
+      "id": "pre2020-gyn-003",
+      "origin": "Pre-2020 Ancient Collection (1999 Final)",
+      "tags": [
+        "Dr. Ban Amer Mousa",
+        "Miscarriage"
+      ],
+      "stem": "Regarding cervical incompetence (insufficiency), all of the following are true EXCEPT:",
+      "choices": [
+        "It is a common cause of first-trimester miscarriage",
+        "It may be congenital",
+        "It is associated with prior cervical trauma/instrumental delivery",
+        "It may be evaluated interconceptionally with hysterography or Hegar dilators",
+        "It presents with painless second-trimester dilatation/preterm labor"
+      ],
+      "answer": 0,
+      "explanation": "Cervical insufficiency classically causes painless SECOND-trimester pregnancy loss, not first-trimester miscarriage."
+    },
+    {
+      "id": "pre2020-gyn-004",
+      "origin": "Pre-2020 Ancient Collection (1999 Final)",
+      "tags": [
+        "Prof. Suhaila Al-Shaikh",
+        "Gestational Trophoblastic Disease"
+      ],
+      "stem": "Regarding hydatidiform mole, all of the following statements are true EXCEPT:",
+      "choices": [
+        "It shows a snowstorm appearance on ultrasound",
+        "It is primarily diagnosed by chest X-ray",
+        "It commonly presents with vaginal bleeding",
+        "A complete mole carries a 15–20% risk of persistent trophoblastic disease",
+        "It can be complicated by bilateral theca lutein ovarian cysts"
+      ],
+      "answer": 1,
+      "explanation": "Chest X-ray is used to screen for lung metastases in GTN, not as the primary diagnostic tool for molar pregnancy (ultrasound and beta-hCG are)."
+    },
+    {
+      "id": "pre2020-gyn-005",
+      "origin": "Pre-2020 Ancient Collection (1999 Final)",
+      "tags": [
+        "Dr. Hanan Al-Kadhim",
+        "Embryology & Anatomy"
+      ],
+      "stem": "Regarding the uterine artery, all of the following are true EXCEPT:",
+      "choices": [
+        "It is a branch of the anterior division of the internal iliac artery",
+        "It passes beneath (below) the ureter in the broad ligament",
+        "It supplies the uterus, cervix, and upper vagina",
+        "It anastomoses with branches of the ovarian artery",
+        "It is closely related to the ureter near the supravaginal cervix"
+      ],
+      "answer": 1,
+      "explanation": "'Water under the bridge': the ureter passes BELOW the uterine artery in the broad ligament/cardinal ligament."
+    },
+    {
+      "id": "pre2020-gyn-006",
+      "origin": "Pre-2020 Ancient Collection (1999 Final)",
+      "tags": [
+        "Prof. Dr. Bushra Al-Rubayae",
+        "Uterine Fibroids"
+      ],
+      "stem": "Regarding uterine fibroids (leiomyomas), which statement is TRUE?",
+      "choices": [
+        "They are primarily composed of fibrous tissue rather than smooth muscle",
+        "They possess a true anatomic capsule",
+        "They are associated with nulliparity",
+        "They most commonly present with amenorrhea",
+        "They should routinely be removed during cesarean section"
+      ],
+      "answer": 2,
+      "explanation": "Fibroids are smooth muscle tumors with a pseudocapsule, associated with nulliparity and heavy menstrual bleeding; routine myomectomy at CS is generally avoided."
+    },
+    {
+      "id": "pre2020-gyn-007",
+      "origin": "Pre-2020 Ancient Collection (2007-2008 Mid-Year)",
+      "tags": [
+        "Dr. Asmaa Kadhim",
+        "Puberty & Disorders"
+      ],
+      "stem": "Which of the following conditions typically presents with PRIMARY amenorrhea?",
+      "choices": [
+        "Uterus didelphys",
+        "Imperforate hymen",
+        "Mild post-pubertal anorexia nervosa",
+        "Late-onset PCOS",
+        "Asherman syndrome"
+      ],
+      "answer": 1,
+      "explanation": "Imperforate hymen causes cryptomenorrhea and primary amenorrhea with normal secondary sexual characteristics."
+    },
+    {
+      "id": "pre2020-gyn-008",
+      "origin": "Pre-2020 Ancient Collection (2007-2008 Mid-Year)",
+      "tags": [
+        "Dr. Asmaa Kadhim",
+        "DSD (Intersex)"
+      ],
+      "stem": "In Turner syndrome (45,X), which statement is TRUE?",
+      "choices": [
+        "The typical karyotype is 45,XY",
+        "Secondary amenorrhea is the usual presentation",
+        "Coarctation of the aorta may occur",
+        "The ovaries are characteristically multicystic and enlarged",
+        "Pubic hair is always completely absent"
+      ],
+      "answer": 2,
+      "explanation": "Turner syndrome (45,X) features streak gonads, primary amenorrhea, short stature, and cardiovascular anomalies such as coarctation of the aorta."
+    },
+    {
+      "id": "pre2020-gyn-009",
+      "origin": "Pre-2020 Ancient Collection (2007-2008 Mid-Year)",
+      "tags": [
+        "Dr. Asmaa Kadhim",
+        "DSD (Intersex)"
+      ],
+      "stem": "Regarding complete androgen insensitivity syndrome (CAIS), all of the following are true EXCEPT:",
+      "choices": [
+        "The karyotype is 46,XXY",
+        "Gonadectomy is considered after puberty due to malignancy risk",
+        "Breast development is present due to peripheral aromatization",
+        "The voice is typically female",
+        "Pubic and axillary hair are absent or sparse"
+      ],
+      "answer": 0,
+      "explanation": "CAIS has a 46,XY karyotype (not 46,XXY)."
+    },
+    {
+      "id": "pre2020-gyn-010",
+      "origin": "Pre-2020 Ancient Collection (2008-2009 Mid-Year)",
+      "tags": [
+        "Dr. Asmaa Kadhim",
+        "Puberty & Disorders"
+      ],
+      "stem": "What is the most common cause of delayed puberty?",
+      "choices": [
+        "Isolated gonadotropin deficiency",
+        "Craniopharyngioma",
+        "Constitutional delay of growth and puberty",
+        "Anorexia nervosa",
+        "Primary hypothyroidism"
+      ],
+      "answer": 2,
+      "explanation": "Constitutional delay is the single most common cause of delayed puberty."
+    },
+    {
+      "id": "pre2020-gyn-011",
+      "origin": "Pre-2020 Ancient Collection (2008-2009 Mid-Year)",
+      "tags": [
+        "Prof. Dr. Bushra Al-Rubayae",
+        "Genitourinary Prolapse"
+      ],
+      "stem": "Which of the following is the primary muscular and fascial support of the pelvic floor?",
+      "choices": [
+        "Pelvic diaphragm (levator ani) and endopelvic fascia",
+        "Rectus abdominis alone",
+        "Skin and subcutaneous fat",
+        "Gluteus maximus alone",
+        "Round ligament alone"
+      ],
+      "answer": 0,
+      "explanation": "The levator ani muscles (pelvic diaphragm) and endopelvic fascia provide the main structural support of the pelvic organs."
+    },
+    {
+      "id": "pre2020-gyn-012",
+      "origin": "Pre-2020 Ancient Collection (2008-2009 Mid-Year)",
+      "tags": [
+        "Prof. Suhaila Al-Shaikh",
+        "Cervical Cancer"
+      ],
+      "stem": "Which infectious agent is the necessary cause in the development of cervical cancer?",
+      "choices": [
+        "Herpes simplex virus",
+        "Chlamydia trachomatis",
+        "Treponema pallidum",
+        "Human papillomavirus (HPV)",
+        "Candida albicans"
+      ],
+      "answer": 3,
+      "explanation": "Persistent infection with high-risk HPV (e.g., types 16 and 18) causes the vast majority of cervical cancers."
+    },
+    {
+      "id": "pre2020-gyn-013",
+      "origin": "Pre-2020 Ancient Collection (2008-2009 Mid-Year)",
+      "tags": [
+        "Prof. Suhaila Al-Shaikh",
+        "Cervical Cancer"
+      ],
+      "stem": "A 30-year-old woman is diagnosed with stage IA2 squamous cell carcinoma of the cervix. Which treatment modality is standard for definitive non-fertility-sparing control?",
+      "choices": [
+        "Simple cervical conization alone",
+        "Simple extrafascial hysterectomy alone",
+        "Radical hysterectomy without pelvic lymphadenectomy",
+        "Radical hysterectomy with pelvic lymph node dissection (or radical trachelectomy)",
+        "Palliative radiotherapy alone"
+      ],
+      "answer": 3,
+      "explanation": "Stage IA2 cervical cancer carries a risk of lymph node spread and is treated with radical hysterectomy (or fertility-sparing radical trachelectomy) plus pelvic lymph node dissection."
+    },
+    {
+      "id": "pre2020-gyn-014",
+      "origin": "Pre-2020 Ancient Collection (2008-2009 Mid-Year)",
+      "tags": [
+        "Dr. Hanan Al-Kadhim",
+        "Menstrual Cycle"
+      ],
+      "stem": "Which ovarian hormones act to inhibit pituitary FSH release during the follicular phase?",
+      "choices": [
+        "Estrogen alone",
+        "Inhibin B alone",
+        "Both estrogen and inhibin B",
+        "Neither estrogen nor inhibin B",
+        "Progesterone alone"
+      ],
+      "answer": 2,
+      "explanation": "Estrogen and inhibin B (from granulosa cells) both exert negative feedback to suppress FSH secretion."
+    },
+    {
+      "id": "pre2020-gyn-015",
+      "origin": "Pre-2020 Ancient Collection (2008-2009 Final)",
+      "tags": [
+        "Dr. Nadia Al-Hilli",
+        "Infertility"
+      ],
+      "stem": "Regarding clomiphene citrate, all of the following are true EXCEPT:",
+      "choices": [
+        "It blocks estrogen receptors in the hypothalamus",
+        "It can cause hot flushes",
+        "It can thicken cervical mucus (anti-estrogenic effect)",
+        "It is not associated with multiple pregnancy",
+        "It increases pituitary gonadotropin secretion"
+      ],
+      "answer": 3,
+      "explanation": "Clomiphene citrate increases the risk of multiple pregnancy (~8–10%), requiring ultrasound monitoring."
+    },
+    {
+      "id": "pre2020-gyn-016",
+      "origin": "Pre-2020 Ancient Collection (2008-2009 Final)",
+      "tags": [
+        "Dr. Nadia Al-Hilli",
+        "Infertility"
+      ],
+      "stem": "Tubal patency may be properly demonstrated by all of the following EXCEPT:",
+      "choices": [
+        "Hysterosalpingography (HSG)",
+        "Laparoscopy and methylene blue dye",
+        "Hysterocontrast sonography (HyCoSy)",
+        "Plain abdominal X-ray without contrast",
+        "Saline/contrast tubal assessment"
+      ],
+      "answer": 3,
+      "explanation": "Plain abdominal X-ray cannot assess fallopian tube patency."
+    },
+    {
+      "id": "pre2020-gyn-017",
+      "origin": "Pre-2020 Ancient Collection (2008-2009 Final)",
+      "tags": [
+        "Dr. Nadia Al-Hilli",
+        "Malignant Ovarian Tumours"
+      ],
+      "stem": "Which of the following is classified as an EPITHELIAL tumor of the ovary?",
+      "choices": [
+        "Gonadoblastoma",
+        "Endometrioid tumor",
+        "Granulosa cell tumor",
+        "Dysgerminoma",
+        "Yolk sac tumor"
+      ],
+      "answer": 1,
+      "explanation": "Endometrioid tumors are epithelial ovarian neoplasms; granulosa cell is sex cord-stromal and dysgerminoma/yolk sac are germ cell."
+    },
+    {
+      "id": "pre2020-gyn-018",
+      "origin": "Pre-2020 Ancient Collection (2008-2009 Final)",
+      "tags": [
+        "Dr. Nadia Al-Hilli",
+        "PMOS (PCOS)"
+      ],
+      "stem": "In polycystic ovary syndrome (PMOS/PCOS), all of the following are true EXCEPT:",
+      "choices": [
+        "Obesity and central fat excess are common",
+        "There is increased risk of endometrial hyperplasia/cancer",
+        "Hyperandrogenism causes hirsutism and acne",
+        "Serum LH is characteristically low",
+        "Insulin resistance is frequently present"
+      ],
+      "answer": 3,
+      "explanation": "LH is characteristically normal-to-elevated (not low) with an increased LH:FSH ratio in many patients."
+    },
+    {
+      "id": "pre2020-gyn-019",
+      "origin": "Pre-2020 Ancient Collection (2008-2009 Final)",
+      "tags": [
+        "Dr. Banan Natiq",
+        "Vulval Lesions & Cancer"
+      ],
+      "stem": "All of the following commonly cause pruritus vulvae EXCEPT:",
+      "choices": [
+        "Lichen sclerosus",
+        "Threadworms (pinworms)",
+        "Painless primary syphilitic chancre",
+        "Diabetes mellitus / candidiasis",
+        "Contact dermatitis / eczema"
+      ],
+      "answer": 2,
+      "explanation": "A primary syphilitic chancre is classically a painless, indurated ulcer rather than a pruritic dermatosis."
+    },
+    {
+      "id": "pre2020-gyn-020",
+      "origin": "Pre-2020 Ancient Collection (2008-2009 Final)",
+      "tags": [
+        "Dr. Hanan Al-Kadhim",
+        "Menopause & HRT"
+      ],
+      "stem": "Regarding hormone replacement therapy (HRT), all of the following are true EXCEPT:",
+      "choices": [
+        "It can be administered via the transdermal route",
+        "Women with an intact uterus require progestogen to protect the endometrium",
+        "It does not require baseline history/assessment before prescription",
+        "Active current VTE is an absolute contraindication",
+        "Transdermal estrogen carries a lower VTE risk than oral"
+      ],
+      "answer": 2,
+      "explanation": "Clinical history, BP, and contraindication screening are essential prior to prescribing HRT."
+    },
+    {
+      "id": "pre2020-gyn-021",
+      "origin": "Pre-2020 Ancient Collection (2008-2009 Final)",
+      "tags": [
+        "Dr. Banan Natiq",
+        "Vulval Lesions & Cancer"
+      ],
+      "stem": "Regarding carcinoma of the vulva, which statement is TRUE?",
+      "choices": [
+        "The most common histologic type is adenocarcinoma",
+        "Primary lymphatic spread is directly to para-aortic nodes first",
+        "Ulceration never occurs until distant metastases appear",
+        "It can present with chronic pruritus vulvae, a mass, or ulcer",
+        "It is strictly limited to women under age 30"
+      ],
+      "answer": 3,
+      "explanation": "Most vulval cancers are squamous cell carcinomas spreading first to inguinofemoral nodes and presenting with pruritus, lump, or ulcer."
+    },
+    {
+      "id": "pre2020-gyn-022",
+      "origin": "Pre-2020 Ancient Collection (2009-2010 Final)",
+      "tags": [
+        "Dr. Nadia Al-Hilli",
+        "Malignant Ovarian Tumours"
+      ],
+      "stem": "Serum alpha-fetoprotein (AFP) is a clinically useful tumor marker for which ovarian neoplasm?",
+      "choices": [
+        "Brenner tumor",
+        "Mucinous cystadenocarcinoma",
+        "Endodermal sinus (yolk sac) tumor",
+        "Granulosa cell tumor",
+        "Arrhenoblastoma (Sertoli–Leydig tumor)"
+      ],
+      "answer": 2,
+      "explanation": "Endodermal sinus (yolk sac) tumors classically secrete alpha-fetoprotein (AFP)."
+    },
+    {
+      "id": "pre2020-gyn-023",
+      "origin": "Pre-2020 Ancient Collection (2009-2010 Final)",
+      "tags": [
+        "Prof. Suhaila Al-Shaikh",
+        "Cervical Benign & Premalignant (CIN)"
+      ],
+      "stem": "Which HPV genotypes are oncogenic (high-risk) and linked with invasive cervical cancer?",
+      "choices": [
+        "HPV 6 and 11 only",
+        "HPV 16, 18, and 31",
+        "HPV 1 and 2",
+        "HPV 8 only",
+        "None of the HPV genotypes"
+      ],
+      "answer": 1,
+      "explanation": "High-risk oncogenic genotypes include HPV 16, 18, 31, 33, and 45."
+    },
+    {
+      "id": "pre2020-gyn-024",
+      "origin": "Pre-2020 Ancient Collection (2010-2011 Mid-Year)",
+      "tags": [
+        "Dr. Hanan Al-Kadhim",
+        "Menstrual Cycle"
+      ],
+      "stem": "All of the following are normal clinical features of the menstrual cycle EXCEPT:",
+      "choices": [
+        "Cycle length ranges from 21–35 days",
+        "Duration of flow is 2–8 days",
+        "Average blood loss is ~35–55 mL (<80 mL)",
+        "The luteal phase is typically fixed at ~14 days",
+        "All cycles immediately after menarche are strictly ovulatory"
+      ],
+      "answer": 4,
+      "explanation": "Early post-menarchal cycles are frequently anovulatory and irregular."
+    },
+    {
+      "id": "pre2020-gyn-025",
+      "origin": "Pre-2020 Ancient Collection (2010-2011 Mid-Year)",
+      "tags": [
+        "Prof. Suhaila Al-Shaikh",
+        "Gestational Trophoblastic Disease"
+      ],
+      "stem": "Complications of hydatidiform mole include all of the following EXCEPT:",
+      "choices": [
+        "Hyperemesis gravidarum",
+        "Persistent trophoblastic disease / malignant change",
+        "Hemorrhage",
+        "Diabetes insipidus",
+        "Theca lutein ovarian cysts"
+      ],
+      "answer": 3,
+      "explanation": "Hydatidiform mole causes hyperemesis, bleeding, theca lutein cysts, and GTN/malignancy—not diabetes insipidus."
+    },
+    {
+      "id": "pre2020-gyn-026",
+      "origin": "Pre-2020 Ancient Collection (2012 Mid-Year)",
+      "tags": [
+        "Prof. Dr. Bushra Al-Rubayae",
+        "Uterine Fibroids"
+      ],
+      "stem": "Acute pain originating from a uterine fibroid is classically associated with:",
+      "choices": [
+        "Uncomplicated small subserosal fibroid",
+        "Red degeneration or torsion of a pedunculated fibroid",
+        "Purely asymptomatic intramural fibroid",
+        "Endometrial atrophy",
+        "Simple cervical ectropion"
+      ],
+      "answer": 1,
+      "explanation": "Red degeneration (especially in pregnancy) and torsion of a pedunculated fibroid cause acute pain."
+    },
+    {
+      "id": "pre2020-gyn-027",
+      "origin": "Pre-2020 Ancient Collection (2012 Mid-Year)",
+      "tags": [
+        "Prof. Dr. Suha Witwit",
+        "Hyperprolactinemia"
+      ],
+      "stem": "All of the following drugs can cause hyperprolactinemia EXCEPT:",
+      "choices": [
+        "Metoclopramide",
+        "Chlorpromazine (phenothiazine)",
+        "Methyldopa",
+        "Cabergoline",
+        "Cimetidine"
+      ],
+      "answer": 3,
+      "explanation": "Cabergoline is a dopamine agonist used to LOWER prolactin."
+    },
+    {
+      "id": "pre2020-gyn-028",
+      "origin": "Pre-2020 Ancient Collection (2013-2014 Final)",
+      "tags": [
+        "Prof. Dr. Bushra Al-Rubayae",
+        "Uterine Fibroids"
+      ],
+      "stem": "Regarding submucosal uterine fibroids, all of the following are true EXCEPT:",
+      "choices": [
+        "They can impair fertility",
+        "Menstrual abnormalities (HMB) are the commonest presentation",
+        "The best way to treat them is via abdominal myomectomy (hysteroscopic resection is preferred)",
+        "They may cause miscarriage or preterm labor",
+        "They project into the endometrial cavity"
+      ],
+      "answer": 2,
+      "explanation": "Submucosal intracavitary fibroids are preferably resected hysteroscopically (TCRF), not routinely by open abdominal myomectomy."
+    },
+    {
+      "id": "pre2020-gyn-029",
+      "origin": "Pre-2020 Ancient Collection (2013-2014 Final)",
+      "tags": [
+        "Dr. Hanan Al-Kadhim",
+        "STI & PID"
+      ],
+      "stem": "What is the most common vaginal problem seen in gynecologic practice?",
+      "choices": [
+        "Vaginal intraepithelial neoplasia (VaIN)",
+        "Genital herpes",
+        "HPV infection",
+        "Vaginitis",
+        "Primary vaginal cancer"
+      ],
+      "answer": 3,
+      "explanation": "Infectious vaginitis (BV, candidiasis, trichomoniasis) is the most common vaginal complaint."
+    },
+    {
+      "id": "pre2020-gyn-030",
+      "origin": "Pre-2020 Ancient Collection (2013-2014 Final)",
+      "tags": [
+        "Prof. Suhaila Al-Shaikh",
+        "Cervical Cancer"
+      ],
+      "stem": "A 49-year-old woman presents with heavy postcoital bleeding (as heavy as menses). What is the most important cause to exclude?",
+      "choices": [
+        "Cervical ectropion",
+        "Cervical polyp",
+        "Cervical carcinoma",
+        "Nabothian cyst",
+        "Simple candidiasis"
+      ],
+      "answer": 2,
+      "explanation": "Heavy postcoital bleeding in a 49-year-old woman mandates excluding cervical carcinoma."
+    },
+    {
+      "id": "pre2020-gyn-031",
+      "origin": "Pre-2020 Ancient Collection (2013-2014 Final)",
+      "tags": [
+        "Dr. Hanan Al-Kadhim",
+        "STI & PID"
+      ],
+      "stem": "Which regimen is effective for treating trichomoniasis?",
+      "choices": [
+        "Ampicillin 500 mg twice daily for 7 days",
+        "Azithromycin 1 g single oral dose",
+        "Clotrimazole vaginal tablet 200 mg daily for 7 days",
+        "Fluconazole 150 mg single oral dose",
+        "Metronidazole 2 g single oral dose for patient and partner"
+      ],
+      "answer": 4,
+      "explanation": "Trichomonas vaginalis is treated with metronidazole, including partner treatment."
+    },
+    {
+      "id": "pre2020-gyn-032",
+      "origin": "Pre-2020 Ancient Collection (2013-2014 Final)",
+      "tags": [
+        "Dr. Nadia Al-Hilli",
+        "Infertility"
+      ],
+      "stem": "Regarding hysterosalpingography (HSG), which statement is TRUE?",
+      "choices": [
+        "It is a radiograph of the uterus and fallopian tubes",
+        "It involves injecting contrast dye through the cervix",
+        "It assesses tubal patency and uterine cavity shape",
+        "It can detect filling defects such as polyps, myomas, or anomalies",
+        "All of these statements are true"
+      ],
+      "answer": 4,
+      "explanation": "HSG is a contrast radiograph evaluating both uterine cavity contour and fallopian tube patency."
+    },
+    {
+      "id": "pre2020-gyn-033",
+      "origin": "Pre-2020 Ancient Collection (2013-2014 Final)",
+      "tags": [
+        "Dr. Ban Amer Mousa",
+        "Ectopic Pregnancy"
+      ],
+      "stem": "What is the major risk factor for ectopic pregnancy?",
+      "choices": [
+        "Intrauterine contraceptive device",
+        "Previous pelvic inflammatory disease (PID)",
+        "Cigarette smoking",
+        "Medical abortion",
+        "Salpingitis isthmica nodosa"
+      ],
+      "answer": 1,
+      "explanation": "Prior PID (most commonly Chlamydia trachomatis) damages tubal cilia/mucosa and is a major risk factor for ectopic pregnancy."
+    },
+    {
+      "id": "pre2020-gyn-034",
+      "origin": "Pre-2020 Ancient Collection (2013-2014 Final)",
+      "tags": [
+        "Dr. Asmaa Kadhim",
+        "Puberty & Disorders"
+      ],
+      "stem": "The mean age of menarche occurs at approximately:",
+      "choices": [
+        "9–10 years",
+        "10–11 years",
+        "12–13 years",
+        "13–15 years",
+        "15–16 years"
+      ],
+      "answer": 2,
+      "explanation": "Mean age at menarche is typically around 12–13 years."
+    },
+    {
+      "id": "pre2020-gyn-035",
+      "origin": "Pre-2020 Ancient Collection (2013-2014 Final)",
+      "tags": [
+        "Dr. Ban Amer Mousa",
+        "Miscarriage"
+      ],
+      "stem": "Recurrent pregnancy loss is classically defined as how many consecutive spontaneous miscarriages?",
+      "choices": [
+        "6",
+        "5",
+        "4",
+        "3",
+        "1"
+      ],
+      "answer": 3,
+      "explanation": "Per RCOG/lecture definition, recurrent miscarriage is 3 or more consecutive pregnancy losses."
+    },
+    {
+      "id": "pre2020-gyn-036",
+      "origin": "Pre-2020 Ancient Collection (2013-2014 Final)",
+      "tags": [
+        "Dr. Nadia Al-Hilli",
+        "ART"
+      ],
+      "stem": "Regarding ovarian hyperstimulation syndrome (OHSS), all of the following are true EXCEPT:",
+      "choices": [
+        "It can follow ovulation induction/IVF stimulation drugs",
+        "Severe/critical cases may require ICU care",
+        "The ovaries are very small with a single unilateral cyst",
+        "It is diagnosed clinically and by ultrasound",
+        "Women with PCOS/PMOS are at increased risk"
+      ],
+      "answer": 2,
+      "explanation": "OHSS is characterized by markedly ENLARGED bilateral multicystic ovaries and third-space fluid shifts (ascites)."
+    },
+    {
+      "id": "pre2020-gyn-037",
+      "origin": "Pre-2020 Ancient Collection (2013-2014 Final)",
+      "tags": [
+        "Dr. Nadia Al-Hilli",
+        "Infertility"
+      ],
+      "stem": "All of the following are recognized contributors to infertility EXCEPT:",
+      "choices": [
+        "Prior pelvic/abdominal surgery causing adhesions",
+        "Smoking",
+        "High BMI / obesity",
+        "PCOS / PMOS",
+        "Small asymptomatic subserosal uterine fibroid"
+      ],
+      "answer": 4,
+      "explanation": "Subserosal fibroids project outward and rarely interfere with implantation or fertility compared with submucosal/large intramural fibroids."
+    },
+    {
+      "id": "pre2020-gyn-038",
+      "origin": "Pre-2020 Ancient Collection (2013-2014 Final)",
+      "tags": [
+        "Dr. Milal Al-Jeborry",
+        "Abnormal Uterine Bleeding (AUB)"
+      ],
+      "stem": "Severe menorrhagia occurring right from menarche/puberty raises suspicion for:",
+      "choices": [
+        "Folic acid deficiency anemia",
+        "von Willebrand disease (coagulopathy)",
+        "Congenital adrenal hyperplasia",
+        "Androgen insensitivity syndrome",
+        "Nelson syndrome"
+      ],
+      "answer": 1,
+      "explanation": "Heavy menstrual bleeding since menarche is a classic clue for an underlying bleeding disorder such as von Willebrand disease."
+    },
+    {
+      "id": "pre2020-gyn-039",
+      "origin": "Pre-2020 Ancient Collection (2013-2014 Final)",
+      "tags": [
+        "Dr. Nadia Al-Hilli",
+        "Malignant Ovarian Tumours"
+      ],
+      "stem": "Which of the following is NOT an epithelial ovarian neoplasm?",
+      "choices": [
+        "Serous tumor",
+        "Mucinous tumor",
+        "Endometrioid tumor",
+        "Endodermal sinus (yolk sac) tumor",
+        "Brenner tumor"
+      ],
+      "answer": 3,
+      "explanation": "Endodermal sinus (yolk sac) tumor is a germ cell tumor, not an epithelial ovarian tumor."
+    },
+    {
+      "id": "pre2020-gyn-040",
+      "origin": "Pre-2020 Ancient Collection (2013-2014 Final)",
+      "tags": [
+        "Dr. Ban Amer Mousa",
+        "Miscarriage"
+      ],
+      "stem": "Following a complete miscarriage at 6 weeks gestation, which statement is TRUE?",
+      "choices": [
+        "Normal menstrual cycles will not resume",
+        "An Rh-negative woman without intervention is unlikely to sensitize at 6 weeks",
+        "Recurrence risk after a single miscarriage is ~25%",
+        "Routine D&C is mandatory to confirm complete miscarriage",
+        "Full thrombophilia screening is indicated after one loss"
+      ],
+      "answer": 1,
+      "explanation": "Uncomplicated spontaneous miscarriage at 6 weeks carries minimal fetomaternal hemorrhage risk; menses typically return within 4–6 weeks."
+    },
+    {
+      "id": "pre2020-gyn-041",
+      "origin": "Pre-2020 Ancient Collection (2013-2014 Final)",
+      "tags": [
+        "Dr. Hanan Al-Kadhim",
+        "STI & PID"
+      ],
+      "stem": "Regarding Candida albicans vulvovaginitis, which statement is TRUE?",
+      "choices": [
+        "It is rarely asymptomatic",
+        "Topical antifungals are always superior to oral",
+        "Microscopy demonstrates spores and pseudohyphae",
+        "It causes cervical dysplasia",
+        "It causes premature ovarian failure"
+      ],
+      "answer": 2,
+      "explanation": "Wet mount/KOH microscopy of Candida reveals budding yeast spores and pseudohyphae."
+    },
+    {
+      "id": "pre2020-gyn-042",
+      "origin": "Pre-2020 Ancient Collection (2013-2014 Final)",
+      "tags": [
+        "Dr. Hanan Al-Kadhim",
+        "STI & PID"
+      ],
+      "stem": "Regarding bacterial vaginosis (BV), which statement is TRUE?",
+      "choices": [
+        "Clue cells on microscopy support the diagnosis",
+        "It is a classic sexually transmitted infection requiring partner treatment",
+        "It characteristically causes frothy yellow discharge",
+        "It decreases vaginal pH below 4.0",
+        "It has no association with preterm birth"
+      ],
+      "answer": 0,
+      "explanation": "Amsel criteria include homogeneous discharge, high pH (>4.5), positive whiff test, and clue cells on microscopy."
+    },
+    {
+      "id": "pre2020-gyn-043",
+      "origin": "Pre-2020 Ancient Collection (2013-2014 Final)",
+      "tags": [
+        "Dr. Banan Natiq",
+        "Vulval Lesions & Cancer"
+      ],
+      "stem": "What is the investigation of choice in a 75-year-old woman with persistent vulval irritation and an ulcerated vulval lesion?",
+      "choices": [
+        "CT scan",
+        "MRI scan",
+        "Hysteroscopy",
+        "Pelvic ultrasound",
+        "Vulval biopsy"
+      ],
+      "answer": 4,
+      "explanation": "Any persistent ulcerated, pigmented, or indurated vulval lesion requires biopsy to exclude VIN or invasive vulval carcinoma."
+    },
+    {
+      "id": "pre2020-gyn-044",
+      "origin": "Pre-2020 Ancient Collection (2013-2014 Final)",
+      "tags": [
+        "Prof. Dr. Bushra Al-Rubayae",
+        "Endometrial Hyperplasia & Cancer"
+      ],
+      "stem": "Which statement regarding endometrial cancer is TRUE?",
+      "choices": [
+        "Chemotherapy is the primary curative treatment for stage I disease",
+        "Population screening programs have drastically reduced endometrial cancer incidence",
+        "Estrogen-secreting tumors (e.g., granulosa cell) are a recognized risk factor",
+        "The most common histologic type is squamous cell carcinoma",
+        "Early age at marriage is a major risk factor"
+      ],
+      "answer": 2,
+      "explanation": "Unopposed estrogen from estrogen-secreting tumors (granulosa cell tumor), obesity, PCOS, or tamoxifen increases endometrial cancer risk."
+    },
+    {
+      "id": "pre2020-gyn-045",
+      "origin": "Pre-2020 Ancient Collection (gyn-5thstage)",
+      "tags": [
+        "Prof. Dr. Bushra Al-Rubayae",
+        "Endometrial Hyperplasia & Cancer"
+      ],
+      "stem": "For recurrent uterine bleeding in a 66-year-old woman, which investigation is the most accurate way to establish the diagnosis?",
+      "choices": [
+        "Hysteroscopically directed endometrial biopsy",
+        "Hormonal assay",
+        "Pap smear alone",
+        "Saline sonohysterography alone",
+        "Hysterosalpingogram"
+      ],
+      "answer": 0,
+      "explanation": "Hysteroscopy with directed biopsy allows direct visualization and targeted histologic sampling."
+    },
+    {
+      "id": "pre2020-gyn-046",
+      "origin": "Pre-2020 Ancient Collection (gyn-5thstage)",
+      "tags": [
+        "Dr. Nadia Al-Hilli",
+        "Malignant Ovarian Tumours"
+      ],
+      "stem": "Regarding chemotherapy for epithelial ovarian carcinoma, which statement is TRUE?",
+      "choices": [
+        "It prolongs clinical remission and overall survival",
+        "Surgery is never needed if bulky tumors respond to chemotherapy",
+        "Either carboplatin or paclitaxel is routinely used as single-agent standard in advanced disease",
+        "It is mandatory for all stage IA low-grade disease",
+        "It reliably cures stage IV disease as monotherapy"
+      ],
+      "answer": 0,
+      "explanation": "Platinum/taxane combination chemotherapy prolongs remission and survival following staging/cytoreductive surgery."
+    },
+    {
+      "id": "pre2020-gyn-047",
+      "origin": "Pre-2020 Ancient Collection (gyn-5thstage)",
+      "tags": [
+        "Prof. Dr. Bushra Al-Rubayae",
+        "Genitourinary Prolapse"
+      ],
+      "stem": "Regarding genitourinary fistulas, all of the following are true EXCEPT:",
+      "choices": [
+        "They must always be treated surgically regardless of size",
+        "Vesicovaginal fistula is the most common type",
+        "They present with continuous involuntary urine loss",
+        "A three-swab (methylene blue) test helps localize the fistula",
+        "Pelvic radiation is a recognized cause"
+      ],
+      "answer": 0,
+      "explanation": "Very small early fistulas may occasionally heal with prolonged conservative catheter drainage before considering surgery."
+    },
+    {
+      "id": "pre2020-gyn-048",
+      "origin": "Pre-2020 Ancient Collection (gyn-5thstage)",
+      "tags": [
+        "Prof. Suhaila Al-Shaikh",
+        "Cervical Benign & Premalignant (CIN)"
+      ],
+      "stem": "A 25-year-old woman presents with a single attack of slight postcoital bleeding. What is the most appropriate FIRST step?",
+      "choices": [
+        "Speculum examination",
+        "Immediate cone biopsy",
+        "Empirical antibiotics without exam",
+        "Pelvic MRI",
+        "Diagnostic laparoscopy"
+      ],
+      "answer": 0,
+      "explanation": "Visualizing the cervix via speculum examination is the essential first clinical step for postcoital bleeding."
+    },
+    {
+      "id": "pre2020-gyn-049",
+      "origin": "Pre-2020 Ancient Collection (gyn-5thstage)",
+      "tags": [
+        "Dr. Banan Natiq",
+        "Vulval Lesions & Cancer"
+      ],
+      "stem": "All of the following are indications for vulval biopsy EXCEPT:",
+      "choices": [
+        "Acute self-limited herpetic vesicular lesions",
+        "Suspected lichen sclerosus / atypical dermatosis",
+        "Persistent non-healing ulcer",
+        "Raised or indurated lesion",
+        "Pigmented suspicious lesion"
+      ],
+      "answer": 0,
+      "explanation": "Biopsy is reserved for pigmented, raised/indurated, or persistent ulcerated lesions—not classic acute HSV vesicles."
+    },
+    {
+      "id": "pre2020-gyn-050",
+      "origin": "Pre-2020 Ancient Collection (gyn-5thstage)",
+      "tags": [
+        "Dr. Milal Al-Jeborry",
+        "Contraception & Sterilization"
+      ],
+      "stem": "A 35-year-old para 2 woman with long-standing type 1 diabetes complicated by retinopathy and early nephropathy desires effective contraception without permanent sterilization. Best option?",
+      "choices": [
+        "Mandatory sterilization",
+        "DMPA injectable",
+        "Levonorgestrel-releasing intrauterine system (LNG-IUS)",
+        "Unprotected barrier method",
+        "Combined oral contraceptive pill (COCP)"
+      ],
+      "answer": 2,
+      "explanation": "Vascular diabetic complications make COCPs UKMEC 4; the LNG-IUS (or Cu-IUD) offers top-tier reversible contraception without estrogenic vascular risk."
+    },
+    {
+      "id": "pre2020-gyn-051",
+      "origin": "Pre-2020 Ancient Collection (gyn-5thstage)",
+      "tags": [
+        "Dr. Hanan Al-Kadhim",
+        "Pelvic Endoscopy"
+      ],
+      "stem": "All of the following are indications for diagnostic hysteroscopy EXCEPT:",
+      "choices": [
+        "Uncomplicated physiological amenorrhea",
+        "Postcoital bleeding with normal smear",
+        "Postmenopausal bleeding with thickened endometrium",
+        "Persistent heavy menstrual bleeding",
+        "Suspected congenital uterine anomaly"
+      ],
+      "answer": 0,
+      "explanation": "Hysteroscopy evaluates intrauterine pathology and abnormal bleeding, not uncomplicated amenorrhea without suspected synechiae."
+    },
+    {
+      "id": "pre2020-gyn-052",
+      "origin": "Pre-2020 Ancient Collection (gyn-5thstage)",
+      "tags": [
+        "Dr. Banan Natiq",
+        "Hysterectomy"
+      ],
+      "stem": "What is the most common benign indication for hysterectomy overall?",
+      "choices": [
+        "Uterine leiomyomas (fibroids)",
+        "Adenomyosis",
+        "Uterine prolapse",
+        "Bleeding of endometrial origin",
+        "Endometrial carcinoma"
+      ],
+      "answer": 0,
+      "explanation": "Uterine fibroids (leiomyomas) are the leading indication for hysterectomy."
+    },
+    {
+      "id": "pre2020-gyn-053",
+      "origin": "Pre-2020 Ancient Collection (gyn-5thstage)",
+      "tags": [
+        "Dr. Milal Al-Jeborry",
+        "Endometriosis & Adenomyosis"
+      ],
+      "stem": "A woman with adenomyosis presents with menorrhagia. Which other clinical feature is most classically associated?",
+      "choices": [
+        "Age 20–30 years",
+        "Nulliparity",
+        "Progressive secondary dysmenorrhea",
+        "Purely acute painless bleeding",
+        "Delayed menarche"
+      ],
+      "answer": 2,
+      "explanation": "Adenomyosis classically affects multiparous women in their late 30s–40s with heavy bleeding and progressive secondary dysmenorrhea."
+    },
+    {
+      "id": "pre2020-gyn-054",
+      "origin": "Pre-2020 Ancient Collection (gyn-5thstage)",
+      "tags": [
+        "Dr. Banan Natiq",
+        "Vulval Lesions & Cancer"
+      ],
+      "stem": "Regarding vulval lichen sclerosus, which statement is TRUE?",
+      "choices": [
+        "It is an autoimmune inflammatory dermatosis treated with potent topical steroids",
+        "It occurs mainly in lactating women",
+        "It progresses to malignancy in 50% of cases",
+        "Systemic chemotherapy is the most effective treatment",
+        "It never affects anogenital skin"
+      ],
+      "answer": 0,
+      "explanation": "Lichen sclerosus is an inflammatory dermatosis of anogenital skin carrying ~3–5% malignancy risk and managed with potent topical corticosteroids."
+    },
+    {
+      "id": "pre2020-gyn-055",
+      "origin": "Pre-2020 Ancient Collection (gyn-5thstage)",
+      "tags": [
+        "Prof. Dr. Bushra Al-Rubayae",
+        "Genitourinary Prolapse"
+      ],
+      "stem": "All of the following are recognized predisposing factors for genital prolapse EXCEPT:",
+      "choices": [
+        "Nulliparity",
+        "Menopause",
+        "Forceps / operative vaginal delivery",
+        "Chronic constipation",
+        "Multiparity"
+      ],
+      "answer": 0,
+      "explanation": "Multiparity and operative vaginal birth weaken pelvic support; nulliparity is not a risk factor."
+    }
+  ]
+}
