@@ -1,0 +1,1096 @@
+{
+  "id": "bucom-2020-gynecology-quizzes",
+  "subject": "gynecology",
+  "subtopic": "Quizzes (2020)",
+  "title": "BUCOM 2020 Gynecology Quizzes",
+  "description": "Deduplicated Gynecology MCQs and converted True/False tables from BUCOM 2020 quiz PDFs (excluding non-gynecology Pediatrics/Mastitis/Hematuria/Immunization slides), with Professor + Lecture tags.",
+  "tags": [
+    "BUCOM 2020",
+    "Gynecology",
+    "Quizzes"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-26T00:00:00Z",
+  "questions": [
+    {
+      "id": "bucom-2020-gyn-q-001",
+      "origin": "BUCOM 2020 Quizzes",
+      "tags": [
+        "Dr. Nadia Al-Hilli",
+        "Benign Ovarian Tumours"
+      ],
+      "stem": "When evaluating a patient with an ovarian mass, clinical concern for malignancy or complication is raised in the presence of all of the following EXCEPT:",
+      "choices": [
+        "Solid internal components",
+        "Masses occurring in women of reproductive age",
+        "Complex internal architecture",
+        "Associated pelvic pain",
+        "Large cyst size"
+      ],
+      "answer": 1,
+      "explanation": "Ovarian masses in reproductive-age women are frequently benign/functional, whereas solid components, complex architecture, pain, large size, and pre-/post-pubertal age raise greater concern."
+    },
+    {
+      "id": "bucom-2020-gyn-q-002",
+      "origin": "BUCOM 2020 Quizzes",
+      "tags": [
+        "Dr. Banan Natiq",
+        "Vulval Lesions & Cancer"
+      ],
+      "stem": "Regarding a 74-year-old woman diagnosed with vulval cancer, all of the following statements are true EXCEPT:",
+      "choices": [
+        "HPV infection is a recognized risk factor for a subset of cases",
+        "Primary lymphatic spread is to the inguinofemoral lymph nodes",
+        "Most vulval cancers present with postmenopausal bleeding",
+        "Regional lymph node involvement corresponds to stage III or higher",
+        "Wide local excision is typically sufficient for early lesions 1–10 mm in depth (not 10–20 mm)"
+      ],
+      "answer": 2,
+      "explanation": "Vulval cancer most commonly presents with vulval pruritus, soreness, mass, or ulceration—not postmenopausal bleeding (which is classic for endometrial pathology)."
+    },
+    {
+      "id": "bucom-2020-gyn-q-003",
+      "origin": "BUCOM 2020 Quizzes",
+      "tags": [
+        "Prof. Dr. Bushra Al-Rubayae",
+        "Endometrial Hyperplasia & Cancer"
+      ],
+      "stem": "A 61-year-old woman has an endometrial carcinoma lesion (~1 cm) confined to the endometrium. What is the most recommended primary treatment?",
+      "choices": [
+        "Total hysterectomy and bilateral salpingo-oophorectomy with adjuvant chemotherapy",
+        "Primary radiotherapy alone",
+        "Cytotoxic chemotherapy alone",
+        "Hormonal progestin therapy alone",
+        "Total hysterectomy and bilateral salpingo-oophorectomy"
+      ],
+      "answer": 4,
+      "explanation": "Early-stage endometrial cancer confined to the uterus (low-risk stage I) is primarily treated with hysterectomy and bilateral salpingo-oophorectomy."
+    },
+    {
+      "id": "bucom-2020-gyn-q-004",
+      "origin": "BUCOM 2020 Quizzes",
+      "tags": [
+        "Prof. Suhaila Al-Shaikh",
+        "Cervical Benign & Premalignant (CIN)"
+      ],
+      "stem": "A 29-year-old woman has a cervical smear showing mild cytological abnormalities (low-grade change). What is the most appropriate next step?",
+      "choices": [
+        "Repeat Pap smear after 4 weeks",
+        "Refer directly for colposcopy",
+        "Administer bivalent HPV vaccine as treatment",
+        "Perform high-risk HPV testing / triage per protocol",
+        "Reassure and discharge to 5-year routine recall"
+      ],
+      "answer": 3,
+      "explanation": "Modern screening pathways use high-risk HPV testing/triage (and colposcopy referral when hrHPV is positive or abnormalities persist/are high-grade) rather than a 4-week repeat smear."
+    },
+    {
+      "id": "bucom-2020-gyn-q-005",
+      "origin": "BUCOM 2020 Quizzes",
+      "tags": [
+        "Dr. Hanan Al-Kadhim",
+        "Pelvic Endoscopy"
+      ],
+      "stem": "All of the following are contraindications or major precautions for diagnostic/operative laparoscopy EXCEPT:",
+      "choices": [
+        "Mechanical or paralytic bowel obstruction",
+        "Small subserosal uterine fibroid",
+        "Major intraperitoneal hemorrhage / shock",
+        "Massive obesity",
+        "Advanced pregnancy"
+      ],
+      "answer": 1,
+      "explanation": "A subserosal fibroid is not a contraindication to laparoscopy; bowel obstruction, shock, severe cardiorespiratory disease, and large/advanced-pregnancy limitations are key precautions/contraindications."
+    },
+    {
+      "id": "bucom-2020-gyn-q-006",
+      "origin": "BUCOM 2020 Quizzes",
+      "tags": [
+        "Prof. Suhaila Al-Shaikh",
+        "Cervical Benign & Premalignant (CIN)"
+      ],
+      "stem": "A 29-year-old woman undergoes treatment for high-grade CIN and returns for her test of cure. What does this consist of?",
+      "choices": [
+        "Colposcopic reassessment 3 months after primary treatment",
+        "High-risk HPV and Pap smear tests at 3 months post-treatment",
+        "Colposcopic reassessment 6 months after primary treatment",
+        "Pap smear alone at 6 months post-treatment",
+        "High-risk HPV testing and cytology at 6 months post-treatment"
+      ],
+      "answer": 4,
+      "explanation": "Test of cure after CIN treatment is performed at 6 months using high-risk HPV testing and cervical cytology."
+    },
+    {
+      "id": "bucom-2020-gyn-q-007",
+      "origin": "BUCOM 2020 Quizzes",
+      "tags": [
+        "Prof. Dr. Bushra Al-Rubayae",
+        "Endometrial Hyperplasia & Cancer"
+      ],
+      "stem": "In postmenopausal women evaluated by transvaginal ultrasound (TVUS) for endometrial cancer risk, which endometrial thickness cutoff is standardly used?",
+      "choices": [
+        "Less than 4 mm",
+        "Less than 2 cm",
+        "Less than 5 cm",
+        "Less than 4 cm",
+        "Less than 5 mm"
+      ],
+      "answer": 0,
+      "explanation": "An endometrial thickness <= 4 mm on TVUS has a high negative predictive value for endometrial cancer in postmenopausal bleeding."
+    },
+    {
+      "id": "bucom-2020-gyn-q-008",
+      "origin": "BUCOM 2020 Quizzes",
+      "tags": [
+        "Dr. Hanan Al-Kadhim",
+        "STI & PID"
+      ],
+      "stem": "Which of the following is a recognized cause of genital/vaginal ulceration?",
+      "choices": [
+        "Secondary syphilis (mucous patches/condyloma lata)",
+        "Herpes simplex virus infection",
+        "Uncomplicated Chlamydia trachomatis",
+        "Uncomplicated Neisseria gonorrhoeae",
+        "Lichen sclerosus (primarily skin/vulvar)"
+      ],
+      "answer": 1,
+      "explanation": "Herpes simplex virus (HSV-1/HSV-2) is one of the most common causes of acute painful genital/vaginal ulcers."
+    },
+    {
+      "id": "bucom-2020-gyn-q-009",
+      "origin": "BUCOM 2020 Quizzes",
+      "tags": [
+        "Dr. Banan Natiq",
+        "Vulval Lesions & Cancer"
+      ],
+      "stem": "Regarding vulvodynia, which of the following statements is most accurate?",
+      "choices": [
+        "Simple vulvectomy is the treatment of choice in young patients",
+        "It usually presents as a discrete punched-out ulcer",
+        "Management includes multidisciplinary support, sexual counseling, and neuromodulators/antidepressants",
+        "It is always associated with an obvious active vulval infection",
+        "It is never classified as primary or secondary"
+      ],
+      "answer": 2,
+      "explanation": "Vulvodynia is chronic vulvar pain without an identifiable infectious/dermatologic cause; surgery is avoided and multimodal counseling/neuropathic therapies are used."
+    },
+    {
+      "id": "bucom-2020-gyn-q-010",
+      "origin": "BUCOM 2020 Quizzes",
+      "tags": [
+        "Dr. Hanan Al-Kadhim",
+        "Vaginal Conditions"
+      ],
+      "stem": "A 65-year-old woman presents with vaginal discharge and a biopsy-confirmed squamous cell carcinoma limited to the vaginal wall. Which statement is true?",
+      "choices": [
+        "Laser therapy or topical 5-FU is primary curative therapy",
+        "Radical surgery has a limited role compared with radiation",
+        "Lymph node involvement automatically defines stage II",
+        "Chemoradiation is the main modality of treatment for primary vaginal cancer",
+        "30% of cases are directly caused by endometrial cancer"
+      ],
+      "answer": 3,
+      "explanation": "Chemoradiation (external beam radiotherapy + brachytherapy ± cisplatin) is the mainstay of treatment for primary vaginal squamous cell carcinoma."
+    },
+    {
+      "id": "bucom-2020-gyn-q-011",
+      "origin": "BUCOM 2020 Quizzes",
+      "tags": [
+        "Dr. Nadia Al-Hilli",
+        "Benign Ovarian Tumours"
+      ],
+      "stem": "A 32-year-old para 4 woman has progressive lower abdominal pain and a 10 × 13 cm complex multilocular adnexal mass; laparotomy reveals mucinous material between bowel loops. What is the most likely diagnosis?",
+      "choices": [
+        "Endometrioid cystadenoma",
+        "Mature cystic teratoma (dermoid cyst)",
+        "Serous cystadenoma",
+        "Theca cell tumor",
+        "Mucinous cystadenoma"
+      ],
+      "answer": 4,
+      "explanation": "Mucinous cystadenomas are large multilocular cysts filled with thick gelatinous mucin whose rupture can cause pseudomyxoma peritonei."
+    },
+    {
+      "id": "bucom-2020-gyn-q-012",
+      "origin": "BUCOM 2020 Quizzes",
+      "tags": [
+        "Prof. Suhaila Al-Shaikh",
+        "Cervical Benign & Premalignant (CIN)"
+      ],
+      "stem": "Intermenstrual and postcoital bleeding may occur in all of the following cervical conditions EXCEPT:",
+      "choices": [
+        "Cervical polyp",
+        "Cervical carcinoma",
+        "Nabothian cyst",
+        "Cervical ectropion",
+        "Acute cervicitis"
+      ],
+      "answer": 2,
+      "explanation": "Nabothian cysts are benign mucus retention cysts that are asymptomatic and clinically irrelevant, whereas polyps, ectropion, cervicitis, and cancer can cause bleeding."
+    },
+    {
+      "id": "bucom-2020-gyn-q-013",
+      "origin": "BUCOM 2020 Quizzes",
+      "tags": [
+        "Prof. Dr. Bushra Al-Rubayae",
+        "Genitourinary Prolapse"
+      ],
+      "stem": "Procidentia (third-degree uterine prolapse) is associated with all of the following EXCEPT:",
+      "choices": [
+        "Urinary symptoms (voiding difficulty or incontinence)",
+        "Pelvic dragging or heaviness sensation",
+        "The uterus remaining entirely inside the vagina",
+        "Decubital cervical/vaginal ulceration",
+        "Lower backache or pelvic pressure"
+      ],
+      "answer": 2,
+      "explanation": "Procidentia means complete prolapse where the entire uterus protrudes outside the introitus, not remaining inside the vagina."
+    },
+    {
+      "id": "bucom-2020-gyn-q-014",
+      "origin": "BUCOM 2020 Quizzes",
+      "tags": [
+        "Prof. Dr. Bushra Al-Rubayae",
+        "Endometrial Hyperplasia & Cancer"
+      ],
+      "stem": "A 58-year-old woman presents with 2 months of painless irregular vaginal bleeding. What is the most important condition to exclude or confirm?",
+      "choices": [
+        "Cervical leiomyoma",
+        "Cervical ectropion",
+        "Endometrial polyp",
+        "Endometrial cancer",
+        "Endocervical polyp"
+      ],
+      "answer": 3,
+      "explanation": "Any postmenopausal bleeding requires prompt evaluation (TVUS and endometrial biopsy) to exclude endometrial carcinoma."
+    },
+    {
+      "id": "bucom-2020-gyn-q-015",
+      "origin": "BUCOM 2020 Quizzes",
+      "tags": [
+        "Dr. Milal Al-Jeborry",
+        "Endometriosis & Adenomyosis"
+      ],
+      "stem": "Regarding endometriosis and adenomyosis, all of the following statements are true EXCEPT:",
+      "choices": [
+        "Both are benign estrogen-dependent conditions",
+        "Both can be asymptomatic",
+        "Both commonly present with menstrual abnormalities or pelvic pain",
+        "Both can be associated with subfertility",
+        "Malignant transformation is common in both"
+      ],
+      "answer": 4,
+      "explanation": "Malignant transformation of endometriosis or adenomyosis is rare, not common."
+    },
+    {
+      "id": "bucom-2020-gyn-q-016",
+      "origin": "BUCOM 2020 Quizzes",
+      "tags": [
+        "Dr. Ban Amer Mousa",
+        "Ectopic Pregnancy"
+      ],
+      "stem": "Which of the following statements regarding ectopic pregnancy is TRUE?",
+      "choices": [
+        "Expectant management is suitable for all patients with beta-hCG < 1,000 IU/L regardless of symptoms",
+        "Laparoscopic surgery is preferred in hypotensive shock (BP 90/40 mmHg)",
+        "Methotrexate is contraindicated if fetal cardiac activity is present on ultrasound",
+        "Recurrence after one ectopic pregnancy is ~80%",
+        "Medical therapy is preferred for a 6 cm unruptured adnexal mass"
+      ],
+      "answer": 2,
+      "explanation": "Fetal cardiac activity is a classic contraindication to methotrexate; shock requires laparotomy, and recurrence after one ectopic is ~6–16%."
+    },
+    {
+      "id": "bucom-2020-gyn-q-017",
+      "origin": "BUCOM 2020 Quizzes",
+      "tags": [
+        "Dr. Banan Natiq",
+        "Hysterectomy"
+      ],
+      "stem": "A 46-year-old multiparous woman with adenomyosis, 4 prior cesarean sections, BMI 31 kg/m2, and no desire for fertility is scheduled for hysterectomy. Which route is best?",
+      "choices": [
+        "Total abdominal hysterectomy",
+        "Total laparoscopic hysterectomy",
+        "Total abdominal hysterectomy with bilateral salpingo-oophorectomy",
+        "Vaginal hysterectomy",
+        "Laparoscopically assisted vaginal hysterectomy"
+      ],
+      "answer": 0,
+      "explanation": "With multiple prior cesarean deliveries and elevated BMI, abdominal hysterectomy provides safe anatomical exposure (ovaries need not be removed solely for adenomyosis)."
+    },
+    {
+      "id": "bucom-2020-gyn-q-018",
+      "origin": "BUCOM 2020 Quizzes",
+      "tags": [
+        "Prof. Suhaila Al-Shaikh",
+        "Gestational Trophoblastic Disease"
+      ],
+      "stem": "What is the most common presenting symptom or sign of gestational trophoblastic disease?",
+      "choices": [
+        "Thyrotoxicosis",
+        "Amenorrhea",
+        "Vaginal bleeding",
+        "Anemia",
+        "Uterine enlargement"
+      ],
+      "answer": 2,
+      "explanation": "First-trimester vaginal bleeding is the hallmark and most frequent presentation of molar pregnancy/GTD."
+    },
+    {
+      "id": "bucom-2020-gyn-q-019",
+      "origin": "BUCOM 2020 Quizzes",
+      "tags": [
+        "Prof. Suhaila Al-Shaikh",
+        "Gestational Trophoblastic Disease"
+      ],
+      "stem": "Which of the following is NOT a recognized risk factor for molar pregnancy?",
+      "choices": [
+        "Maternal age over 45 years",
+        "Maternal age 16 years or younger",
+        "Asian ethnicity",
+        "Previous history of ectopic pregnancy",
+        "Low dietary carotene intake"
+      ],
+      "answer": 3,
+      "explanation": "Extremes of maternal age, prior molar pregnancy, Asian ethnicity, and low carotene are risk factors; prior ectopic pregnancy is not a classic GTD risk factor."
+    },
+    {
+      "id": "bucom-2020-gyn-q-020",
+      "origin": "BUCOM 2020 Quizzes",
+      "tags": [
+        "Dr. Milal Al-Jeborry",
+        "Contraception & Sterilization"
+      ],
+      "stem": "A 29-year-old G2P2 woman who frequently misses COCPs, had a prior barrier failure, and has past treated STI history seeks reliable contraception. Which method is most appropriate?",
+      "choices": [
+        "Male condom alone",
+        "Copper IUD",
+        "Progesterone-only pill",
+        "Depot medroxyprogesterone acetate (DMPA)",
+        "Combined oral contraceptive pill"
+      ],
+      "answer": 3,
+      "explanation": "LARC/injectable methods eliminate user adherence errors; DMPA (or implant/IUS once active STI is excluded) provides high-efficacy contraception."
+    },
+    {
+      "id": "bucom-2020-gyn-q-021",
+      "origin": "BUCOM 2020 Quizzes",
+      "tags": [
+        "Prof. Suhaila Al-Shaikh",
+        "Cervical Cancer"
+      ],
+      "stem": "All of the following women have a reduced risk of developing cervical cancer EXCEPT:",
+      "choices": [
+        "A woman who avoids smoking and excess alcohol",
+        "A woman vaccinated solely against HPV types 6 and 11",
+        "A woman who marries/initiates sexual activity later",
+        "A woman vaccinated against oncogenic HPV types 16 and 18",
+        "A woman attending regular cervical screening"
+      ],
+      "answer": 1,
+      "explanation": "HPV 6 and 11 cause genital warts, not cervical cancer; oncogenic protection targets high-risk types such as 16 and 18."
+    },
+    {
+      "id": "bucom-2020-gyn-q-022",
+      "origin": "BUCOM 2020 Quizzes",
+      "tags": [
+        "Dr. Ban Amer Mousa",
+        "Miscarriage"
+      ],
+      "stem": "Which statement regarding miscarriage is TRUE?",
+      "choices": [
+        "Threatened miscarriage is characterized by an open cervical os",
+        "Complete miscarriage is confirmed by an empty uterine cavity on ultrasound",
+        "Incomplete miscarriage is the most common type overall",
+        "Inevitable miscarriage means complete expulsion has already occurred",
+        "Recurrent miscarriage requires a term birth between losses"
+      ],
+      "answer": 1,
+      "explanation": "Complete miscarriage is characterized by expulsion of all products of conception and an empty uterus on ultrasound."
+    },
+    {
+      "id": "bucom-2020-gyn-q-023",
+      "origin": "BUCOM 2020 Quizzes",
+      "tags": [
+        "Dr. Milal Al-Jeborry",
+        "Endometriosis & Adenomyosis"
+      ],
+      "stem": "To improve conception rates in infertility associated with minimal endometriosis, all of the following are true EXCEPT:",
+      "choices": [
+        "Expectant management alone is generally inferior to surgical excision/ablation in symptomatic minimal disease",
+        "Postoperative GnRH antagonist therapy improves fertility",
+        "Medical suppression with COCPs does not improve fertility",
+        "Laser/laparoscopic ablation of lesions can aid conception",
+        "Hormonal suppression should be paused when actively trying to conceive"
+      ],
+      "answer": 1,
+      "explanation": "Medical hormonal suppression (including GnRH analogues/antagonists or COCPs) does not improve fertility and delays conception."
+    },
+    {
+      "id": "bucom-2020-gyn-q-024",
+      "origin": "BUCOM 2020 Quizzes",
+      "tags": [
+        "Dr. Nadia Al-Hilli",
+        "Benign Ovarian Tumours"
+      ],
+      "stem": "A 19-year-old woman presents with lower abdominal pain and a highly vascular complex adnexal mass. Which serum markers are most helpful in evaluation of germ cell tumors?",
+      "choices": [
+        "CA 19-9 alone",
+        "Alpha-fetoprotein (AFP) and beta-hCG (plus LDH)",
+        "TNF-alpha alone",
+        "Serum inhibin alone",
+        "None of the above"
+      ],
+      "answer": 1,
+      "explanation": "In women under 40 with a complex ovarian mass, AFP, beta-hCG, and LDH are key tumor markers for germ cell malignancies."
+    },
+    {
+      "id": "bucom-2020-gyn-q-025",
+      "origin": "BUCOM 2020 Quizzes",
+      "tags": [
+        "Prof. Suhaila Al-Shaikh",
+        "Cervical Benign & Premalignant (CIN)"
+      ],
+      "stem": "Regarding CIN, ectropion, and cervical cancer, all of the following statements are true EXCEPT:",
+      "choices": [
+        "CIN 1 involves dysplastic changes confined to the lower one-third of the squamous epithelium",
+        "High-grade CIN carries a ~50% risk of progression to invasive cancer over 5–10 years [converted TF]",
+        "Cone biopsy is an excisional diagnostic/therapeutic procedure for CIN",
+        "Symptomatic cervical ectropion may be ablated after excluding malignancy",
+        "Ectropion is associated with estrogenic states such as pregnancy, puberty, and COCPs"
+      ],
+      "answer": 1,
+      "explanation": "Untreated CIN 3 carries roughly a 12–30% (not 50%) risk of progression over years, and ectropion is associated with COCPs/estrogen rather than POPs alone."
+    },
+    {
+      "id": "bucom-2020-gyn-q-026",
+      "origin": "BUCOM 2020 Quizzes",
+      "tags": [
+        "Prof. Suhaila Al-Shaikh",
+        "Cervical Cancer"
+      ],
+      "stem": "Regarding cervical cancer staging and management, all of the following statements are true EXCEPT:",
+      "choices": [
+        "FIGO staging incorporates clinical and imaging/pathological assessment",
+        "First-trimester diagnosis always mandates deferring all treatment until after delivery",
+        "Lymph node status strongly influences prognosis and adjuvant therapy",
+        "Fertility-sparing surgery can be offered for selected young patients with stage IA disease",
+        "Pelvic MRI is the gold standard for local staging"
+      ],
+      "answer": 1,
+      "explanation": "Cervical cancer in early pregnancy is individualized by stage and gestational age; treatment is not universally deferred until term."
+    },
+    {
+      "id": "bucom-2020-gyn-q-027",
+      "origin": "BUCOM 2020 Quizzes",
+      "tags": [
+        "Dr. Milal Al-Jeborry",
+        "Contraception & Sterilization"
+      ],
+      "stem": "A 45-year-old woman with heavy menstrual bleeding requests contraception without sterilization. Which statement is FALSE?",
+      "choices": [
+        "COCP use reduces long-term ovarian cancer risk",
+        "A 52 mg LNG-IUS fitted at age 45+ can remain for contraception until menopause",
+        "HRT is a reliable contraceptive method at age 45",
+        "The LNG-IUS reduces menstrual blood loss more effectively than COCPs",
+        "DMPA (not Implanon as primary mechanism) is linked to reversible BMD reduction"
+      ],
+      "answer": 2,
+      "explanation": "Hormone replacement therapy is NOT contraception; women in perimenopause still require contraception if pregnancy is undesired."
+    },
+    {
+      "id": "bucom-2020-gyn-q-028",
+      "origin": "BUCOM 2020 Quizzes",
+      "tags": [
+        "Dr. Nadia Al-Hilli",
+        "Malignant Ovarian Tumours"
+      ],
+      "stem": "In a 40-year-old para 4 woman with BMI 26, diabetes, and an 8-year IUD, which factor is LEAST associated with increasing ovarian cancer risk?",
+      "choices": [
+        "Long-term IUD use",
+        "Increasing age",
+        "Family history of BRCA/Lynch mutations",
+        "Nulliparity (higher parity is protective)",
+        "Incessant ovulation"
+      ],
+      "answer": 0,
+      "explanation": "IUD use does not increase ovarian cancer risk; parity is protective, while age and hereditary syndromes increase risk."
+    },
+    {
+      "id": "bucom-2020-gyn-q-029",
+      "origin": "BUCOM 2020 Quizzes",
+      "tags": [
+        "Dr. Banan Natiq",
+        "Hysterectomy"
+      ],
+      "stem": "Compared with abdominal hysterectomy, vaginal hysterectomy offers all of the following advantages EXCEPT:",
+      "choices": [
+        "Faster return to normal activities",
+        "Being the surgery of choice for extensive endometriosis or uterine malignancy",
+        "Fewer febrile/wound complications",
+        "Lower postoperative analgesic requirements",
+        "Absence of an abdominal incision"
+      ],
+      "answer": 1,
+      "explanation": "Vaginal hysterectomy is not suitable for extensive endometriosis or uterine malignancy where abdominal/laparoscopic staging is required."
+    },
+    {
+      "id": "bucom-2020-gyn-q-030",
+      "origin": "BUCOM 2020 Quizzes",
+      "tags": [
+        "Dr. Nadia Al-Hilli",
+        "Infertility"
+      ],
+      "stem": "A 34-year-old infertile woman has bilateral blocked fallopian tubes on hysterosalpingogram. What is the best next step?",
+      "choices": [
+        "Intrauterine insemination (IUI)",
+        "Baseline hormonal assay alone",
+        "Laparoscopy / ART (IVF) evaluation",
+        "FSH ovulation induction alone",
+        "Clomiphene citrate therapy"
+      ],
+      "answer": 2,
+      "explanation": "Blocked fallopian tubes preclude IUI or oral ovulation induction; laparoscopic assessment/repair or IVF is indicated."
+    },
+    {
+      "id": "bucom-2020-gyn-q-031",
+      "origin": "BUCOM 2020 Quizzes",
+      "tags": [
+        "Dr. Nadia Al-Hilli",
+        "Infertility"
+      ],
+      "stem": "Which single hormonal test is best used to estimate ovarian reserve?",
+      "choices": [
+        "Estradiol",
+        "LH",
+        "Inhibin",
+        "Anti-Müllerian hormone (AMH)",
+        "FSH alone"
+      ],
+      "answer": 3,
+      "explanation": "AMH reflects the ovarian follicular pool and can be measured independently of cycle day."
+    },
+    {
+      "id": "bucom-2020-gyn-q-032",
+      "origin": "BUCOM 2020 Quizzes",
+      "tags": [
+        "Dr. Nadia Al-Hilli",
+        "Infertility"
+      ],
+      "stem": "WHO Class III ovulatory dysfunction (high FSH, low estrogen) corresponds to which condition?",
+      "choices": [
+        "Premature ovarian failure / insufficiency",
+        "PCOS / PMOS",
+        "Hyperprolactinemia",
+        "Hypothalamic amenorrhea",
+        "Endometrioma"
+      ],
+      "answer": 0,
+      "explanation": "WHO Group III represents hypergonadotropic hypogonadism (ovarian failure)."
+    },
+    {
+      "id": "bucom-2020-gyn-q-033",
+      "origin": "BUCOM 2020 Quizzes",
+      "tags": [
+        "Dr. Nadia Al-Hilli",
+        "Infertility"
+      ],
+      "stem": "What is the single most common cause of acquired tubal pathology?",
+      "choices": [
+        "Haemophilus influenzae",
+        "Bacterial vaginosis",
+        "Group A Streptococcus",
+        "Chlamydia trachomatis",
+        "Mycobacterium tuberculosis"
+      ],
+      "answer": 3,
+      "explanation": "Chlamydia trachomatis PID is the leading cause of acquired tubal damage and hydrosalpinx."
+    },
+    {
+      "id": "bucom-2020-gyn-q-034",
+      "origin": "BUCOM 2020 Quizzes",
+      "tags": [
+        "Dr. Hanan Al-Kadhim",
+        "STI & PID"
+      ],
+      "stem": "Which statement is CORRECT regarding Neisseria gonorrhoeae?",
+      "choices": [
+        "It is a Gram-positive intracellular diplococcus",
+        "It is not a cause of ophthalmia neonatorum",
+        "A licensed vaccine prevents transmission",
+        "It primarily infects keratinized squamous epithelium",
+        "Untreated infection can cause disseminated gonococcal disease (fever, rash, arthritis, endocarditis)"
+      ],
+      "answer": 4,
+      "explanation": "N. gonorrhoeae is a Gram-negative diplococcus that can disseminate to cause arthritis, dermatitis, tenosynovitis, and endocarditis."
+    },
+    {
+      "id": "bucom-2020-gyn-q-035",
+      "origin": "BUCOM 2020 Quizzes",
+      "tags": [
+        "Dr. Hanan Al-Kadhim",
+        "STI & PID"
+      ],
+      "stem": "Which statement is CORRECT regarding syphilis?",
+      "choices": [
+        "The causative organism is Treponema pallidum",
+        "Primary infection classically causes a painful perineal ulcer",
+        "First-line treatment is quadruple anti-TB therapy",
+        "Primary and secondary syphilis are uniformly fatal",
+        "VDRL/RPR are the most specific confirmatory tests"
+      ],
+      "answer": 0,
+      "explanation": "Syphilis is caused by Treponema pallidum; primary chancres are classically painless and treated with penicillin."
+    },
+    {
+      "id": "bucom-2020-gyn-q-036",
+      "origin": "BUCOM 2020 Quizzes",
+      "tags": [
+        "Dr. Hanan Al-Kadhim",
+        "STI & PID"
+      ],
+      "stem": "A woman has profuse greenish-gray frothy malodorous vaginal discharge with a 'strawberry' cervix and no cervical motion tenderness. Microscopy is most likely to show:",
+      "choices": [
+        "Pseudohyphae or hyphae",
+        "Motile flagellated organisms (Trichomonas vaginalis)",
+        "Clue cells",
+        "Gram-positive diplococci",
+        "Gram-negative diplococci"
+      ],
+      "answer": 1,
+      "explanation": "Trichomonas vaginalis causes frothy malodorous discharge and colpitis macularis; wet mount reveals motile flagellated protozoa."
+    },
+    {
+      "id": "bucom-2020-gyn-q-037",
+      "origin": "BUCOM 2020 Quizzes",
+      "tags": [
+        "Dr. Milal Al-Jeborry",
+        "Abnormal Uterine Bleeding (AUB)"
+      ],
+      "stem": "A 48-year-old woman with HMB and intermenstrual bleeding (Hb 11.2 g/dL) has a normal ultrasound. Which investigation is required?",
+      "choices": [
+        "Endometrial biopsy",
+        "Serum prolactin alone",
+        "Hysterosalpingogram",
+        "Diagnostic laparoscopy",
+        "No further test required"
+      ],
+      "answer": 0,
+      "explanation": "Endometrial sampling is indicated in women >45 years with HMB/IMB to exclude hyperplasia or malignancy."
+    },
+    {
+      "id": "bucom-2020-gyn-q-038",
+      "origin": "BUCOM 2020 Quizzes",
+      "tags": [
+        "Dr. Asmaa Kadhim",
+        "Müllerian Anomalies"
+      ],
+      "stem": "What is the karyotype of a woman with Mayer-Rokitansky-Küster-Hauser (MRKH) syndrome?",
+      "choices": [
+        "46,XX",
+        "46,XY",
+        "45,X",
+        "47,XXY",
+        "46,XX/46,XY mosaicism"
+      ],
+      "answer": 0,
+      "explanation": "MRKH syndrome involves Müllerian agenesis with a normal 46,XX karyotype and normal ovaries."
+    },
+    {
+      "id": "bucom-2020-gyn-q-039",
+      "origin": "BUCOM 2020 Quizzes",
+      "tags": [
+        "Prof. Dr. Bushra Al-Rubayae",
+        "Uterine Fibroids"
+      ],
+      "stem": "A 48-year-old woman with HMB, urinary frequency, and a 7 cm anterior submucosal fibroid desires definitive relief. Which statement is TRUE?",
+      "choices": [
+        "Hysterectomy is a definitive cure for fibroid-related HMB",
+        "Observation is mandatory for symptomatic 7 cm fibroids",
+        "Oral tranexamic acid permanently removes the fibroid",
+        "Endometrial ablation is first-line for a 7 cm submucosal fibroid",
+        "Antibiotics resolve pressure symptoms"
+      ],
+      "answer": 0,
+      "explanation": "Hysterectomy definitively resolves fibroid-related HMB and prevents recurrence."
+    },
+    {
+      "id": "bucom-2020-gyn-q-040",
+      "origin": "BUCOM 2020 Quizzes",
+      "tags": [
+        "Dr. Milal Al-Jeborry",
+        "Abnormal Uterine Bleeding (AUB)"
+      ],
+      "stem": "All of the following are associated with menstrual disorders EXCEPT:",
+      "choices": [
+        "Well-controlled diabetes mellitus",
+        "Thyroid dysfunction",
+        "PCOS / PMOS",
+        "Anticoagulant therapy",
+        "Hyperprolactinemia"
+      ],
+      "answer": 0,
+      "explanation": "Controlled diabetes is less likely to cause menstrual disorders than uncontrolled endocrine/coagulopathic conditions."
+    },
+    {
+      "id": "bucom-2020-gyn-q-041",
+      "origin": "BUCOM 2020 Quizzes",
+      "tags": [
+        "Dr. Milal Al-Jeborry",
+        "Abnormal Uterine Bleeding (AUB)"
+      ],
+      "stem": "A 39-year-old woman with HMB and dysmenorrhea, normal pelvic exam, and preference to avoid hormones is best initially treated with:",
+      "choices": [
+        "Mefenamic acid (NSAID)",
+        "Depot medroxyprogesterone acetate",
+        "GnRH agonist",
+        "Total abdominal hysterectomy",
+        "Danazol"
+      ],
+      "answer": 0,
+      "explanation": "NSAIDs such as mefenamic acid reduce menstrual blood loss (~25%) and relieve dysmenorrhea without hormones."
+    },
+    {
+      "id": "bucom-2020-gyn-q-042",
+      "origin": "BUCOM 2020 Quizzes",
+      "tags": [
+        "Dr. Banan Natiq",
+        "Amenorrhea"
+      ],
+      "stem": "A tall 20-year-old with primary amenorrhea, normal breasts, absent axillary/pubic hair, and a short blind-ending vagina most likely has:",
+      "choices": [
+        "Complete androgen insensitivity syndrome (CAIS)",
+        "Turner syndrome",
+        "Imperforate hymen",
+        "Kallmann syndrome",
+        "Sheehan syndrome"
+      ],
+      "answer": 0,
+      "explanation": "46,XY CAIS presents with breast development, absent pubic/axillary hair, absent uterus, and a blind-ending vagina."
+    },
+    {
+      "id": "bucom-2020-gyn-q-043",
+      "origin": "BUCOM 2020 Quizzes",
+      "tags": [
+        "Prof. Dr. Bushra Al-Rubayae",
+        "Uterine Fibroids"
+      ],
+      "stem": "A 39-year-old woman with 6 cm submucosal and 7 cm intramural fibroids wants to preserve her uterus and shrink the fibroids. Which option is appropriate?",
+      "choices": [
+        "Uterine artery embolization (UAE)",
+        "Total abdominal hysterectomy",
+        "Vaginal pessary",
+        "Oral antibiotics",
+        "Immediate oophorectomy"
+      ],
+      "answer": 0,
+      "explanation": "UAE reduces fibroid volume and bleeding while preserving the uterus (though fertility counseling is required)."
+    },
+    {
+      "id": "bucom-2020-gyn-q-044",
+      "origin": "BUCOM 2020 Quizzes",
+      "tags": [
+        "Dr. Milal Al-Jeborry",
+        "Contraception & Sterilization"
+      ],
+      "stem": "Which statement is INCORRECT when counseling a COCP user?",
+      "choices": [
+        "Missing one pill anywhere requires 7 days of condoms (modern guidance differs for single missed pills)",
+        "COCPs decrease ovarian and endometrial cancer risk",
+        "Drug interactions with enzyme inducers can reduce efficacy",
+        "Consistent daily timing improves reliability",
+        "COCPs do not protect against STIs"
+      ],
+      "answer": 0,
+      "explanation": "A single missed COCP usually does not require extra precautions; missing 2+ pills or extending the pill-free interval requires 7-day backup."
+    },
+    {
+      "id": "bucom-2020-gyn-q-045",
+      "origin": "BUCOM 2020 Quizzes",
+      "tags": [
+        "Dr. Milal Al-Jeborry",
+        "Contraception & Sterilization"
+      ],
+      "stem": "Which statement is appropriate for emergency contraception after unprotected intercourse?",
+      "choices": [
+        "Copper IUD insertion is effective up to 5 days after ovulation",
+        "Combined pills are preferred over Cu-IUD for highest efficacy",
+        "Ulipristal acetate is ineffective after 48 hours",
+        "Levonorgestrel is more effective than Cu-IUD",
+        "No ongoing contraception is needed after EC"
+      ],
+      "answer": 0,
+      "explanation": "The copper IUD is the most effective emergency contraception and can be inserted up to 5 days after ovulation."
+    },
+    {
+      "id": "bucom-2020-gyn-q-046",
+      "origin": "BUCOM 2020 Quizzes",
+      "tags": [
+        "Dr. Milal Al-Jeborry",
+        "Contraception & Sterilization"
+      ],
+      "stem": "Which drug reduces the contraceptive efficacy of combined oral contraceptives via hepatic enzyme induction?",
+      "choices": [
+        "Rifampicin",
+        "Amoxicillin",
+        "Metronidazole",
+        "Fluconazole",
+        "Paracetamol"
+      ],
+      "answer": 0,
+      "explanation": "Rifampicin induces CYP450 enzymes and lowers systemic hormone levels of CHCs."
+    },
+    {
+      "id": "bucom-2020-gyn-q-047",
+      "origin": "BUCOM 2020 Quizzes",
+      "tags": [
+        "Dr. Milal Al-Jeborry",
+        "Contraception & Sterilization"
+      ],
+      "stem": "Which emergency contraceptive is effective up to 120 hours after intercourse in a woman with irregular cycles?",
+      "choices": [
+        "Ulipristal acetate",
+        "Lactational amenorrhea",
+        "Calendar rhythm method",
+        "Spermicide sponge alone",
+        "Low-dose estrogen alone"
+      ],
+      "answer": 0,
+      "explanation": "Ulipristal acetate (30 mg) is effective up to 120 hours (5 days) after unprotected intercourse."
+    },
+    {
+      "id": "bucom-2020-gyn-q-048",
+      "origin": "BUCOM 2020 Quizzes",
+      "tags": [
+        "Prof. Suhaila Al-Shaikh",
+        "Cervical Benign & Premalignant (CIN)"
+      ],
+      "stem": "HPV vaccination protects against precancerous cervical lesions and genital warts involving which primary genotypes?",
+      "choices": [
+        "HPV 16, 18, 6, and 11 (quadrivalent/nonavalent)",
+        "HPV 16 and 18 only",
+        "HPV 6 and 18 only",
+        "HPV 6 and 11 only",
+        "HPV 6 and 16 only"
+      ],
+      "answer": 0,
+      "explanation": "Quadrivalent/nonavalent HPV vaccines cover high-risk types 16/18 (cancer) and low-risk types 6/11 (genital warts)."
+    },
+    {
+      "id": "bucom-2020-gyn-q-049",
+      "origin": "BUCOM 2020 Quizzes",
+      "tags": [
+        "Dr. Nadia Al-Hilli",
+        "Malignant Ovarian Tumours"
+      ],
+      "stem": "A 60-year-old woman with stage IB ovarian malignancy at surgical staging is best managed with:",
+      "choices": [
+        "Total abdominal hysterectomy, bilateral salpingo-oophorectomy, and omentectomy (with staging)",
+        "Subtotal hysterectomy and carboplatin alone",
+        "Vaginal hysterectomy alone",
+        "Unilateral salpingo-oophorectomy only",
+        "Palliative observation"
+      ],
+      "answer": 0,
+      "explanation": "Standard surgical management of epithelial ovarian cancer includes TAH, BSO, and omentectomy/staging."
+    },
+    {
+      "id": "bucom-2020-gyn-q-050",
+      "origin": "BUCOM 2020 Quizzes",
+      "tags": [
+        "Dr. Nadia Al-Hilli",
+        "Benign Ovarian Tumours"
+      ],
+      "stem": "A 35-year-old pregnant woman at 9 weeks gestation has an incidental 6 cm simple ovarian cyst. What is the best management?",
+      "choices": [
+        "Immediate laparotomy and cystectomy",
+        "Cesarean cystectomy at term",
+        "Ultrasound-guided cyst aspiration",
+        "Expectant observation",
+        "Progestin therapy"
+      ],
+      "answer": 3,
+      "explanation": "Asymptomatic simple ovarian cysts in early pregnancy are observed conservatively."
+    },
+    {
+      "id": "bucom-2020-gyn-q-051",
+      "origin": "BUCOM 2020 Quizzes",
+      "tags": [
+        "Dr. Nadia Al-Hilli",
+        "Benign Ovarian Tumours"
+      ],
+      "stem": "A unilocular ovarian cyst with papillary projections on its inner surface is most characteristic of:",
+      "choices": [
+        "Dermoid cyst",
+        "Serous cystadenoma",
+        "Granulosa cell tumor",
+        "Mucinous cystadenoma",
+        "Fibroma"
+      ],
+      "answer": 1,
+      "explanation": "Serous cystadenomas are the most common benign epithelial ovarian tumors and frequently appear unilocular with papillary projections."
+    },
+    {
+      "id": "bucom-2020-gyn-q-052",
+      "origin": "BUCOM 2020 Quizzes",
+      "tags": [
+        "Dr. Nadia Al-Hilli",
+        "Benign Ovarian Tumours"
+      ],
+      "stem": "A 45-year-old woman (prior hysterectomy with ovarian conservation) has an incidental 4 cm simple cyst and CA-125 of 17 IU/L. What is appropriate?",
+      "choices": [
+        "Repeat ultrasound scan in 4 months",
+        "Immediate laparotomy and BSO",
+        "Discharge without follow-up",
+        "Percutaneous aspiration",
+        "Urgent oncology referral"
+      ],
+      "answer": 0,
+      "explanation": "Follow-up ultrasound surveillance is appropriate for small simple cysts in perimenopausal/postmenopausal women with normal CA-125."
+    },
+    {
+      "id": "bucom-2020-gyn-q-053",
+      "origin": "BUCOM 2020 Quizzes",
+      "tags": [
+        "Dr. Nadia Al-Hilli",
+        "Malignant Ovarian Tumours"
+      ],
+      "stem": "A 48-year-old woman (prior hysterectomy with ovarian conservation) has a 6 cm complex right ovarian cyst, increased Doppler flow, and CA-125 of 1,700 IU/L. What is the best next step?",
+      "choices": [
+        "Repeat ultrasound in 4 months",
+        "Reassure and discharge",
+        "Laparotomy and BSO",
+        "Ultrasound-guided aspiration",
+        "Refer to a gynecologic oncology center"
+      ],
+      "answer": 4,
+      "explanation": "Markedly elevated CA-125 with a complex vascular adnexal mass warrants referral to a gynecologic oncology multidisciplinary team."
+    },
+    {
+      "id": "bucom-2020-gyn-q-054",
+      "origin": "BUCOM 2020 Quizzes",
+      "tags": [
+        "Dr. Nadia Al-Hilli",
+        "Malignant Ovarian Tumours"
+      ],
+      "stem": "Regarding familial ovarian cancer, all of the following are true EXCEPT:",
+      "choices": [
+        "It typically presents ~10 years earlier than sporadic disease",
+        "Lifetime risk rises to ~5% with one affected first-degree relative",
+        "It accounts for ~10–15% of epithelial ovarian cancers",
+        "Risk is reduced by risk-reducing bilateral salpingo-oophorectomy",
+        "BRCA2 is the most common gene linked to hereditary ovarian cancer (BRCA1 is)"
+      ],
+      "answer": 4,
+      "explanation": "BRCA1 accounts for the majority (~80%) of hereditary breast/ovarian cancer cases, not BRCA2."
+    },
+    {
+      "id": "bucom-2020-gyn-q-055",
+      "origin": "BUCOM 2020 Quizzes",
+      "tags": [
+        "Dr. Nadia Al-Hilli",
+        "Benign Ovarian Tumours"
+      ],
+      "stem": "A 28-year-old woman with lower abdominal pain has a complex cyst with tooth-like calcification on pelvic X-ray. What is the most likely diagnosis?",
+      "choices": [
+        "Endometrioma",
+        "Mature cystic teratoma (dermoid cyst)",
+        "Follicular cyst",
+        "Cystadenocarcinoma",
+        "Fibroma"
+      ],
+      "answer": 1,
+      "explanation": "Calcifications/teeth within a complex cyst are classic for a mature cystic teratoma (dermoid cyst)."
+    },
+    {
+      "id": "bucom-2020-gyn-q-056",
+      "origin": "BUCOM 2020 Quizzes",
+      "tags": [
+        "Prof. Dr. Bushra Al-Rubayae",
+        "Endometrial Hyperplasia & Cancer"
+      ],
+      "stem": "A 58-year-old woman 6 years post-menopause has one episode of vaginal bleeding. Which factor is LEAST likely to be a risk factor for endometrial cancer?",
+      "choices": [
+        "Lynch syndrome",
+        "Prior combined oral contraceptive use (protective)",
+        "Hypertension and diabetes mellitus",
+        "Unopposed endogenous/exogenous estrogen",
+        "Obesity"
+      ],
+      "answer": 1,
+      "explanation": "Combined oral contraceptives reduce endometrial cancer risk rather than increasing it."
+    },
+    {
+      "id": "bucom-2020-gyn-q-057",
+      "origin": "BUCOM 2020 Quizzes",
+      "tags": [
+        "Dr. Nadia Al-Hilli",
+        "Benign Ovarian Tumours"
+      ],
+      "stem": "A 35-year-old woman at 9 weeks gestation has acute left iliac fossa pain with rebound tenderness and a 6 cm simple cyst. Best management?",
+      "choices": [
+        "Cesarean cystectomy at term",
+        "Hysterectomy and BSO",
+        "Cyst aspiration",
+        "Immediate laparotomy/laparoscopy for cystectomy/detorsion",
+        "Observation alone"
+      ],
+      "answer": 3,
+      "explanation": "Acute abdomen/peritonism in pregnancy requires urgent surgical exploration to address torsion or rupture."
+    },
+    {
+      "id": "bucom-2020-gyn-q-058",
+      "origin": "BUCOM 2020 Quizzes",
+      "tags": [
+        "Dr. Nadia Al-Hilli",
+        "Benign Ovarian Tumours"
+      ],
+      "stem": "A unilateral or bilateral ovarian cyst with solid/cystic components and predominantly ectodermal tissues is:",
+      "choices": [
+        "Granulosa cell tumor",
+        "Fibroma",
+        "Dermoid cyst",
+        "Serous cystadenoma",
+        "Mucinous cystadenoma"
+      ],
+      "answer": 2,
+      "explanation": "Dermoid cysts (mature cystic teratomas) are predominantly ectodermal in origin."
+    },
+    {
+      "id": "bucom-2020-gyn-q-059",
+      "origin": "BUCOM 2020 Quizzes",
+      "tags": [
+        "Dr. Nadia Al-Hilli",
+        "Malignant Ovarian Tumours"
+      ],
+      "stem": "A 60-year-old woman with stage III ovarian malignancy and CA-125 of 1,500 mIU/mL is best treated with:",
+      "choices": [
+        "Cytoreductive (debulking) surgery and platinum/taxane chemotherapy",
+        "Subtotal hysterectomy and carboplatin alone",
+        "Vaginal hysterectomy",
+        "Unilateral oophorectomy alone",
+        "Observation"
+      ],
+      "answer": 0,
+      "explanation": "Advanced stage III ovarian cancer is managed with cytoreductive surgery and carboplatin/paclitaxel chemotherapy."
+    },
+    {
+      "id": "bucom-2020-gyn-q-060",
+      "origin": "BUCOM 2020 Quizzes",
+      "tags": [
+        "Dr. Nadia Al-Hilli",
+        "Benign Ovarian Tumours"
+      ],
+      "stem": "A 28-year-old woman with irregular cycles has a 5 cm hemorrhagic ovarian cyst on ultrasound. Most likely diagnosis?",
+      "choices": [
+        "Corpus luteal (hemorrhagic) cyst",
+        "Fibroma",
+        "Dermoid cyst",
+        "Cystadenocarcinoma",
+        "Endometrioma"
+      ],
+      "answer": 0,
+      "explanation": "Functional luteal cysts (>3 cm) commonly present with hemorrhage or rupture."
+    }
+  ]
+}
