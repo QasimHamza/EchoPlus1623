@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T08:39:04Z",
+  "generatedAt": "2026-12-26T08:43:02Z",
   "version": "v1.0.0",
   "banks": [
     {
@@ -151,6 +151,22 @@
       "path": "./data/Pediatric/wizari-2026-first-round.json"
     },
     {
+      "id": "bucom-2021-gynecology-midcourse-combined",
+      "subject": "gynecology",
+      "subtopic": "Mid-Course Exams (2021)",
+      "title": "BUCOM 2021 Gynecology Mid-Course Combined (Rounds 1 & 2)",
+      "description": "Combined 35 MCQs from BUCOM 2021 Mid-Course Round 1 (20 Qs) and Round 2 (15 Qs), converted to single-answer MCQs with Professor + Lecture tags.",
+      "tags": [
+        "BUCOM 2021",
+        "Gynecology",
+        "Mid-Course"
+      ],
+      "version": "1.0.0",
+      "updatedAt": "2026-12-26T00:00:00Z",
+      "questionCount": 35,
+      "path": "./data/gynecology/bucom-2021-gynecology-midcourse-combined.json"
+    },
+    {
       "id": "bucom-29-2026-gynecology-c1",
       "subject": "gynecology",
       "subtopic": "Final Exam C1",
@@ -243,6 +259,14 @@
     }
   ],
   "updates": [
+    {
+      "id": "upd-bucom-2021-gynecology-midcourse-combined-1.0.0-35",
+      "type": "ADDED",
+      "title": "Gynecology: BUCOM 2021 Gynecology Mid-Course Combined (Rounds 1 & 2) (35 Qs)",
+      "date": "2026-12-26",
+      "version": "v1.0.0",
+      "bankId": "bucom-2021-gynecology-midcourse-combined"
+    },
     {
       "id": "upd-bucom-29-2026-gynecology-c1-1.0.0-44",
       "type": "ADDED",
