@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T09:25:45Z",
+  "generatedAt": "2026-12-26T09:33:37Z",
   "version": "v1.0.0",
   "banks": [
     {
@@ -183,6 +183,38 @@
       "path": "./data/gynecology/bucom-2021-gynecology-midcourse-combined.json"
     },
     {
+      "id": "bucom-2025-6th-gynecology-exam",
+      "subject": "gynecology",
+      "subtopic": "6th Year Final Exam (2025, Group C)",
+      "title": "BUCOM 6th Year 2025 Gynecology Exam (Filtered)",
+      "description": "44 Gynecology MCQs extracted from __امتحان نظري كروب C سنة 2026_.pdf (re-labeled to 2025 per user correction; excluding the 46 Obstetrics questions: Q1-Q3, Q5-Q47), with Professor + Lecture tags.",
+      "tags": [
+        "BUCOM 2025",
+        "6th Year",
+        "Gynecology"
+      ],
+      "version": "1.0.0",
+      "updatedAt": "2026-12-26T12:20:00Z",
+      "questionCount": 44,
+      "path": "./data/gynecology/bucom-2025-6th-gynecology-exam-v2.json"
+    },
+    {
+      "id": "bucom-2025-6th-gynecology-exam",
+      "subject": "gynecology",
+      "subtopic": "6th Year Final Exam (2025, Group C)",
+      "title": "BUCOM 6th Year 2025 Gynecology Exam (Filtered)",
+      "description": "44 Gynecology MCQs extracted from __امتحان نظري كروب C سنة 2026_.pdf (re-labeled to 2025 per user correction; excluding the 46 Obstetrics questions: Q1-Q3, Q5-Q47), with Professor + Lecture tags.",
+      "tags": [
+        "BUCOM 2025",
+        "6th Year",
+        "Gynecology"
+      ],
+      "version": "1.0.0",
+      "updatedAt": "2026-12-26T12:20:00Z",
+      "questionCount": 44,
+      "path": "./data/gynecology/bucom-2025-6th-gynecology-exam.json"
+    },
+    {
       "id": "bucom-29-2026-gynecology-c1",
       "subject": "gynecology",
       "subtopic": "Final Exam C1",
@@ -291,6 +323,22 @@
     }
   ],
   "updates": [
+    {
+      "id": "upd-bucom-2025-6th-gynecology-exam-1.0.0-44",
+      "type": "ADDED",
+      "title": "Gynecology: BUCOM 6th Year 2025 Gynecology Exam (Filtered) (44 Qs)",
+      "date": "2026-12-26",
+      "version": "v1.0.0",
+      "bankId": "bucom-2025-6th-gynecology-exam"
+    },
+    {
+      "id": "upd-bucom-2025-6th-gynecology-exam-1.0.0-44",
+      "type": "ADDED",
+      "title": "Gynecology: BUCOM 6th Year 2025 Gynecology Exam (Filtered) (44 Qs)",
+      "date": "2026-12-26",
+      "version": "v1.0.0",
+      "bankId": "bucom-2025-6th-gynecology-exam"
+    },
     {
       "id": "upd-pre-2020-ancient-collection-1.0.0-55",
       "type": "ADDED",
