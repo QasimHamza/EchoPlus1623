@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T09:08:26Z",
+  "generatedAt": "2026-12-26T09:16:57Z",
   "version": "v1.0.0",
   "banks": [
     {
@@ -240,7 +240,7 @@
         "Gynecology"
       ],
       "version": "1.0.0",
-      "updatedAt": "2026-12-26T00:00:00Z",
+      "updatedAt": "2026-12-26T12:20:00Z",
       "questionCount": 55,
       "path": "./data/gynecology/pre-2020-ancient-collection.json"
     },
@@ -308,6 +308,14 @@
   ],
   "updates": [
     {
+      "id": "upd-pre-2020-ancient-collection-1.0.0-55",
+      "type": "ADDED",
+      "title": "Gynecology: Pre-2020 Ancient Collection (55 Qs)",
+      "date": "2026-12-26",
+      "version": "v1.0.0",
+      "bankId": "pre-2020-ancient-collection"
+    },
+    {
       "id": "upd-bucom-2020-gynecology-quizzes-1.0.0-60",
       "type": "ADDED",
       "title": "Gynecology: BUCOM 2020 Gynecology Quizzes (60 Qs)",
@@ -338,14 +346,6 @@
       "date": "2026-12-26",
       "version": "v1.0.0",
       "bankId": "bucom-29-2026-gynecology-c1"
-    },
-    {
-      "id": "upd-pre-2020-ancient-collection-1.0.0-55",
-      "type": "ADDED",
-      "title": "Gynecology: Pre-2020 Ancient Collection (55 Qs)",
-      "date": "2026-12-26",
-      "version": "v1.0.0",
-      "bankId": "pre-2020-ancient-collection"
     },
     {
       "id": "upd-wizari-2026-first-round-1.0.0-46",
