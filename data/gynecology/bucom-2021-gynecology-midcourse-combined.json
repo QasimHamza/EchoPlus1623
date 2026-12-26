@@ -1,0 +1,646 @@
+{
+  "id": "bucom-2021-gynecology-midcourse-combined",
+  "subject": "gynecology",
+  "subtopic": "Mid-Course Exams (2021)",
+  "title": "BUCOM 2021 Gynecology Mid-Course Combined (Rounds 1 & 2)",
+  "description": "Combined 35 MCQs from BUCOM 2021 Mid-Course Round 1 (20 Qs) and Round 2 (15 Qs), converted to single-answer MCQs with Professor + Lecture tags.",
+  "tags": [
+    "BUCOM 2021",
+    "Gynecology",
+    "Mid-Course"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-26T00:00:00Z",
+  "questions": [
+    {
+      "id": "bucom-2021-gyn-mid-001",
+      "origin": "BUCOM 2021 Mid-Course (21 Feb 2021)",
+      "tags": [
+        "Dr. Nadia Al-Hilli",
+        "PMOS (PCOS)"
+      ],
+      "stem": "A 40-year-old woman with a BMI of 32 kg/m2 and two children presents to the gynecology clinic with secondary amenorrhea. Ultrasound shows a normal uterus and bilateral polycystic ovarian morphology. Which of the following is the most appropriate management?",
+      "choices": [
+        "Endometrial biopsy",
+        "Metformin twice daily",
+        "Reassurance and discharge",
+        "Induction of 3-monthly withdrawal bleeds with progestagens",
+        "Ovulation induction with clomiphene citrate"
+      ],
+      "answer": 3,
+      "explanation": "In a woman with PCOS/PMOS who does not desire pregnancy, periodic progestogen-induced withdrawal bleeds (e.g., every 3 months) or COCPs protect the endometrium against unopposed estrogen."
+    },
+    {
+      "id": "bucom-2021-gyn-mid-002",
+      "origin": "BUCOM 2021 Mid-Course (21 Feb 2021)",
+      "tags": [
+        "Dr. Asmaa Kadhim",
+        "DSD (Intersex)"
+      ],
+      "stem": "A 19-year-old female presents with secondary amenorrhea and hirsutism over the abdomen and thighs; family history notes two sisters died postnatally. Which investigation should be ordered first?",
+      "choices": [
+        "Serum TSH",
+        "17-hydroxyprogesterone",
+        "Serum FSH",
+        "Karyotype analysis",
+        "Pelvic ultrasound"
+      ],
+      "answer": 4,
+      "explanation": "Pelvic ultrasound is a rapid, non-invasive initial evaluation of pelvic anatomy alongside endocrine screening (note: the exam form marks Pelvic U/S, though CAH screening with 17-OHP is also clinically key)."
+    },
+    {
+      "id": "bucom-2021-gyn-mid-003",
+      "origin": "BUCOM 2021 Mid-Course (21 Feb 2021)",
+      "tags": [
+        "Dr. Asmaa Kadhim",
+        "DSD (Intersex)"
+      ],
+      "stem": "A 14-year-old phenotypic female with primary amenorrhea, sexual infantilism, a uterus present on ultrasound, and a 46,XY karyotype is evaluated. Which diagnosis is possible?",
+      "choices": [
+        "Premature ovarian failure",
+        "Congenital adrenal hyperplasia",
+        "Turner syndrome",
+        "Müllerian agenesis",
+        "Testicular regression (46,XY gonadal dysgenesis)"
+      ],
+      "answer": 4,
+      "explanation": "In 46,XY gonadal dysgenesis/regression without Müllerian regression, the uterus can be present with absent secondary sexual characteristics."
+    },
+    {
+      "id": "bucom-2021-gyn-mid-004",
+      "origin": "BUCOM 2021 Mid-Course (21 Feb 2021)",
+      "tags": [
+        "Dr. Milal Al-Jeborry",
+        "Endometriosis & Adenomyosis"
+      ],
+      "stem": "A 23-year-old nulliparous woman with biopsy-confirmed endometriosis continues to have disabling 4-day menstrual pain despite cyclic oral contraceptives. What is the best next treatment option?",
+      "choices": [
+        "Continuous oral contraceptive pills",
+        "Danazol or gestrinone",
+        "Endometrial ablation",
+        "Uterine artery embolization",
+        "GnRH agonist"
+      ],
+      "answer": 0,
+      "explanation": "Continuous/tricycled COCPs induce amenorrhea and decidualization of ectopic endometrium, providing better symptom relief than cyclic regimens before escalating to GnRH agonists."
+    },
+    {
+      "id": "bucom-2021-gyn-mid-005",
+      "origin": "BUCOM 2021 Mid-Course (21 Feb 2021)",
+      "tags": [
+        "Dr. Asmaa Kadhim",
+        "Puberty & Disorders"
+      ],
+      "stem": "Regarding an 11-year-old female, all of the following statements are true EXCEPT:",
+      "choices": [
+        "Normal axillary hair confirms functional androgen receptors",
+        "Menstrual bleeding confirms regular ovulation",
+        "Pubic hair reflects adrenal/gonadal androgen secretion",
+        "Spontaneous uterine bleeding can occur by this age",
+        "Normal breast development reflects estrogenic stimulation"
+      ],
+      "answer": 1,
+      "explanation": "Early menstrual bleeding after menarche is frequently anovulatory; the first ovulatory cycles typically occur 6–9 months after menarche."
+    },
+    {
+      "id": "bucom-2021-gyn-mid-006",
+      "origin": "BUCOM 2021 Mid-Course (21 Feb 2021)",
+      "tags": [
+        "Dr. Hanan Al-Kadhim",
+        "STI & PID"
+      ],
+      "stem": "A 30-year-old non-pregnant woman presents with multiple small, painless fleshy vulvar and perianal lesions consistent with genital warts. Which management statement is true?",
+      "choices": [
+        "HPV infection can be prevented by vaccination",
+        "Pregnancy with lesions mandates cesarean delivery in all cases",
+        "Ablative treatment should always be avoided to prevent transmission",
+        "Partner examination/evaluation is reasonable when STI lesions are present",
+        "Barrier contraception is helpful alongside other counseling"
+      ],
+      "answer": 0,
+      "explanation": "HPV vaccination prevents anogenital warts and high-risk dysplasia; cesarean delivery is not routinely mandated solely for genital warts without obstruction."
+    },
+    {
+      "id": "bucom-2021-gyn-mid-007",
+      "origin": "BUCOM 2021 Mid-Course (21 Feb 2021)",
+      "tags": [
+        "Dr. Ban Amer Mousa",
+        "Miscarriage"
+      ],
+      "stem": "A 26-year-old primigravida at 8 weeks gestation presents with mild abdominal pain and slight vaginal bleeding; ultrasound shows a viable intrauterine fetus and the cervix is closed. What is the best management?",
+      "choices": [
+        "Ibuprofen tablets for analgesia",
+        "hCG injections to support the pregnancy",
+        "Mifepristone tablets to support the pregnancy",
+        "Oral misoprostol tablets",
+        "Expectant management and reassurance"
+      ],
+      "answer": 4,
+      "explanation": "Threatened miscarriage with a viable intrauterine pregnancy and closed os is managed expectantly with reassurance and follow-up."
+    },
+    {
+      "id": "bucom-2021-gyn-mid-008",
+      "origin": "BUCOM 2021 Mid-Course (21 Feb 2021)",
+      "tags": [
+        "Dr. Banan Natiq",
+        "Amenorrhea"
+      ],
+      "stem": "Which of the following is NOT a characteristic feature of Kallmann syndrome?",
+      "choices": [
+        "Hypothalamic failure to release GnRH",
+        "Low estrogen levels",
+        "Delayed puberty",
+        "Short stature",
+        "Anosmia or hyposmia"
+      ],
+      "answer": 3,
+      "explanation": "Kallmann syndrome causes isolated GnRH deficiency (hypogonadotropic hypogonadism) with anosmia and typically normal stature, not classic short stature."
+    },
+    {
+      "id": "bucom-2021-gyn-mid-009",
+      "origin": "BUCOM 2021 Mid-Course (21 Feb 2021)",
+      "tags": [
+        "Dr. Hanan Al-Kadhim",
+        "Menopause & HRT"
+      ],
+      "stem": "A 57-year-old woman 5 years post-menopause with an intact uterus presents with vulval irritation, vaginal dryness, and dyspareunia. What is the most suitable treatment?",
+      "choices": [
+        "Local vaginal estrogen cream",
+        "Oral raloxifene",
+        "Sequential combined HRT",
+        "Testosterone implant",
+        "Transdermal continuous combined estrogen alone"
+      ],
+      "answer": 0,
+      "explanation": "Localized genitourinary symptoms of menopause are best treated with low-dose vaginal estrogen therapy."
+    },
+    {
+      "id": "bucom-2021-gyn-mid-010",
+      "origin": "BUCOM 2021 Mid-Course (21 Feb 2021)",
+      "tags": [
+        "Dr. Ban Amer Mousa",
+        "Ectopic Pregnancy"
+      ],
+      "stem": "A 26-year-old primigravida with a positive pregnancy test, beta-hCG 2,500 mIU/mL, BP 110/70 mmHg, PR 90/min, negative cervical motion tenderness, and a viable ectopic pregnancy on ultrasound is best managed with:",
+      "choices": [
+        "Emergency laparotomy",
+        "Expectant management",
+        "Laparoscopic surgery",
+        "Medical management (methotrexate)",
+        "No intervention"
+      ],
+      "answer": 3,
+      "explanation": "Hemodynamically stable ectopic pregnancies meeting criteria are treated medically with methotrexate (note: cardiac activity is a relative/classic contraindication in many protocols, though the exam key selects medical treatment)."
+    },
+    {
+      "id": "bucom-2021-gyn-mid-011",
+      "origin": "BUCOM 2021 Mid-Course (21 Feb 2021)",
+      "tags": [
+        "Prof. Dr. Suha Witwit",
+        "Hyperprolactinemia"
+      ],
+      "stem": "A 35-year-old non-pregnant, non-lactating woman with hyperprolactinemia and galactorrhea may have a drug history including all of the following EXCEPT:",
+      "choices": [
+        "Tricyclic antidepressants",
+        "Cabergoline",
+        "Estrogens",
+        "Methyldopa",
+        "Verapamil"
+      ],
+      "answer": 1,
+      "explanation": "Cabergoline is a dopamine agonist that lowers prolactin; tricyclic antidepressants, estrogens, methyldopa, and verapamil can elevate prolactin."
+    },
+    {
+      "id": "bucom-2021-gyn-mid-012",
+      "origin": "BUCOM 2021 Mid-Course (21 Feb 2021)",
+      "tags": [
+        "Dr. Banan Natiq",
+        "Hysterectomy"
+      ],
+      "stem": "A 45-year-old para 5 woman with worsening heavy menstrual bleeding, a 20-week-sized fibroid uterus on exam, and no desire for fertility is best treated with:",
+      "choices": [
+        "Hysteroscopic myomectomy",
+        "Abdominal hysterectomy",
+        "Tranexamic acid alone",
+        "Levonorgestrel-releasing intrauterine system",
+        "Mefenamic acid alone"
+      ],
+      "answer": 1,
+      "explanation": "A large (20-week) fibroid uterus with completed childbearing is best addressed via abdominal hysterectomy for definitive removal and surgical access."
+    },
+    {
+      "id": "bucom-2021-gyn-mid-013",
+      "origin": "BUCOM 2021 Mid-Course (21 Feb 2021)",
+      "tags": [
+        "Prof. Dr. Bushra Al-Rubayae",
+        "Uterine Fibroids"
+      ],
+      "stem": "In a pregnant patient with red degeneration of a uterine fibroid, all of the following are true regarding management EXCEPT:",
+      "choices": [
+        "Analgesia is a core supportive measure",
+        "Routine broad-spectrum antibiotics are required without infection",
+        "Bed rest and hydration support recovery",
+        "Emergency laparotomy is routinely required for uncomplicated red degeneration",
+        "Intravenous fluids are given if dehydrated or vomiting"
+      ],
+      "answer": 3,
+      "explanation": "Red degeneration in pregnancy is managed conservatively with analgesia, rest, and hydration; surgery is reserved for diagnostic uncertainty or complications."
+    },
+    {
+      "id": "bucom-2021-gyn-mid-014",
+      "origin": "BUCOM 2021 Mid-Course (21 Feb 2021)",
+      "tags": [
+        "Dr. Hanan Al-Kadhim",
+        "Menstrual Cycle"
+      ],
+      "stem": "In a regular 28-day menstrual cycle, all of the following statements are true EXCEPT:",
+      "choices": [
+        "Ovulation usually occurs around day 14",
+        "The follicular phase typically lasts up to 21 days in a standard 28-day cycle",
+        "The LH surge occurs over 24–36 hours",
+        "Menstruation normally ceases after 5–7 days",
+        "Endometrial thickness changes across the cycle under hormonal control"
+      ],
+      "answer": 1,
+      "explanation": "In a regular 28-day cycle, the follicular phase averages ~14 days (not up to 21 days), followed by a ~14-day luteal phase."
+    },
+    {
+      "id": "bucom-2021-gyn-mid-015",
+      "origin": "BUCOM 2021 Mid-Course (21 Feb 2021)",
+      "tags": [
+        "Prof. Dr. Bushra Al-Rubayae",
+        "Uterine Fibroids"
+      ],
+      "stem": "A 35-year-old nulliparous woman is incidentally found to have an asymptomatic 3 cm intramural uterine fibroid during routine evaluation. What is the most recommended management?",
+      "choices": [
+        "Six months of depot leuprolide acetate",
+        "Expectant management",
+        "Uterine artery embolization",
+        "Hysterectomy",
+        "Immediate myomectomy"
+      ],
+      "answer": 1,
+      "explanation": "Asymptomatic small fibroids do not require medical or surgical intervention; expectant observation is recommended."
+    },
+    {
+      "id": "bucom-2021-gyn-mid-016",
+      "origin": "BUCOM 2021 Mid-Course (21 Feb 2021)",
+      "tags": [
+        "Dr. Hanan Al-Kadhim",
+        "STI & PID"
+      ],
+      "stem": "A 22-year-old virgin presents with 5 days of intense vaginal itching and a thick whitish cheesy discharge. Appropriate treatment includes:",
+      "choices": [
+        "Oral fluconazole",
+        "Vaginal metronidazole",
+        "Oral acyclovir",
+        "Oral tetracycline",
+        "Vaginal clindamycin"
+      ],
+      "answer": 0,
+      "explanation": "Vulvovaginal candidiasis is treated with azole antifungals (oral fluconazole or topical vaginal imidazole)."
+    },
+    {
+      "id": "bucom-2021-gyn-mid-017",
+      "origin": "BUCOM 2021 Mid-Course (21 Feb 2021)",
+      "tags": [
+        "Dr. Hanan Al-Kadhim",
+        "STI & PID"
+      ],
+      "stem": "A pregnant woman at 38 weeks gestation presents with recurrent painful vesicular/ulcerative vulval lesions (similar to prior episodes at 15 and 22 weeks). What should you counsel her?",
+      "choices": [
+        "Vaginal delivery can be considered if lesions are absent/healed at delivery per guidelines",
+        "Vaccination prior to delivery cures recurrent genital HSV",
+        "Cesarean delivery is mandatory regardless of active lesions or prodrome",
+        "The fetus is at primary risk of congenital cataract",
+        "Recurrent lesions are primarily caused by HPV"
+      ],
+      "answer": 0,
+      "explanation": "Recurrent genital herpes is less risky to the neonate than primary late-pregnancy infection; vaginal delivery is appropriate if no active lesions/symptoms are present at onset of labor."
+    },
+    {
+      "id": "bucom-2021-gyn-mid-018",
+      "origin": "BUCOM 2021 Mid-Course (21 Feb 2021)",
+      "tags": [
+        "Dr. Ban Amer Mousa",
+        "Ectopic Pregnancy"
+      ],
+      "stem": "A 29-year-old woman with an empty uterine cavity on ultrasound and beta-hCG > 2,000 mIU/mL is suspected of having a tubal ectopic pregnancy. Which site is most commonly involved?",
+      "choices": [
+        "Fimbria",
+        "Interstitial segment",
+        "Cornua",
+        "Ampulla",
+        "Isthmus"
+      ],
+      "answer": 3,
+      "explanation": "The ampulla is the most common site of tubal ectopic pregnancy (~80% of tubal cases)."
+    },
+    {
+      "id": "bucom-2021-gyn-mid-019",
+      "origin": "BUCOM 2021 Mid-Course (21 Feb 2021)",
+      "tags": [
+        "Dr. Banan Natiq",
+        "Amenorrhea"
+      ],
+      "stem": "A 14-year-old female presents to the outpatient clinic because she has not yet menstruated. What is the most important next clinical step?",
+      "choices": [
+        "Pelvic ultrasound scan",
+        "Examination for secondary sexual characteristics",
+        "BMI measurement alone",
+        "Blood pressure measurement alone",
+        "Skull X-ray"
+      ],
+      "answer": 1,
+      "explanation": "Assessing secondary sexual characteristics (Tanner staging) is the crucial first step in classifying primary amenorrhea/delayed puberty."
+    },
+    {
+      "id": "bucom-2021-gyn-mid-020",
+      "origin": "BUCOM 2021 Mid-Course (21 Feb 2021)",
+      "tags": [
+        "Dr. Hanan Al-Kadhim",
+        "STI & PID"
+      ],
+      "stem": "A 25-year-old woman 10 days post-LMP presents with severe lower abdominal pain, fever 39°C, PR 110/min, BP 100/60 mmHg, tender adnexa, and purulent discharge. Management includes all of the following EXCEPT:",
+      "choices": [
+        "Hospital admission for parenteral therapy",
+        "Blood cultures prior to starting antibiotics",
+        "Outpatient oral antibiotics and antipyretics alone",
+        "High vaginal and endocervical swabs for culture/NAAT",
+        "Diagnostic laparoscopy reserved for selected/uncertain cases"
+      ],
+      "answer": 2,
+      "explanation": "Severe PID with high fever, hemodynamic instability, or suspected TOA requires inpatient parenteral antibiotics rather than outpatient oral therapy alone."
+    },
+    {
+      "id": "bucom-2021-gyn-mid2-001",
+      "origin": "BUCOM 2021 Mid-Course 2nd Round (21 Feb 2021)",
+      "tags": [
+        "Dr. Hanan Al-Kadhim",
+        "STI & PID"
+      ],
+      "stem": "A 25-year-old woman delivered by cesarean section is advised against breastfeeding to protect the neonate from vertical transmission. Which infection is most consistent with this advice?",
+      "choices": [
+        "Human immunodeficiency virus (HIV)",
+        "Hepatitis B virus (after HBIG + vaccine)",
+        "Active untreated HSV breast/nipple lesions",
+        "Gardnerella vaginalis",
+        "Human papillomavirus (HPV)"
+      ],
+      "answer": 0,
+      "explanation": "HIV is a classic indication to avoid breastfeeding where safe formula alternatives exist (HBV-exposed infants can generally breastfeed after HBIG and active vaccination)."
+    },
+    {
+      "id": "bucom-2021-gyn-mid2-002",
+      "origin": "BUCOM 2021 Mid-Course 2nd Round (21 Feb 2021)",
+      "tags": [
+        "Dr. Hanan Al-Kadhim",
+        "Menstrual Cycle"
+      ],
+      "stem": "Regarding ovulation physiology, all of the following statements are true EXCEPT:",
+      "choices": [
+        "Prostaglandin inhibitors (NSAIDs) can interfere with follicular rupture",
+        "The preovulatory dominant follicle reaches ~30 mm in all cycles (typically ~20 mm)",
+        "The LH surge triggers resumption of oocyte meiosis",
+        "Granulosa and theca cells form the corpus luteum after ovulation",
+        "A small periovulatory FSH rise accompanies the LH surge"
+      ],
+      "answer": 1,
+      "explanation": "The mature preovulatory dominant follicle is typically ~20 mm in diameter (not routinely 30 mm), and the LH surge triggers meiosis resumption."
+    },
+    {
+      "id": "bucom-2021-gyn-mid2-003",
+      "origin": "BUCOM 2021 Mid-Course 2nd Round (21 Feb 2021)",
+      "tags": [
+        "Dr. Ban Amer Mousa",
+        "Miscarriage"
+      ],
+      "stem": "A 22-year-old primigravida at 8 weeks gestation presents with mild abdominal pain and slight vaginal bleeding; ultrasound shows a viable intrauterine fetus and the cervix is closed. What is this type of miscarriage?",
+      "choices": [
+        "Recurrent miscarriage",
+        "Incomplete miscarriage",
+        "Complete miscarriage",
+        "Inevitable miscarriage",
+        "Threatened miscarriage"
+      ],
+      "answer": 4,
+      "explanation": "Bleeding in early pregnancy with a closed cervix and viable intrauterine gestation defines a threatened miscarriage."
+    },
+    {
+      "id": "bucom-2021-gyn-mid2-004",
+      "origin": "BUCOM 2021 Mid-Course 2nd Round (21 Feb 2021)",
+      "tags": [
+        "Dr. Asmaa Kadhim",
+        "Puberty & Disorders"
+      ],
+      "stem": "A mother notices bilateral breast enlargement in her 6-year-old daughter. Which of the following is most relevant to evaluate precocious puberty/thelarche?",
+      "choices": [
+        "Birth/mode of delivery history",
+        "Growth velocity, pubertal staging, and bone age/hormonal workup",
+        "Blood group typing",
+        "Routine hemoglobin level alone",
+        "None of the listed laboratory tests"
+      ],
+      "answer": 4,
+      "explanation": "Delivery mode, blood group, and routine Hb do not evaluate premature thelarche/precocious puberty; history, Tanner staging, bone age X-ray, and gonadotropins are required."
+    },
+    {
+      "id": "bucom-2021-gyn-mid2-005",
+      "origin": "BUCOM 2021 Mid-Course 2nd Round (21 Feb 2021)",
+      "tags": [
+        "Dr. Milal Al-Jeborry",
+        "Endometriosis & Adenomyosis"
+      ],
+      "stem": "A 30-year-old woman with primary infertility and dysmenorrhea has a 6 cm left ovarian endometrioma on ultrasound. What is the most appropriate surgical management if intervention is chosen?",
+      "choices": [
+        "Laparoscopic drainage alone without cyst wall treatment",
+        "Intrauterine insemination prior to addressing severe pain",
+        "GnRH agonist for 6 months as definitive cyst cure",
+        "In-vitro fertilization without prior evaluation",
+        "Laparoscopic cystectomy (excision of the endometrioma)"
+      ],
+      "answer": 4,
+      "explanation": "Laparoscopic excision (cystectomy) has lower recurrence than drainage alone, though ovarian reserve must be carefully counseled before IVF."
+    },
+    {
+      "id": "bucom-2021-gyn-mid2-006",
+      "origin": "BUCOM 2021 Mid-Course 2nd Round (21 Feb 2021)",
+      "tags": [
+        "Dr. Hanan Al-Kadhim",
+        "STI & PID"
+      ],
+      "stem": "A 25-year-old woman 10 days post-LMP presents with severe lower abdominal pain, fever 39°C, BP 100/60 mmHg, PR 110/min, and tender adnexa. What is the best initial management approach?",
+      "choices": [
+        "Blood cultures only after starting antibiotics",
+        "Avoiding abdominal/pelvic ultrasound",
+        "Outpatient oral antibiotics and antipyretics",
+        "Hospital admission and initiation of parenteral antibiotics",
+        "Assuming high vaginal swabs are negative in 80% of cases"
+      ],
+      "answer": 3,
+      "explanation": "Severe acute PID with systemic toxicity/fever requires inpatient hospitalization and parenteral broad-spectrum antibiotics."
+    },
+    {
+      "id": "bucom-2021-gyn-mid2-007",
+      "origin": "BUCOM 2021 Mid-Course 2nd Round (21 Feb 2021)",
+      "tags": [
+        "Dr. Hanan Al-Kadhim",
+        "Menstrual Cycle"
+      ],
+      "stem": "Regarding gonadotropin-releasing hormone (GnRH), all of the following statements are true EXCEPT:",
+      "choices": [
+        "Continuous high-dose exposure desensitizes pituitary receptors",
+        "Low GnRH pulsatility can cause delayed puberty",
+        "Pulsatile GnRH stimulates LH and FSH secretion",
+        "GnRH is a steroid hormone secreted by the hypothalamus",
+        "High preovulatory estrogen exerts positive feedback on the HPO axis"
+      ],
+      "answer": 3,
+      "explanation": "GnRH is a decapeptide (peptide) hormone, not a steroid hormone."
+    },
+    {
+      "id": "bucom-2021-gyn-mid2-008",
+      "origin": "BUCOM 2021 Mid-Course 2nd Round (21 Feb 2021)",
+      "tags": [
+        "Dr. Asmaa Kadhim",
+        "DSD (Intersex)"
+      ],
+      "stem": "Regarding androgen insensitivity syndrome (AIS), all of the following statements are true EXCEPT:",
+      "choices": [
+        "Anti-Müllerian hormone (AMH) is normal, so there is no uterus",
+        "There is a defect in the androgen receptor",
+        "The karyotype is 46,XX",
+        "Gonadectomy is considered after puberty due to tumor risk",
+        "Serum testosterone is in the normal-to-elevated male range"
+      ],
+      "answer": 2,
+      "explanation": "Complete/partial androgen insensitivity syndrome occurs in individuals with a 46,XY karyotype, not 46,XX."
+    },
+    {
+      "id": "bucom-2021-gyn-mid2-009",
+      "origin": "BUCOM 2021 Mid-Course 2nd Round (21 Feb 2021)",
+      "tags": [
+        "Dr. Ban Amer Mousa",
+        "Ectopic Pregnancy"
+      ],
+      "stem": "A 33-year-old woman with a positive pregnancy test, beta-hCG 850 IU/L, BP 90/50 mmHg, PR 130/min, and cervical motion tenderness is best managed with:",
+      "choices": [
+        "Diagnostic laparoscopy",
+        "Medical management (methotrexate)",
+        "Emergency laparotomy",
+        "Combined medical and surgical therapy",
+        "Expectant observation"
+      ],
+      "answer": 2,
+      "explanation": "Hemodynamic instability/shock (BP 90/50, PR 130) with suspected ruptured ectopic pregnancy mandates immediate surgical resuscitation via laparotomy."
+    },
+    {
+      "id": "bucom-2021-gyn-mid2-010",
+      "origin": "BUCOM 2021 Mid-Course 2nd Round (21 Feb 2021)",
+      "tags": [
+        "Dr. Nadia Al-Hilli",
+        "PMOS (PCOS)"
+      ],
+      "stem": "A 42-year-old obese woman (BMI 40 kg/m2) with oligomenorrhea, hirsutism, mild hypertension, and a father with type 2 diabetes requires which further metabolic investigation?",
+      "choices": [
+        "Pregnancy test only",
+        "Serum prolactin",
+        "Oral glucose tolerance test (OGTT) / glycemic assessment",
+        "Pelvic MRI",
+        "LH:FSH ratio"
+      ],
+      "answer": 2,
+      "explanation": "Women with PCOS/PMOS and obesity/metabolic risk factors should be screened for impaired glucose tolerance and type 2 diabetes with OGTT, fasting glucose, or HbA1c."
+    },
+    {
+      "id": "bucom-2021-gyn-mid2-011",
+      "origin": "BUCOM 2021 Mid-Course 2nd Round (21 Feb 2021)",
+      "tags": [
+        "Dr. Banan Natiq",
+        "Amenorrhea"
+      ],
+      "stem": "A 26-year-old woman presents with 8 months of amenorrhea and a serum FSH of 50 IU/L. What is the most likely diagnosis?",
+      "choices": [
+        "Sheehan syndrome",
+        "Kallmann syndrome",
+        "Premature ovarian insufficiency (premature ovarian failure)",
+        "Anorexia nervosa",
+        "Lactational amenorrhea"
+      ],
+      "answer": 2,
+      "explanation": "Amenorrhea with markedly elevated FSH (hypergonadotropic hypogonadism) before age 40 indicates premature ovarian insufficiency (POI)."
+    },
+    {
+      "id": "bucom-2021-gyn-mid2-012",
+      "origin": "BUCOM 2021 Mid-Course 2nd Round (21 Feb 2021)",
+      "tags": [
+        "Dr. Banan Natiq",
+        "Amenorrhea"
+      ],
+      "stem": "In a 20-year-old woman with low FSH, low LH, and low estradiol, all of the following are possible explanations EXCEPT:",
+      "choices": [
+        "Disseminated malignancy / chronic systemic illness",
+        "Excessive exercise",
+        "Severe weight loss / anorexia nervosa",
+        "Normal intrauterine pregnancy (which suppresses FSH/LH, though hCG is positive)",
+        "Psychological stress"
+      ],
+      "answer": 3,
+      "explanation": "Hypogonadotropic hypogonadism causes low FSH/LH/estradiol; pregnancy must always be excluded first in amenorrhea and is not a pathologic hypogonadotropic disorder in this differential."
+    },
+    {
+      "id": "bucom-2021-gyn-mid2-013",
+      "origin": "BUCOM 2021 Mid-Course 2nd Round (21 Feb 2021)",
+      "tags": [
+        "Dr. Hanan Al-Kadhim",
+        "Menopause & HRT"
+      ],
+      "stem": "A 52-year-old woman with 2 years of amenorrhea presents for an annual exam. Which of the following is LEAST likely to be directly attributable to menopause?",
+      "choices": [
+        "Genital/urogenital atrophy",
+        "Vasomotor instability (hot flushes)",
+        "Mood disturbances",
+        "Unexplained weight loss",
+        "Osteoporosis"
+      ],
+      "answer": 3,
+      "explanation": "Menopause is associated with vasomotor symptoms, urogenital atrophy, mood changes, and bone loss, whereas weight loss is not a typical menopausal feature."
+    },
+    {
+      "id": "bucom-2021-gyn-mid2-014",
+      "origin": "BUCOM 2021 Mid-Course 2nd Round (21 Feb 2021)",
+      "tags": [
+        "Dr. Hanan Al-Kadhim",
+        "STI & PID"
+      ],
+      "stem": "A pregnant woman at 38 weeks gestation presents with recurrent painful vesicular/ulcerative vulval lesions (prior episodes at 15 and 22 weeks). Which statement is most accurate?",
+      "choices": [
+        "Vaginal delivery can be considered if lesions are absent at labor",
+        "Antenatal vaccination prevents recurrence",
+        "Cesarean section is required for all women with any HSV history",
+        "Congenital cataract is the hallmark fetal complication",
+        "Mode of delivery is completely unaffected even with active lesions"
+      ],
+      "answer": 0,
+      "explanation": "With recurrent HSV and no active lesions or prodromal symptoms at delivery, vaginal delivery is generally appropriate."
+    },
+    {
+      "id": "bucom-2021-gyn-mid2-015",
+      "origin": "BUCOM 2021 Mid-Course 2nd Round (21 Feb 2021)",
+      "tags": [
+        "Dr. Hanan Al-Kadhim",
+        "STI & PID"
+      ],
+      "stem": "A 22-year-old non-pregnant married woman presents with 5 days of intense vaginal itching and a thick whitish cheesy discharge on speculum exam. What is the most appropriate treatment?",
+      "choices": [
+        "Vaginal metronidazole",
+        "Vaginal imidazole antifungal",
+        "Oral acyclovir",
+        "Vaginal clindamycin",
+        "Oral tetracycline"
+      ],
+      "answer": 1,
+      "explanation": "Thick curdy white discharge with intense pruritus indicates vulvovaginal candidiasis, treated with topical vaginal imidazole or oral fluconazole."
+    }
+  ]
+}
