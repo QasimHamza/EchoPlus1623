@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T09:35:07Z",
+  "generatedAt": "2026-12-26T09:35:42Z",
   "version": "v1.0.0",
   "banks": [
     {
@@ -214,21 +214,6 @@
       "path": "./data/gynecology/bucom-29-2026-gynecology-c1.json"
     },
     {
-      "id": "gyn-pcos-aub",
-      "subject": "gynecology",
-      "subtopic": "Reproductive Endocrinology",
-      "title": "PCOS, Amenorrhea & AUB",
-      "description": "Rotterdam criteria, primary/secondary amenorrhea workup, and PALM-COEIN.",
-      "tags": [
-        "PCOS",
-        "AUB"
-      ],
-      "version": "1.1.5",
-      "updatedAt": "2026-12-19T09:00:00Z",
-      "questionCount": 1,
-      "path": "./data/gynecology/pcos-aub.json"
-    },
-    {
       "id": "pre-2020-ancient-collection",
       "subject": "gynecology",
       "subtopic": "Pre-2020 Ancient Collection",
@@ -426,14 +411,6 @@
       "date": "2026-12-20",
       "version": "v1.1.9",
       "bankId": "im-cardiology-acs"
-    },
-    {
-      "id": "upd-gyn-pcos-aub-1.1.5-1",
-      "type": "REVISED",
-      "title": "Gynecology: PCOS, Amenorrhea & AUB (1 Qs)",
-      "date": "2026-12-19",
-      "version": "v1.1.5",
-      "bankId": "gyn-pcos-aub"
     },
     {
       "id": "upd-ortho-upper-limb-1.1.8-1",
