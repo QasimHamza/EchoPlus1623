@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T08:56:47Z",
+  "generatedAt": "2026-12-26T09:08:26Z",
   "version": "v1.0.0",
   "banks": [
     {
@@ -229,6 +229,22 @@
       "path": "./data/gynecology/pcos-aub.json"
     },
     {
+      "id": "pre-2020-ancient-collection",
+      "subject": "gynecology",
+      "subtopic": "Pre-2020 Ancient Collection",
+      "title": "Pre-2020 Ancient Collection",
+      "description": "55 unique, deduplicated Gynecology MCQs and converted True/False items from pre-2020 exams (1999–2014) and gyn-5thstage.pdf, excluding essays, duplicates, and obstetrics questions, with Professor + Lecture tags.",
+      "tags": [
+        "Pre-2020",
+        "Ancient Collection",
+        "Gynecology"
+      ],
+      "version": "1.0.0",
+      "updatedAt": "2026-12-26T00:00:00Z",
+      "questionCount": 55,
+      "path": "./data/gynecology/pre-2020-ancient-collection.json"
+    },
+    {
       "id": "im-cardiology-acs",
       "subject": "internal-medicine",
       "subtopic": "Cardiology",
@@ -322,6 +338,14 @@
       "date": "2026-12-26",
       "version": "v1.0.0",
       "bankId": "bucom-29-2026-gynecology-c1"
+    },
+    {
+      "id": "upd-pre-2020-ancient-collection-1.0.0-55",
+      "type": "ADDED",
+      "title": "Gynecology: Pre-2020 Ancient Collection (55 Qs)",
+      "date": "2026-12-26",
+      "version": "v1.0.0",
+      "bankId": "pre-2020-ancient-collection"
     },
     {
       "id": "upd-wizari-2026-first-round-1.0.0-46",
