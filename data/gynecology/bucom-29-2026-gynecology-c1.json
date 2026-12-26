@@ -1,0 +1,807 @@
+{
+  "id": "bucom-29-2026-gynecology-c1",
+  "subject": "gynecology",
+  "subtopic": "Final Exam C1",
+  "title": "BUCOM 29 (2026) Gynecology Final Exam - C1",
+  "description": "Processed 44 MCQs from finalExamGynaecology c1 B29.pdf (skipping blank/unusable Q42) with fillers, verified answers, explanations, and Professor + Lecture tags.",
+  "tags": [
+    "BUCOM 29 2026",
+    "Gynecology"
+  ],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-26T00:00:00Z",
+  "questions": [
+    {
+      "id": "bucom29-gyn-001",
+      "origin": "BUCOM 29 2026",
+      "tags": [
+        "Prof. Dr. Suha Witwit",
+        "Hyperprolactinemia"
+      ],
+      "stem": "A 25-year-old non-pregnant, non-lactating woman presents to the outpatient clinic with persistent galactorrhea and elevated serum prolactin. Which of the following is the most appropriate medical treatment option?",
+      "choices": [
+        "Dopamine agonist (e.g., cabergoline or bromocriptine)",
+        "Dopamine antagonist",
+        "Phenothiazine",
+        "Metoclopramide",
+        "Estrogen-progestin replacement therapy alone"
+      ],
+      "answer": 0,
+      "explanation": "Dopamine agonists (such as cabergoline or bromocriptine) are first-line medical therapy to suppress prolactin secretion and shrink prolactinomas. Dopamine antagonists, phenothiazines, and metoclopramide cause or worsen hyperprolactinemia."
+    },
+    {
+      "id": "bucom29-gyn-002",
+      "origin": "BUCOM 29 2026",
+      "tags": [
+        "Prof. Dr. Suha Witwit",
+        "Hyperprolactinemia"
+      ],
+      "stem": "A 30-year-old non-pregnant, non-lactating woman is admitted to the gynecology clinic with galactorrhea and expresses confusion about the cause. Which of the following is the most appropriate advice to give her?",
+      "choices": [
+        "Reassure her that galactorrhea can be related to prolonged stress, exclude pregnancy and medications, and check serum prolactin and thyroid function [AI-verified]",
+        "Inform her that all patients with galactorrhea have hyperprolactinemia",
+        "Order a plain skull X-ray immediately as the primary diagnostic test",
+        "Recommend immediate transsphenoidal surgery if a microadenoma is found",
+        "Advise lifelong cabergoline regardless of menstrual regularity or prolactin level"
+      ],
+      "answer": 0,
+      "explanation": "Not all women with galactorrhea have hyperprolactinemia, and stress, pregnancy, drugs, or hypothyroidism must be evaluated before imaging; microadenomas are typically managed medically first rather than with immediate surgery."
+    },
+    {
+      "id": "bucom29-gyn-003",
+      "origin": "BUCOM 29 2026",
+      "tags": [
+        "Prof. Dr. Bushra Al-Rubayae",
+        "Genitourinary Prolapse"
+      ],
+      "stem": "A multiparous woman is diagnosed with anterior vaginal wall prolapse on pelvic examination. Which pelvic organ is most commonly involved in this compartment defect?",
+      "choices": [
+        "Rectum",
+        "Uterus",
+        "Bladder",
+        "Sigmoid colon",
+        "Small intestine"
+      ],
+      "answer": 2,
+      "explanation": "Anterior vaginal wall prolapse most commonly involves descent of the bladder (cystocele) and/or urethra (cystourethrocele), whereas the rectum involves the posterior wall and the uterus involves the middle compartment."
+    },
+    {
+      "id": "bucom29-gyn-004",
+      "origin": "BUCOM 29 2026",
+      "tags": [
+        "Prof. Dr. Bushra Al-Rubayae",
+        "Genitourinary Prolapse"
+      ],
+      "stem": "A woman presents with involuntary urine leakage triggered by laughing, coughing, or physical straining, with rare urge symptoms, consistent with stress urinary incontinence. What is the best initial treatment?",
+      "choices": [
+        "Pelvic floor muscle exercises (PFMT)",
+        "Antimuscarinic medical treatment",
+        "Empirical management as mixed urinary incontinence",
+        "Immediate mid-urethral sling surgery",
+        "Indwelling Foley catheterization"
+      ],
+      "answer": 0,
+      "explanation": "Conservative pelvic floor muscle training (Kegel exercises) is first-line management for stress urinary incontinence before considering surgical repair."
+    },
+    {
+      "id": "bucom29-gyn-005",
+      "origin": "BUCOM 29 2026",
+      "tags": [
+        "Dr. Banan Natiq",
+        "Hysterectomy"
+      ],
+      "stem": "A postmenopausal woman with symptomatic uterine prolapse who has completed childbearing is scheduled for definitive surgical repair. Which route of hysterectomy is generally preferred as the best method for benign uterine prolapse?",
+      "choices": [
+        "Vaginal hysterectomy",
+        "Total abdominal hysterectomy",
+        "Laparoscopically assisted vaginal hysterectomy (LAVH)",
+        "Total laparoscopic hysterectomy",
+        "Subtotal supracervical abdominal hysterectomy"
+      ],
+      "answer": 0,
+      "explanation": "Vaginal hysterectomy allows concurrent anterior/posterior colporrhaphy without an abdominal incision, offering faster recovery and suitability for regional anesthesia in prolapse surgery (note: your lecture summary also highlights minimally invasive approaches for benign uterine disease)."
+    },
+    {
+      "id": "bucom29-gyn-006",
+      "origin": "BUCOM 29 2026",
+      "tags": [
+        "Prof. Dr. Suha Witwit",
+        "Hyperprolactinemia"
+      ],
+      "stem": "A 33-year-old non-pregnant, non-lactating woman presents with bothersome galactorrhea and oligomenorrhea and asks about treatment. Which of the following is the appropriate advice regarding medical treatment?",
+      "choices": [
+        "Initiate a dopamine agonist (e.g., cabergoline or bromocriptine) after excluding pregnancy and secondary causes",
+        "Initiate a dopamine antagonist to suppress lactotroph activity",
+        "Start high-dose estrogen monotherapy without evaluation",
+        "Advise immediate radiotherapy to the pituitary",
+        "Reassure that no workup is ever needed for galactorrhea"
+      ],
+      "answer": 0,
+      "explanation": "Dopamine agonists are the standard medical treatment for symptomatic hyperprolactinemia/galactorrhea once pregnancy, hypothyroidism, and offending drugs are excluded."
+    },
+    {
+      "id": "bucom29-gyn-007",
+      "origin": "BUCOM 29 2026",
+      "tags": [
+        "Dr. Asmaa Kadhim",
+        "Puberty & Disorders"
+      ],
+      "stem": "Which of the following hormones plays a key permissive role in signaling metabolic readiness for the onset of puberty in females?",
+      "choices": [
+        "Estrogen",
+        "Leptin",
+        "Progesterone",
+        "Oxytocin",
+        "Cortisol"
+      ],
+      "answer": 1,
+      "explanation": "Leptin, secreted by adipose tissue, plays a permissive role in activating the hypothalamic-pituitary-ovarian axis to initiate puberty."
+    },
+    {
+      "id": "bucom29-gyn-008",
+      "origin": "BUCOM 29 2026",
+      "tags": [
+        "Dr. Nadia Al-Hilli",
+        "PMOS (PCOS)"
+      ],
+      "stem": "A 27-year-old woman with polyendocrine metabolic ovarian syndrome (formerly PCOS) and anovulatory infertility desires pregnancy. Which of the following is the first-line oral drug for ovulation induction?",
+      "choices": [
+        "Letrozole",
+        "Clomiphene citrate",
+        "Metformin monotherapy",
+        "Spironolactone",
+        "Danazol"
+      ],
+      "answer": 0,
+      "explanation": "Letrozole (an aromatase inhibitor) is the first-line oral agent for ovulation induction in PCOS/PMOS, with higher ovulation and live-birth rates than clomiphene citrate."
+    },
+    {
+      "id": "bucom29-gyn-009",
+      "origin": "BUCOM 29 2026",
+      "tags": [
+        "Dr. Ban Amer Mousa",
+        "Miscarriage"
+      ],
+      "stem": "A hemodynamically stable patient with a positive pregnancy test, mild vaginal bleeding, and no abdominal pain has a transvaginal ultrasound showing an intrauterine gestational sac with a crown-rump length (CRL) of 5 mm and no fetal heartbeat. What is the most appropriate management plan?",
+      "choices": [
+        "Offer a repeat ultrasound scan in 48 hours",
+        "Offer immediate medical management of miscarriage",
+        "Offer a repeat ultrasound scan after a minimum of 7-10 days",
+        "Advise a repeat urine pregnancy test in 3 weeks",
+        "Offer immediate surgical evacuation (ERPC)"
+      ],
+      "answer": 2,
+      "explanation": "Because a CRL under 7 mm without cardiac activity is indeterminate for miscarriage, repeat transvaginal ultrasound after at least 7-10 days (or per current RCOG/NICE guidance) is required to avoid misdiagnosing a viable pregnancy."
+    },
+    {
+      "id": "bucom29-gyn-010",
+      "origin": "BUCOM 29 2026",
+      "tags": [
+        "Dr. Asmaa Kadhim",
+        "Puberty & Disorders"
+      ],
+      "stem": "What is typically the first physical sign of puberty in a healthy female?",
+      "choices": [
+        "Thelarche (breast budding)",
+        "Menarche (onset of menstruation)",
+        "Axillary hair growth",
+        "Peak height velocity deceleration",
+        "Ovulation"
+      ],
+      "answer": 0,
+      "explanation": "Breast budding (thelarche) is usually the first physical sign of female puberty, occurring roughly 2-3 years before menarche."
+    },
+    {
+      "id": "bucom29-gyn-011",
+      "origin": "BUCOM 29 2026",
+      "tags": [
+        "Dr. Asmaa Kadhim",
+        "Müllerian Anomalies"
+      ],
+      "stem": "A 25-year-old woman is found to have a unicornuate uterus during fertility evaluation. Which of the following is a major obstetric risk associated with this anomaly?",
+      "choices": [
+        "Miscarriage, preterm labor, malpresentation, and fetal growth restriction [AI-verified]",
+        "Complete inability to conceive even with assisted reproduction",
+        "Mandatory bilateral oophorectomy before pregnancy",
+        "Absence of all renal tract anomalies",
+        "Guaranteed term vaginal delivery without monitoring"
+      ],
+      "answer": 0,
+      "explanation": "Unicornuate uterus carries elevated risks of first- and second-trimester miscarriage, preterm birth, malpresentation, intrauterine growth restriction, and associated renal anomalies."
+    },
+    {
+      "id": "bucom29-gyn-012",
+      "origin": "BUCOM 29 2026",
+      "tags": [
+        "Dr. Asmaa Kadhim",
+        "Puberty & Disorders"
+      ],
+      "stem": "Which metabolic/endocrine signal acts in a permissive role in the onset of puberty?",
+      "choices": [
+        "Leptin",
+        "Inhibin B",
+        "Melatonin",
+        "Aldosterone",
+        "Parathyroid hormone"
+      ],
+      "answer": 0,
+      "explanation": "Leptin provides permissive metabolic signaling to GnRH neurons to allow pubertal reactivation of the HPO axis."
+    },
+    {
+      "id": "bucom29-gyn-013",
+      "origin": "BUCOM 29 2026",
+      "tags": [
+        "Dr. Asmaa Kadhim",
+        "DSD (Intersex)"
+      ],
+      "stem": "During normal male sexual differentiation, which hormone produced by Sertoli cells of the fetal testes prevents development of the uterus and upper vagina?",
+      "choices": [
+        "Anti-Müllerian hormone (AMH)",
+        "Testosterone",
+        "Dihydrotestosterone (DHT)",
+        "Estradiol",
+        "Human chorionic gonadotropin (hCG)"
+      ],
+      "answer": 0,
+      "explanation": "Anti-Müllerian hormone (AMH / Müllerian-inhibiting substance) causes regression of the paramesonephric (Müllerian) ducts, preventing formation of the uterus, fallopian tubes, and upper vagina."
+    },
+    {
+      "id": "bucom29-gyn-014",
+      "origin": "BUCOM 29 2026",
+      "tags": [
+        "Prof. Dr. Suha Witwit",
+        "Hirsutism & Virilism"
+      ],
+      "stem": "A 22-year-old obese woman presents with facial acne and hirsutism, serum LH 35 mIU/mL, mildly elevated androstenedione and testosterone, normal DHEAS, and does not wish to conceive. Which single agent is most appropriate initial therapy?",
+      "choices": [
+        "Combined oral contraceptive pills (COCPs)",
+        "GnRH analogue monotherapy",
+        "Systemic corticosteroids",
+        "Cyproterone acetate monotherapy",
+        "Spironolactone monotherapy without contraception"
+      ],
+      "answer": 0,
+      "explanation": "In a woman with PCOS/PMOS-related hirsutism and acne who does not desire pregnancy, COCPs are first-line single-agent therapy because they suppress ovarian androgen production, increase SHBG, and provide contraception."
+    },
+    {
+      "id": "bucom29-gyn-015",
+      "origin": "BUCOM 29 2026",
+      "tags": [
+        "Dr. Hanan Al-Kadhim",
+        "STI & PID"
+      ],
+      "stem": "A patient presents with fever, lower abdominal pain, and a left pelvic mass on ultrasound consistent with a tubo-ovarian abscess (TOA). What is the most appropriate initial treatment?",
+      "choices": [
+        "Immediate surgical salpingo-oophorectomy",
+        "Oral doxycycline alone",
+        "Intravenous clindamycin plus intravenous gentamicin",
+        "Outpatient single-dose ceftriaxone",
+        "Expectant observation without antibiotics"
+      ],
+      "answer": 2,
+      "explanation": "Tubo-ovarian abscess requires inpatient parenteral broad-spectrum antibiotic therapy (such as IV clindamycin plus IV gentamicin per your lecture protocol), reserving drainage or surgery for failure or rupture."
+    },
+    {
+      "id": "bucom29-gyn-016",
+      "origin": "BUCOM 29 2026",
+      "tags": [
+        "Dr. Banan Natiq",
+        "Vulval Lesions & Cancer"
+      ],
+      "stem": "A woman presents with recurrent painful genital ulcers, recurrent oral aphthous ulcers, and blurred vision. What is the most likely diagnosis?",
+      "choices": [
+        "Primary syphilis",
+        "Behçet disease",
+        "Systemic lupus erythematosus (SLE)",
+        "Lymphogranuloma venereum",
+        "Vulval lichen planus"
+      ],
+      "answer": 1,
+      "explanation": "Recurrent oral and genital ulcerations together with ocular inflammation (uveitis causing blurred vision) form the classic triad of Behçet disease."
+    },
+    {
+      "id": "bucom29-gyn-017",
+      "origin": "BUCOM 29 2026",
+      "tags": [
+        "Dr. Banan Natiq",
+        "Hysterectomy"
+      ],
+      "stem": "A 40-year-old woman develops hematuria, abdominal pain, and oliguria 3 days after hysterectomy. Urinalysis shows RBCs and pelvic X-ray is normal. What is the most likely diagnosis?",
+      "choices": [
+        "Urethral injury",
+        "Intraperitoneal or pelvic hemorrhage",
+        "Ureteric trauma",
+        "Ureteric stone",
+        "Acute urinary tract infection"
+      ],
+      "answer": 2,
+      "explanation": "Post-hysterectomy flank/abdominal pain, reduced urine output, and hematuria strongly suggest ureteric trauma (ligation or transection) near the uterine artery or infundibulopelvic ligament."
+    },
+    {
+      "id": "bucom29-gyn-018",
+      "origin": "BUCOM 29 2026",
+      "tags": [
+        "Prof. Dr. Suha Witwit",
+        "Hirsutism & Virilism"
+      ],
+      "stem": "A 31-year-old woman with moderate-to-severe hirsutism who does not plan to become pregnant is evaluated for pharmacotherapy. What is the best first-line treatment?",
+      "choices": [
+        "Cyproterone acetate",
+        "Spironolactone",
+        "Combined oral contraceptive pills (COCPs)",
+        "Flutamide",
+        "Finasteride"
+      ],
+      "answer": 2,
+      "explanation": "Combined oral contraceptive pills are the best initial pharmacological treatment for hirsutism in women not seeking pregnancy; antiandrogens (like spironolactone) are typically added if response is suboptimal."
+    },
+    {
+      "id": "bucom29-gyn-019",
+      "origin": "BUCOM 29 2026",
+      "tags": [
+        "Dr. Ban Amer Mousa",
+        "Ectopic Pregnancy"
+      ],
+      "stem": "A 28-year-old woman with a positive pregnancy test has a serum beta-hCG of 2,500 mIU/mL and a transvaginal ultrasound showing an empty uterine cavity above the discriminatory zone. What is the most likely diagnosis?",
+      "choices": [
+        "Ectopic pregnancy",
+        "Normal early intrauterine pregnancy",
+        "Complete hydatidiform mole",
+        "Physiologic ovarian cyst",
+        "Endometrial polyp"
+      ],
+      "answer": 0,
+      "explanation": "An empty uterus on transvaginal ultrasound when beta-hCG exceeds the discriminatory zone (1,500-1,800 mIU/mL) must be treated as an ectopic pregnancy until excluded (or recent miscarriage)."
+    },
+    {
+      "id": "bucom29-gyn-020",
+      "origin": "BUCOM 29 2026",
+      "tags": [
+        "Dr. Ban Amer Mousa",
+        "Dysmenorrhea & PMS"
+      ],
+      "stem": "A 17-year-old girl experiences severe cramping lower abdominal pain on the first day of menstruation with a normal pelvic exam. Which mediator is primarily responsible for this symptom?",
+      "choices": [
+        "Progesterone",
+        "Prostaglandins (PG)",
+        "Estrogen",
+        "Luteinizing hormone (LH)",
+        "Oxytocin"
+      ],
+      "answer": 1,
+      "explanation": "Primary dysmenorrhea is driven by excess endometrial prostaglandin release causing uterine hypercontractility, ischemia, and pain, which is why NSAIDs are first-line."
+    },
+    {
+      "id": "bucom29-gyn-021",
+      "origin": "BUCOM 29 2026",
+      "tags": [
+        "Prof. Suhaila Al-Shaikh",
+        "Cervical Benign & Premalignant (CIN)"
+      ],
+      "stem": "A 30-year-old woman who underwent excisional treatment for a high-grade cervical lesion 2 years ago is now at 12 weeks of pregnancy. What is the most likely obstetric complication associated with her history?",
+      "choices": [
+        "Placenta previa",
+        "Placenta accreta spectrum",
+        "Preterm birth",
+        "Post-term / delayed birth",
+        "Ectopic pregnancy"
+      ],
+      "answer": 2,
+      "explanation": "Prior cervical excisional procedures (such as LLETZ/cone biopsy) increase the risk of cervical insufficiency and subsequent preterm birth."
+    },
+    {
+      "id": "bucom29-gyn-022",
+      "origin": "BUCOM 29 2026",
+      "tags": [
+        "Prof. Suhaila Al-Shaikh",
+        "Cervical Benign & Premalignant (CIN)"
+      ],
+      "stem": "A 25-year-old woman has a cervical cytology result showing high-grade squamous intraepithelial lesion (HSIL). What is the most appropriate next step in management?",
+      "choices": [
+        "Transvaginal pelvic ultrasound",
+        "CT scan of the pelvis",
+        "Blind cold knife cone biopsy without colposcopy",
+        "Referral for immediate colposcopy",
+        "Repeat cytology alone after 6 months"
+      ],
+      "answer": 3,
+      "explanation": "Any HSIL cytology result warrants referral for colposcopy (with directed biopsy/excision as indicated) rather than observation or CT/ultrasound staging."
+    },
+    {
+      "id": "bucom29-gyn-023",
+      "origin": "BUCOM 29 2026",
+      "tags": [
+        "Prof. Dr. Suha Witwit",
+        "Chronic Pelvic Pain"
+      ],
+      "stem": "A 44-year-old woman presents with intermittent lower abdominal and pelvic pain lasting 8 months unrelated to periods, intercourse, or pregnancy. According to RCOG definitions, which diagnosis best fits her presentation?",
+      "choices": [
+        "Chronic pelvic pain (CPP) [AI-verified]",
+        "Acute salpingitis",
+        "Threatened miscarriage",
+        "Primary dysmenorrhea",
+        "Ovarian hyperstimulation syndrome"
+      ],
+      "answer": 0,
+      "explanation": "RCOG defines chronic pelvic pain as intermittent or constant pain in the lower abdomen or pelvis lasting at least 6 months, independent of menstruation, intercourse, or pregnancy."
+    },
+    {
+      "id": "bucom29-gyn-024",
+      "origin": "BUCOM 29 2026",
+      "tags": [
+        "Prof. Dr. Bushra Al-Rubayae",
+        "Endometrial Hyperplasia & Cancer"
+      ],
+      "stem": "A 36-year-old woman with a BMI of 34 kg/m2 and hypertension presents with abnormal uterine bleeding. What is the most likely underlying endocrine/metabolic mechanism contributing to her bleeding?",
+      "choices": [
+        "Chronic anovulation with unopposed estrogen stimulation (PMOS/PCOS or obesity) [AI-verified]",
+        "Complete ovarian failure with undetectable estradiol",
+        "Acute luteal phase progesterone excess",
+        "Congenital Müllerian agenesis",
+        "Primary Sheehan syndrome"
+      ],
+      "answer": 0,
+      "explanation": "Obesity (via peripheral aromatization) and chronic anovulation (such as PMOS/PCOS) cause unopposed estrogen exposure, leading to abnormal uterine bleeding and risk of endometrial hyperplasia."
+    },
+    {
+      "id": "bucom29-gyn-025",
+      "origin": "BUCOM 29 2026",
+      "tags": [
+        "Dr. Hanan Al-Kadhim",
+        "Menopause & HRT"
+      ],
+      "stem": "A 52-year-old woman who has had no menstruation for 2 years presents with spotting vaginal bleeding. Transvaginal ultrasound shows an endometrial thickness of 3 mm. What is the most likely diagnosis?",
+      "choices": [
+        "Endometrial atrophy",
+        "Invasive stage IV endometrial carcinoma",
+        "Acute hydatidiform mole",
+        "Corpus luteum cyst rupture",
+        "Cervical ectropion"
+      ],
+      "answer": 0,
+      "explanation": "In postmenopausal bleeding, an endometrial thickness <= 4 mm (here 3 mm) is most commonly associated with endometrial atrophy, though persistent/recurrent bleeding still warrants biopsy."
+    },
+    {
+      "id": "bucom29-gyn-026",
+      "origin": "BUCOM 29 2026",
+      "tags": [
+        "Dr. Hanan Al-Kadhim",
+        "Menopause & HRT"
+      ],
+      "stem": "A 65-year-old woman presents with postmenopausal vaginal dryness, a thin pale vagina, dyspareunia, and mild bleeding. What is the most appropriate local management?",
+      "choices": [
+        "Local vaginal estrogen cream",
+        "Systemic unopposed oral estrogen in an intact uterus",
+        "Broad-spectrum oral metronidazole",
+        "Immediate radical hysterectomy",
+        "High-dose clomiphene citrate"
+      ],
+      "answer": 0,
+      "explanation": "Low-dose local vaginal estrogen (cream, pessary, or ring) is the treatment of choice for symptomatic vulvovaginal atrophy in postmenopausal women."
+    },
+    {
+      "id": "bucom29-gyn-027",
+      "origin": "BUCOM 29 2026",
+      "tags": [
+        "Dr. Milal Al-Jeborry",
+        "Endometriosis & Adenomyosis"
+      ],
+      "stem": "A 45-year-old woman taking a GnRH analogue for endometriosis is concerned about hypoestrogenic menopausal symptoms and bone loss. What should be added to her regimen?",
+      "choices": [
+        "Maintenance therapy alone",
+        "Add-back hormone therapy",
+        "Rescue therapy",
+        "Set-up therapy",
+        "Prophylactic antibiotic therapy"
+      ],
+      "answer": 1,
+      "explanation": "Hormonal add-back therapy is co-administered with prolonged GnRH analogue treatment to mitigate vasomotor symptoms and protect bone mineral density."
+    },
+    {
+      "id": "bucom29-gyn-028",
+      "origin": "BUCOM 29 2026",
+      "tags": [
+        "Dr. Hanan Al-Kadhim",
+        "Vaginal Conditions"
+      ],
+      "stem": "A 19-year-old female is found to have a thick-walled, soft cystic mass along the anterolateral/anterior vaginal wall. What is the most probable diagnosis?",
+      "choices": [
+        "Bartholin gland cyst",
+        "Gartner duct cyst",
+        "Nabothian cyst",
+        "Vulvar hematoma",
+        "Skene gland cyst"
+      ],
+      "answer": 1,
+      "explanation": "Gartner duct cysts arise from Wolffian (mesonephric) duct remnants and typically present as soft, thick-walled cysts along the anterolateral vaginal wall; Bartholin cysts are at 4 or 8 o'clock."
+    },
+    {
+      "id": "bucom29-gyn-029",
+      "origin": "BUCOM 29 2026",
+      "tags": [
+        "Dr. Nadia Al-Hilli",
+        "PMOS (PCOS)"
+      ],
+      "stem": "A 28-year-old obese woman with oligomenorrhea (cycles every 2-3 months), hirsutism, and 14 months of infertility is suspected of having PCOS/PMOS. Which investigation is most directly used to confirm/support the diagnosis alongside clinical criteria?",
+      "choices": [
+        "Diagnostic endometrial biopsy",
+        "LH:FSH ratio greater than 4",
+        "Serum testosterone levels (biochemical hyperandrogenism)",
+        "Pelvic ultrasound (PCOM evaluation)",
+        "No further workup is needed"
+      ],
+      "answer": 3,
+      "explanation": "Rotterdam/ESHRE-RCOG diagnosis relies on clinical/biochemical hyperandrogenism, ovulatory dysfunction, and pelvic ultrasound for polycystic ovarian morphology (after excluding mimics); in practice, pelvic ultrasound (and androgen testing) are key diagnostic studies."
+    },
+    {
+      "id": "bucom29-gyn-030",
+      "origin": "BUCOM 29 2026",
+      "tags": [
+        "Prof. Dr. Suha Witwit",
+        "Hirsutism & Virilism"
+      ],
+      "stem": "A 22-year-old woman develops coarse terminal hair growth and deepening of the voice (virilization). Which of the following is the most important diagnosis to exclude?",
+      "choices": [
+        "Hypothyroidism",
+        "Acromegaly",
+        "Cushing syndrome",
+        "Mild PCOS/PMOS",
+        "Androgen-secreting tumor"
+      ],
+      "answer": 4,
+      "explanation": "True virilism (voice deepening, clitoromegaly, temporal balding) reflects marked androgen excess and requires urgent evaluation for an androgen-secreting ovarian or adrenal tumor."
+    },
+    {
+      "id": "bucom29-gyn-031",
+      "origin": "BUCOM 29 2026",
+      "tags": [
+        "Prof. Dr. Suha Witwit",
+        "Radiation in Gynecology"
+      ],
+      "stem": "A 65-year-old woman with a history of gynecologic cancer who has completed chemotherapy and is medically unfit for surgery requires definitive local control. What is the most appropriate treatment?",
+      "choices": [
+        "Primary radiotherapy (or chemoradiation as indicated)",
+        "Immediate radical hysterectomy",
+        "Observation alone",
+        "Oral progestin therapy only",
+        "Intraperitoneal antibiotics"
+      ],
+      "answer": 0,
+      "explanation": "Primary radiotherapy (often combined with radiosensitizing chemotherapy) is used for patients with locally advanced or unresectable gynecologic malignancies who are unfit for surgery."
+    },
+    {
+      "id": "bucom29-gyn-032",
+      "origin": "BUCOM 29 2026",
+      "tags": [
+        "Prof. Dr. Suha Witwit",
+        "Hirsutism & Virilism"
+      ],
+      "stem": "A 22-year-old woman develops rapidly progressive male-pattern coarse hair, deepening of the voice, and muscularization. Which diagnosis is most strongly indicated?",
+      "choices": [
+        "Hypothyroidism",
+        "Ovarian androgen-secreting tumor",
+        "Acromegaly",
+        "Uncomplicated PCOS/PMOS",
+        "Simple idiopathic hirsutism"
+      ],
+      "answer": 1,
+      "explanation": "Rapidly progressive virilization with voice deepening and masculinization is an ominous sign pointing to an androgen-secreting ovarian (or adrenal) tumor."
+    },
+    {
+      "id": "bucom29-gyn-033",
+      "origin": "BUCOM 29 2026",
+      "tags": [
+        "Prof. Suhaila Al-Shaikh",
+        "Cervical Cancer"
+      ],
+      "stem": "A 55-year-old woman with locally advanced cervical cancer who is unfit for surgery is scheduled for chemoradiotherapy. Which counseling point is accurate?",
+      "choices": [
+        "She will receive combined chemotherapy and radiotherapy",
+        "Side effects are always milder than either modality alone",
+        "5-Fluorouracil is the most common radiosensitizer for cervix cancer",
+        "Chemoradiation is never used as primary therapy",
+        "Cure rates equal surgery at every stage"
+      ],
+      "answer": 0,
+      "explanation": "Concurrent cisplatin-based chemoradiation is the standard primary treatment for locally advanced cervical cancer (stages IB3-IVA), with cisplatin acting as a radiosensitizer."
+    },
+    {
+      "id": "bucom29-gyn-034",
+      "origin": "BUCOM 29 2026",
+      "tags": [
+        "Dr. Milal Al-Jeborry",
+        "Endometriosis & Adenomyosis"
+      ],
+      "stem": "A 25-year-old woman trying to conceive for 3 years reports deep dyspareunia, heavy painful periods, and a fixed retroverted uterus on pelvic exam. What is the gold-standard investigation to confirm the diagnosis?",
+      "choices": [
+        "Pelvic ultrasound",
+        "Serum FSH and LH assay",
+        "Pelvic MRI",
+        "Endometrial biopsy",
+        "Diagnostic laparoscopy"
+      ],
+      "answer": 4,
+      "explanation": "Diagnostic laparoscopy (with visual inspection and biopsy) remains the gold-standard investigation for confirming and staging endometriosis."
+    },
+    {
+      "id": "bucom29-gyn-035",
+      "origin": "BUCOM 29 2026",
+      "tags": [
+        "Prof. Suhaila Al-Shaikh",
+        "Gestational Trophoblastic Disease"
+      ],
+      "stem": "A 38-year-old woman presents with stage III gestational trophoblastic neoplasia (two lung metastases) 5 months after a spontaneous miscarriage, beta-hCG 8,000 IU/L, and a FIGO risk score of 6. What is the most appropriate management?",
+      "choices": [
+        "Multi-agent chemotherapy with EMA/CO",
+        "Single-agent chemotherapy with methotrexate (or actinomycin D)",
+        "Lung irradiation followed by single-agent chemotherapy",
+        "Immediate hysterectomy followed by weekly hCG monitoring",
+        "Expectant management with weekly hCG monitoring"
+      ],
+      "answer": 1,
+      "explanation": "A FIGO score <= 6 defines low-risk GTN, which is treated with single-agent chemotherapy (methotrexate with folinic acid rescue or actinomycin D); EMA/CO is reserved for high-risk disease (score >= 7)."
+    },
+    {
+      "id": "bucom29-gyn-036",
+      "origin": "BUCOM 29 2026",
+      "tags": [
+        "Prof. Suhaila Al-Shaikh",
+        "Gestational Trophoblastic Disease"
+      ],
+      "stem": "Following successful multi-agent chemotherapy for high-risk choriocarcinoma (stage III, FIGO score 7), serum beta-hCG has been undetectable for 6 consecutive weeks. What is the recommended follow-up and contraception duration?",
+      "choices": [
+        "6 months of hCG monitoring and effective continuous contraception",
+        "12 months of hCG monitoring and effective continuous contraception",
+        "5 years of monitoring every 3 months with no contraception",
+        "Weekly hCG monitoring for 6 months only",
+        "No follow-up required; immediate conception permitted"
+      ],
+      "answer": 1,
+      "explanation": "After multi-agent chemotherapy for high-risk GTN, serial hCG surveillance and effective contraception are advised for 12 months from normalization of hCG."
+    },
+    {
+      "id": "bucom29-gyn-037",
+      "origin": "BUCOM 29 2026",
+      "tags": [
+        "Dr. Banan Natiq",
+        "Vulval Lesions & Cancer"
+      ],
+      "stem": "A postmenopausal woman presents with severe vulvar pruritus, white parchment-like thinning skin, and loss of labial architecture consistent with lichen sclerosus. What is the first-line treatment?",
+      "choices": [
+        "Potent/ultra-potent topical corticosteroid ointment (e.g., clobetasol propionate) [AI-verified]",
+        "Oral fluconazole",
+        "Simple vulvectomy",
+        "Topical acyclovir",
+        "Podophyllotoxin paint"
+      ],
+      "answer": 0,
+      "explanation": "First-line therapy for vulvar lichen sclerosus is an ultra-potent topical corticosteroid ointment (such as clobetasol propionate / Dermovate) plus good skin care and biopsy if atypical."
+    },
+    {
+      "id": "bucom29-gyn-038",
+      "origin": "BUCOM 29 2026",
+      "tags": [
+        "Dr. Hanan Al-Kadhim",
+        "STI & PID"
+      ],
+      "stem": "A 24-year-old woman presents with her first episode of multiple superficial painful vulvar ulcers and tender inguinal lymphadenopathy. What is the most likely causative agent?",
+      "choices": [
+        "Herpes simplex virus (HSV-1 or HSV-2) [AI-verified]",
+        "Treponema pallidum",
+        "Candida albicans",
+        "Gardnerella vaginalis",
+        "Chlamydia trachomatis (L1-L3)"
+      ],
+      "answer": 0,
+      "explanation": "Primary genital herpes simplex virus infection classically produces multiple tender superficial ulcers/vesicles with painful inguinal lymphadenopathy."
+    },
+    {
+      "id": "bucom29-gyn-039",
+      "origin": "BUCOM 29 2026",
+      "tags": [
+        "Dr. Milal Al-Jeborry",
+        "Endometriosis & Adenomyosis"
+      ],
+      "stem": "A 25-year-old woman with 3 years of infertility, deep dyspareunia, menorrhagia, and a fixed uterus on pelvic exam is evaluated (duplicate recall of Q34). Which is the gold-standard investigation?",
+      "choices": [
+        "Pelvic ultrasound",
+        "Serum FSH and LH assay",
+        "Pelvic MRI",
+        "Endometrial sampling",
+        "Diagnostic laparoscopy"
+      ],
+      "answer": 4,
+      "explanation": "Diagnostic laparoscopy remains the gold standard for direct visualization, biopsy, and staging of endometriosis."
+    },
+    {
+      "id": "bucom29-gyn-040",
+      "origin": "BUCOM 29 2026",
+      "tags": [
+        "Prof. Dr. Bushra Al-Rubayae",
+        "Genitourinary Prolapse"
+      ],
+      "stem": "Which removable intravaginal device is commonly used as a non-surgical option to support the pelvic floor and reduce symptomatic prolapse?",
+      "choices": [
+        "Vaginal pessary",
+        "Copper intrauterine device (Cu-IUD)",
+        "Cervical cerclage tape",
+        "Levonorgestrel intrauterine system",
+        "Hysteroscopic morcellator"
+      ],
+      "answer": 0,
+      "explanation": "A vaginal pessary (typically silicone) is inserted into the vagina to support prolapsed pelvic organs and relieve pressure symptoms."
+    },
+    {
+      "id": "bucom29-gyn-041",
+      "origin": "BUCOM 29 2026",
+      "tags": [
+        "Dr. Hanan Al-Kadhim",
+        "STI & PID"
+      ],
+      "stem": "What is the normal pH of the reproductive-age vagina maintained by Lactobacillus lactic acid production?",
+      "choices": [
+        "4.5 to 7.0",
+        "Less than 4.5 (acidic)",
+        "Alkaline only during menstruation",
+        "Greater than 7.0",
+        "Exactly 7.4"
+      ],
+      "answer": 1,
+      "explanation": "Normal vaginal pH in women of reproductive age is acidic (< 4.5, typically ~3.8-4.5) due to lactobacilli converting glycogen into lactic acid."
+    },
+    {
+      "id": "bucom29-gyn-043",
+      "origin": "BUCOM 29 2026",
+      "tags": [
+        "Dr. Hanan Al-Kadhim",
+        "STI & PID"
+      ],
+      "stem": "A 30-year-old pregnant woman complains of malodorous vaginal discharge with a fishy odor. Which condition is most likely?",
+      "choices": [
+        "Vulvovaginal candidiasis (Candida albicans)",
+        "Bacterial vaginosis (anaerobic overgrowth)",
+        "Trichomonas vaginalis infection",
+        "Atrophic vaginitis",
+        "Primary syphilitic chancre"
+      ],
+      "answer": 1,
+      "explanation": "Bacterial vaginosis results from loss of lactobacilli and anaerobic overgrowth, classically causing a thin homogeneous discharge with a fishy odor."
+    },
+    {
+      "id": "bucom29-gyn-044",
+      "origin": "BUCOM 29 2026",
+      "tags": [
+        "Dr. Hanan Al-Kadhim",
+        "STI & PID"
+      ],
+      "stem": "For the patient with bacterial vaginosis described above, what is the first-line antimicrobial treatment?",
+      "choices": [
+        "Metronidazole",
+        "Doxycycline",
+        "Azithromycin",
+        "Acyclovir",
+        "Fluconazole"
+      ],
+      "answer": 0,
+      "explanation": "Metronidazole (or clindamycin as an alternative) is first-line therapy for bacterial vaginosis."
+    },
+    {
+      "id": "bucom29-gyn-045",
+      "origin": "BUCOM 29 2026",
+      "tags": [
+        "Dr. Asmaa Kadhim",
+        "Müllerian Anomalies"
+      ],
+      "stem": "A 46,XX patient is found to have Müllerian agenesis with an absent uterus (MRKH syndrome). Which other organ system is most commonly associated with anomalies in this condition?",
+      "choices": [
+        "Renal / urinary tract system [AI-verified]",
+        "Cardiovascular aortic arch only",
+        "Exocrine pancreas",
+        "Thyroid follicular epithelium",
+        "Hepatic biliary tree"
+      ],
+      "answer": 0,
+      "explanation": "Müllerian agenesis (46,XX) frequently coexists with congenital renal/urological anomalies (e.g., unilateral renal agenesis or pelvic kidney) due to shared mesodermal development."
+    }
+  ]
+}
