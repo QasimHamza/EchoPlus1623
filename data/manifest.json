@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T09:35:42Z",
+  "generatedAt": "2026-12-26T09:36:29Z",
   "version": "v1.0.0",
   "banks": [
     {
@@ -230,6 +230,22 @@
       "path": "./data/gynecology/pre-2020-ancient-collection.json"
     },
     {
+      "id": "wizari-gynecology-2022-2026",
+      "subject": "gynecology",
+      "subtopic": "Wizari (2022–2026)",
+      "title": "Wizari Gynecology (2022–2026)",
+      "description": "149 Wizari Gynecology MCQs (2022–2026) with provided answer keys, explanations, exam year, Professor, and Lecture tags. Excluded 5 postmenopausal bleeding questions (Q259, Q262, Q265, Q270, Q271).",
+      "tags": [
+        "Wizari",
+        "Gynecology",
+        "2022–2026"
+      ],
+      "version": "1.0.0",
+      "updatedAt": "2026-12-26T12:29:00Z",
+      "questionCount": 149,
+      "path": "./data/gynecology/wizari-gynecology-2022-2026.json"
+    },
+    {
       "id": "im-cardiology-acs",
       "subject": "internal-medicine",
       "subtopic": "Cardiology",
@@ -292,6 +308,14 @@
     }
   ],
   "updates": [
+    {
+      "id": "upd-wizari-gynecology-2022-2026-1.0.0-149",
+      "type": "ADDED",
+      "title": "Gynecology: Wizari Gynecology (2022–2026) (149 Qs)",
+      "date": "2026-12-26",
+      "version": "v1.0.0",
+      "bankId": "wizari-gynecology-2022-2026"
+    },
     {
       "id": "upd-bucom-2025-6th-gynecology-exam-1.0.0-44",
       "type": "ADDED",
