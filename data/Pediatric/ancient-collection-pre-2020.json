@@ -3,23 +3,21 @@
   "subject": "pediatrics",
   "subtopic": "Ancient Collection (Pre-2020)",
   "title": "Ancient Collection (Pre-2020)",
-  "description": "145 course-relevant Paediatrics MCQs from the Ancient Collection (Pre-2020) with verified answer keys, explanations, and course tags. Automatically chunked in navigator as 1–50, 51–100, and 101–145.",
+  "description": "145 course-relevant Paediatrics MCQs from the Ancient Collection (Pre-2020) with verified answer keys, explanations, and Professor + Lecture tags. Automatically chunked in navigator as 1–50, 51–100, and 101–145.",
   "tags": [
     "Ancient Collection (Pre-2020)",
     "Paediatrics",
     "Past Paper"
   ],
-  "version": "1.0.0",
-  "updatedAt": "2026-12-25T10:13:00Z",
+  "version": "1.1.0",
+  "updatedAt": "2026-12-29T00:34:00Z",
   "questions": [
     {
       "id": "ancient-ped-001",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Respiratory",
-        "Upper Respiratory Tract Disorders",
-        "Dr. Ahmed Mohsen Al-Shimary"
+        "Dr. Ahmed Mohsen Al-Shimary",
+        "Upper Respiratory Tract Disorders"
       ],
       "stem": "All of the following statements are true regarding acute epiglottitis in children EXCEPT:",
       "choices": [
@@ -36,10 +34,8 @@
       "id": "ancient-ped-002",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Respiratory",
-        "Pleural Diseases",
-        "Dr. Ahmed Mohsen Al-Shimary"
+        "Dr. Ahmed Mohsen Al-Shimary",
+        "Pleural Diseases"
       ],
       "stem": "All of the following statements are true regarding pneumothorax in children EXCEPT:",
       "choices": [
@@ -56,10 +52,8 @@
       "id": "ancient-ped-003",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Respiratory",
-        "Community Acquired Pneumonia",
-        "Dr. Ahmed Mohsen Al-Shimary"
+        "Dr. Ahmed Mohsen Al-Shimary",
+        "Pneumonia"
       ],
       "stem": "All of the following statements are true regarding pediatric pneumonia EXCEPT:",
       "choices": [
@@ -76,10 +70,8 @@
       "id": "ancient-ped-004",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Respiratory",
-        "Childhood Asthma",
-        "Dr. Ahmed Mohsen Al-Shimary"
+        "Dr. Ahmed Mohsen Al-Shimary",
+        "Childhood Asthma"
       ],
       "stem": "All of the following statements regarding pediatric respiratory diseases are true EXCEPT:",
       "choices": [
@@ -96,10 +88,8 @@
       "id": "ancient-ped-005",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Respiratory",
-        "Community Acquired Pneumonia",
-        "Dr. Ahmed Mohsen Al-Shimary"
+        "Dr. Ahmed Mohsen Al-Shimary",
+        "Pneumonia"
       ],
       "stem": "All of the following statements regarding pneumonia in children are true EXCEPT:",
       "choices": [
@@ -116,10 +106,8 @@
       "id": "ancient-ped-006",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Respiratory",
-        "Upper Respiratory Tract Disorders",
-        "Dr. Ahmed Mohsen Al-Shimary"
+        "Dr. Ahmed Mohsen Al-Shimary",
+        "Upper Respiratory Tract Disorders"
       ],
       "stem": "Regarding acute epiglottitis in children, all of the following statements are true EXCEPT:",
       "choices": [
@@ -136,10 +124,8 @@
       "id": "ancient-ped-007",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Respiratory",
-        "Bronchiolitis & Bronchiectasis",
-        "Dr. Ahmed Mohsen Al-Shimary"
+        "Dr. Ahmed Mohsen Al-Shimary",
+        "Bronchiolitis & Bronchiectasis"
       ],
       "stem": "Regarding acute viral bronchiolitis in infants, all of the following statements are false EXCEPT:",
       "choices": [
@@ -156,10 +142,8 @@
       "id": "ancient-ped-008",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Respiratory",
-        "Pleural Diseases",
-        "Dr. Ahmed Mohsen Al-Shimary"
+        "Dr. Ahmed Mohsen Al-Shimary",
+        "Pleural Diseases"
       ],
       "stem": "Regarding pneumothorax in children, all of the following statements are true EXCEPT:",
       "choices": [
@@ -176,10 +160,8 @@
       "id": "ancient-ped-009",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Respiratory",
-        "Pleural Diseases",
-        "Dr. Ahmed Mohsen Al-Shimary"
+        "Dr. Ahmed Mohsen Al-Shimary",
+        "Pleural Diseases"
       ],
       "stem": "Regarding pleural effusion in children, all of the following statements are true EXCEPT:",
       "choices": [
@@ -196,10 +178,8 @@
       "id": "ancient-ped-010",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Respiratory",
-        "Upper Respiratory Tract Disorders",
-        "Dr. Ahmed Mohsen Al-Shimary"
+        "Dr. Ahmed Mohsen Al-Shimary",
+        "Upper Respiratory Tract Disorders"
       ],
       "stem": "All of the following statements regarding pediatric airway disorders are true EXCEPT:",
       "choices": [
@@ -216,10 +196,8 @@
       "id": "ancient-ped-011",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Respiratory",
-        "Pleural Diseases",
-        "Dr. Ahmed Mohsen Al-Shimary"
+        "Dr. Ahmed Mohsen Al-Shimary",
+        "Pleural Diseases"
       ],
       "stem": "All of the following statements are true EXCEPT:",
       "choices": [
@@ -236,10 +214,8 @@
       "id": "ancient-ped-012",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Respiratory",
-        "Pleural Diseases",
-        "Dr. Ahmed Mohsen Al-Shimary"
+        "Dr. Ahmed Mohsen Al-Shimary",
+        "Pleural Diseases"
       ],
       "stem": "All of the following statements are true about pleural effusion in children EXCEPT:",
       "choices": [
@@ -256,10 +232,8 @@
       "id": "ancient-ped-013",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Respiratory",
-        "Upper Respiratory Tract Disorders",
-        "Dr. Ahmed Mohsen Al-Shimary"
+        "Dr. Ahmed Mohsen Al-Shimary",
+        "Upper Respiratory Tract Disorders"
       ],
       "stem": "All of the following statements are true in the management of croup EXCEPT:",
       "choices": [
@@ -276,10 +250,8 @@
       "id": "ancient-ped-014",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Respiratory",
-        "Upper Respiratory Tract Disorders",
-        "Dr. Ahmed Mohsen Al-Shimary"
+        "Dr. Ahmed Mohsen Al-Shimary",
+        "Upper Respiratory Tract Disorders"
       ],
       "stem": "All of the following statements regarding pediatric respiratory disorders are true EXCEPT:",
       "choices": [
@@ -296,10 +268,8 @@
       "id": "ancient-ped-015",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Respiratory",
-        "Pleural Diseases",
-        "Dr. Ahmed Mohsen Al-Shimary"
+        "Dr. Ahmed Mohsen Al-Shimary",
+        "Pleural Diseases"
       ],
       "stem": "A 4-year-old boy with known cystic fibrosis presents with cough. On chest examination, crepitations (crackles) are heard. All of the following could cause crepitations in this child EXCEPT:",
       "choices": [
@@ -316,10 +286,8 @@
       "id": "ancient-ped-016",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Respiratory",
-        "Upper Respiratory Tract Disorders",
-        "Dr. Ahmed Mohsen Al-Shimary"
+        "Dr. Ahmed Mohsen Al-Shimary",
+        "Upper Respiratory Tract Disorders"
       ],
       "stem": "Viral croup (acute laryngotracheobronchitis) is characterized by all of the following EXCEPT:",
       "choices": [
@@ -336,10 +304,8 @@
       "id": "ancient-ped-017",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Respiratory",
-        "Bronchiolitis & Bronchiectasis",
-        "Dr. Ahmed Mohsen Al-Shimary"
+        "Dr. Ahmed Mohsen Al-Shimary",
+        "Bronchiolitis & Bronchiectasis"
       ],
       "stem": "All of the following statements are true regarding acute viral bronchiolitis EXCEPT:",
       "choices": [
@@ -356,10 +322,8 @@
       "id": "ancient-ped-018",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Respiratory",
-        "Pleural Diseases",
-        "Dr. Ahmed Mohsen Al-Shimary"
+        "Dr. Ahmed Mohsen Al-Shimary",
+        "Pleural Diseases"
       ],
       "stem": "Regarding pneumothorax in children, all of the following statements are true EXCEPT:",
       "choices": [
@@ -376,10 +340,8 @@
       "id": "ancient-ped-019",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Respiratory",
-        "Upper Respiratory Tract Disorders",
-        "Dr. Ahmed Mohsen Al-Shimary"
+        "Dr. Ahmed Mohsen Al-Shimary",
+        "Upper Respiratory Tract Disorders"
       ],
       "stem": "All of the following statements regarding infectious croup are true EXCEPT:",
       "choices": [
@@ -396,10 +358,8 @@
       "id": "ancient-ped-020",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Respiratory",
-        "Bronchiolitis & Bronchiectasis",
-        "Dr. Ahmed Mohsen Al-Shimary"
+        "Dr. Ahmed Mohsen Al-Shimary",
+        "Bronchiolitis & Bronchiectasis"
       ],
       "stem": "All of the following statements are true regarding acute bronchiolitis EXCEPT:",
       "choices": [
@@ -416,10 +376,8 @@
       "id": "ancient-ped-021",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Respiratory",
-        "Community Acquired Pneumonia",
-        "Dr. Ahmed Mohsen Al-Shimary"
+        "Dr. Ahmed Mohsen Al-Shimary",
+        "Pneumonia"
       ],
       "stem": "All of the following statements are true regarding childhood pneumonia EXCEPT:",
       "choices": [
@@ -436,10 +394,8 @@
       "id": "ancient-ped-022",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Respiratory",
-        "Community Acquired Pneumonia",
-        "Dr. Ahmed Mohsen Al-Shimary"
+        "Dr. Ahmed Mohsen Al-Shimary",
+        "Pneumonia"
       ],
       "stem": "All of the following are standard indications for hospital admission in a child with pneumonia EXCEPT:",
       "choices": [
@@ -456,10 +412,8 @@
       "id": "ancient-ped-023",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Respiratory",
-        "Community Acquired Pneumonia",
-        "Dr. Ahmed Mohsen Al-Shimary"
+        "Dr. Ahmed Mohsen Al-Shimary",
+        "Pneumonia"
       ],
       "stem": "All of the following are classic underlying causes of recurrent bacterial pneumonia in children EXCEPT:",
       "choices": [
@@ -476,10 +430,8 @@
       "id": "ancient-ped-024",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Respiratory",
-        "Upper Respiratory Tract Disorders",
-        "Dr. Ahmed Mohsen Al-Shimary"
+        "Dr. Ahmed Mohsen Al-Shimary",
+        "Upper Respiratory Tract Disorders"
       ],
       "stem": "All of the following statements regarding pediatric respiratory conditions are true EXCEPT:",
       "choices": [
@@ -496,10 +448,8 @@
       "id": "ancient-ped-025",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Respiratory",
-        "Community Acquired Pneumonia",
-        "Dr. Ahmed Mohsen Al-Shimary"
+        "Dr. Ahmed Mohsen Al-Shimary",
+        "Pneumonia"
       ],
       "stem": "All of the following statements regarding pediatric pneumonia are true EXCEPT:",
       "choices": [
@@ -516,10 +466,8 @@
       "id": "ancient-ped-026",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Respiratory",
-        "Community Acquired Pneumonia",
-        "Dr. Ahmed Mohsen Al-Shimary"
+        "Dr. Ahmed Mohsen Al-Shimary",
+        "Pneumonia"
       ],
       "stem": "All of the following statements regarding pneumonia are true EXCEPT:",
       "choices": [
@@ -536,10 +484,8 @@
       "id": "ancient-ped-027",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Respiratory",
-        "Bronchiolitis & Bronchiectasis",
-        "Dr. Ahmed Mohsen Al-Shimary"
+        "Dr. Ahmed Mohsen Al-Shimary",
+        "Bronchiolitis & Bronchiectasis"
       ],
       "stem": "A 2-year-old boy with a history of chronic recurrent otitis media and sinusitis presents with 4 weeks of persistent wet cough and purulent sputum production. What is the most likely diagnosis?",
       "choices": [
@@ -556,10 +502,8 @@
       "id": "ancient-ped-028",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Respiratory",
-        "Upper Respiratory Tract Disorders",
-        "Dr. Ahmed Mohsen Al-Shimary"
+        "Dr. Ahmed Mohsen Al-Shimary",
+        "Upper Respiratory Tract Disorders"
       ],
       "stem": "All of the following are recognized causes of stridor in a 2-year-old child EXCEPT:",
       "choices": [
@@ -576,10 +520,8 @@
       "id": "ancient-ped-029",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Respiratory",
-        "Pleural Diseases",
-        "Dr. Ahmed Mohsen Al-Shimary"
+        "Dr. Ahmed Mohsen Al-Shimary",
+        "Pleural Diseases"
       ],
       "stem": "All of the following statements regarding pneumothorax are true EXCEPT:",
       "choices": [
@@ -596,10 +538,8 @@
       "id": "ancient-ped-030",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Respiratory",
-        "Pleural Diseases",
-        "Dr. Ahmed Mohsen Al-Shimary"
+        "Dr. Ahmed Mohsen Al-Shimary",
+        "Pleural Diseases"
       ],
       "stem": "All of the following statements regarding pleural effusion in children are true EXCEPT:",
       "choices": [
@@ -616,10 +556,8 @@
       "id": "ancient-ped-031",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Respiratory",
-        "Management of Asthma",
-        "Dr. Ahmed Mohsen Al-Shimary"
+        "Dr. Ahmed Mohsen Al-Shimary",
+        "Management of Asthma"
       ],
       "stem": "All of the following statements regarding chronic childhood asthma management are true EXCEPT:",
       "choices": [
@@ -636,9 +574,8 @@
       "id": "ancient-ped-032",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Behavioral Disturbances (Autism, ADHD, Enuresis)",
-        "Dr. Qusay Nasser"
+        "Dr. Qusay Nasser",
+        "Behavioral Disturbances (Autism, ADHD, Enuresis)"
       ],
       "stem": "All of the following statements regarding Autism Spectrum Disorder (ASD) are true EXCEPT:",
       "choices": [
@@ -655,9 +592,8 @@
       "id": "ancient-ped-033",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Behavioral Disturbances (Autism, ADHD, Enuresis)",
-        "Dr. Qusay Nasser"
+        "Dr. Qusay Nasser",
+        "Behavioral Disturbances (Autism, ADHD, Enuresis)"
       ],
       "stem": "All of the following statements regarding Attention-Deficit/Hyperactivity Disorder (ADHD) are true EXCEPT:",
       "choices": [
@@ -674,10 +610,8 @@
       "id": "ancient-ped-034",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Gastroenterology & Nutrition",
-        "Infant Feeding & Breastfeeding",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Infant Feeding & Breastfeeding"
       ],
       "stem": "All of the following represent the normal composition of 100 mL of mature human breast milk EXCEPT:",
       "choices": [
@@ -694,10 +628,8 @@
       "id": "ancient-ped-035",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Gastroenterology & Nutrition",
-        "Malnutrition",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Malnutrition"
       ],
       "stem": "All of the following are characteristic clinical features of marasmus EXCEPT:",
       "choices": [
@@ -714,10 +646,8 @@
       "id": "ancient-ped-036",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Gastroenterology & Nutrition",
-        "Formula Feeding & Weaning",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Formula Feeding"
       ],
       "stem": "All of the following principles apply to complementary feeding (weaning) EXCEPT:",
       "choices": [
@@ -734,10 +664,8 @@
       "id": "ancient-ped-037",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Gastroenterology & Nutrition",
-        "Infant Feeding & Breastfeeding",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Infant Feeding & Breastfeeding"
       ],
       "stem": "In establishing successful breastfeeding, all of the following practices are recommended EXCEPT:",
       "choices": [
@@ -754,10 +682,8 @@
       "id": "ancient-ped-038",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Gastroenterology & Nutrition",
-        "Infant Feeding & Breastfeeding",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Infant Feeding & Breastfeeding"
       ],
       "stem": "Comparing mature human breast milk and unmodified cow's milk, all of the following statements are true EXCEPT:",
       "choices": [
@@ -774,10 +700,8 @@
       "id": "ancient-ped-039",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Gastroenterology & Nutrition",
-        "Acute Diarrhea",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Acute Diarrhea"
       ],
       "stem": "Regarding acute diarrhea and dehydration in children, all of the following statements are true EXCEPT:",
       "choices": [
@@ -794,10 +718,8 @@
       "id": "ancient-ped-040",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Gastroenterology & Nutrition",
-        "Infant Feeding & Breastfeeding",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Infant Feeding & Breastfeeding"
       ],
       "stem": "To establish and maintain successful breastfeeding, all of the following should be done EXCEPT:",
       "choices": [
@@ -814,10 +736,8 @@
       "id": "ancient-ped-041",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Gastroenterology & Nutrition",
-        "Chronic Diarrhea",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Chronic Diarrhea"
       ],
       "stem": "All of the following are characteristic features of osmotic diarrhea EXCEPT:",
       "choices": [
@@ -834,10 +754,8 @@
       "id": "ancient-ped-042",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Gastroenterology & Nutrition",
-        "Malnutrition",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Malnutrition"
       ],
       "stem": "All of the following measures are appropriate in the initial management of severe acute malnutrition EXCEPT:",
       "choices": [
@@ -854,10 +772,8 @@
       "id": "ancient-ped-043",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Gastroenterology & Nutrition",
-        "Malnutrition",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Malnutrition"
       ],
       "stem": "All of the following function as nutritional antioxidants that protect against oxidative stress in malnutrition EXCEPT:",
       "choices": [
@@ -874,10 +790,8 @@
       "id": "ancient-ped-044",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Gastroenterology & Nutrition",
-        "Chronic Diarrhea",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Chronic Diarrhea"
       ],
       "stem": "Celiac disease is characterized by all of the following EXCEPT:",
       "choices": [
@@ -894,10 +808,8 @@
       "id": "ancient-ped-045",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Gastroenterology & Nutrition",
-        "Formula Feeding & Weaning",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Formula Feeding"
       ],
       "stem": "All of the following are true regarding the nutritional contents of 100 mL of cow's milk EXCEPT:",
       "choices": [
@@ -914,10 +826,8 @@
       "id": "ancient-ped-046",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Gastroenterology & Nutrition",
-        "Chronic Diarrhea",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Chronic Diarrhea"
       ],
       "stem": "Regarding the treatment of celiac disease, all of the following statements are true EXCEPT:",
       "choices": [
@@ -934,10 +844,8 @@
       "id": "ancient-ped-047",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Gastroenterology & Nutrition",
-        "Infant Feeding & Breastfeeding",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Infant Feeding & Breastfeeding"
       ],
       "stem": "All of the following are recognized causes of blocked milk ducts and mastitis during breastfeeding EXCEPT:",
       "choices": [
@@ -954,10 +862,8 @@
       "id": "ancient-ped-048",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Gastroenterology & Nutrition",
-        "Dehydration & Additional Therapies",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Dehydration & Additional Therapies"
       ],
       "stem": "All of the following occur in hypernatremic dehydration EXCEPT:",
       "choices": [
@@ -974,10 +880,8 @@
       "id": "ancient-ped-049",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Gastroenterology & Nutrition",
-        "Chronic Diarrhea",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Chronic Diarrhea"
       ],
       "stem": "Serological markers of celiac disease (such as anti-tTG IgA and anti-EMA) are useful for all of the following EXCEPT:",
       "choices": [
@@ -994,10 +898,8 @@
       "id": "ancient-ped-050",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Gastroenterology & Nutrition",
-        "Infant Feeding & Breastfeeding",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Infant Feeding & Breastfeeding"
       ],
       "stem": "All of the following are classic contraindications (or major restrictions) to breastfeeding EXCEPT:",
       "choices": [
@@ -1014,10 +916,8 @@
       "id": "ancient-ped-051",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Gastroenterology & Nutrition",
-        "Infant Feeding & Breastfeeding",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Infant Feeding & Breastfeeding"
       ],
       "stem": "All of the following are features of mature human breast milk EXCEPT:",
       "choices": [
@@ -1034,10 +934,8 @@
       "id": "ancient-ped-052",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Gastroenterology & Nutrition",
-        "Malnutrition",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Malnutrition"
       ],
       "stem": "All of the following statements regarding pediatric malnutrition are true EXCEPT:",
       "choices": [
@@ -1054,10 +952,8 @@
       "id": "ancient-ped-053",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Gastroenterology & Nutrition",
-        "Chronic Diarrhea",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Chronic Diarrhea"
       ],
       "stem": "All of the following are clinical or laboratory features of acrodermatitis enteropathica EXCEPT:",
       "choices": [
@@ -1074,10 +970,8 @@
       "id": "ancient-ped-054",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Gastroenterology & Nutrition",
-        "Acute Diarrhea",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Acute Diarrhea"
       ],
       "stem": "All of the following are features of cholera (Vibrio cholerae infection) EXCEPT:",
       "choices": [
@@ -1094,10 +988,8 @@
       "id": "ancient-ped-055",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Gastroenterology & Nutrition",
-        "Acute Diarrhea",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Acute Diarrhea"
       ],
       "stem": "All of the following enteric pathogens classically cause invasive/inflammatory diarrhea EXCEPT:",
       "choices": [
@@ -1114,10 +1006,8 @@
       "id": "ancient-ped-056",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Gastroenterology & Nutrition",
-        "Malnutrition",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Malnutrition"
       ],
       "stem": "All of the following statements regarding malnutrition are true EXCEPT:",
       "choices": [
@@ -1134,10 +1024,8 @@
       "id": "ancient-ped-057",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Gastroenterology & Nutrition",
-        "Chronic Diarrhea",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Chronic Diarrhea"
       ],
       "stem": "All of the following are Phase 3 (invasive/specialized imaging) investigations in the staged evaluation of chronic diarrhea EXCEPT:",
       "choices": [
@@ -1154,10 +1042,8 @@
       "id": "ancient-ped-058",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Gastroenterology & Nutrition",
-        "Chronic Diarrhea",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Chronic Diarrhea"
       ],
       "stem": "All of the following are recognized features of celiac disease EXCEPT:",
       "choices": [
@@ -1174,10 +1060,8 @@
       "id": "ancient-ped-059",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Gastroenterology & Nutrition",
-        "Acute Diarrhea",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Acute Diarrhea"
       ],
       "stem": "Non-typhoidal Salmonella food poisoning is characterized by all of the following EXCEPT:",
       "choices": [
@@ -1194,10 +1078,8 @@
       "id": "ancient-ped-060",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Gastroenterology & Nutrition",
-        "Infant Feeding & Breastfeeding",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Infant Feeding & Breastfeeding"
       ],
       "stem": "All of the following statements are true regarding mature human breast milk EXCEPT:",
       "choices": [
@@ -1214,10 +1096,8 @@
       "id": "ancient-ped-061",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Gastroenterology & Nutrition",
-        "Malnutrition",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Malnutrition"
       ],
       "stem": "All of the following statements regarding the management of severe acute malnutrition are true EXCEPT:",
       "choices": [
@@ -1234,10 +1114,8 @@
       "id": "ancient-ped-062",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Gastroenterology & Nutrition",
-        "Infant Feeding & Breastfeeding",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Infant Feeding & Breastfeeding"
       ],
       "stem": "Exclusive breastfeeding provides well-established protection against all of the following acute childhood infections EXCEPT:",
       "choices": [
@@ -1254,10 +1132,8 @@
       "id": "ancient-ped-063",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Gastroenterology & Nutrition",
-        "Chronic Diarrhea",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Chronic Diarrhea"
       ],
       "stem": "What is the MOST common extraintestinal manifestation of celiac disease in children?",
       "choices": [
@@ -1274,10 +1150,8 @@
       "id": "ancient-ped-064",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Gastroenterology & Nutrition",
-        "Acute Diarrhea",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Acute Diarrhea"
       ],
       "stem": "The global decline in childhood diarrheal mortality over recent decades is attributed to all of the following factors EXCEPT:",
       "choices": [
@@ -1294,10 +1168,8 @@
       "id": "ancient-ped-065",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Gastroenterology & Nutrition",
-        "Infant Feeding & Breastfeeding",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Infant Feeding & Breastfeeding"
       ],
       "stem": "All of the following are normal features of a \"full\" lactating breast (as opposed to an engorged breast) EXCEPT:",
       "choices": [
@@ -1314,10 +1186,8 @@
       "id": "ancient-ped-066",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Gastroenterology & Nutrition",
-        "Dehydration & Additional Therapies",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Dehydration & Additional Therapies"
       ],
       "stem": "All of the following are components of 1 liter of WHO reduced-osmolarity oral rehydration solution (ORS) EXCEPT:",
       "choices": [
@@ -1334,10 +1204,8 @@
       "id": "ancient-ped-067",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Gastroenterology & Nutrition",
-        "Chronic Diarrhea",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Chronic Diarrhea"
       ],
       "stem": "Regarding chronic diarrhea in children, all of the following statements are true EXCEPT:",
       "choices": [
@@ -1354,10 +1222,8 @@
       "id": "ancient-ped-068",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Gastroenterology & Nutrition",
-        "Infant Feeding & Breastfeeding",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Infant Feeding & Breastfeeding"
       ],
       "stem": "Mature human breast milk provides adequate amounts of all of the following vitamins EXCEPT:",
       "choices": [
@@ -1374,10 +1240,8 @@
       "id": "ancient-ped-069",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Gastroenterology & Nutrition",
-        "Chronic Diarrhea",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Chronic Diarrhea"
       ],
       "stem": "All of the following are diagnostic investigations used to evaluate carbohydrate malabsorption EXCEPT:",
       "choices": [
@@ -1394,10 +1258,8 @@
       "id": "ancient-ped-070",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Gastroenterology & Nutrition",
-        "Formula Feeding & Weaning",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Formula Feeding"
       ],
       "stem": "All of the following traditional weaning guidelines are true EXCEPT:",
       "choices": [
@@ -1414,10 +1276,8 @@
       "id": "ancient-ped-071",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Hematology",
-        "SCA, Thalassemia & Hereditary Spherocytosis",
-        "Dr. Ahmed Shemran"
+        "Dr. Ahmed Shemran",
+        "Anemia 3"
       ],
       "stem": "Regarding congenital (hereditary) spherocytosis, all of the following statements are true EXCEPT:",
       "choices": [
@@ -1434,9 +1294,8 @@
       "id": "ancient-ped-072",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Solid Tumors (Neuroblastoma & Wilms Tumor)",
-        "Dr. Qusay Nasser"
+        "Dr. Qusay Nasser",
+        "Solid Tumors (Neuroblastoma & Wilms Tumor)"
       ],
       "stem": "Medical evaluation of a child with Wilms tumor (nephroblastoma) may reveal an association with all of the following congenital anomalies EXCEPT:",
       "choices": [
@@ -1453,10 +1312,8 @@
       "id": "ancient-ped-073",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Hematology",
-        "Normal Hemostasis",
-        "Dr. Ahmed Shemran"
+        "Dr. Ahmed Shemran",
+        "Hemostasis"
       ],
       "stem": "Which of the following statements is TRUE regarding primary hemostasis?",
       "choices": [
@@ -1473,10 +1330,8 @@
       "id": "ancient-ped-074",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Hematology & Oncology",
-        "Leukemia (ALL & AML)",
-        "Dr. Ahmed Shemran"
+        "Dr. Ahmed Shemran",
+        "Leukemia"
       ],
       "stem": "All of the following are antineoplastic chemotherapeutic agents used in the treatment of pediatric leukemia EXCEPT:",
       "choices": [
@@ -1493,10 +1348,8 @@
       "id": "ancient-ped-075",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Hematology",
-        "Anemias & Approach",
-        "Dr. Ahmed Shemran"
+        "Dr. Ahmed Shemran",
+        "Anemia 1"
       ],
       "stem": "All of the following statements regarding pediatric anemias are true EXCEPT:",
       "choices": [
@@ -1513,10 +1366,8 @@
       "id": "ancient-ped-076",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Hematology",
-        "SCA, Thalassemia & Hereditary Spherocytosis",
-        "Dr. Ahmed Shemran"
+        "Dr. Ahmed Shemran",
+        "Anemia 3"
       ],
       "stem": "Regarding sickle cell anemia in children, all of the following statements are true EXCEPT:",
       "choices": [
@@ -1533,10 +1384,8 @@
       "id": "ancient-ped-077",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Rheumatology",
-        "Connective Tissue Diseases (CTD)",
-        "Dr. Ali Althabhawi"
+        "Dr. Ali Althabhawi",
+        "Connective Tissue Diseases (CTD)"
       ],
       "stem": "All of the following are classic clinical features of Henoch-Schönlein purpura (IgA vasculitis) EXCEPT:",
       "choices": [
@@ -1553,10 +1402,8 @@
       "id": "ancient-ped-078",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Hematology",
-        "G6PD & Autoimmune Hemolytic Anemia",
-        "Dr. Ahmed Shemran"
+        "Dr. Ahmed Shemran",
+        "G6PD Deficiency & Autoimmune Hemolytic Anemia"
       ],
       "stem": "Regarding glucose-6-phosphate dehydrogenase (G6PD) deficiency, all of the following statements are true EXCEPT:",
       "choices": [
@@ -1573,10 +1420,8 @@
       "id": "ancient-ped-079",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Hematology",
-        "IDA & Hemolytic Anemia",
-        "Dr. Ahmed Shemran"
+        "Dr. Ahmed Shemran",
+        "Anemia 2"
       ],
       "stem": "Regarding iron deficiency anemia (IDA) in children, all of the following statements are true EXCEPT:",
       "choices": [
@@ -1593,10 +1438,8 @@
       "id": "ancient-ped-080",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Hematology",
-        "Hemophilia & VWD",
-        "Dr. Ahmed Shemran"
+        "Dr. Ahmed Shemran",
+        "Hemophilia & Hereditary Bleeding Disorders"
       ],
       "stem": "Regarding von Willebrand disease (vWD), all of the following statements are true EXCEPT:",
       "choices": [
@@ -1613,10 +1456,8 @@
       "id": "ancient-ped-081",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Hematology",
-        "Normal Hemostasis",
-        "Dr. Ahmed Shemran"
+        "Dr. Ahmed Shemran",
+        "Hemostasis"
       ],
       "stem": "Regarding Glanzmann thrombasthenia (a platelet function disorder), all of the following statements are true EXCEPT:",
       "choices": [
@@ -1633,10 +1474,8 @@
       "id": "ancient-ped-082",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Hematology",
-        "Normal Hemostasis",
-        "Dr. Ahmed Shemran"
+        "Dr. Ahmed Shemran",
+        "Hemostasis"
       ],
       "stem": "Regarding the reptilase time coagulation test, all of the following statements are FALSE EXCEPT:",
       "choices": [
@@ -1653,10 +1492,8 @@
       "id": "ancient-ped-083",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Hematology",
-        "ITP & Fanconi Anemia",
-        "Dr. Ahmed Shemran"
+        "Dr. Ahmed Shemran",
+        "ITP, Fanconi & Aplastic Anemia"
       ],
       "stem": "Regarding acute immune thrombocytopenia (ITP) in children, all of the following statements are true EXCEPT:",
       "choices": [
@@ -1673,9 +1510,8 @@
       "id": "ancient-ped-084",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Solid Tumors (Neuroblastoma & Wilms Tumor)",
-        "Dr. Qusay Nasser"
+        "Dr. Qusay Nasser",
+        "Solid Tumors (Neuroblastoma & Wilms Tumor)"
       ],
       "stem": "Regarding nephroblastoma (Wilms tumor), all of the following statements are FALSE EXCEPT:",
       "choices": [
@@ -1692,10 +1528,8 @@
       "id": "ancient-ped-085",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Hematology",
-        "Hemophilia & VWD",
-        "Dr. Ahmed Shemran"
+        "Dr. Ahmed Shemran",
+        "Hemophilia & Hereditary Bleeding Disorders"
       ],
       "stem": "Regarding hemophilia A, all of the following statements are true EXCEPT:",
       "choices": [
@@ -1712,9 +1546,8 @@
       "id": "ancient-ped-086",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Solid Tumors (Neuroblastoma & Wilms Tumor)",
-        "Dr. Qusay Nasser"
+        "Dr. Qusay Nasser",
+        "Solid Tumors (Neuroblastoma & Wilms Tumor)"
       ],
       "stem": "Which of the following is a classic presenting feature of neuroblastoma in children?",
       "choices": [
@@ -1731,10 +1564,8 @@
       "id": "ancient-ped-087",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Hematology",
-        "SCA, Thalassemia & Hereditary Spherocytosis",
-        "Dr. Ahmed Shemran"
+        "Dr. Ahmed Shemran",
+        "Anemia 3"
       ],
       "stem": "Regarding sickle cell anemia, all of the following statements are true EXCEPT:",
       "choices": [
@@ -1751,10 +1582,8 @@
       "id": "ancient-ped-088",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Hematology",
-        "Normal Hemostasis",
-        "Dr. Ahmed Shemran"
+        "Dr. Ahmed Shemran",
+        "Hemostasis"
       ],
       "stem": "All of the following are Vitamin K-dependent coagulation proteins EXCEPT:",
       "choices": [
@@ -1771,9 +1600,8 @@
       "id": "ancient-ped-089",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Solid Tumors (Neuroblastoma & Wilms Tumor)",
-        "Dr. Qusay Nasser"
+        "Dr. Qusay Nasser",
+        "Solid Tumors (Neuroblastoma & Wilms Tumor)"
       ],
       "stem": "Which of the following statements is TRUE regarding nephroblastoma (Wilms tumor)?",
       "choices": [
@@ -1790,10 +1618,8 @@
       "id": "ancient-ped-090",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Hematology",
-        "Anemias & Approach",
-        "Dr. Ahmed Shemran"
+        "Dr. Ahmed Shemran",
+        "Anemia 1"
       ],
       "stem": "Macrocytosis (elevated MCV) is characteristically seen in all of the following conditions EXCEPT:",
       "choices": [
@@ -1810,10 +1636,8 @@
       "id": "ancient-ped-091",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Hematology",
-        "IDA & Hemolytic Anemia",
-        "Dr. Ahmed Shemran"
+        "Dr. Ahmed Shemran",
+        "Anemia 2"
       ],
       "stem": "Spherocytes are characteristically seen on the peripheral blood smear in all of the following conditions EXCEPT:",
       "choices": [
@@ -1830,10 +1654,8 @@
       "id": "ancient-ped-092",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Hematology",
-        "Thalassemia",
-        "Dr. Ahmed Shemran"
+        "Dr. Ahmed Shemran",
+        "Anemia 4"
       ],
       "stem": "Regarding thalassemia syndromes, all of the following statements are true EXCEPT:",
       "choices": [
@@ -1850,10 +1672,8 @@
       "id": "ancient-ped-093",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Hematology",
-        "Anemias & Approach",
-        "Dr. Ahmed Shemran"
+        "Dr. Ahmed Shemran",
+        "Anemia 1"
       ],
       "stem": "All of the following statements regarding pediatric anemias are true EXCEPT:",
       "choices": [
@@ -1870,10 +1690,8 @@
       "id": "ancient-ped-094",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Hematology",
-        "Hemophilia & VWD",
-        "Dr. Ahmed Shemran"
+        "Dr. Ahmed Shemran",
+        "Hemophilia & Hereditary Bleeding Disorders"
       ],
       "stem": "Regarding von Willebrand disease (vWD), all of the following statements are true EXCEPT:",
       "choices": [
@@ -1890,10 +1708,8 @@
       "id": "ancient-ped-095",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Nephrology",
-        "Hematuria",
-        "Dr. Ali Althabhawi"
+        "Dr. Ali Althabhawi",
+        "Hematuria"
       ],
       "stem": "Regarding acute post-streptococcal glomerulonephritis (PSGN), all of the following statements are FALSE EXCEPT:",
       "choices": [
@@ -1910,10 +1726,8 @@
       "id": "ancient-ped-096",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Nephrology",
-        "Proteinuria",
-        "Dr. Ali Althabhawi"
+        "Dr. Ali Althabhawi",
+        "Proteinuria"
       ],
       "stem": "All of the following are expected urinalysis findings in a child with minimal change nephrotic syndrome EXCEPT:",
       "choices": [
@@ -1930,10 +1744,8 @@
       "id": "ancient-ped-097",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Nephrology",
-        "UTI & VUR",
-        "Dr. Ali Althabhawi"
+        "Dr. Ali Althabhawi",
+        "UTI & VUR"
       ],
       "stem": "All of the following statements regarding pediatric urinary tract infection (UTI) are true EXCEPT:",
       "choices": [
@@ -1950,10 +1762,8 @@
       "id": "ancient-ped-098",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Nephrology",
-        "Hematuria",
-        "Dr. Ali Althabhawi"
+        "Dr. Ali Althabhawi",
+        "Hematuria"
       ],
       "stem": "All of the following statements regarding hereditary nephritis (Alport syndrome) are true EXCEPT:",
       "choices": [
@@ -1970,10 +1780,8 @@
       "id": "ancient-ped-099",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Nephrology",
-        "Proteinuria",
-        "Dr. Ali Althabhawi"
+        "Dr. Ali Althabhawi",
+        "Proteinuria"
       ],
       "stem": "All of the following statements regarding secondary nephrotic syndrome in children are true EXCEPT:",
       "choices": [
@@ -1990,10 +1798,8 @@
       "id": "ancient-ped-100",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Nephrology",
-        "UTI & VUR",
-        "Dr. Ali Althabhawi"
+        "Dr. Ali Althabhawi",
+        "UTI & VUR"
       ],
       "stem": "Regarding the antimicrobial management of urinary tract infection (UTI) in children, which of the following statements is WRONG?",
       "choices": [
@@ -2010,10 +1816,8 @@
       "id": "ancient-ped-101",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Nephrology",
-        "UTI & VUR",
-        "Dr. Ali Althabhawi"
+        "Dr. Ali Althabhawi",
+        "UTI & VUR"
       ],
       "stem": "Regarding urinary tract infection (UTI) in children, which of the following statements is WRONG?",
       "choices": [
@@ -2030,10 +1834,8 @@
       "id": "ancient-ped-102",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Nephrology",
-        "UTI & VUR",
-        "Dr. Ali Althabhawi"
+        "Dr. Ali Althabhawi",
+        "UTI & VUR"
       ],
       "stem": "All of the following statements regarding the laboratory diagnosis of UTI in children are true EXCEPT:",
       "choices": [
@@ -2050,10 +1852,8 @@
       "id": "ancient-ped-103",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Nephrology",
-        "Proteinuria",
-        "Dr. Ali Althabhawi"
+        "Dr. Ali Althabhawi",
+        "Proteinuria"
       ],
       "stem": "All of the following statements regarding proteinuria in children are true EXCEPT:",
       "choices": [
@@ -2070,10 +1870,8 @@
       "id": "ancient-ped-104",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Nephrology",
-        "UTI & VUR",
-        "Dr. Ali Althabhawi"
+        "Dr. Ali Althabhawi",
+        "UTI & VUR"
       ],
       "stem": "Regarding urinary tract infection (UTI) in children, all of the following statements are FALSE EXCEPT:",
       "choices": [
@@ -2090,10 +1888,8 @@
       "id": "ancient-ped-105",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Nephrology",
-        "Hematuria",
-        "Dr. Ali Althabhawi"
+        "Dr. Ali Althabhawi",
+        "Hematuria"
       ],
       "stem": "All of the following statements regarding hematuria in children are true EXCEPT:",
       "choices": [
@@ -2110,10 +1906,8 @@
       "id": "ancient-ped-106",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Nephrology",
-        "Hematuria",
-        "Dr. Ali Althabhawi"
+        "Dr. Ali Althabhawi",
+        "Hematuria"
       ],
       "stem": "Regarding Hemolytic Uremic Syndrome (HUS) in children, all of the following statements are FALSE EXCEPT:",
       "choices": [
@@ -2130,10 +1924,8 @@
       "id": "ancient-ped-107",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Nephrology",
-        "Proteinuria",
-        "Dr. Ali Althabhawi"
+        "Dr. Ali Althabhawi",
+        "Proteinuria"
       ],
       "stem": "Regarding proteinuria in children, all of the following statements are true EXCEPT:",
       "choices": [
@@ -2150,10 +1942,8 @@
       "id": "ancient-ped-108",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Nephrology",
-        "Proteinuria",
-        "Dr. Ali Althabhawi"
+        "Dr. Ali Althabhawi",
+        "Proteinuria"
       ],
       "stem": "Regarding idiopathic nephrotic syndrome in children, which of the following statements is TRUE?",
       "choices": [
@@ -2170,9 +1960,8 @@
       "id": "ancient-ped-109",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Rickets",
-        "Dr. Qusay Nasser"
+        "Dr. Qusay Nasser",
+        "Rickets"
       ],
       "stem": "The clinical symptoms of vitamin D toxicity (hypervitaminosis D) include all of the following EXCEPT:",
       "choices": [
@@ -2189,9 +1978,8 @@
       "id": "ancient-ped-110",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Rickets",
-        "Dr. Qusay Nasser"
+        "Dr. Qusay Nasser",
+        "Rickets"
       ],
       "stem": "All of the following statements are true regarding vitamin D deficiency rickets EXCEPT:",
       "choices": [
@@ -2208,9 +1996,8 @@
       "id": "ancient-ped-111",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Rickets",
-        "Dr. Qusay Nasser"
+        "Dr. Qusay Nasser",
+        "Rickets"
       ],
       "stem": "Early osseous (skeletal) signs of nutritional vitamin D deficiency rickets in infancy include all of the following EXCEPT:",
       "choices": [
@@ -2227,9 +2014,8 @@
       "id": "ancient-ped-112",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Growth Assessment",
-        "Dr. Qusay Nasser"
+        "Dr. Qusay Nasser",
+        "Growth Assessment"
       ],
       "stem": "Regarding skeletal bone age assessment in children, all of the following statements are true EXCEPT:",
       "choices": [
@@ -2246,9 +2032,8 @@
       "id": "ancient-ped-113",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Growth Assessment",
-        "Dr. Qusay Nasser"
+        "Dr. Qusay Nasser",
+        "Growth Assessment"
       ],
       "stem": "Retardation (delay) of bone age is a recognized feature of all of the following conditions EXCEPT:",
       "choices": [
@@ -2265,9 +2050,8 @@
       "id": "ancient-ped-114",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Rickets",
-        "Dr. Qusay Nasser"
+        "Dr. Qusay Nasser",
+        "Rickets"
       ],
       "stem": "Recognized features of Vitamin D-resistant rickets (X-linked hypophosphatemic rickets) include all of the following EXCEPT:",
       "choices": [
@@ -2284,9 +2068,8 @@
       "id": "ancient-ped-115",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Rickets",
-        "Dr. Qusay Nasser"
+        "Dr. Qusay Nasser",
+        "Rickets"
       ],
       "stem": "Which of the following laboratory findings is UNUSUAL in a child with nutritional vitamin D deficiency rickets?",
       "choices": [
@@ -2303,9 +2086,8 @@
       "id": "ancient-ped-116",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Rickets",
-        "Dr. Qusay Nasser"
+        "Dr. Qusay Nasser",
+        "Rickets"
       ],
       "stem": "Recognized causes of bow legs (genu varum) in children include all of the following EXCEPT:",
       "choices": [
@@ -2322,9 +2104,8 @@
       "id": "ancient-ped-117",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Rickets",
-        "Dr. Qusay Nasser"
+        "Dr. Qusay Nasser",
+        "Rickets"
       ],
       "stem": "All of the following groups of children are particularly at high risk for developing rickets EXCEPT:",
       "choices": [
@@ -2341,9 +2122,8 @@
       "id": "ancient-ped-118",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Growth Assessment",
-        "Dr. Qusay Nasser"
+        "Dr. Qusay Nasser",
+        "Growth Assessment"
       ],
       "stem": "Regarding genetic (familial) short stature, all of the following statements are true EXCEPT:",
       "choices": [
@@ -2360,9 +2140,8 @@
       "id": "ancient-ped-119",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Immunization 1 (General & Iraqi Schedule)",
-        "Dr. Qusay Nasser"
+        "Dr. Qusay Nasser",
+        "Immunization 1 (General & Iraqi Schedule)"
       ],
       "stem": "All of the following pediatric vaccines are live attenuated EXCEPT:",
       "choices": [
@@ -2379,9 +2158,8 @@
       "id": "ancient-ped-120",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Immunization 1 (General & Iraqi Schedule)",
-        "Dr. Qusay Nasser"
+        "Dr. Qusay Nasser",
+        "Immunization 1 (General & Iraqi Schedule)"
       ],
       "stem": "All of the following scenarios are NOT true contraindications to the paired vaccine EXCEPT:",
       "choices": [
@@ -2398,9 +2176,8 @@
       "id": "ancient-ped-121",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Immunization 2 (Individual Vaccines)",
-        "Dr. Qusay Nasser"
+        "Dr. Qusay Nasser",
+        "Immunization 2 (Individual Vaccines)"
       ],
       "stem": "All of the following statements regarding the BCG vaccine are true EXCEPT:",
       "choices": [
@@ -2417,9 +2194,8 @@
       "id": "ancient-ped-122",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Immunization 2 (Individual Vaccines)",
-        "Dr. Qusay Nasser"
+        "Dr. Qusay Nasser",
+        "Immunization 2 (Individual Vaccines)"
       ],
       "stem": "All of the following statements regarding the Sabin polio vaccine (OPV) are true EXCEPT:",
       "choices": [
@@ -2436,9 +2212,8 @@
       "id": "ancient-ped-123",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Immunization 2 (Individual Vaccines)",
-        "Dr. Qusay Nasser"
+        "Dr. Qusay Nasser",
+        "Immunization 2 (Individual Vaccines)"
       ],
       "stem": "All of the following statements regarding the BCG vaccine are correct EXCEPT:",
       "choices": [
@@ -2455,9 +2230,8 @@
       "id": "ancient-ped-124",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Immunization 2 (Individual Vaccines)",
-        "Dr. Qusay Nasser"
+        "Dr. Qusay Nasser",
+        "Immunization 2 (Individual Vaccines)"
       ],
       "stem": "All of the following statements regarding the MMR vaccine are true EXCEPT:",
       "choices": [
@@ -2474,9 +2248,8 @@
       "id": "ancient-ped-125",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Immunization 2 (Individual Vaccines)",
-        "Dr. Qusay Nasser"
+        "Dr. Qusay Nasser",
+        "Immunization 2 (Individual Vaccines)"
       ],
       "stem": "Regarding the Sabin oral polio vaccine (OPV), all of the following statements are FALSE EXCEPT:",
       "choices": [
@@ -2493,9 +2266,8 @@
       "id": "ancient-ped-126",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Immunization 1 (General & Iraqi Schedule)",
-        "Dr. Qusay Nasser"
+        "Dr. Qusay Nasser",
+        "Immunization 1 (General & Iraqi Schedule)"
       ],
       "stem": "Regarding general principles of pediatric immunization, which of the following statements is WRONG?",
       "choices": [
@@ -2512,9 +2284,8 @@
       "id": "ancient-ped-127",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Immunization 1 (General & Iraqi Schedule)",
-        "Dr. Qusay Nasser"
+        "Dr. Qusay Nasser",
+        "Immunization 1 (General & Iraqi Schedule)"
       ],
       "stem": "Regarding pediatric vaccination, all of the following statements are true EXCEPT:",
       "choices": [
@@ -2531,9 +2302,8 @@
       "id": "ancient-ped-128",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Immunization 1 (General & Iraqi Schedule)",
-        "Dr. Qusay Nasser"
+        "Dr. Qusay Nasser",
+        "Immunization 1 (General & Iraqi Schedule)"
       ],
       "stem": "Regarding the Iraqi national childhood immunization program, all of the following statements are true EXCEPT:",
       "choices": [
@@ -2550,9 +2320,8 @@
       "id": "ancient-ped-129",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Growth Assessment",
-        "Dr. Qusay Nasser"
+        "Dr. Qusay Nasser",
+        "Growth Assessment"
       ],
       "stem": "All of the following statements regarding normal physical growth parameters in children are true EXCEPT:",
       "choices": [
@@ -2569,9 +2338,8 @@
       "id": "ancient-ped-130",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Failure to Thrive (FTT)",
-        "Dr. Qusay Nasser"
+        "Dr. Qusay Nasser",
+        "Failure to Thrive (FTT)"
       ],
       "stem": "Regarding the prognosis and outcomes of failure to thrive (FTT) and childhood undernutrition, all of the following statements are true EXCEPT:",
       "choices": [
@@ -2588,9 +2356,8 @@
       "id": "ancient-ped-131",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Growth Assessment",
-        "Dr. Qusay Nasser"
+        "Dr. Qusay Nasser",
+        "Growth Assessment"
       ],
       "stem": "Regarding normal growth in children, all of the following statements are FALSE EXCEPT:",
       "choices": [
@@ -2607,10 +2374,8 @@
       "id": "ancient-ped-132",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Hematology & Oncology",
-        "Leukemia (ALL & AML)",
-        "Dr. Ahmed Shemran"
+        "Dr. Ahmed Shemran",
+        "Leukemia"
       ],
       "stem": "Children with Acute Lymphoblastic Leukemia (ALL) who carry a poor prognosis include all of the following EXCEPT:",
       "choices": [
@@ -2627,10 +2392,8 @@
       "id": "ancient-ped-133",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Hematology & Oncology",
-        "Leukemia (ALL & AML)",
-        "Dr. Ahmed Shemran"
+        "Dr. Ahmed Shemran",
+        "Leukemia"
       ],
       "stem": "Acute Myelogenous Leukemia (AML) in children can present with all of the following EXCEPT:",
       "choices": [
@@ -2647,9 +2410,8 @@
       "id": "ancient-ped-134",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Solid Tumors (Neuroblastoma & Wilms Tumor)",
-        "Dr. Qusay Nasser"
+        "Dr. Qusay Nasser",
+        "Solid Tumors (Neuroblastoma & Wilms Tumor)"
       ],
       "stem": "Stage 4S neuroblastoma refers to disease in infants younger than 1 year of age characterized by all of the following EXCEPT:",
       "choices": [
@@ -2666,10 +2428,8 @@
       "id": "ancient-ped-135",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Hematology & Oncology",
-        "Leukemia (ALL & AML)",
-        "Dr. Ahmed Shemran"
+        "Dr. Ahmed Shemran",
+        "Leukemia"
       ],
       "stem": "You are meeting with the parents of a 10-year-old child who recently developed Acute Lymphoblastic Leukemia (ALL), and the mother is concerned about CNS relapse. Which of the following is LEAST likely to directly increase the risk of CNS relapse?",
       "choices": [
@@ -2686,10 +2446,8 @@
       "id": "ancient-ped-136",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Hematology & Oncology",
-        "Leukemia (ALL & AML)",
-        "Dr. Ahmed Shemran"
+        "Dr. Ahmed Shemran",
+        "Leukemia"
       ],
       "stem": "All of the following statements regarding relapse in childhood Acute Lymphoblastic Leukemia (ALL) are true EXCEPT:",
       "choices": [
@@ -2706,10 +2464,8 @@
       "id": "ancient-ped-137",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Hematology & Oncology",
-        "Leukemia (ALL & AML)",
-        "Dr. Ahmed Shemran"
+        "Dr. Ahmed Shemran",
+        "Leukemia"
       ],
       "stem": "Metabolic derangements secondary to tumor lysis syndrome commonly encountered after initiating chemotherapy include all of the following EXCEPT:",
       "choices": [
@@ -2726,10 +2482,8 @@
       "id": "ancient-ped-138",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Nephrology",
-        "Hematuria",
-        "Dr. Ali Althabhawi"
+        "Dr. Ali Althabhawi",
+        "Hematuria"
       ],
       "stem": "Which of the following is NOT an indication for renal biopsy in a child with acute post-streptococcal glomerulonephritis (PSGN)?",
       "choices": [
@@ -2746,10 +2500,8 @@
       "id": "ancient-ped-139",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Nephrology",
-        "Proteinuria",
-        "Dr. Ali Althabhawi"
+        "Dr. Ali Althabhawi",
+        "Proteinuria"
       ],
       "stem": "In a child with steroid-sensitive nephrotic syndrome, treatment of a relapse is started with:",
       "choices": [
@@ -2766,10 +2518,8 @@
       "id": "ancient-ped-140",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Nephrology",
-        "UTI & VUR",
-        "Dr. Ali Althabhawi"
+        "Dr. Ali Althabhawi",
+        "UTI & VUR"
       ],
       "stem": "In children with recurrent urinary tract infections (UTIs), long-term prophylactic antibiotics are NOT indicated solely for:",
       "choices": [
@@ -2786,10 +2536,8 @@
       "id": "ancient-ped-141",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Nephrology",
-        "Acute Kidney Injury (AKI)",
-        "Dr. Ali Althabhawi"
+        "Dr. Ali Althabhawi",
+        "Acute Kidney Injury (AKI)"
       ],
       "stem": "Classic laboratory findings in a child with acute renal failure (acute kidney injury) include:",
       "choices": [
@@ -2806,10 +2554,8 @@
       "id": "ancient-ped-142",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Nephrology",
-        "Hematuria",
-        "Dr. Ali Althabhawi"
+        "Dr. Ali Althabhawi",
+        "Hematuria"
       ],
       "stem": "A 4-year-old boy presents with fever and bloody diarrhea. Over the past 24 hours, he developed pallor, lethargy, and markedly decreased urine output. Laboratory evaluation reveals a hematocrit of 28% and a platelet count of 72,000/µL. What is the most likely diagnosis?",
       "choices": [
@@ -2826,10 +2572,8 @@
       "id": "ancient-ped-143",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Nephrology",
-        "Acute Kidney Injury (AKI)",
-        "Dr. Ali Althabhawi"
+        "Dr. Ali Althabhawi",
+        "Acute Kidney Injury (AKI)"
       ],
       "stem": "Nutritional advice for a child with acute kidney injury (AKI) includes all of the following EXCEPT:",
       "choices": [
@@ -2846,9 +2590,8 @@
       "id": "ancient-ped-144",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Growth Assessment",
-        "Dr. Qusay Nasser"
+        "Dr. Qusay Nasser",
+        "Growth Assessment"
       ],
       "stem": "What is the single most important parameter in the clinical assessment of a child with short stature?",
       "choices": [
@@ -2865,9 +2608,8 @@
       "id": "ancient-ped-145",
       "origin": "Ancient Collection (Pre-2020)",
       "tags": [
-        "Ancient Collection (Pre-2020)",
-        "Immunization 1 (General & Iraqi Schedule)",
-        "Dr. Qusay Nasser"
+        "Dr. Qusay Nasser",
+        "Immunization 1 (General & Iraqi Schedule)"
       ],
       "stem": "According to the standard immunization schedule, the MMR (measles, mumps, rubella) vaccine is routinely given at:",
       "choices": [
