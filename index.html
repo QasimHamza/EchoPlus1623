@@ -1368,6 +1368,139 @@
       gap: 12px;
     }
 
+
+    /* ==========================================================================
+       10. ANSWER ELIMINATION, TUTOR REVEAL BUTTON & EXAM SUMMARY
+       ========================================================================== */
+    .choice-row {
+      display: flex;
+      align-items: stretch;
+      gap: 8px;
+    }
+    .choice-row .choice-btn {
+      flex: 1;
+      min-width: 0;
+    }
+    .choice-btn.eliminated {
+      opacity: 0.45;
+      background: var(--bg-page);
+      border-style: dashed;
+    }
+    .choice-btn.eliminated .choice-text {
+      text-decoration: line-through;
+      text-decoration-thickness: 1.5px;
+      color: var(--text-muted);
+    }
+    .choice-btn.eliminated .choice-letter {
+      text-decoration: line-through;
+      opacity: 0.65;
+    }
+    .choice-elim-btn {
+      width: 38px;
+      flex-shrink: 0;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-light);
+      background: var(--bg-card);
+      color: var(--text-muted);
+      font-size: 16px;
+      font-weight: 700;
+      cursor: pointer;
+      display: grid;
+      place-items: center;
+      transition: all 0.14s ease;
+    }
+    .choice-elim-btn:hover {
+      border-color: var(--accent-red);
+      color: var(--accent-red-text);
+      background: var(--accent-red-soft);
+    }
+    .choice-elim-btn.active {
+      border-color: var(--border-medium);
+      background: var(--bg-subtle);
+      color: var(--text-primary);
+    }
+
+    /* Tutor Mode Reveal Answer Button */
+    .reveal-answer-btn {
+      width: 100%;
+      padding: 12px 16px;
+      border-radius: var(--radius-sm);
+      font-size: 14px;
+      font-weight: 700;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: all 0.16s ease;
+      background: var(--accent-amber);
+      color: var(--accent-amber-ink);
+    }
+    .reveal-answer-btn:hover:not(:disabled) {
+      background: var(--accent-amber-hover);
+    }
+    /* Soft grayed-out baby blue (Day) / cyber teal (Night) when locked */
+    .reveal-answer-btn:disabled {
+      background: rgba(87, 172, 220, 0.14);
+      border-color: rgba(87, 172, 220, 0.30);
+      color: rgba(34, 107, 150, 0.55);
+      cursor: not-allowed;
+      opacity: 1;
+    }
+    [data-theme="dark"] .reveal-answer-btn:disabled {
+      background: rgba(13, 148, 136, 0.14);
+      border-color: rgba(13, 148, 136, 0.32);
+      color: rgba(94, 234, 212, 0.45);
+    }
+
+    /* Exam Mode Results Summary */
+    .exam-summary-header {
+      padding: 20px 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin-bottom: 16px;
+    }
+    .exam-score-big {
+      font-size: 28px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+    }
+    .exam-summary-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .exam-review-card {
+      padding: 16px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .exam-review-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .exam-choice-line {
+      font-size: 13.5px;
+      padding: 7px 11px;
+      border-radius: 7px;
+      border: 1px solid var(--border-light);
+      background: var(--bg-page);
+    }
+    .exam-choice-line.is-ok {
+      background: var(--accent-mint-soft);
+      border-color: var(--accent-mint-border);
+      color: var(--correct-ink);
+      font-weight: 600;
+    }
+    .exam-choice-line.is-err {
+      background: var(--accent-red-soft);
+      border-color: var(--accent-red-border);
+      color: var(--accent-red-text);
+      font-weight: 600;
+    }
   </style>
 </head>
 <body>
@@ -1962,7 +2095,8 @@
         checked: {},
         flagged: {},
         notes: {},
-        highlights: {}
+        highlights: {},
+        eliminated: {}
       };
     }
 
@@ -2074,6 +2208,15 @@
               base.highlights[qId][fk] = clean;
             }
           });
+        });
+      }
+
+      // Normalize eliminated choices: { [qId]: [0, 2, ...] }
+      if (src.eliminated && typeof src.eliminated === "object") {
+        Object.entries(src.eliminated).forEach(([qId, arr]) => {
+          if (!Array.isArray(arr)) return;
+          const clean = [...new Set(arr.map(n => Math.floor(Number(n))).filter(n => Number.isFinite(n) && n >= 0 && n <= 10))];
+          if (clean.length) base.eliminated[qId] = clean;
         });
       }
 
@@ -2272,7 +2415,8 @@
           checked: appState.checked,
           flagged: appState.flagged,
           notes: appState.notes,
-          highlights: appState.highlights
+          highlights: appState.highlights,
+          eliminated: appState.eliminated
         }
       };
     }
@@ -3765,8 +3909,146 @@
       if (b) b.classList.toggle("open", playerDrawerOpen);
     }
 
+    /* ==========================================================================
+       10B. ANSWER ELIMINATION, TUTOR LOCK-IN & EXAM SUMMARY HELPERS
+       ========================================================================== */
+    let tutorPendingChoice = {}; // { [qId]: choiceIdx }
+    let examSummaryFilter = "all"; // "all" | "wrong" | "correct" | "skipped"
+    let examShowSummary = false;
+
+    function getEliminatedChoices(qId) {
+      return Array.isArray(appState.eliminated[qId]) ? appState.eliminated[qId] : [];
+    }
+
+    function toggleEliminateChoice(choiceIdx, event) {
+      if (event) {
+        event.preventDefault();
+        event.stopPropagation();
+      }
+      const q = getCurrentPlayerQuestion();
+      if (!q) return;
+      const cur = new Set(getEliminatedChoices(q.id));
+      if (cur.has(choiceIdx)) {
+        cur.delete(choiceIdx);
+      } else {
+        cur.add(choiceIdx);
+        if (tutorPendingChoice[q.id] === choiceIdx) delete tutorPendingChoice[q.id];
+      }
+      if (cur.size) appState.eliminated[q.id] = [...cur].sort((a, b) => a - b);
+      else delete appState.eliminated[q.id];
+      saveState(true);
+      renderCurrentView();
+    }
+
+    function revealTutorAnswer() {
+      if (!activeSession || activeSession.mode !== "tutor") return;
+      const q = getCurrentPlayerQuestion();
+      if (!q) return;
+      const picked = tutorPendingChoice[q.id];
+      if (!Number.isFinite(picked)) return;
+      delete tutorPendingChoice[q.id];
+      commitMcqAnswer(q, picked);
+    }
+
+    function commitMcqAnswer(q, choiceIdx) {
+      flushPendingNoteSave();
+      const ts = nowEpochSec();
+      const isCorrect = choiceIdx === q.answer;
+      setCheckedEntry(q.subject, q.bankId, q.id, choiceIdx, isCorrect, ts);
+      syncSolvedAcrossDuplicates(q, choiceIdx, isCorrect, ts);
+      if (q.bankId) appState.lastBankId = q.bankId;
+      appState.lastQuestionId = q.id;
+      saveState(true);
+      renderCurrentView();
+    }
+
+    function submitCurrentExam() {
+      if (!activeSession) return;
+      flushPendingNoteSave();
+      activeSession.submitted = true;
+      examSummaryFilter = "all";
+      examShowSummary = true;
+      renderCurrentView();
+    }
+
+    function renderExamSummaryView() {
+      const qs = activeSession.questions || [];
+      const letters = ["A", "B", "C", "D", "E", "F"];
+      let correctCnt = 0, wrongCnt = 0, skippedCnt = 0;
+
+      const items = qs.map((q, idx) => {
+        const entry = getCheckedEntry(q.subject, q.bankId, q.id);
+        let status = "skipped";
+        if (entry) status = entry[1] === 1 ? "correct" : "wrong";
+        if (status === "correct") correctCnt++;
+        else if (status === "wrong") wrongCnt++;
+        else skippedCnt++;
+        return { q, idx, entry, status };
+      });
+
+      const total = qs.length;
+      const pct = total ? Math.round((correctCnt / total) * 100) : 0;
+      const filtered = items.filter(it => examSummaryFilter === "all" || it.status === examSummaryFilter);
+
+      const cardsHtml = filtered.map(({ q, idx, entry, status }) => {
+        const yourChoiceText = entry && q.choices[entry[0]] != null
+          ? `${letters[entry[0]] || entry[0] + 1}. ${escapeHtml(q.choices[entry[0]])}`
+          : "Unanswered";
+        const correctText = `${letters[q.answer] || q.answer + 1}. ${escapeHtml(q.choices[q.answer] || "")}`;
+        const badgeCls = status === "correct" ? "ok" : status === "wrong" ? "err" : "";
+        const badgeLabel = status === "correct" ? "✓ Correct (1/1)" : status === "wrong" ? "✗ Incorrect (0/1)" : "– Unanswered (0/1)";
+
+        return `
+          <article class="card exam-review-card">
+            <div class="exam-review-meta">
+              <strong>MCQ ${idx + 1}</strong>
+              <span class="solved-chip ${badgeCls}">${badgeLabel}</span>
+            </div>
+            <div style="font-size:14.5px;line-height:1.55;">${escapeHtml(q.stem)}</div>
+            <div class="exam-choice-line ${status === "correct" ? "is-ok" : status === "wrong" ? "is-err" : ""}">
+              <strong>Your Choice:</strong> ${yourChoiceText}
+            </div>
+            <div class="exam-choice-line is-ok">
+              <strong>Correct Choice:</strong> ${correctText}
+            </div>
+            <div class="explanation-box" style="font-size:13.5px;">
+              <strong>Explanation:</strong> ${escapeHtml(q.explanation || "No explanation provided.")}
+            </div>
+            <div style="display:flex;justify-content:flex-end;">
+              <button type="button" class="btn btn-secondary btn-xs" onclick="examShowSummary=false;jumpToQuestion(${idx});">Open in Player →</button>
+            </div>
+          </article>`;
+      }).join("");
+
+      return `
+        <div class="breadcrumbs">
+          <span class="breadcrumb-link" onclick="navigateTo('dashboard')">Dashboard</span> /
+          <span class="breadcrumb-current">${escapeHtml(activeSession.title)} — Results</span>
+        </div>
+        <section class="card exam-summary-header">
+          <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap;">
+            <div>
+              <div class="page-subtitle" style="margin:0;">Exam Results Summary</div>
+              <div class="exam-score-big">${correctCnt} / ${total} <span style="font-size:18px;font-weight:600;color:var(--text-secondary);">(${pct}%)</span></div>
+            </div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <button type="button" class="btn btn-secondary btn-sm" onclick="examShowSummary=false;renderCurrentView();">Review in Player</button>
+              <button type="button" class="btn btn-primary btn-sm" onclick="navigateTo('dashboard')">Exit</button>
+            </div>
+          </div>
+          <div class="player-filter-pills" style="margin:0;">
+            <button type="button" class="pill-filter-btn ${examSummaryFilter === "all" ? "active" : ""}" onclick="examSummaryFilter='all';renderCurrentView();">All (${total})</button>
+            <button type="button" class="pill-filter-btn ${examSummaryFilter === "wrong" ? "active" : ""}" onclick="examSummaryFilter='wrong';renderCurrentView();">Incorrect (${wrongCnt})</button>
+            <button type="button" class="pill-filter-btn ${examSummaryFilter === "correct" ? "active" : ""}" onclick="examSummaryFilter='correct';renderCurrentView();">Correct (${correctCnt})</button>
+            <button type="button" class="pill-filter-btn ${examSummaryFilter === "skipped" ? "active" : ""}" onclick="examSummaryFilter='skipped';renderCurrentView();">Skipped (${skippedCnt})</button>
+          </div>
+        </section>
+        <div class="exam-summary-list">${cardsHtml || `<div class="card empty-state">No questions in this filter.</div>`}</div>`;
+    }
+
     function renderPlayerView() {
       if (!activeSession) return renderDashboardView();
+      if (activeSession.mode === "exam" && activeSession.submitted && examShowSummary) return renderExamSummaryView();
       const allQs = activeSession.allQuestions || activeSession.questions || [];
       const counts = { all: allQs.length, undone: 0, solved: 0, incorrect: 0, flagged: 0 };
       allQs.forEach(item => {
@@ -3840,18 +4122,29 @@
       const showFeedback = Boolean(entry) && (activeSession.mode === "tutor" || activeSession.submitted);
       const letters = ["A", "B", "C", "D", "E", "F"];
 
+      const elimSet = new Set(getEliminatedChoices(q.id));
+      const isTutorLocked = activeSession.mode === "tutor" && !entry;
+      const pendingIdx = tutorPendingChoice[q.id];
+
       const choicesHtml = q.choices.map((ch, i) => {
+        const isElim = elimSet.has(i);
         let cls = "choice-btn";
+        if (isElim) cls += " eliminated";
         if (showFeedback) {
           if (i === q.answer) cls += " correct";
           else if (entry && entry[0] === i) cls += " wrong";
-        } else if (entry && entry[0] === i) {
+        } else if (isTutorLocked && pendingIdx === i) {
+          cls += " selected";
+        } else if (!isTutorLocked && entry && entry[0] === i) {
           cls += " selected";
         }
-        return `<button class="${cls}" onclick="selectMcqAnswer(${i})">
-          <span class="choice-letter">${letters[i] || i + 1}</span>
-          <span>${escapeHtml(ch)}</span>
-        </button>`;
+        return `<div class="choice-row">
+          <button type="button" class="${cls}" onclick="selectMcqAnswer(${i})" oncontextmenu="toggleEliminateChoice(${i}, event)">
+            <span class="choice-letter">${letters[i] || i + 1}</span>
+            <span class="choice-text">${escapeHtml(ch)}</span>
+          </button>
+          <button type="button" class="choice-elim-btn ${isElim ? "active" : ""}" title="${isElim ? "Restore choice" : "Exclude / strikethrough choice"}" aria-label="${isElim ? "Restore" : "Exclude"} choice ${letters[i] || i + 1}" onclick="toggleEliminateChoice(${i}, event)">${isElim ? "↺" : "×"}</button>
+        </div>`;
       }).join("");
 
       const size = APP_CONFIG.navChunkSize;
@@ -3946,6 +4239,7 @@
             ${hlTapMode ? `<div class="hl-tap-hint">Tap any phrase in the stem or explanation to highlight (${HL_COLOR_NAMES[hlActiveColor]}). Tap a mark again to erase or recolor.</div>` : ""}
             <div class="q-stem ${hlTapMode ? "hl-tap-active" : ""}" id="qStemText" data-hl-field="s">${renderHighlightedText(q.stem, q.id, "s")}</div>
             <div class="choices-list">${choicesHtml}</div>
+            ${isTutorLocked ? `<button type="button" class="reveal-answer-btn" onclick="revealTutorAnswer()" ${Number.isFinite(pendingIdx) ? "" : "disabled"}>${Number.isFinite(pendingIdx) ? `Reveal Answer (${letters[pendingIdx] || pendingIdx + 1})` : "Select a choice to reveal answer"}</button>` : ""}
             ${showFeedback ? `<div class="explanation-box"><strong>Explanation:</strong> <span class="expl-text ${hlTapMode ? "hl-tap-active" : ""}" id="qExplText" data-hl-field="e">${renderHighlightedText(q.explanation || "No explanation provided.", q.id, "e")}</span></div>` : ""}
             <div class="form-group">
               <label for="qNoteInput" style="color:var(--text-secondary);">
@@ -3957,7 +4251,7 @@
             <div style="display:flex;justify-content:space-between;gap:10px;">
               <button class="btn btn-secondary" onclick="jumpToQuestion(${activeSession.idx - 1})" ${activeSession.idx === 0 ? "disabled" : ""}>← Previous</button>
               ${activeSession.mode === "exam" && !activeSession.submitted && activeSession.idx === activeSession.questions.length - 1
-                ? `<button class="btn btn-primary" onclick="activeSession.submitted=true;renderCurrentView();">Submit Exam</button>`
+                ? `<button class="btn btn-primary" onclick="submitCurrentExam()">Submit Exam</button>`
                 : `<button class="btn btn-primary" onclick="jumpToQuestion(${activeSession.idx + 1})" ${activeSession.idx === activeSession.questions.length - 1 ? "disabled" : ""}>Next →</button>`
               }
             </div>
@@ -3993,16 +4287,17 @@
 
     function selectMcqAnswer(choiceIdx) {
       if (!activeSession || !activeSession.questions.length) return;
-      flushPendingNoteSave();
       const q = activeSession.questions[activeSession.idx];
-      const ts = nowEpochSec();
-      const isCorrect = choiceIdx === q.answer;
-      setCheckedEntry(q.subject, q.bankId, q.id, choiceIdx, isCorrect, ts);
-      syncSolvedAcrossDuplicates(q, choiceIdx, isCorrect, ts);
-      if (q.bankId) appState.lastBankId = q.bankId;
-      appState.lastQuestionId = q.id;
-      saveState(true);
-      renderCurrentView();
+      if (getEliminatedChoices(q.id).includes(choiceIdx)) {
+        showToast("Restore this choice first (tap ↺) to select it.");
+        return;
+      }
+      if (activeSession.mode === "tutor" && !getCheckedEntry(q.subject, q.bankId, q.id)) {
+        tutorPendingChoice[q.id] = choiceIdx;
+        renderCurrentView();
+        return;
+      }
+      commitMcqAnswer(q, choiceIdx);
     }
 
     function toggleFlagCurrent() {
