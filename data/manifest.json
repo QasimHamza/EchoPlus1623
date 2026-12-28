@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T21:34:15Z",
+  "generatedAt": "2026-12-28T21:38:13Z",
   "version": "v1.1.0",
   "banks": [
     {
@@ -23,14 +23,14 @@
       "subject": "pediatrics",
       "subtopic": "Ancient Collection (Pre-2020)",
       "title": "Ancient Collection (Pre-2020)",
-      "description": "145 course-relevant Paediatrics MCQs from the Ancient Collection (Pre-2020) with verified answer keys, explanations, and course tags. Automatically chunked in navigator as 1–50, 51–100, and 101–145.",
+      "description": "145 course-relevant Paediatrics MCQs from the Ancient Collection (Pre-2020) with verified answer keys, explanations, and Professor + Lecture tags. Automatically chunked in navigator as 1–50, 51–100, and 101–145.",
       "tags": [
         "Ancient Collection (Pre-2020)",
         "Paediatrics",
         "Past Paper"
       ],
-      "version": "1.0.0",
-      "updatedAt": "2026-12-25T10:13:00Z",
+      "version": "1.1.0",
+      "updatedAt": "2026-12-29T00:34:00Z",
       "questionCount": 145,
       "path": "./data/Pediatric/ancient-collection-pre-2020.json"
     },
@@ -309,6 +309,14 @@
   ],
   "updates": [
     {
+      "id": "upd-ancient-collection-pre-2020-1.1.0-145",
+      "type": "REVISED",
+      "title": "Pediatrics: Ancient Collection (Pre-2020) (145 Qs)",
+      "date": "2026-12-29",
+      "version": "v1.1.0",
+      "bankId": "ancient-collection-pre-2020"
+    },
+    {
       "id": "upd-bucom-27-2023-1.1.0-49",
       "type": "REVISED",
       "title": "Pediatrics: Bucom 27 2023 (49 Qs)",
@@ -411,14 +419,6 @@
       "date": "2026-12-25",
       "version": "v1.0.0",
       "bankId": "wizari-2022-2024"
-    },
-    {
-      "id": "upd-ancient-collection-pre-2020-1.0.0-145",
-      "type": "ADDED",
-      "title": "Pediatrics: Ancient Collection (Pre-2020) (145 Qs)",
-      "date": "2026-12-25",
-      "version": "v1.0.0",
-      "bankId": "ancient-collection-pre-2020"
     },
     {
       "id": "upd-bucom-29-2026-paediatrics-1.0.0-50",
