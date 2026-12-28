@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T21:26:46Z",
-  "version": "v1.2.0",
+  "generatedAt": "2026-12-28T21:28:39Z",
+  "version": "v1.1.0",
   "banks": [
     {
       "id": "6th-stage-exam-1",
@@ -39,14 +39,14 @@
       "subject": "pediatrics",
       "subtopic": "BUCOM 23 & 24 (2019–2021)",
       "title": "BUCOM 23 & 24 (2019–2021)",
-      "description": "35 course-relevant Paediatrics MCQs from BUCOM 23 & 24 (2019–2021) with verified answer keys, explanations, and course tags.",
+      "description": "35 course-relevant Paediatrics MCQs from BUCOM 23 & 24 (2019–2021) with verified answer keys, explanations, and Professor + Lecture tags.",
       "tags": [
         "BUCOM 23 & 24 (2019–2021)",
         "Paediatrics",
         "Past Paper"
       ],
-      "version": "1.0.0",
-      "updatedAt": "2026-12-25T09:58:00Z",
+      "version": "1.1.0",
+      "updatedAt": "2026-12-29T00:27:00Z",
       "questionCount": 35,
       "path": "./data/Pediatric/bucom-23-24.json"
     },
@@ -309,6 +309,14 @@
   ],
   "updates": [
     {
+      "id": "upd-bucom-23-24-1.1.0-35",
+      "type": "REVISED",
+      "title": "Pediatrics: BUCOM 23 & 24 (2019–2021) (35 Qs)",
+      "date": "2026-12-29",
+      "version": "v1.1.0",
+      "bankId": "bucom-23-24"
+    },
+    {
       "id": "upd-6th-stage-exam-1-1.2.0-43",
       "type": "REVISED",
       "title": "Pediatrics: 6th Stage Exam 1 (43 Qs)",
@@ -403,14 +411,6 @@
       "date": "2026-12-25",
       "version": "v1.0.0",
       "bankId": "bucom-25-26"
-    },
-    {
-      "id": "upd-bucom-23-24-1.0.0-35",
-      "type": "ADDED",
-      "title": "Pediatrics: BUCOM 23 & 24 (2019–2021) (35 Qs)",
-      "date": "2026-12-25",
-      "version": "v1.0.0",
-      "bankId": "bucom-23-24"
     },
     {
       "id": "upd-bucom-27-2023-1.0.0-49",
