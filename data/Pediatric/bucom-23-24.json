@@ -3,23 +3,21 @@
   "subject": "pediatrics",
   "subtopic": "BUCOM 23 & 24 (2019–2021)",
   "title": "BUCOM 23 & 24 (2019–2021)",
-  "description": "35 course-relevant Paediatrics MCQs from BUCOM 23 & 24 (2019–2021) with verified answer keys, explanations, and course tags.",
+  "description": "35 course-relevant Paediatrics MCQs from BUCOM 23 & 24 (2019–2021) with verified answer keys, explanations, and Professor + Lecture tags.",
   "tags": [
     "BUCOM 23 & 24 (2019–2021)",
     "Paediatrics",
     "Past Paper"
   ],
-  "version": "1.0.0",
-  "updatedAt": "2026-12-25T09:58:00Z",
+  "version": "1.1.0",
+  "updatedAt": "2026-12-29T00:27:00Z",
   "questions": [
     {
       "id": "bucom23-24-ped-001",
       "origin": "BUCOM 23 & 24 (2019–2021) / 5th Stage 2020 C2",
       "tags": [
-        "BUCOM 23 & 24 (2019–2021)",
-        "5th Stage 2020 C2",
-        "Growth Assessment",
-        "Dr. Qusay Nasser"
+        "Dr. Qusay Nasser",
+        "Growth Assessment"
       ],
       "stem": "Dwarfism (severe short stature) is clinically defined as a standing height below:",
       "choices": [
@@ -36,10 +34,8 @@
       "id": "bucom23-24-ped-002",
       "origin": "BUCOM 23 & 24 (2019–2021) / 5th Stage 2020 C2",
       "tags": [
-        "BUCOM 23 & 24 (2019–2021)",
-        "5th Stage 2020 C2",
-        "Growth Assessment",
-        "Dr. Qusay Nasser"
+        "Dr. Qusay Nasser",
+        "Growth Assessment"
       ],
       "stem": "Short stature with an appropriate bone age (bone age equal to chronological age) is most characteristically seen in:",
       "choices": [
@@ -56,11 +52,8 @@
       "id": "bucom23-24-ped-003",
       "origin": "BUCOM 23 & 24 (2019–2021) / 5th Stage 2020 C2",
       "tags": [
-        "BUCOM 23 & 24 (2019–2021)",
-        "5th Stage 2020 C2",
-        "Nephrology",
-        "Proteinuria",
-        "Dr. Ali Althabhawi"
+        "Dr. Ali Althabhawi",
+        "Proteinuria"
       ],
       "stem": "Indications for renal biopsy in a child with nephrotic syndrome include all of the following EXCEPT:",
       "choices": [
@@ -77,11 +70,8 @@
       "id": "bucom23-24-ped-004",
       "origin": "BUCOM 23 & 24 (2019–2021) / 5th Stage 2020 C2",
       "tags": [
-        "BUCOM 23 & 24 (2019–2021)",
-        "5th Stage 2020 C2",
-        "Nephrology",
-        "Acute Kidney Injury (AKI)",
-        "Dr. Ali Althabhawi"
+        "Dr. Ali Althabhawi",
+        "Acute Kidney Injury (AKI)"
       ],
       "stem": "Which of the following is a common electrolyte complication of acute kidney injury (AKI) in children?",
       "choices": [
@@ -98,11 +88,8 @@
       "id": "bucom23-24-ped-005",
       "origin": "BUCOM 23 & 24 (2019–2021) / 5th Stage 2020 C2",
       "tags": [
-        "BUCOM 23 & 24 (2019–2021)",
-        "5th Stage 2020 C2",
-        "Nephrology",
-        "Hematuria",
-        "Dr. Ali Althabhawi"
+        "Dr. Ali Althabhawi",
+        "Hematuria"
       ],
       "stem": "A 4-year-old boy presents to the emergency department with a chief complaint of pallor. He was well until 1 week ago when he developed bloody diarrhea that resolved with oral antibiotics. He is afebrile with a blood pressure of 150/100 mmHg and a heart rate of 130 beats/min. He is alert, fundoscopic examination is normal, and examination is significant for pallor. Which test is most likely to reveal the diagnosis?",
       "choices": [
@@ -119,11 +106,8 @@
       "id": "bucom23-24-ped-006",
       "origin": "BUCOM 23 & 24 (2019–2021) / 5th Stage 2020 C2",
       "tags": [
-        "BUCOM 23 & 24 (2019–2021)",
-        "5th Stage 2020 C2",
-        "Nephrology",
-        "UTI & VUR",
-        "Dr. Ali Althabhawi"
+        "Dr. Ali Althabhawi",
+        "UTI & VUR"
       ],
       "stem": "Atypical features of urinary tract infection (UTI) in children include all of the following EXCEPT:",
       "choices": [
@@ -140,11 +124,8 @@
       "id": "bucom23-24-ped-007",
       "origin": "BUCOM 23 & 24 (2019–2021) / 5th Stage 2020 C2",
       "tags": [
-        "BUCOM 23 & 24 (2019–2021)",
-        "5th Stage 2020 C2",
-        "Nephrology",
-        "Hematuria",
-        "Dr. Ali Althabhawi"
+        "Dr. Ali Althabhawi",
+        "Hematuria"
       ],
       "stem": "Which of the following statements accurately characterizes Immunoglobulin A (IgA) Nephropathy (Berger Nephropathy) in children?",
       "choices": [
@@ -161,10 +142,8 @@
       "id": "bucom23-24-ped-008",
       "origin": "BUCOM 23 & 24 (2019–2021) / 5th Stage 2020 C2",
       "tags": [
-        "BUCOM 23 & 24 (2019–2021)",
-        "5th Stage 2020 C2",
-        "Solid Tumors (Neuroblastoma & Wilms Tumor)",
-        "Dr. Qusay Nasser"
+        "Dr. Qusay Nasser",
+        "Solid Tumors (Neuroblastoma & Wilms Tumor)"
       ],
       "stem": "Neuroblastoma can be associated with paraneoplastic syndromes. All of the following are paraneoplastic features of neuroblastoma EXCEPT:",
       "choices": [
@@ -181,10 +160,8 @@
       "id": "bucom23-24-ped-009",
       "origin": "BUCOM 23 & 24 (2019–2021) / 5th Stage 2020 C2",
       "tags": [
-        "BUCOM 23 & 24 (2019–2021)",
-        "5th Stage 2020 C2",
-        "Solid Tumors (Neuroblastoma & Wilms Tumor)",
-        "Dr. Qusay Nasser"
+        "Dr. Qusay Nasser",
+        "Solid Tumors (Neuroblastoma & Wilms Tumor)"
       ],
       "stem": "A 2-year-old boy has an asymptomatic right flank mass discovered incidentally by his mother while bathing, and Wilms tumor is suspected. Which of the following is the LEAST likely investigation to be performed initially?",
       "choices": [
@@ -201,11 +178,8 @@
       "id": "bucom23-24-ped-010",
       "origin": "BUCOM 23 & 24 (2019–2021) / 5th Stage 2020 C2",
       "tags": [
-        "BUCOM 23 & 24 (2019–2021)",
-        "5th Stage 2020 C2",
-        "Hematology & Oncology",
-        "Leukemia (ALL & AML)",
-        "Dr. Ahmed Shemran"
+        "Dr. Ahmed Shemran",
+        "Leukemia"
       ],
       "stem": "Metabolic derangements secondary to tumor lysis syndrome commonly encountered after starting chemotherapy in children with malignancy include all of the following EXCEPT:",
       "choices": [
@@ -222,10 +196,8 @@
       "id": "bucom23-24-ped-011",
       "origin": "BUCOM 23 & 24 (2019–2021)",
       "tags": [
-        "BUCOM 23 & 24 (2019–2021)",
-        "Hematology",
-        "Thalassemia",
-        "Dr. Ahmed Shemran"
+        "Dr. Ahmed Shemran",
+        "Anemia 4"
       ],
       "stem": "Which of the following statements is NOT true regarding beta-thalassemia?",
       "choices": [
@@ -242,10 +214,8 @@
       "id": "bucom23-24-ped-012",
       "origin": "BUCOM 23 & 24 (2019–2021)",
       "tags": [
-        "BUCOM 23 & 24 (2019–2021)",
-        "Hematology",
-        "SCA, Thalassemia & Hereditary Spherocytosis",
-        "Dr. Ahmed Shemran"
+        "Dr. Ahmed Shemran",
+        "Anemia 3"
       ],
       "stem": "Which of the following is NOT a recognized clinical risk factor for bacteremia in a febrile child with sickle cell anemia?",
       "choices": [
@@ -262,10 +232,8 @@
       "id": "bucom23-24-ped-013",
       "origin": "BUCOM 23 & 24 (2019–2021)",
       "tags": [
-        "BUCOM 23 & 24 (2019–2021)",
-        "Hematology",
-        "IDA & Hemolytic Anemia",
-        "Dr. Ahmed Shemran"
+        "Dr. Ahmed Shemran",
+        "Anemia 2"
       ],
       "stem": "Which of the following statements is NOT true regarding iron deficiency anemia (IDA) in children?",
       "choices": [
@@ -282,10 +250,8 @@
       "id": "bucom23-24-ped-014",
       "origin": "BUCOM 23 & 24 (2019–2021)",
       "tags": [
-        "BUCOM 23 & 24 (2019–2021)",
-        "Hematology",
-        "Anemias & Approach",
-        "Dr. Ahmed Shemran"
+        "Dr. Ahmed Shemran",
+        "Anemia 1"
       ],
       "stem": "A 4-month-old infant presents with a 4-week history of progressive pallor and tiredness without fever or rash. Family history is negative. On examination, he has pallor without jaundice or organomegaly; temperature is 37°C and heart rate is 135 beats/min. Investigations show Hb 5.5 g/dL, reticulocyte count 0.3%, WBC 10,000/mm3, and platelet count 120,000/mm3. What is the most likely diagnosis?",
       "choices": [
@@ -302,10 +268,8 @@
       "id": "bucom23-24-ped-015",
       "origin": "BUCOM 23 & 24 (2019–2021) / 5th Stage 2020 C2",
       "tags": [
-        "BUCOM 23 & 24 (2019–2021)",
-        "5th Stage 2020 C2",
-        "Immunization 2 (Individual Vaccines)",
-        "Dr. Qusay Nasser"
+        "Dr. Qusay Nasser",
+        "Immunization 2 (Individual Vaccines)"
       ],
       "stem": "In the post-exposure prophylaxis of measles, the measles vaccine is effective in preventing or modifying the disease if administered within:",
       "choices": [
@@ -322,10 +286,8 @@
       "id": "bucom23-24-ped-016",
       "origin": "BUCOM 23 & 24 (2019–2021) / 5th Stage 2020 C2",
       "tags": [
-        "BUCOM 23 & 24 (2019–2021)",
-        "5th Stage 2020 C2",
-        "Immunization 1 (General & Iraqi Schedule)",
-        "Dr. Qusay Nasser"
+        "Dr. Qusay Nasser",
+        "Immunization 1 (General & Iraqi Schedule)"
       ],
       "stem": "According to the standard immunization schedule, the MMR (measles, mumps, rubella) vaccine is routinely given at:",
       "choices": [
@@ -342,10 +304,8 @@
       "id": "bucom23-24-ped-017",
       "origin": "BUCOM 23 & 24 (2019–2021)",
       "tags": [
-        "BUCOM 23 & 24 (2019–2021)",
-        "Respiratory",
-        "Bronchiolitis & Bronchiectasis",
-        "Dr. Ahmed Mohsen Al-Shimary"
+        "Dr. Ahmed Mohsen Al-Shimary",
+        "Bronchiolitis & Bronchiectasis"
       ],
       "stem": "Which of the following statements is WRONG regarding acute viral bronchiolitis?",
       "choices": [
@@ -362,10 +322,8 @@
       "id": "bucom23-24-ped-018",
       "origin": "BUCOM 23 & 24 (2019–2021)",
       "tags": [
-        "BUCOM 23 & 24 (2019–2021)",
-        "Respiratory",
-        "Childhood Asthma",
-        "Dr. Ahmed Mohsen Al-Shimary"
+        "Dr. Ahmed Mohsen Al-Shimary",
+        "Childhood Asthma"
       ],
       "stem": "Which of the following statements is NOT true regarding bronchial asthma in children?",
       "choices": [
@@ -382,10 +340,8 @@
       "id": "bucom23-24-ped-019",
       "origin": "BUCOM 23 & 24 (2019–2021)",
       "tags": [
-        "BUCOM 23 & 24 (2019–2021)",
-        "Respiratory",
-        "Management of Asthma",
-        "Dr. Ahmed Mohsen Al-Shimary"
+        "Dr. Ahmed Mohsen Al-Shimary",
+        "Management of Asthma"
       ],
       "stem": "A 3-year-old overactive boy playing with paint toys and pens develops sudden-onset shortness of breath worsening over a few hours, with difficulty walking and talking (speaking only in short phrases/partial sentences). He has a positive family history of asthma. On examination: temperature 37.3°C, pulse 140/min, BP 100/60 mmHg, respiratory rate 59 breaths/min. Chest examination reveals inspiratory and expiratory rhonchi, scattered crepitations, chest indrawing, and grunting. What is the diagnosis and severity?",
       "choices": [
@@ -402,10 +358,8 @@
       "id": "bucom23-24-ped-020",
       "origin": "BUCOM 23 & 24 (2019–2021)",
       "tags": [
-        "BUCOM 23 & 24 (2019–2021)",
-        "Respiratory",
-        "Upper Respiratory Tract Disorders",
-        "Dr. Ahmed Mohsen Al-Shimary"
+        "Dr. Ahmed Mohsen Al-Shimary",
+        "Upper Respiratory Tract Disorders"
       ],
       "stem": "Which of the following statements regarding acute epiglottitis is WRONG?",
       "choices": [
@@ -422,10 +376,8 @@
       "id": "bucom23-24-ped-021",
       "origin": "BUCOM 23 & 24 (2019–2021)",
       "tags": [
-        "BUCOM 23 & 24 (2019–2021)",
-        "Respiratory",
-        "Pleural Diseases",
-        "Dr. Ahmed Mohsen Al-Shimary"
+        "Dr. Ahmed Mohsen Al-Shimary",
+        "Pleural Diseases"
       ],
       "stem": "Which of the following statements regarding pediatric respiratory diseases is WRONG?",
       "choices": [
@@ -442,10 +394,8 @@
       "id": "bucom23-24-ped-022",
       "origin": "BUCOM 23 & 24 (2019–2021)",
       "tags": [
-        "BUCOM 23 & 24 (2019–2021)",
-        "Respiratory",
-        "Pleural Diseases",
-        "Dr. Ahmed Mohsen Al-Shimary"
+        "Dr. Ahmed Mohsen Al-Shimary",
+        "Pleural Diseases"
       ],
       "stem": "Which of the following statements is WRONG regarding pneumothorax in children?",
       "choices": [
@@ -462,10 +412,8 @@
       "id": "bucom23-24-ped-023",
       "origin": "BUCOM 23 & 24 (2019–2021)",
       "tags": [
-        "BUCOM 23 & 24 (2019–2021)",
-        "Gastroenterology & Nutrition",
-        "Acute Diarrhea",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Acute Diarrhea"
       ],
       "stem": "Classic secretory diarrhea (\"rice-water\" stools) occurs in infection with:",
       "choices": [
@@ -482,10 +430,8 @@
       "id": "bucom23-24-ped-024",
       "origin": "BUCOM 23 & 24 (2019–2021)",
       "tags": [
-        "BUCOM 23 & 24 (2019–2021)",
-        "Gastroenterology & Nutrition",
-        "Acute Diarrhea",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Acute Diarrhea"
       ],
       "stem": "Which of the following enteropathogens requires a LARGE infectious inoculum to cause clinical disease?",
       "choices": [
@@ -502,10 +448,8 @@
       "id": "bucom23-24-ped-025",
       "origin": "BUCOM 23 & 24 (2019–2021)",
       "tags": [
-        "BUCOM 23 & 24 (2019–2021)",
-        "Gastroenterology & Nutrition",
-        "Chronic Diarrhea",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Chronic Diarrhea"
       ],
       "stem": "Fecal elastase-1 is a sensitive, non-invasive test used to assess:",
       "choices": [
@@ -522,10 +466,8 @@
       "id": "bucom23-24-ped-026",
       "origin": "BUCOM 23 & 24 (2019–2021)",
       "tags": [
-        "BUCOM 23 & 24 (2019–2021)",
-        "Gastroenterology & Nutrition",
-        "Chronic Diarrhea",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Chronic Diarrhea"
       ],
       "stem": "On small intestinal biopsy, all of the following conditions can show shortened/blunted intestinal villi EXCEPT:",
       "choices": [
@@ -542,10 +484,8 @@
       "id": "bucom23-24-ped-027",
       "origin": "BUCOM 23 & 24 (2019–2021)",
       "tags": [
-        "BUCOM 23 & 24 (2019–2021)",
-        "Gastroenterology & Nutrition",
-        "Chronic Diarrhea",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Chronic Diarrhea"
       ],
       "stem": "An 18-month-old infant presents with a 3-month history of chronic diarrhea, abdominal distention, and failure to gain weight. On examination, temperature is 37.2°C, heart rate is 110/min, and he looks pale. General stool examination shows multiple fat droplets with no pus cells or RBCs, and blood film reveals microcytic hypochromic anemia. What is the most likely diagnosis?",
       "choices": [
@@ -562,10 +502,8 @@
       "id": "bucom23-24-ped-028",
       "origin": "BUCOM 23 & 24 (2019–2021)",
       "tags": [
-        "BUCOM 23 & 24 (2019–2021)",
-        "Gastroenterology & Nutrition",
-        "Malnutrition",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Malnutrition"
       ],
       "stem": "In severe acute malnutrition (marasmus), subcutaneous fat loss and muscle wasting characteristically begin in the:",
       "choices": [
@@ -582,10 +520,8 @@
       "id": "bucom23-24-ped-029",
       "origin": "BUCOM 23 & 24 (2019–2021)",
       "tags": [
-        "BUCOM 23 & 24 (2019–2021)",
-        "Gastroenterology & Nutrition",
-        "Infant Feeding & Breastfeeding",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Infant Feeding & Breastfeeding"
       ],
       "stem": "Compared to cow's milk, mature human breast milk contains:",
       "choices": [
@@ -602,10 +538,8 @@
       "id": "bucom23-24-ped-030",
       "origin": "BUCOM 23 & 24 (2019–2021)",
       "tags": [
-        "BUCOM 23 & 24 (2019–2021)",
-        "Gastroenterology & Nutrition",
-        "Infant Feeding & Breastfeeding",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Infant Feeding & Breastfeeding"
       ],
       "stem": "Human breast milk has a protective effect against atopic eczema and food allergies primarily because it contains:",
       "choices": [
@@ -622,10 +556,8 @@
       "id": "bucom23-24-ped-031",
       "origin": "BUCOM 23 & 24 (2019–2021)",
       "tags": [
-        "BUCOM 23 & 24 (2019–2021)",
-        "Gastroenterology & Nutrition",
-        "Infant Feeding & Breastfeeding",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Infant Feeding & Breastfeeding"
       ],
       "stem": "Which of the following maternal medications is generally considered SAFE (not contraindicated) during breastfeeding?",
       "choices": [
@@ -642,10 +574,8 @@
       "id": "bucom23-24-ped-032",
       "origin": "BUCOM 23 & 24 (2019–2021)",
       "tags": [
-        "BUCOM 23 & 24 (2019–2021)",
-        "Gastroenterology & Nutrition",
-        "Infant Feeding & Breastfeeding",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Infant Feeding & Breastfeeding"
       ],
       "stem": "Regarding breastfeeding, which of the following is a feature of a normal \"full\" breast (as opposed to an engorged breast)?",
       "choices": [
@@ -662,10 +592,8 @@
       "id": "bucom23-24-ped-033",
       "origin": "BUCOM 23 & 24 (2019–2021)",
       "tags": [
-        "BUCOM 23 & 24 (2019–2021)",
-        "Gastroenterology & Nutrition",
-        "Infant Feeding & Breastfeeding",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Infant Feeding & Breastfeeding"
       ],
       "stem": "What is the approximate caloric content of 100 mL of mature human breast milk?",
       "choices": [
@@ -682,10 +610,8 @@
       "id": "bucom23-24-ped-034",
       "origin": "BUCOM 23 & 24 (2019–2021)",
       "tags": [
-        "BUCOM 23 & 24 (2019–2021)",
-        "Gastroenterology & Nutrition",
-        "Infant Feeding & Breastfeeding",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Infant Feeding & Breastfeeding"
       ],
       "stem": "Which of the following microorganisms is LEAST likely to be transmitted through the breast milk of an infected mother?",
       "choices": [
@@ -702,10 +628,8 @@
       "id": "bucom23-24-ped-035",
       "origin": "BUCOM 23 & 24 (2019–2021)",
       "tags": [
-        "BUCOM 23 & 24 (2019–2021)",
-        "Gastroenterology & Nutrition",
-        "Infant Feeding & Breastfeeding",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Infant Feeding & Breastfeeding"
       ],
       "stem": "All of the following are key features of proper positioning during breastfeeding EXCEPT:",
       "choices": [
