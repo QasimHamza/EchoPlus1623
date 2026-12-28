@@ -3,23 +3,21 @@
   "subject": "pediatrics",
   "subtopic": "6th Stage Exam 1",
   "title": "6th Stage Exam 1",
-  "description": "43 verified, course-relevant Paediatrics MCQs from 6th Stage Exam 1 with corrected answer keys, explanations, and course tags.",
+  "description": "43 verified, course-relevant Paediatrics MCQs from 6th Stage Exam 1 with corrected answer keys, explanations, and Professor + Lecture tags.",
   "tags": [
     "6th Stage Exam 1",
     "Paediatrics",
     "Past Paper"
   ],
-  "version": "1.0.0",
-  "updatedAt": "2026-12-25T10:07:00Z",
+  "version": "1.2.0",
+  "updatedAt": "2026-12-29T00:25:00Z",
   "questions": [
     {
       "id": "6th-stage-exam1-ped-001",
       "origin": "6th Stage Exam 1",
       "tags": [
-        "6th Stage Exam 1",
-        "Respiratory",
-        "Childhood Asthma",
-        "Dr. Ahmed Mohsen Al-Shimary"
+        "Dr. Ahmed Mohsen Al-Shimary",
+        "Childhood Asthma"
       ],
       "stem": "Which of the following statements is NOT true regarding bronchial asthma in children?",
       "choices": [
@@ -36,10 +34,8 @@
       "id": "6th-stage-exam1-ped-002",
       "origin": "6th Stage Exam 1",
       "tags": [
-        "6th Stage Exam 1",
-        "Respiratory",
-        "Pleural Diseases",
-        "Dr. Ahmed Mohsen Al-Shimary"
+        "Dr. Ahmed Mohsen Al-Shimary",
+        "Pleural Diseases"
       ],
       "stem": "Which of the following statements is WRONG regarding pneumothorax in children?",
       "choices": [
@@ -56,10 +52,8 @@
       "id": "6th-stage-exam1-ped-003",
       "origin": "6th Stage Exam 1",
       "tags": [
-        "6th Stage Exam 1",
-        "Respiratory",
-        "Upper Respiratory Tract Disorders",
-        "Dr. Ahmed Mohsen Al-Shimary"
+        "Dr. Ahmed Mohsen Al-Shimary",
+        "Upper Respiratory Tract Disorders"
       ],
       "stem": "Which of the following statements regarding acute epiglottitis is WRONG?",
       "choices": [
@@ -76,10 +70,8 @@
       "id": "6th-stage-exam1-ped-004",
       "origin": "6th Stage Exam 1",
       "tags": [
-        "6th Stage Exam 1",
-        "Respiratory",
-        "Management of Asthma",
-        "Dr. Ahmed Mohsen Al-Shimary"
+        "Dr. Ahmed Mohsen Al-Shimary",
+        "Management of Asthma"
       ],
       "stem": "A 3-year-old overactive boy playing with paint toys and pens develops sudden-onset shortness of breath worsening over a few hours, associated with difficulty walking and talking (able to speak only in short phrases or partial sentences). He has a positive family history of the same condition. On examination: temperature 37.3°C, pulse rate 140 beats/min, BP 100/60 mmHg, respiratory rate 59 breaths/min. Chest examination reveals inspiratory and expiratory rhonchi, scattered crepitations, chest indrawing, and grunting. What is the diagnosis and severity of distress?",
       "choices": [
@@ -96,10 +88,8 @@
       "id": "6th-stage-exam1-ped-005",
       "origin": "6th Stage Exam 1",
       "tags": [
-        "6th Stage Exam 1",
-        "Respiratory",
-        "Pleural Diseases",
-        "Dr. Ahmed Mohsen Al-Shimary"
+        "Dr. Ahmed Mohsen Al-Shimary",
+        "Pleural Diseases"
       ],
       "stem": "Which of the following statements regarding pediatric respiratory diseases is WRONG?",
       "choices": [
@@ -116,10 +106,8 @@
       "id": "6th-stage-exam1-ped-006",
       "origin": "6th Stage Exam 1",
       "tags": [
-        "6th Stage Exam 1",
-        "Hematology",
-        "Thalassemia",
-        "Dr. Ahmed Shemran"
+        "Dr. Ahmed Shemran",
+        "Anemia 4"
       ],
       "stem": "Which of the following statements is NOT true regarding beta-thalassemia?",
       "choices": [
@@ -136,10 +124,8 @@
       "id": "6th-stage-exam1-ped-007",
       "origin": "6th Stage Exam 1",
       "tags": [
-        "6th Stage Exam 1",
-        "Hematology & Oncology",
-        "Leukemia (ALL & AML)",
-        "Dr. Ahmed Shemran"
+        "Dr. Ahmed Shemran",
+        "Leukemia"
       ],
       "stem": "Tumor lysis syndrome (TLS) is a common complication during the treatment of pediatric malignancies. Which of the following malignancies is MOST likely to manifest this complication?",
       "choices": [
@@ -156,10 +142,8 @@
       "id": "6th-stage-exam1-ped-008",
       "origin": "6th Stage Exam 1",
       "tags": [
-        "6th Stage Exam 1",
-        "Hematology & Oncology",
-        "Leukemia (ALL & AML)",
-        "Dr. Ahmed Shemran"
+        "Dr. Ahmed Shemran",
+        "Leukemia"
       ],
       "stem": "You are meeting with the parents of a 10-year-old child who recently developed acute lymphoblastic leukemia (ALL), and the mother is concerned about the risk of central nervous system (CNS) relapse. Which of the following is LEAST likely to directly increase the risk of CNS relapse in children with ALL?",
       "choices": [
@@ -176,10 +160,8 @@
       "id": "6th-stage-exam1-ped-009",
       "origin": "6th Stage Exam 1",
       "tags": [
-        "6th Stage Exam 1",
-        "Hematology",
-        "SCA, Thalassemia & Hereditary Spherocytosis",
-        "Dr. Ahmed Shemran"
+        "Dr. Ahmed Shemran",
+        "Anemia 3"
       ],
       "stem": "Which of the following is an established risk factor for bacteremia in a febrile child with sickle cell anemia?",
       "choices": [
@@ -196,10 +178,8 @@
       "id": "6th-stage-exam1-ped-010",
       "origin": "6th Stage Exam 1",
       "tags": [
-        "6th Stage Exam 1",
-        "Hematology",
-        "G6PD & Autoimmune Hemolytic Anemia",
-        "Dr. Ahmed Shemran"
+        "Dr. Ahmed Shemran",
+        "G6PD Deficiency & Autoimmune Hemolytic Anemia"
       ],
       "stem": "Which of the following statements is WRONG regarding glucose-6-phosphate dehydrogenase (G6PD) deficiency?",
       "choices": [
@@ -216,10 +196,8 @@
       "id": "6th-stage-exam1-ped-011",
       "origin": "6th Stage Exam 1",
       "tags": [
-        "6th Stage Exam 1",
-        "Hematology & Oncology",
-        "Leukemia (ALL & AML)",
-        "Dr. Ahmed Shemran"
+        "Dr. Ahmed Shemran",
+        "Leukemia"
       ],
       "stem": "Acute Myelogenous Leukemia (AML) in children can present with all of the following EXCEPT:",
       "choices": [
@@ -236,10 +214,8 @@
       "id": "6th-stage-exam1-ped-012",
       "origin": "6th Stage Exam 1",
       "tags": [
-        "6th Stage Exam 1",
-        "Hematology & Oncology",
-        "Leukemia (ALL & AML)",
-        "Dr. Ahmed Shemran"
+        "Dr. Ahmed Shemran",
+        "Leukemia"
       ],
       "stem": "In childhood Acute Lymphoblastic Leukemia (ALL), high-risk features and characteristics that adversely affect prognosis include all of the following EXCEPT:",
       "choices": [
@@ -256,10 +232,8 @@
       "id": "6th-stage-exam1-ped-013",
       "origin": "6th Stage Exam 1",
       "tags": [
-        "6th Stage Exam 1",
-        "Hematology",
-        "Hemophilia & VWD",
-        "Dr. Ahmed Shemran"
+        "Dr. Ahmed Shemran",
+        "Hemophilia & Hereditary Bleeding Disorders"
       ],
       "stem": "Regarding hemophilia A and B, all of the following statements are true EXCEPT:",
       "choices": [
@@ -276,10 +250,8 @@
       "id": "6th-stage-exam1-ped-014",
       "origin": "6th Stage Exam 1",
       "tags": [
-        "6th Stage Exam 1",
-        "Hematology",
-        "IDA & Hemolytic Anemia",
-        "Dr. Ahmed Shemran"
+        "Dr. Ahmed Shemran",
+        "Anemia 2"
       ],
       "stem": "Which of the following statements is NOT true regarding iron deficiency anemia (IDA) in children?",
       "choices": [
@@ -296,10 +268,8 @@
       "id": "6th-stage-exam1-ped-015",
       "origin": "6th Stage Exam 1",
       "tags": [
-        "6th Stage Exam 1",
-        "Hematology",
-        "Hemophilia & VWD",
-        "Dr. Ahmed Shemran"
+        "Dr. Ahmed Shemran",
+        "Hemophilia & Hereditary Bleeding Disorders"
       ],
       "stem": "Regarding neonatal and early childhood hemophilia, all of the following statements are true EXCEPT:",
       "choices": [
@@ -316,10 +286,8 @@
       "id": "6th-stage-exam1-ped-016",
       "origin": "6th Stage Exam 1",
       "tags": [
-        "6th Stage Exam 1",
-        "Hematology",
-        "Hemophilia & VWD",
-        "Dr. Ahmed Shemran"
+        "Dr. Ahmed Shemran",
+        "Hemophilia & Hereditary Bleeding Disorders"
       ],
       "stem": "Regarding laboratory findings in von Willebrand Disease (vWD), all of the following statements are true EXCEPT:",
       "choices": [
@@ -336,9 +304,8 @@
       "id": "6th-stage-exam1-ped-017",
       "origin": "6th Stage Exam 1",
       "tags": [
-        "6th Stage Exam 1",
-        "Solid Tumors (Neuroblastoma & Wilms Tumor)",
-        "Dr. Qusay Nasser"
+        "Dr. Qusay Nasser",
+        "Solid Tumors (Neuroblastoma & Wilms Tumor)"
       ],
       "stem": "A 2-year-old boy has an asymptomatic right flank mass discovered incidentally by his mother while bathing, and Wilms tumor is suspected. Which of the following is the LEAST likely investigation to be performed initially?",
       "choices": [
@@ -355,9 +322,8 @@
       "id": "6th-stage-exam1-ped-018",
       "origin": "6th Stage Exam 1",
       "tags": [
-        "6th Stage Exam 1",
-        "Solid Tumors (Neuroblastoma & Wilms Tumor)",
-        "Dr. Qusay Nasser"
+        "Dr. Qusay Nasser",
+        "Solid Tumors (Neuroblastoma & Wilms Tumor)"
       ],
       "stem": "Neuroblastoma in children may present with all of the following EXCEPT:",
       "choices": [
@@ -374,10 +340,8 @@
       "id": "6th-stage-exam1-ped-019",
       "origin": "6th Stage Exam 1",
       "tags": [
-        "6th Stage Exam 1",
-        "Hematology",
-        "Thalassemia",
-        "Dr. Ahmed Shemran"
+        "Dr. Ahmed Shemran",
+        "Anemia 4"
       ],
       "stem": "Regarding thalassemia syndromes, which of the following statements is WRONG?",
       "choices": [
@@ -394,10 +358,8 @@
       "id": "6th-stage-exam1-ped-020",
       "origin": "6th Stage Exam 1",
       "tags": [
-        "6th Stage Exam 1",
-        "Hematology",
-        "Anemias & Approach",
-        "Dr. Ahmed Shemran"
+        "Dr. Ahmed Shemran",
+        "Anemia 1"
       ],
       "stem": "A 2-month-old infant presents with a 4-week history of progressive pallor and tiredness without fever or rash. Family history is negative. On examination, he has pallor without jaundice or organomegaly; temperature is 37°C and heart rate is 135 beats/min. Investigations show Hb 5.5 g/dL, reticulocyte count 0.1%, WBC 10,000/mm3, and platelet count 120,000/mm3. What is the most likely diagnosis?",
       "choices": [
@@ -414,10 +376,8 @@
       "id": "6th-stage-exam1-ped-021",
       "origin": "6th Stage Exam 1",
       "tags": [
-        "6th Stage Exam 1",
-        "Gastroenterology & Nutrition",
-        "Chronic Diarrhea",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Chronic Diarrhea"
       ],
       "stem": "All of the following are characteristic features of osmotic diarrhea EXCEPT:",
       "choices": [
@@ -434,10 +394,8 @@
       "id": "6th-stage-exam1-ped-022",
       "origin": "6th Stage Exam 1",
       "tags": [
-        "6th Stage Exam 1",
-        "Gastroenterology & Nutrition",
-        "Chronic Diarrhea",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Chronic Diarrhea"
       ],
       "stem": "A 2-year-old child has a 3-month history of watery diarrhea that sometimes contains undigested food particles. His mother reports that he consumes large amounts of apples and apple juice. On examination, his weight and height are completely normal, and stool microscopy shows no fat droplets. What is the most likely diagnosis?",
       "choices": [
@@ -454,10 +412,8 @@
       "id": "6th-stage-exam1-ped-023",
       "origin": "6th Stage Exam 1",
       "tags": [
-        "6th Stage Exam 1",
-        "Gastroenterology & Nutrition",
-        "Dehydration & Additional Therapies",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Dehydration & Additional Therapies"
       ],
       "stem": "Which of the following fluids is NOT suitable for oral rehydration in a child with acute diarrhea?",
       "choices": [
@@ -474,10 +430,8 @@
       "id": "6th-stage-exam1-ped-024",
       "origin": "6th Stage Exam 1",
       "tags": [
-        "6th Stage Exam 1",
-        "Gastroenterology & Nutrition",
-        "Formula Feeding & Weaning",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Formula Feeding"
       ],
       "stem": "In a carbohydrate-free infant formula prescribed for glucose-galactose malabsorption, which of the following sugars can be added safely as a carbohydrate source?",
       "choices": [
@@ -494,10 +448,8 @@
       "id": "6th-stage-exam1-ped-025",
       "origin": "6th Stage Exam 1",
       "tags": [
-        "6th Stage Exam 1",
-        "Gastroenterology & Nutrition",
-        "Infant Feeding & Breastfeeding",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Infant Feeding & Breastfeeding"
       ],
       "stem": "Regarding the anatomy of the lactating breast, which of the following statements is TRUE?",
       "choices": [
@@ -514,10 +466,8 @@
       "id": "6th-stage-exam1-ped-026",
       "origin": "6th Stage Exam 1",
       "tags": [
-        "6th Stage Exam 1",
-        "Gastroenterology & Nutrition",
-        "Chronic Diarrhea",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Chronic Diarrhea"
       ],
       "stem": "A 3-month-old infant presents with a 1-month history of chronic diarrhea and failure to gain weight. He is afebrile with some dehydration, a scaly erythematous skin rash around the mouth and anus, and alopecia. What is the most important laboratory investigation to confirm the diagnosis?",
       "choices": [
@@ -534,10 +484,8 @@
       "id": "6th-stage-exam1-ped-027",
       "origin": "6th Stage Exam 1",
       "tags": [
-        "6th Stage Exam 1",
-        "Gastroenterology & Nutrition",
-        "Infant Feeding & Breastfeeding",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Infant Feeding & Breastfeeding"
       ],
       "stem": "Human breast milk enhances the growth of beneficial normal flora (Lactobacillus bifidus) in the infant's intestine primarily because it contains:",
       "choices": [
@@ -554,10 +502,8 @@
       "id": "6th-stage-exam1-ped-028",
       "origin": "6th Stage Exam 1",
       "tags": [
-        "6th Stage Exam 1",
-        "Gastroenterology & Nutrition",
-        "Infant Feeding & Breastfeeding",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Infant Feeding & Breastfeeding"
       ],
       "stem": "In an exclusively breastfed infant, supplemental vitamin D (400 IU/day) is traditionally recommended starting within the:",
       "choices": [
@@ -574,10 +520,8 @@
       "id": "6th-stage-exam1-ped-029",
       "origin": "6th Stage Exam 1",
       "tags": [
-        "6th Stage Exam 1",
-        "Gastroenterology & Nutrition",
-        "Infant Feeding & Breastfeeding",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Infant Feeding & Breastfeeding"
       ],
       "stem": "During a typical breastfeeding session, what is the approximate maximum time within which a healthy infant empties the milk from a breast in one feeding?",
       "choices": [
@@ -594,10 +538,8 @@
       "id": "6th-stage-exam1-ped-030",
       "origin": "6th Stage Exam 1",
       "tags": [
-        "6th Stage Exam 1",
-        "Gastroenterology & Nutrition",
-        "Dehydration & Additional Therapies",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Dehydration & Additional Therapies"
       ],
       "stem": "In the intravenous management of hypernatremic dehydration, the serum sodium concentration should be lowered at a rate NOT exceeding:",
       "choices": [
@@ -614,10 +556,8 @@
       "id": "6th-stage-exam1-ped-031",
       "origin": "6th Stage Exam 1",
       "tags": [
-        "6th Stage Exam 1",
-        "Nephrology",
-        "Hematuria",
-        "Dr. Ali Althabhawi"
+        "Dr. Ali Althabhawi",
+        "Hematuria"
       ],
       "stem": "Which of the following laboratory findings best distinguishes IgA nephropathy from acute post-infectious (post-streptococcal) glomerulonephritis?",
       "choices": [
@@ -634,10 +574,8 @@
       "id": "6th-stage-exam1-ped-032",
       "origin": "6th Stage Exam 1",
       "tags": [
-        "6th Stage Exam 1",
-        "Nephrology",
-        "Hematuria",
-        "Dr. Ali Althabhawi"
+        "Dr. Ali Althabhawi",
+        "Hematuria"
       ],
       "stem": "A 2-year-old toddler is admitted to the hospital with diarrhea and lethargy during a local outbreak of E. coli O157:H7. Initial blood investigations show acute renal failure and anemia. Which of the following laboratory findings would be expected?",
       "choices": [
@@ -654,10 +592,8 @@
       "id": "6th-stage-exam1-ped-033",
       "origin": "6th Stage Exam 1",
       "tags": [
-        "6th Stage Exam 1",
-        "Nephrology",
-        "Hematuria",
-        "Dr. Ali Althabhawi"
+        "Dr. Ali Althabhawi",
+        "Hematuria"
       ],
       "stem": "Which of the following substances causes red/dark urine that tests POSITIVE for heme (blood) on a urine dipstick?",
       "choices": [
@@ -674,10 +610,8 @@
       "id": "6th-stage-exam1-ped-034",
       "origin": "6th Stage Exam 1",
       "tags": [
-        "6th Stage Exam 1",
-        "Nephrology",
-        "Proteinuria",
-        "Dr. Ali Althabhawi"
+        "Dr. Ali Althabhawi",
+        "Proteinuria"
       ],
       "stem": "Which of the following is the MOST appropriate initial treatment to induce remission and reduce proteinuria in a child with minimal change nephrotic syndrome?",
       "choices": [
@@ -694,10 +628,8 @@
       "id": "6th-stage-exam1-ped-035",
       "origin": "6th Stage Exam 1",
       "tags": [
-        "6th Stage Exam 1",
-        "Nephrology",
-        "Hematuria",
-        "Dr. Ali Althabhawi"
+        "Dr. Ali Althabhawi",
+        "Hematuria"
       ],
       "stem": "A 13-year-old boy presents with progressive hematuria and proteinuria. His older brother is on regular hemodialysis, wears glasses for an ocular abnormality, and has bilateral sensorineural hearing loss. Which of the following ophthalmological findings is pathognomonic for their condition?",
       "choices": [
@@ -714,10 +646,8 @@
       "id": "6th-stage-exam1-ped-036",
       "origin": "6th Stage Exam 1",
       "tags": [
-        "6th Stage Exam 1",
-        "Nephrology",
-        "Proteinuria",
-        "Dr. Ali Althabhawi"
+        "Dr. Ali Althabhawi",
+        "Proteinuria"
       ],
       "stem": "Which of the following mechanisms directly predisposes children with nephrotic syndrome to venous thromboembolism?",
       "choices": [
@@ -734,10 +664,8 @@
       "id": "6th-stage-exam1-ped-037",
       "origin": "6th Stage Exam 1",
       "tags": [
-        "6th Stage Exam 1",
-        "Nephrology",
-        "Hematuria",
-        "Dr. Ali Althabhawi"
+        "Dr. Ali Althabhawi",
+        "Hematuria"
       ],
       "stem": "A 7-year-old boy presents with sudden-onset gross hematuria and periorbital edema. Blood pressure is 130/90 mmHg. Investigations reveal blood urea 160 mg/dL, low serum C3 level, and urinalysis showing RBC casts. He has a recent history of acute tonsillitis treated with penicillin for 10 days. What is the MOST likely diagnosis?",
       "choices": [
@@ -754,10 +682,8 @@
       "id": "6th-stage-exam1-ped-038",
       "origin": "6th Stage Exam 1",
       "tags": [
-        "6th Stage Exam 1",
-        "Nephrology",
-        "UTI & VUR",
-        "Dr. Ali Althabhawi"
+        "Dr. Ali Althabhawi",
+        "UTI & VUR"
       ],
       "stem": "What is the MOST common viral pathogen causing acute hemorrhagic cystitis in children?",
       "choices": [
@@ -774,10 +700,8 @@
       "id": "6th-stage-exam1-ped-039",
       "origin": "6th Stage Exam 1",
       "tags": [
-        "6th Stage Exam 1",
-        "Nephrology",
-        "UTI & VUR",
-        "Dr. Ali Althabhawi"
+        "Dr. Ali Althabhawi",
+        "UTI & VUR"
       ],
       "stem": "In infants and young children, which of the following may be the ONLY clinical manifestation of acute pyelonephritis?",
       "choices": [
@@ -794,10 +718,8 @@
       "id": "6th-stage-exam1-ped-040",
       "origin": "6th Stage Exam 1",
       "tags": [
-        "6th Stage Exam 1",
-        "Nephrology",
-        "UTI & VUR",
-        "Dr. Ali Althabhawi"
+        "Dr. Ali Althabhawi",
+        "UTI & VUR"
       ],
       "stem": "A 10-year-old girl presents with loin pain and hematuria. Urine dipstick demonstrates blood ++++, nitrites positive, leukocyte esterase +++, and protein ++, and urine culture grows Proteus mirabilis. KUB radiograph demonstrates a staghorn calculus in the left renal pelvis. What is the MOST likely composition of this stone?",
       "choices": [
@@ -814,10 +736,8 @@
       "id": "6th-stage-exam1-ped-041",
       "origin": "6th Stage Exam 1",
       "tags": [
-        "6th Stage Exam 1",
-        "Nephrology",
-        "Proteinuria",
-        "Dr. Ali Althabhawi"
+        "Dr. Ali Althabhawi",
+        "Proteinuria"
       ],
       "stem": "An 8-year-old boy with steroid-dependent nephrotic syndrome presents to the emergency department with fever and abdominal pain. Examination reveals moderate ascites and diffuse abdominal tenderness; paracentesis shows a peritoneal fluid leukocyte count of 350 cells/µL. Which of the following is the MOST likely microorganism isolated from the ascitic fluid?",
       "choices": [
@@ -834,9 +754,8 @@
       "id": "6th-stage-exam1-ped-042",
       "origin": "6th Stage Exam 1",
       "tags": [
-        "6th Stage Exam 1",
-        "Immunization 2 (Individual Vaccines)",
-        "Dr. Qusay Nasser"
+        "Dr. Qusay Nasser",
+        "Immunization 2 (Individual Vaccines)"
       ],
       "stem": "Which of the following is a true CONTRAINDICATION (or reason to defer) administration of the live attenuated measles (MMR) vaccine?",
       "choices": [
@@ -853,10 +772,8 @@
       "id": "6th-stage-exam1-ped-043",
       "origin": "6th Stage Exam 1",
       "tags": [
-        "6th Stage Exam 1",
-        "Hematology",
-        "SCA, Thalassemia & Hereditary Spherocytosis",
-        "Dr. Ahmed Shemran"
+        "Dr. Ahmed Shemran",
+        "Anemia 3"
       ],
       "stem": "Which of the following conditions is inherited as an autosomal dominant disorder?",
       "choices": [
