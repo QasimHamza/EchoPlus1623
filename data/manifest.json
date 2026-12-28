@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T21:40:23Z",
+  "generatedAt": "2026-12-28T21:43:02Z",
   "version": "v1.1.0",
   "banks": [
     {
@@ -103,7 +103,7 @@
       "subject": "pediatrics",
       "subtopic": "Wizari 2022–2023 & 2024 (First Round)",
       "title": "Wizari 2022–2024 — Paediatrics",
-      "description": "65 Paediatrics MCQs from Wizari 2022–2023 (Q1–Q17) and Wizari 2024 First Round (Q18–Q65) with verified answer keys, explanations, and course tags.",
+      "description": "65 Paediatrics MCQs from Wizari 2022–2023 (Q1–Q17) and Wizari 2024 First Round (Q18–Q65) with verified answer keys, explanations, and Year + Professor + Lecture tags.",
       "tags": [
         "Wizari",
         "Wizari 2022-2023",
@@ -111,8 +111,8 @@
         "Paediatrics",
         "Past Paper"
       ],
-      "version": "1.0.0",
-      "updatedAt": "2026-12-25T10:51:00Z",
+      "version": "1.1.0",
+      "updatedAt": "2026-12-29T00:41:00Z",
       "questionCount": 65,
       "path": "./data/Pediatric/wizari-2022-2024.json"
     },
@@ -309,6 +309,14 @@
   ],
   "updates": [
     {
+      "id": "upd-wizari-2022-2024-1.1.0-65",
+      "type": "REVISED",
+      "title": "Pediatrics: Wizari 2022–2024 — Paediatrics (65 Qs)",
+      "date": "2026-12-29",
+      "version": "v1.1.0",
+      "bankId": "wizari-2022-2024"
+    },
+    {
       "id": "upd-bucom-29-2026-paediatrics-1.1.0-50",
       "type": "REVISED",
       "title": "Pediatrics: BUCOM 29 (2026) — Paediatrics Final Exam (50 Qs)",
@@ -419,14 +427,6 @@
       "date": "2026-12-25",
       "version": "v1.0.0",
       "bankId": "wizari-2025"
-    },
-    {
-      "id": "upd-wizari-2022-2024-1.0.0-65",
-      "type": "ADDED",
-      "title": "Pediatrics: Wizari 2022–2024 — Paediatrics (65 Qs)",
-      "date": "2026-12-25",
-      "version": "v1.0.0",
-      "bankId": "wizari-2022-2024"
     },
     {
       "id": "upd-im-cardiology-acs-1.1.9-2",
