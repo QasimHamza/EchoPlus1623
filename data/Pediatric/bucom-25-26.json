@@ -3,23 +3,21 @@
   "subject": "pediatrics",
   "subtopic": "BUCOM 25 & 26 (2021–2023)",
   "title": "BUCOM 25 & 26 (2021–2023)",
-  "description": "21 deduplicated, course-relevant Paediatrics MCQs from BUCOM 25 & 26 (2021–2023) with verified answer keys, explanations, and course tags.",
+  "description": "21 deduplicated, course-relevant Paediatrics MCQs from BUCOM 25 & 26 (2021–2023) with verified answer keys, explanations, and Professor + Lecture tags.",
   "tags": [
     "BUCOM 25 & 26 (2021–2023)",
     "Paediatrics",
     "Past Paper"
   ],
-  "version": "1.0.0",
-  "updatedAt": "2026-12-25T10:00:00Z",
+  "version": "1.1.0",
+  "updatedAt": "2026-12-29T00:30:00Z",
   "questions": [
     {
       "id": "bucom25-26-ped-001",
       "origin": "BUCOM 25 & 26 (2021–2023)",
       "tags": [
-        "BUCOM 25 & 26 (2021–2023)",
-        "Respiratory",
-        "Bronchiolitis & Bronchiectasis",
-        "Dr. Ahmed Mohsen Al-Shimary"
+        "Dr. Ahmed Mohsen Al-Shimary",
+        "Bronchiolitis & Bronchiectasis"
       ],
       "stem": "Which of the following statements is NOT true regarding acute viral bronchiolitis?",
       "choices": [
@@ -36,10 +34,8 @@
       "id": "bucom25-26-ped-002",
       "origin": "BUCOM 25 & 26 (2021–2023)",
       "tags": [
-        "BUCOM 25 & 26 (2021–2023)",
-        "Respiratory",
-        "Pleural Diseases",
-        "Dr. Ahmed Mohsen Al-Shimary"
+        "Dr. Ahmed Mohsen Al-Shimary",
+        "Pleural Diseases"
       ],
       "stem": "Which of the following statements is WRONG regarding pneumothorax in children?",
       "choices": [
@@ -56,10 +52,8 @@
       "id": "bucom25-26-ped-003",
       "origin": "BUCOM 25 & 26 (2021–2023)",
       "tags": [
-        "BUCOM 25 & 26 (2021–2023)",
-        "Respiratory",
-        "Upper Respiratory Tract Disorders",
-        "Dr. Ahmed Mohsen Al-Shimary"
+        "Dr. Ahmed Mohsen Al-Shimary",
+        "Upper Respiratory Tract Disorders"
       ],
       "stem": "Which of the following statements is NOT accurate regarding acute epiglottitis in children?",
       "choices": [
@@ -76,10 +70,8 @@
       "id": "bucom25-26-ped-004",
       "origin": "BUCOM 25 & 26 (2021–2023)",
       "tags": [
-        "BUCOM 25 & 26 (2021–2023)",
-        "Respiratory",
-        "Upper Respiratory Tract Disorders",
-        "Dr. Ahmed Mohsen Al-Shimary"
+        "Dr. Ahmed Mohsen Al-Shimary",
+        "Upper Respiratory Tract Disorders"
       ],
       "stem": "Which of the following statements regarding pediatric respiratory disorders is FALSE?",
       "choices": [
@@ -96,10 +88,8 @@
       "id": "bucom25-26-ped-005",
       "origin": "BUCOM 25 & 26 (2021–2023)",
       "tags": [
-        "BUCOM 25 & 26 (2021–2023)",
-        "Respiratory",
-        "Community Acquired Pneumonia",
-        "Dr. Ahmed Mohsen Al-Shimary"
+        "Dr. Ahmed Mohsen Al-Shimary",
+        "Pneumonia"
       ],
       "stem": "All of the following statements regarding pediatric pneumonia are true EXCEPT:",
       "choices": [
@@ -116,10 +106,8 @@
       "id": "bucom25-26-ped-006",
       "origin": "BUCOM 25 & 26 (2021–2023)",
       "tags": [
-        "BUCOM 25 & 26 (2021–2023)",
-        "Respiratory",
-        "Pleural Diseases",
-        "Dr. Ahmed Mohsen Al-Shimary"
+        "Dr. Ahmed Mohsen Al-Shimary",
+        "Pleural Diseases"
       ],
       "stem": "Which of the following statements is NOT true regarding pleural effusion in children?",
       "choices": [
@@ -136,10 +124,8 @@
       "id": "bucom25-26-ped-007",
       "origin": "BUCOM 25 & 26 (2021–2023)",
       "tags": [
-        "BUCOM 25 & 26 (2021–2023)",
-        "Respiratory",
-        "Upper Respiratory Tract Disorders",
-        "Dr. Ahmed Mohsen Al-Shimary"
+        "Dr. Ahmed Mohsen Al-Shimary",
+        "Upper Airway Obstruction"
       ],
       "stem": "What is the most common cause of congenital upper airway obstruction (stridor) presenting at one month of age?",
       "choices": [
@@ -156,10 +142,8 @@
       "id": "bucom25-26-ped-008",
       "origin": "BUCOM 25 & 26 (2021–2023)",
       "tags": [
-        "BUCOM 25 & 26 (2021–2023)",
-        "Gastroenterology & Nutrition",
-        "Dehydration & Additional Therapies",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Dehydration & Additional Therapies"
       ],
       "stem": "Delayed clinical features of dehydration (such as late-appearing shock and preserved skin turgor with a \"doughy\" feel) characteristically occur in:",
       "choices": [
@@ -176,10 +160,8 @@
       "id": "bucom25-26-ped-009",
       "origin": "BUCOM 25 & 26 (2021–2023)",
       "tags": [
-        "BUCOM 25 & 26 (2021–2023)",
-        "Gastroenterology & Nutrition",
-        "Chronic Diarrhea",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Chronic Diarrhea"
       ],
       "stem": "Fecal elastase-1 is a sensitive, non-invasive test used to assess:",
       "choices": [
@@ -196,10 +178,8 @@
       "id": "bucom25-26-ped-010",
       "origin": "BUCOM 25 & 26 (2021–2023)",
       "tags": [
-        "BUCOM 25 & 26 (2021–2023)",
-        "Gastroenterology & Nutrition",
-        "Dehydration & Additional Therapies",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Dehydration & Additional Therapies"
       ],
       "stem": "What is the total osmolarity of one liter of WHO reduced-osmolarity oral rehydration solution (ORS)?",
       "choices": [
@@ -216,10 +196,8 @@
       "id": "bucom25-26-ped-011",
       "origin": "BUCOM 25 & 26 (2021–2023)",
       "tags": [
-        "BUCOM 25 & 26 (2021–2023)",
-        "Gastroenterology & Nutrition",
-        "Dehydration & Additional Therapies",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Dehydration & Additional Therapies"
       ],
       "stem": "All of the following home fluids are acceptable for preventing dehydration in mild diarrhea EXCEPT:",
       "choices": [
@@ -236,10 +214,8 @@
       "id": "bucom25-26-ped-012",
       "origin": "BUCOM 25 & 26 (2021–2023)",
       "tags": [
-        "BUCOM 25 & 26 (2021–2023)",
-        "Gastroenterology & Nutrition",
-        "Chronic Diarrhea",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Chronic Diarrhea"
       ],
       "stem": "Which of the following food items is permitted in the diet of a child with celiac disease?",
       "choices": [
@@ -256,10 +232,8 @@
       "id": "bucom25-26-ped-013",
       "origin": "BUCOM 25 & 26 (2021–2023)",
       "tags": [
-        "BUCOM 25 & 26 (2021–2023)",
-        "Gastroenterology & Nutrition",
-        "Acute Diarrhea",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Acute Diarrhea"
       ],
       "stem": "Which of the following enteropathogens requires a LARGE infectious inoculum to cause clinical disease?",
       "choices": [
@@ -276,10 +250,8 @@
       "id": "bucom25-26-ped-014",
       "origin": "BUCOM 25 & 26 (2021–2023)",
       "tags": [
-        "BUCOM 25 & 26 (2021–2023)",
-        "Gastroenterology & Nutrition",
-        "Acute Diarrhea",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Acute Diarrhea"
       ],
       "stem": "Classic toxin-mediated secretory diarrhea occurs in infection with:",
       "choices": [
@@ -296,10 +268,8 @@
       "id": "bucom25-26-ped-015",
       "origin": "BUCOM 25 & 26 (2021–2023)",
       "tags": [
-        "BUCOM 25 & 26 (2021–2023)",
-        "Gastroenterology & Nutrition",
-        "Chronic Diarrhea",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Chronic Diarrhea"
       ],
       "stem": "A 3-month-old infant has had chronic diarrhea for one month with failure to thrive. On examination, there is a scaly erythematous skin rash around the mouth and anus accompanied by alopecia. What is the specific treatment?",
       "choices": [
@@ -316,10 +286,8 @@
       "id": "bucom25-26-ped-016",
       "origin": "BUCOM 25 & 26 (2021–2023)",
       "tags": [
-        "BUCOM 25 & 26 (2021–2023)",
-        "Hematology & Oncology",
-        "Leukemia (ALL & AML)",
-        "Dr. Ahmed Shemran"
+        "Dr. Ahmed Shemran",
+        "Leukemia"
       ],
       "stem": "Children with Acute Lymphoblastic Leukemia (ALL) who carry a poor prognosis include all of the following EXCEPT:",
       "choices": [
@@ -336,10 +304,8 @@
       "id": "bucom25-26-ped-017",
       "origin": "BUCOM 25 & 26 (2021–2023)",
       "tags": [
-        "BUCOM 25 & 26 (2021–2023)",
-        "Hematology",
-        "IDA & Hemolytic Anemia",
-        "Dr. Ahmed Shemran"
+        "Dr. Ahmed Shemran",
+        "Anemia 2"
       ],
       "stem": "Which of the following statements is NOT true regarding iron deficiency anemia (IDA) in children?",
       "choices": [
@@ -356,10 +322,8 @@
       "id": "bucom25-26-ped-018",
       "origin": "BUCOM 25 & 26 (2021–2023)",
       "tags": [
-        "BUCOM 25 & 26 (2021–2023)",
-        "Gastroenterology & Nutrition",
-        "Infant Feeding & Breastfeeding",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Infant Feeding & Breastfeeding"
       ],
       "stem": "All of the following are features of proper positioning during breastfeeding EXCEPT:",
       "choices": [
@@ -376,9 +340,8 @@
       "id": "bucom25-26-ped-019",
       "origin": "BUCOM 25 & 26 (2021–2023)",
       "tags": [
-        "BUCOM 25 & 26 (2021–2023)",
-        "Growth Assessment",
-        "Dr. Qusay Nasser"
+        "Dr. Qusay Nasser",
+        "Growth Assessment"
       ],
       "stem": "Which of the following primarily influences POSTNATAL linear growth rather than exclusively intrauterine (prenatal) growth?",
       "choices": [
@@ -395,9 +358,8 @@
       "id": "bucom25-26-ped-020",
       "origin": "BUCOM 25 & 26 (2021–2023)",
       "tags": [
-        "BUCOM 25 & 26 (2021–2023)",
-        "Rickets",
-        "Dr. Qusay Nasser"
+        "Dr. Qusay Nasser",
+        "Rickets"
       ],
       "stem": "All of the following conditions are inherited as X-linked recessive disorders EXCEPT:",
       "choices": [
@@ -414,10 +376,8 @@
       "id": "bucom25-26-ped-021",
       "origin": "BUCOM 25 & 26 (2021–2023)",
       "tags": [
-        "BUCOM 25 & 26 (2021–2023)",
-        "Gastroenterology & Nutrition",
-        "Dehydration & Additional Therapies",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Dehydration & Additional Therapies"
       ],
       "stem": "Which of the following intravenous fluids CANNOT be administered safely via a peripheral vein?",
       "choices": [
