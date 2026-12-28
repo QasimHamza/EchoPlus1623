@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T21:38:13Z",
+  "generatedAt": "2026-12-28T21:40:23Z",
   "version": "v1.1.0",
   "banks": [
     {
@@ -87,14 +87,14 @@
       "subject": "pediatrics",
       "subtopic": "BUCOM 29 (2026) Final Exam",
       "title": "BUCOM 29 (2026) — Paediatrics Final Exam",
-      "description": "50 completed and deduplicated Paediatrics MCQs from BUCOM 29 (2026) with verified answer keys, explanations, and course tags.",
+      "description": "50 completed and deduplicated Paediatrics MCQs from BUCOM 29 (2026) with verified answer keys, explanations, and Professor + Lecture tags.",
       "tags": [
         "BUCOM 29 (2026)",
         "Paediatrics",
         "Past Paper"
       ],
-      "version": "1.0.0",
-      "updatedAt": "2026-12-25T09:48:00Z",
+      "version": "1.1.0",
+      "updatedAt": "2026-12-29T00:38:00Z",
       "questionCount": 50,
       "path": "./data/Pediatric/bucom-29-2026-paediatrics.json"
     },
@@ -309,6 +309,14 @@
   ],
   "updates": [
     {
+      "id": "upd-bucom-29-2026-paediatrics-1.1.0-50",
+      "type": "REVISED",
+      "title": "Pediatrics: BUCOM 29 (2026) — Paediatrics Final Exam (50 Qs)",
+      "date": "2026-12-29",
+      "version": "v1.1.0",
+      "bankId": "bucom-29-2026-paediatrics"
+    },
+    {
       "id": "upd-ancient-collection-pre-2020-1.1.0-145",
       "type": "REVISED",
       "title": "Pediatrics: Ancient Collection (Pre-2020) (145 Qs)",
@@ -419,14 +427,6 @@
       "date": "2026-12-25",
       "version": "v1.0.0",
       "bankId": "wizari-2022-2024"
-    },
-    {
-      "id": "upd-bucom-29-2026-paediatrics-1.0.0-50",
-      "type": "ADDED",
-      "title": "Pediatrics: BUCOM 29 (2026) — Paediatrics Final Exam (50 Qs)",
-      "date": "2026-12-25",
-      "version": "v1.0.0",
-      "bankId": "bucom-29-2026-paediatrics"
     },
     {
       "id": "upd-im-cardiology-acs-1.1.9-2",
