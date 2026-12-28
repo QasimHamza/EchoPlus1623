@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-28T10:46:26Z",
-  "version": "v1.0.0",
+  "generatedAt": "2026-12-28T21:26:46Z",
+  "version": "v1.2.0",
   "banks": [
     {
       "id": "6th-stage-exam-1",
       "subject": "pediatrics",
       "subtopic": "6th Stage Exam 1",
       "title": "6th Stage Exam 1",
-      "description": "43 verified, course-relevant Paediatrics MCQs from 6th Stage Exam 1 with corrected answer keys, explanations, and course tags.",
+      "description": "43 verified, course-relevant Paediatrics MCQs from 6th Stage Exam 1 with corrected answer keys, explanations, and Professor + Lecture tags.",
       "tags": [
         "6th Stage Exam 1",
         "Paediatrics",
         "Past Paper"
       ],
-      "version": "1.0.0",
-      "updatedAt": "2026-12-25T10:07:00Z",
+      "version": "1.2.0",
+      "updatedAt": "2026-12-29T00:25:00Z",
       "questionCount": 43,
       "path": "./data/Pediatric/6th-stage-exam-1.json"
     },
@@ -309,6 +309,14 @@
   ],
   "updates": [
     {
+      "id": "upd-6th-stage-exam-1-1.2.0-43",
+      "type": "REVISED",
+      "title": "Pediatrics: 6th Stage Exam 1 (43 Qs)",
+      "date": "2026-12-29",
+      "version": "v1.2.0",
+      "bankId": "6th-stage-exam-1"
+    },
+    {
       "id": "upd-wizari-gynecology-2022-2026-1.0.0-149",
       "type": "ADDED",
       "title": "Gynecology: Wizari Gynecology (2022–2026) (149 Qs)",
@@ -387,14 +395,6 @@
       "date": "2026-12-25",
       "version": "v1.0.0",
       "bankId": "ancient-collection-pre-2020"
-    },
-    {
-      "id": "upd-6th-stage-exam-1-1.0.0-43",
-      "type": "ADDED",
-      "title": "Pediatrics: 6th Stage Exam 1 (43 Qs)",
-      "date": "2026-12-25",
-      "version": "v1.0.0",
-      "bankId": "6th-stage-exam-1"
     },
     {
       "id": "upd-bucom-25-26-1.0.0-21",
