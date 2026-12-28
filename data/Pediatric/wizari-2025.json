@@ -3,24 +3,23 @@
   "subject": "pediatrics",
   "subtopic": "Wizari 2025 (First & Second Rounds)",
   "title": "Wizari 2025 — Paediatrics (First & Second Rounds)",
-  "description": "96 course-relevant Paediatrics MCQs combined from Wizari 2025 First Round (Q1–Q47) and Wizari 2025 Second Round (Q48–Q96) with verified answer keys, explanations, and course tags.",
+  "description": "96 course-relevant Paediatrics MCQs combined from Wizari 2025 First Round (Q1–Q47) and Wizari 2025 Second Round (Q48–Q96) with verified answer keys, explanations, and Year + Professor + Lecture tags.",
   "tags": [
     "Wizari",
     "Wizari 2025",
     "Paediatrics",
     "Past Paper"
   ],
-  "version": "1.0.0",
-  "updatedAt": "2026-12-25T10:54:00Z",
+  "version": "1.1.0",
+  "updatedAt": "2026-12-29T00:43:00Z",
   "questions": [
     {
       "id": "wizari-2025-ped-001",
       "origin": "Wizari 2025 First Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Immunization 1 (General & Iraqi Schedule)",
-        "Dr. Qusay Nasser"
+        "Dr. Qusay Nasser",
+        "Immunization 1 (General & Iraqi Schedule)"
       ],
       "stem": "A healthy 2-month-old infant with breast-milk jaundice is brought for routine immunization. What should be done regarding his scheduled vaccines?",
       "choices": [
@@ -36,10 +35,9 @@
       "id": "wizari-2025-ped-002",
       "origin": "Wizari 2025 First Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Behavioral Disturbances (Autism, ADHD, Enuresis)",
-        "Dr. Qusay Nasser"
+        "Dr. Qusay Nasser",
+        "Behavioral Disturbances (Autism, ADHD, Enuresis)"
       ],
       "stem": "Which of the following is a hallmark diagnostic feature of autism spectrum disorder?",
       "choices": [
@@ -55,11 +53,9 @@
       "id": "wizari-2025-ped-003",
       "origin": "Wizari 2025 First Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Rheumatology",
-        "Connective Tissue Diseases (CTD)",
-        "Dr. Ali Althabhawi"
+        "Dr. Ali Althabhawi",
+        "Connective Tissue Diseases (CTD)"
       ],
       "stem": "What is the most important cardiac complication of Kawasaki disease?",
       "choices": [
@@ -75,11 +71,9 @@
       "id": "wizari-2025-ped-004",
       "origin": "Wizari 2025 First Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Respiratory",
-        "Upper Respiratory Tract Disorders",
-        "Dr. Ahmed Mohsen Al-Shimary"
+        "Dr. Ahmed Mohsen Al-Shimary",
+        "Upper Respiratory Tract Disorders"
       ],
       "stem": "A young child presents with acute respiratory distress and a history of peanut ingestion (foreign body aspiration). Which of the following chest X-ray findings can result from complete bronchial obstruction?",
       "choices": [
@@ -95,11 +89,9 @@
       "id": "wizari-2025-ped-005",
       "origin": "Wizari 2025 First Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Respiratory",
-        "Community Acquired Pneumonia",
-        "Dr. Ahmed Mohsen Al-Shimary"
+        "Dr. Ahmed Mohsen Al-Shimary",
+        "Pneumonia"
       ],
       "stem": "Which of the following is an important extra-abdominal differential diagnosis of acute appendicitis in a child?",
       "choices": [
@@ -115,11 +107,9 @@
       "id": "wizari-2025-ped-006",
       "origin": "Wizari 2025 First Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Respiratory",
-        "Bronchiolitis & Bronchiectasis",
-        "Dr. Ahmed Mohsen Al-Shimary"
+        "Dr. Ahmed Mohsen Al-Shimary",
+        "Bronchiolitis & Bronchiectasis"
       ],
       "stem": "A 4-month-old infant presents with clinical signs of acute viral bronchiolitis. What is the most appropriate initial management?",
       "choices": [
@@ -135,11 +125,9 @@
       "id": "wizari-2025-ped-007",
       "origin": "Wizari 2025 First Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Respiratory",
-        "Upper Respiratory Tract Disorders",
-        "Dr. Ahmed Mohsen Al-Shimary"
+        "Dr. Ahmed Mohsen Al-Shimary",
+        "Upper Respiratory Tract Disorders"
       ],
       "stem": "What is the priority initial management for a child presenting with acute epiglottitis?",
       "choices": [
@@ -155,11 +143,9 @@
       "id": "wizari-2025-ped-008",
       "origin": "Wizari 2025 First Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Respiratory",
-        "Bronchiolitis & Bronchiectasis",
-        "Dr. Ahmed Mohsen Al-Shimary"
+        "Dr. Ahmed Mohsen Al-Shimary",
+        "Bronchiolitis & Bronchiectasis"
       ],
       "stem": "What is the gold-standard diagnostic investigation for confirming bronchiectasis?",
       "choices": [
@@ -175,11 +161,9 @@
       "id": "wizari-2025-ped-009",
       "origin": "Wizari 2025 First Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Respiratory",
-        "Pleural Diseases",
-        "Dr. Ahmed Mohsen Al-Shimary"
+        "Dr. Ahmed Mohsen Al-Shimary",
+        "Pleural Diseases"
       ],
       "stem": "A child with pneumonia has been on intravenous antibiotics for 7 days and remains unwell. A repeat chest X-ray shows a well-defined pleural fluid collection adjacent to the consolidation. What is the next best step?",
       "choices": [
@@ -195,11 +179,9 @@
       "id": "wizari-2025-ped-010",
       "origin": "Wizari 2025 First Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Respiratory",
-        "Pleural Diseases",
-        "Dr. Ahmed Mohsen Al-Shimary"
+        "Dr. Ahmed Mohsen Al-Shimary",
+        "Pleural Diseases"
       ],
       "stem": "A child with poorly controlled asthma develops sudden shortness of breath and unilateral chest pain. What is the most urgent next step?",
       "choices": [
@@ -215,11 +197,9 @@
       "id": "wizari-2025-ped-011",
       "origin": "Wizari 2025 First Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Respiratory",
-        "Bronchiolitis & Bronchiectasis",
-        "Dr. Ahmed Mohsen Al-Shimary"
+        "Dr. Ahmed Mohsen Al-Shimary",
+        "Bronchiolitis & Bronchiectasis"
       ],
       "stem": "A 6-year-old child presents with recurrent chest infections, digital clubbing, copious morning sputum, and bilateral coarse crackles. Which of the following is the LEAST likely cause?",
       "choices": [
@@ -235,11 +215,9 @@
       "id": "wizari-2025-ped-012",
       "origin": "Wizari 2025 First Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Respiratory",
-        "Management of Asthma",
-        "Dr. Ahmed Mohsen Al-Shimary"
+        "Dr. Ahmed Mohsen Al-Shimary",
+        "Management of Asthma"
       ],
       "stem": "A child with moderate persistent asthma presents with an acute exacerbation and has received initial inhaled short-acting beta-agonist (SABA) therapy. What is the next best step?",
       "choices": [
@@ -255,11 +233,9 @@
       "id": "wizari-2025-ped-013",
       "origin": "Wizari 2025 First Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Respiratory",
-        "Upper Respiratory Tract Disorders",
-        "Dr. Ahmed Mohsen Al-Shimary"
+        "Dr. Ahmed Mohsen Al-Shimary",
+        "Upper Respiratory Tract Disorders"
       ],
       "stem": "Which of the following is the LEAST likely cause of a barking cough in a young child?",
       "choices": [
@@ -275,11 +251,9 @@
       "id": "wizari-2025-ped-014",
       "origin": "Wizari 2025 First Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Gastroenterology & Nutrition",
-        "Dehydration & Additional Therapies",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Dehydration & Additional Therapies"
       ],
       "stem": "What is the appropriate initial fluid management for a young child presenting with moderate (\"some\") dehydration due to acute gastroenteritis?",
       "choices": [
@@ -295,11 +269,9 @@
       "id": "wizari-2025-ped-015",
       "origin": "Wizari 2025 First Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Gastroenterology & Nutrition",
-        "Malnutrition",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Malnutrition"
       ],
       "stem": "A malnourished child presents with hypopigmented hair and pitting edema (features of kwashiorkor) along with a weight-for-age at 50% of expected ideal body weight. What is the diagnosis?",
       "choices": [
@@ -315,11 +287,9 @@
       "id": "wizari-2025-ped-016",
       "origin": "Wizari 2025 First Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Gastroenterology & Nutrition",
-        "Malnutrition",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Malnutrition"
       ],
       "stem": "A child with severe acute malnutrition is conscious but refuses to eat and is found to have hypoglycemia. What is the first-line step in management?",
       "choices": [
@@ -335,11 +305,9 @@
       "id": "wizari-2025-ped-017",
       "origin": "Wizari 2025 First Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Gastroenterology & Nutrition",
-        "Dehydration & Additional Therapies",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Dehydration & Additional Therapies"
       ],
       "stem": "A 10-kg child (older than 12 months) presents with severe dehydration from acute diarrhea. What is the appropriate initial intravenous fluid bolus according to WHO Plan C?",
       "choices": [
@@ -355,11 +323,9 @@
       "id": "wizari-2025-ped-018",
       "origin": "Wizari 2025 First Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Gastroenterology & Nutrition",
-        "Infant Feeding & Breastfeeding",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Infant Feeding & Breastfeeding"
       ],
       "stem": "Which of the following is NOT a permanent contraindication to breastfeeding?",
       "choices": [
@@ -375,11 +341,9 @@
       "id": "wizari-2025-ped-019",
       "origin": "Wizari 2025 First Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Gastroenterology & Nutrition",
-        "Chronic Diarrhea",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Chronic Diarrhea"
       ],
       "stem": "A child presents with pale, bulky, foul-smelling stools, weight loss, and abdominal distension despite an adequate diet. What is the most likely diagnosis?",
       "choices": [
@@ -395,11 +359,9 @@
       "id": "wizari-2025-ped-020",
       "origin": "Wizari 2025 First Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Gastroenterology & Nutrition",
-        "Acute Diarrhea",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Acute Diarrhea"
       ],
       "stem": "Which of the following enteric pathogens does NOT typically cause bloody diarrhea (dysentery)?",
       "choices": [
@@ -415,10 +377,9 @@
       "id": "wizari-2025-ped-021",
       "origin": "Wizari 2025 First Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Rickets",
-        "Dr. Qusay Nasser"
+        "Dr. Qusay Nasser",
+        "Rickets"
       ],
       "stem": "Which of the following is NOT a clinical or radiologic complication of nutritional rickets?",
       "choices": [
@@ -434,11 +395,9 @@
       "id": "wizari-2025-ped-022",
       "origin": "Wizari 2025 First Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Hematology",
-        "IDA & Hemolytic Anemia",
-        "Dr. Ahmed Shemran"
+        "Dr. Ahmed Shemran",
+        "Anemia 2"
       ],
       "stem": "Cow's milk protein allergy (and excessive cow's milk intake) in infants classically causes which type of anemia?",
       "choices": [
@@ -454,11 +413,9 @@
       "id": "wizari-2025-ped-023",
       "origin": "Wizari 2025 First Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Gastroenterology & Nutrition",
-        "Chronic Diarrhea",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Chronic Diarrhea"
       ],
       "stem": "An infant recovers from acute gastroenteritis but develops persistent watery diarrhea occurring immediately after milk feeds. What is the most likely diagnosis?",
       "choices": [
@@ -474,11 +431,9 @@
       "id": "wizari-2025-ped-024",
       "origin": "Wizari 2025 First Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Gastroenterology & Nutrition",
-        "Acute Diarrhea",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Acute Diarrhea"
       ],
       "stem": "A child presents with high fever, colicky abdominal pain, vomiting, and bloody mucoid diarrhea. What is the most appropriate diagnostic investigation?",
       "choices": [
@@ -494,11 +449,9 @@
       "id": "wizari-2025-ped-025",
       "origin": "Wizari 2025 First Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Nephrology",
-        "Hematuria",
-        "Dr. Ali Althabhawi"
+        "Dr. Ali Althabhawi",
+        "Hematuria"
       ],
       "stem": "A child presents with acute kidney injury, hematuria, proteinuria, and schistocytes on the peripheral blood smear. What is the most likely diagnosis?",
       "choices": [
@@ -514,11 +467,9 @@
       "id": "wizari-2025-ped-026",
       "origin": "Wizari 2025 First Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Nephrology",
-        "UTI & VUR",
-        "Dr. Ali Althabhawi"
+        "Dr. Ali Althabhawi",
+        "UTI & VUR"
       ],
       "stem": "What is the most appropriate initial management for a child presenting with a severe febrile urinary tract infection (acute pyelonephritis)?",
       "choices": [
@@ -534,11 +485,9 @@
       "id": "wizari-2025-ped-027",
       "origin": "Wizari 2025 First Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Nephrology",
-        "Hematuria",
-        "Dr. Ali Althabhawi"
+        "Dr. Ali Althabhawi",
+        "Hematuria"
       ],
       "stem": "What is the priority first clinical action when evaluating a child with acute post-streptococcal glomerulonephritis (PSGN)?",
       "choices": [
@@ -554,11 +503,9 @@
       "id": "wizari-2025-ped-028",
       "origin": "Wizari 2025 First Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Nephrology",
-        "Acute Kidney Injury (AKI)",
-        "Dr. Ali Althabhawi"
+        "Dr. Ali Althabhawi",
+        "Acute Kidney Injury (AKI)"
       ],
       "stem": "A child with acute kidney injury has hyperphosphatemia. Which of the following management/dietary recommendations is INCORRECT?",
       "choices": [
@@ -574,11 +521,9 @@
       "id": "wizari-2025-ped-029",
       "origin": "Wizari 2025 First Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Nephrology",
-        "Proteinuria",
-        "Dr. Ali Althabhawi"
+        "Dr. Ali Althabhawi",
+        "Proteinuria"
       ],
       "stem": "A child with nephrotic syndrome and ascites develops spontaneous bacterial peritonitis (SBP). What is the most common causative organism?",
       "choices": [
@@ -594,11 +539,9 @@
       "id": "wizari-2025-ped-030",
       "origin": "Wizari 2025 First Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Nephrology",
-        "Hematuria",
-        "Dr. Ali Althabhawi"
+        "Dr. Ali Althabhawi",
+        "Hematuria"
       ],
       "stem": "What is the classic serum complement profile in acute post-infectious (post-streptococcal) glomerulonephritis?",
       "choices": [
@@ -614,11 +557,9 @@
       "id": "wizari-2025-ped-031",
       "origin": "Wizari 2025 First Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Nephrology",
-        "Acute Kidney Injury (AKI)",
-        "Dr. Ali Althabhawi"
+        "Dr. Ali Althabhawi",
+        "Acute Kidney Injury (AKI)"
       ],
       "stem": "A child with acute kidney injury develops refractory metabolic acidosis, uremia, and progressively rising serum creatinine despite conservative medical management. What is the definitive management?",
       "choices": [
@@ -634,11 +575,9 @@
       "id": "wizari-2025-ped-032",
       "origin": "Wizari 2025 First Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Nephrology",
-        "Acute Kidney Injury (AKI)",
-        "Dr. Ali Althabhawi"
+        "Dr. Ali Althabhawi",
+        "Acute Kidney Injury (AKI)"
       ],
       "stem": "A child with severe diarrhea and vomiting presents with elevated blood urea and serum creatinine that rapidly normalize following intravenous fluid resuscitation. What is the classification of his kidney injury?",
       "choices": [
@@ -654,11 +593,9 @@
       "id": "wizari-2025-ped-033",
       "origin": "Wizari 2025 First Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Nephrology",
-        "Proteinuria",
-        "Dr. Ali Althabhawi"
+        "Dr. Ali Althabhawi",
+        "Proteinuria"
       ],
       "stem": "If a renal biopsy were performed on a child with classic steroid-sensitive idiopathic nephrotic syndrome (minimal change disease), what would light microscopy show?",
       "choices": [
@@ -674,11 +611,9 @@
       "id": "wizari-2025-ped-034",
       "origin": "Wizari 2025 First Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Hematology",
-        "Thalassemia",
-        "Dr. Ahmed Shemran"
+        "Dr. Ahmed Shemran",
+        "Anemia 4"
       ],
       "stem": "What is the appropriate management for an asymptomatic child diagnosed with beta-thalassemia trait (minor)?",
       "choices": [
@@ -694,11 +629,9 @@
       "id": "wizari-2025-ped-035",
       "origin": "Wizari 2025 First Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Hematology",
-        "IDA & Hemolytic Anemia",
-        "Dr. Ahmed Shemran"
+        "Dr. Ahmed Shemran",
+        "Anemia 2"
       ],
       "stem": "In a child receiving oral iron therapy for iron-deficiency anemia, when should oral iron be stopped (among the given exam options)?",
       "choices": [
@@ -714,11 +647,9 @@
       "id": "wizari-2025-ped-036",
       "origin": "Wizari 2025 First Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Hematology",
-        "SCA, Thalassemia & Hereditary Spherocytosis",
-        "Dr. Ahmed Shemran"
+        "Dr. Ahmed Shemran",
+        "Anemia 3"
       ],
       "stem": "A child presents with chronic hemolytic anemia, elevated MCHC, splenomegaly, and a positive family history of similar anemia. What is the most likely diagnosis?",
       "choices": [
@@ -734,11 +665,9 @@
       "id": "wizari-2025-ped-037",
       "origin": "Wizari 2025 First Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Hematology",
-        "Hemophilia & VWD",
-        "Dr. Ahmed Shemran"
+        "Dr. Ahmed Shemran",
+        "Hemophilia & Hereditary Bleeding Disorders"
       ],
       "stem": "A child presents with recurrent epistaxis and easy bruising, and his brother has the same mucocutaneous bleeding symptoms. What is the most likely diagnosis?",
       "choices": [
@@ -754,11 +683,9 @@
       "id": "wizari-2025-ped-038",
       "origin": "Wizari 2025 First Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Hematology",
-        "Normal Hemostasis",
-        "Dr. Ahmed Shemran"
+        "Dr. Ahmed Shemran",
+        "Hemostasis"
       ],
       "stem": "A child presents with hemorrhagic symptoms. Laboratory evaluation shows normal platelet count and fibrinogen, with both PT and aPTT prolonged. What is the most likely diagnosis?",
       "choices": [
@@ -774,11 +701,9 @@
       "id": "wizari-2025-ped-039",
       "origin": "Wizari 2025 First Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Hematology",
-        "G6PD & Autoimmune Hemolytic Anemia",
-        "Dr. Ahmed Shemran"
+        "Dr. Ahmed Shemran",
+        "G6PD Deficiency & Autoimmune Hemolytic Anemia"
       ],
       "stem": "A young boy presents with tea-colored urine following a viral flu. Labs show elevated indirect bilirubin and Hb 7.5 g/dL, but he is active, eating well, and hemodynamically stable. What is the most appropriate next step?",
       "choices": [
@@ -794,11 +719,9 @@
       "id": "wizari-2025-ped-040",
       "origin": "Wizari 2025 First Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Hematology",
-        "SCA, Thalassemia & Hereditary Spherocytosis",
-        "Dr. Ahmed Shemran"
+        "Dr. Ahmed Shemran",
+        "Anemia 3"
       ],
       "stem": "A young child presents with mild pallor, splenomegaly, and a history of painful swollen hands and feet. Which feature best differentiates his condition (sickle cell disease) from other chronic hemolytic anemias?",
       "choices": [
@@ -814,10 +737,9 @@
       "id": "wizari-2025-ped-041",
       "origin": "Wizari 2025 First Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Growth Assessment",
-        "Dr. Qusay Nasser"
+        "Dr. Qusay Nasser",
+        "Growth Assessment"
       ],
       "stem": "A child presents with a persistently decreased linear growth velocity falling progressively below the 3rd percentile over the past 2 years. Which of the following is the most likely diagnosis?",
       "choices": [
@@ -833,10 +755,9 @@
       "id": "wizari-2025-ped-042",
       "origin": "Wizari 2025 First Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Growth Assessment",
-        "Dr. Qusay Nasser"
+        "Dr. Qusay Nasser",
+        "Growth Assessment"
       ],
       "stem": "A school-aged child has grown only 4 cm over the past 18 months (<3 cm/year). His father is 165 cm and his mother is 150 cm. What is the most appropriate next step?",
       "choices": [
@@ -852,11 +773,9 @@
       "id": "wizari-2025-ped-043",
       "origin": "Wizari 2025 First Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Rheumatology",
-        "Connective Tissue Diseases (CTD)",
-        "Dr. Ali Althabhawi"
+        "Dr. Ali Althabhawi",
+        "Connective Tissue Diseases (CTD)"
       ],
       "stem": "A child presents with persistent swelling of both knees lasting 6 weeks without fever or other systemic manifestations. What is the most likely diagnosis?",
       "choices": [
@@ -872,11 +791,9 @@
       "id": "wizari-2025-ped-044",
       "origin": "Wizari 2025 First Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Respiratory",
-        "Community Acquired Pneumonia",
-        "Dr. Ahmed Mohsen Al-Shimary"
+        "Dr. Ahmed Mohsen Al-Shimary",
+        "Pneumonia"
       ],
       "stem": "A young child presents with recurrent bacterial respiratory infections (pneumonia), frequent otitis media, and chronic eczema. What is the most appropriate next diagnostic test?",
       "choices": [
@@ -892,11 +809,9 @@
       "id": "wizari-2025-ped-045",
       "origin": "Wizari 2025 First Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Hematology & Oncology",
-        "Leukemia (ALL & AML)",
-        "Dr. Ahmed Shemran"
+        "Dr. Ahmed Shemran",
+        "Leukemia"
       ],
       "stem": "What is the mainstay initial measure to prevent tumor lysis syndrome in a child newly diagnosed with acute leukemia?",
       "choices": [
@@ -912,10 +827,9 @@
       "id": "wizari-2025-ped-046",
       "origin": "Wizari 2025 First Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Immunization 1 (General & Iraqi Schedule)",
-        "Dr. Qusay Nasser"
+        "Dr. Qusay Nasser",
+        "Immunization 1 (General & Iraqi Schedule)"
       ],
       "stem": "A 15-month-old child presents for catch-up immunization having received no prior vaccines. Which of the following vaccines should you NOT administer at this age?",
       "choices": [
@@ -931,10 +845,9 @@
       "id": "wizari-2025-ped-047",
       "origin": "Wizari 2025 First Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Immunization 1 (General & Iraqi Schedule)",
-        "Dr. Qusay Nasser"
+        "Dr. Qusay Nasser",
+        "Immunization 1 (General & Iraqi Schedule)"
       ],
       "stem": "A 4-month-old infant presents for a routine immunization visit with a mild runny nose and no fever. What is the most appropriate action?",
       "choices": [
@@ -950,11 +863,9 @@
       "id": "wizari-2025-ped-048",
       "origin": "Wizari 2025 Second Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Gastroenterology & Nutrition",
-        "Infant Feeding & Breastfeeding",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Infant Feeding & Breastfeeding"
       ],
       "stem": "A 4-week-old breastfed infant has 6 wet diapers and 3 yellow stools daily, nurses 10–12 times per day, and is above birth weight. The mother is worried the baby is not getting enough milk. What should you advise?",
       "choices": [
@@ -971,11 +882,9 @@
       "id": "wizari-2025-ped-049",
       "origin": "Wizari 2025 Second Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Gastroenterology & Nutrition",
-        "Malnutrition",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Malnutrition"
       ],
       "stem": "A 2-year-old child from a low-income background presents with generalized edema, irritability, dermatitis, and an enlarged fatty liver. His diet consists mainly of diluted cooked cereals. Which diagnosis best explains these findings?",
       "choices": [
@@ -992,11 +901,9 @@
       "id": "wizari-2025-ped-050",
       "origin": "Wizari 2025 Second Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Gastroenterology & Nutrition",
-        "Chronic Diarrhea",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Chronic Diarrhea"
       ],
       "stem": "A 14-month-old child has persistent watery stools following an episode of severe gastroenteritis. The diarrhea worsens after milk intake, and the stool pH is low. What is the most likely underlying mechanism?",
       "choices": [
@@ -1013,11 +920,9 @@
       "id": "wizari-2025-ped-051",
       "origin": "Wizari 2025 Second Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Hematology",
-        "ITP & Fanconi Anemia",
-        "Dr. Ahmed Shemran"
+        "Dr. Ahmed Shemran",
+        "ITP, Fanconi & Aplastic Anemia"
       ],
       "stem": "A previously healthy 2-year-old girl presents 3 weeks after a viral infection with extensive dry purpura and scattered petechiae, but no mucosal bleeding or epistaxis. Her platelet count is 38,000/µL, and her Hb and WBC counts are normal. She is active, playful, and has no systemic symptoms. What is the most appropriate initial management for this child?",
       "choices": [
@@ -1034,11 +939,9 @@
       "id": "wizari-2025-ped-052",
       "origin": "Wizari 2025 Second Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Respiratory",
-        "Bronchiolitis & Bronchiectasis",
-        "Dr. Ahmed Mohsen Al-Shimary"
+        "Dr. Ahmed Mohsen Al-Shimary",
+        "Bronchiolitis & Bronchiectasis"
       ],
       "stem": "A 5-year-old boy presents with poor weight gain, greasy stools, and a chronic wet cough. He has had three episodes of pneumonia since the age of 2. His respiratory symptoms are strongly suggestive of bronchiectasis. Which single underlying condition is the most common inherited cause of bronchiectasis in his case?",
       "choices": [
@@ -1055,11 +958,9 @@
       "id": "wizari-2025-ped-053",
       "origin": "Wizari 2025 Second Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Hematology",
-        "SCA, Thalassemia & Hereditary Spherocytosis",
-        "Dr. Ahmed Shemran"
+        "Dr. Ahmed Shemran",
+        "Anemia 3"
       ],
       "stem": "A 10-year-old girl presents with a \"slapped cheek\" rash followed two days later by a lace-like rash on her trunk and limbs. She has no fever and appears well. Her classmate has hereditary spherocytosis. Which risk is most relevant if her classmate becomes infected?",
       "choices": [
@@ -1076,10 +977,9 @@
       "id": "wizari-2025-ped-054",
       "origin": "Wizari 2025 Second Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Immunization 2 (Individual Vaccines)",
-        "Dr. Qusay Nasser"
+        "Dr. Qusay Nasser",
+        "Immunization 2 (Individual Vaccines)"
       ],
       "stem": "A 7-year-old boy recently sustained a deep cut on his leg after falling onto a dirty metal fence. The wound is thoroughly cleanable. His vaccination records are complete and show that he received his last tetanus booster at age 5. What is the most appropriate next step in tetanus prevention?",
       "choices": [
@@ -1096,11 +996,9 @@
       "id": "wizari-2025-ped-055",
       "origin": "Wizari 2025 Second Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Gastroenterology & Nutrition",
-        "Dehydration & Additional Therapies",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Dehydration & Additional Therapies"
       ],
       "stem": "A 1-year-old child with acute gastroenteritis remains playful and alert, tolerating breastfeeding and small amounts of oral rehydration solution (ORS). On examination, he has no dehydration. The parents ask how to prevent dehydration at home. What is the most appropriate advice?",
       "choices": [
@@ -1117,11 +1015,9 @@
       "id": "wizari-2025-ped-056",
       "origin": "Wizari 2025 Second Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Respiratory",
-        "Community Acquired Pneumonia",
-        "Dr. Ahmed Mohsen Al-Shimary"
+        "Dr. Ahmed Mohsen Al-Shimary",
+        "Pneumonia"
       ],
       "stem": "A 10-year-old child presents with a persistent dry cough for a week, mild fever, headaches, and progressive fatigue. Examination shows scattered crackles with minimal respiratory distress, and chest X-ray demonstrates bilateral patchy interstitial infiltrates without consolidation. Several classmates have similar prolonged illnesses. Which pathogen most likely explains this presentation?",
       "choices": [
@@ -1138,11 +1034,9 @@
       "id": "wizari-2025-ped-057",
       "origin": "Wizari 2025 Second Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Respiratory",
-        "Upper Respiratory Tract Disorders",
-        "Dr. Ahmed Mohsen Al-Shimary"
+        "Dr. Ahmed Mohsen Al-Shimary",
+        "Upper Respiratory Tract Disorders"
       ],
       "stem": "A 5-year-old child presents with sudden high fever, drooling, muffled voice, and prefers sitting leaning forward. Examination is limited due to distress. Which is the most critical immediate action?",
       "choices": [
@@ -1159,10 +1053,9 @@
       "id": "wizari-2025-ped-058",
       "origin": "Wizari 2025 Second Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Immunization 2 (Individual Vaccines)",
-        "Dr. Qusay Nasser"
+        "Dr. Qusay Nasser",
+        "Immunization 2 (Individual Vaccines)"
       ],
       "stem": "A healthy term newborn boy is examined in the postnatal ward, and the nurse asks you to supervise administration of the BCG vaccine. Which of the following best describes the correct route and site for BCG in an infant?",
       "choices": [
@@ -1179,11 +1072,9 @@
       "id": "wizari-2025-ped-059",
       "origin": "Wizari 2025 Second Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Rheumatology",
-        "Connective Tissue Diseases (CTD)",
-        "Dr. Ali Althabhawi"
+        "Dr. Ali Althabhawi",
+        "Connective Tissue Diseases (CTD)"
       ],
       "stem": "A previously healthy 6-year-old boy presents with 4 days of colicky abdominal pain, painful swelling of the ankles and knees, and palpable purpuric lesions over the buttocks and lower extremities 2 weeks after a mild URI. He is afebrile and hemodynamically stable. Urinalysis shows microscopic hematuria and mild proteinuria. What is the most appropriate initial management plan?",
       "choices": [
@@ -1200,11 +1091,9 @@
       "id": "wizari-2025-ped-060",
       "origin": "Wizari 2025 Second Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Hematology",
-        "Thalassemia",
-        "Dr. Ahmed Shemran"
+        "Dr. Ahmed Shemran",
+        "Anemia 4"
       ],
       "stem": "A 6-month-old infant who has not yet received any blood transfusions is confirmed to have beta-thalassemia major. Despite no transfusions, his baseline serum ferritin is already elevated (800 ng/mL) and transferrin saturation is high. What is the primary physiological mechanism leading to this non-transfusion-related iron loading?",
       "choices": [
@@ -1221,11 +1110,9 @@
       "id": "wizari-2025-ped-061",
       "origin": "Wizari 2025 Second Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Nephrology",
-        "Hematuria",
-        "Dr. Ali Althabhawi"
+        "Dr. Ali Althabhawi",
+        "Hematuria"
       ],
       "stem": "A 7-year-old boy presents with oliguria, gross hematuria, and Grade 1 hypertension (95th percentile) 14 days after Group A streptococcal pharyngitis. Urinalysis shows RBC casts and proteinuria, with mild azotemia and low C3. He is clinically stable with no respiratory distress. What is the most appropriate initial management step?",
       "choices": [
@@ -1242,11 +1129,9 @@
       "id": "wizari-2025-ped-062",
       "origin": "Wizari 2025 Second Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Respiratory",
-        "Management of Asthma",
-        "Dr. Ahmed Mohsen Al-Shimary"
+        "Dr. Ahmed Mohsen Al-Shimary",
+        "Management of Asthma"
       ],
       "stem": "A 10-year-old boy with a severe asthma exacerbation fails to improve after nebulized beta-agonists, ipratropium, IV methylprednisolone, and IV magnesium sulfate. He becomes progressively drowsy, and auscultation reveals minimal-to-absent wheezing despite ongoing distress. Which finding is the most serious indicator of impending respiratory arrest requiring urgent airway intervention?",
       "choices": [
@@ -1263,11 +1148,9 @@
       "id": "wizari-2025-ped-063",
       "origin": "Wizari 2025 Second Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Respiratory",
-        "Pleural Diseases",
-        "Dr. Ahmed Mohsen Al-Shimary"
+        "Dr. Ahmed Mohsen Al-Shimary",
+        "Pleural Diseases"
       ],
       "stem": "A full-term infant on CPAP becomes acutely hypotensive with severe desaturation and tracheal deviation to the left. Breath sounds are absent on the right. What is the most immediate life-saving intervention?",
       "choices": [
@@ -1284,11 +1167,9 @@
       "id": "wizari-2025-ped-064",
       "origin": "Wizari 2025 Second Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Hematology",
-        "Thalassemia",
-        "Dr. Ahmed Shemran"
+        "Dr. Ahmed Shemran",
+        "Anemia 4"
       ],
       "stem": "A couple has a 2-year-old boy diagnosed with beta-thalassemia major, and both parents are heterozygous carriers (beta-thalassemia minor/trait). What is the recurrence risk of having another child affected with beta-thalassemia major in each future pregnancy?",
       "choices": [
@@ -1305,10 +1186,9 @@
       "id": "wizari-2025-ped-065",
       "origin": "Wizari 2025 Second Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Immunization 2 (Individual Vaccines)",
-        "Dr. Qusay Nasser"
+        "Dr. Qusay Nasser",
+        "Immunization 2 (Individual Vaccines)"
       ],
       "stem": "A healthy 3-month-old boy is brought for routine vaccinations, which normally include oral polio vaccine (OPV). His 6-year-old sister lives in the same household and is on maintenance chemotherapy for acute lymphoblastic leukemia. What is the most appropriate polio vaccination strategy for this infant today?",
       "choices": [
@@ -1325,10 +1205,9 @@
       "id": "wizari-2025-ped-066",
       "origin": "Wizari 2025 Second Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Rickets",
-        "Dr. Qusay Nasser"
+        "Dr. Qusay Nasser",
+        "Rickets"
       ],
       "stem": "A 6-month-old exclusively breastfed infant is brought to the clinic by his mother, who asks about his daily vitamin D requirement to prevent rickets. What is the recommended daily vitamin D intake for this age group?",
       "choices": [
@@ -1345,11 +1224,9 @@
       "id": "wizari-2025-ped-067",
       "origin": "Wizari 2025 Second Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Gastroenterology & Nutrition",
-        "Chronic Diarrhea",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Chronic Diarrhea"
       ],
       "stem": "A 14-month-old boy presents with chronic loose stools, abdominal distension, irritability, poor weight gain, muscle wasting, and microcytic anemia, with negative infectious stool studies. What is the most appropriate initial test to confirm the suspected diagnosis?",
       "choices": [
@@ -1366,11 +1243,9 @@
       "id": "wizari-2025-ped-068",
       "origin": "Wizari 2025 Second Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Respiratory",
-        "Bronchiolitis & Bronchiectasis",
-        "Dr. Ahmed Mohsen Al-Shimary"
+        "Dr. Ahmed Mohsen Al-Shimary",
+        "Bronchiolitis & Bronchiectasis"
       ],
       "stem": "A 5-month-old infant presents with 3 days of cough, reduced feeding, wheezing, and subcostal retractions. He is afebrile with diffuse crackles and an oxygen saturation of 92% on room air. What is the best initial management?",
       "choices": [
@@ -1387,11 +1262,9 @@
       "id": "wizari-2025-ped-069",
       "origin": "Wizari 2025 Second Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Gastroenterology & Nutrition",
-        "Infant Feeding & Breastfeeding",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Infant Feeding & Breastfeeding"
       ],
       "stem": "A mother worries that her 2-month-old exclusively breastfed infant (feeding 8–10 times/day) may not be receiving enough milk. Which of the following is the MOST reliable physical sign that the infant's intake is adequate?",
       "choices": [
@@ -1408,11 +1281,9 @@
       "id": "wizari-2025-ped-070",
       "origin": "Wizari 2025 Second Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Rheumatology",
-        "Connective Tissue Diseases (CTD)",
-        "Dr. Ali Althabhawi"
+        "Dr. Ali Althabhawi",
+        "Connective Tissue Diseases (CTD)"
       ],
       "stem": "A 10-year-old girl presents with a 3-month history of painless right knee swelling and morning stiffness. ESR is mildly elevated and ANA is positive. She is diagnosed with oligoarticular juvenile idiopathic arthritis (JIA) and started on an NSAID. What is the most important additional step at this stage?",
       "choices": [
@@ -1429,11 +1300,9 @@
       "id": "wizari-2025-ped-071",
       "origin": "Wizari 2025 Second Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Nephrology",
-        "UTI & VUR",
-        "Dr. Ali Althabhawi"
+        "Dr. Ali Althabhawi",
+        "UTI & VUR"
       ],
       "stem": "A 3-year-old girl presents with fever, dysuria, suprapubic discomfort, and foul-smelling urine. Urinalysis demonstrates 2+ leukocyte esterase and positive nitrites. This is her first documented urinary tract infection. What is the most appropriate immediate management?",
       "choices": [
@@ -1450,11 +1319,9 @@
       "id": "wizari-2025-ped-072",
       "origin": "Wizari 2025 Second Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Gastroenterology & Nutrition",
-        "Dehydration & Additional Therapies",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Dehydration & Additional Therapies"
       ],
       "stem": "A 4-year-old boy presents with 3 days of vomiting and severe diarrhea. He appears severely dehydrated with a rising BUN, though still producing small amounts of concentrated urine. What is the most appropriate immediate step?",
       "choices": [
@@ -1471,11 +1338,9 @@
       "id": "wizari-2025-ped-073",
       "origin": "Wizari 2025 Second Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Nephrology",
-        "Acute Kidney Injury (AKI)",
-        "Dr. Ali Althabhawi"
+        "Dr. Ali Althabhawi",
+        "Acute Kidney Injury (AKI)"
       ],
       "stem": "A 12-year-old girl who recently completed a prolonged course of IV antibiotics develops new-onset oliguria and rising serum creatinine. She is clinically euvolemic with low urine osmolality, consistent with drug-induced intrinsic AKI (acute tubular necrosis). Which immediate management step is recommended?",
       "choices": [
@@ -1492,11 +1357,9 @@
       "id": "wizari-2025-ped-074",
       "origin": "Wizari 2025 Second Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Respiratory",
-        "Management of Asthma",
-        "Dr. Ahmed Mohsen Al-Shimary"
+        "Dr. Ahmed Mohsen Al-Shimary",
+        "Management of Asthma"
       ],
       "stem": "A 7-year-old boy with moderate persistent asthma presents to the emergency room with worsening wheezing, tachypnea, accessory muscle use, speaking in short phrases, and SpO2 89% on room air. What is the most appropriate initial bronchodilator treatment?",
       "choices": [
@@ -1513,11 +1376,9 @@
       "id": "wizari-2025-ped-075",
       "origin": "Wizari 2025 Second Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Hematology",
-        "G6PD & Autoimmune Hemolytic Anemia",
-        "Dr. Ahmed Shemran"
+        "Dr. Ahmed Shemran",
+        "G6PD Deficiency & Autoimmune Hemolytic Anemia"
       ],
       "stem": "A peripheral blood smear from a patient with G6PD deficiency experiencing an acute hemolytic episode is examined. Which characteristic red cell abnormality is most likely to be seen?",
       "choices": [
@@ -1534,11 +1395,9 @@
       "id": "wizari-2025-ped-076",
       "origin": "Wizari 2025 Second Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Respiratory",
-        "Upper Respiratory Tract Disorders",
-        "Dr. Ahmed Mohsen Al-Shimary"
+        "Dr. Ahmed Mohsen Al-Shimary",
+        "Upper Respiratory Tract Disorders"
       ],
       "stem": "A 3-year-old child chokes while eating a piece of fruit and develops stridor and chest retractions, though still able to speak in short phrases. Per the provided exam key, what is the best initial intervention?",
       "choices": [
@@ -1555,11 +1414,9 @@
       "id": "wizari-2025-ped-077",
       "origin": "Wizari 2025 Second Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Gastroenterology & Nutrition",
-        "Chronic Diarrhea",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Chronic Diarrhea"
       ],
       "stem": "A 7-month-old girl presents with persistent watery diarrhea for 2 weeks following a documented rotavirus infection, with severe diaper dermatitis and abdominal distension after feeds. Growth parameters are stable. Which test best supports the diagnosis?",
       "choices": [
@@ -1576,11 +1433,9 @@
       "id": "wizari-2025-ped-078",
       "origin": "Wizari 2025 Second Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Hematology",
-        "SCA, Thalassemia & Hereditary Spherocytosis",
-        "Dr. Ahmed Shemran"
+        "Dr. Ahmed Shemran",
+        "Anemia 3"
       ],
       "stem": "A 7-year-old girl with sickle cell disease presents with severe fatigue and dizziness 1 week after a mild flu-like illness. Her Hb is 3.5 g/dL (baseline 8.0 g/dL), her spleen is not palpable, and her reticulocyte count is 0.1%. Which acute complication best explains her condition?",
       "choices": [
@@ -1597,11 +1452,9 @@
       "id": "wizari-2025-ped-079",
       "origin": "Wizari 2025 Second Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Gastroenterology & Nutrition",
-        "Chronic Diarrhea",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Chronic Diarrhea"
       ],
       "stem": "A 2-year-old boy has chronic loose daytime stools for 3 months. He remains playful, well-hydrated, and maintains normal growth percentiles, with an unremarkable exam and no blood or mucus in the stools. Which diagnosis is most consistent with this presentation?",
       "choices": [
@@ -1618,10 +1471,9 @@
       "id": "wizari-2025-ped-080",
       "origin": "Wizari 2025 Second Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Immunization 1 (General & Iraqi Schedule)",
-        "Dr. Qusay Nasser"
+        "Dr. Qusay Nasser",
+        "Immunization 1 (General & Iraqi Schedule)"
       ],
       "stem": "A 9-month-old boy is brought for his first measles-containing vaccine per the local schedule. He has a 2-day history of runny nose and low-grade fever, but is feeding well and playful with mild nasal congestion. What is the most appropriate action today?",
       "choices": [
@@ -1638,11 +1490,9 @@
       "id": "wizari-2025-ped-081",
       "origin": "Wizari 2025 Second Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Hematology",
-        "IDA & Hemolytic Anemia",
-        "Dr. Ahmed Shemran"
+        "Dr. Ahmed Shemran",
+        "Anemia 2"
       ],
       "stem": "A 9-month-old infant given cow's milk since 4 months of age presents with progressive pallor. CBC shows Hb 8 g/dL, microcytic anemia, and low reticulocytes. Ferritin is borderline low with a slightly elevated CRP from a recent viral illness. What is the next management action?",
       "choices": [
@@ -1659,10 +1509,9 @@
       "id": "wizari-2025-ped-082",
       "origin": "Wizari 2025 Second Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Immunization 2 (Individual Vaccines)",
-        "Dr. Qusay Nasser"
+        "Dr. Qusay Nasser",
+        "Immunization 2 (Individual Vaccines)"
       ],
       "stem": "Which of the following public health measures is most effective in preventing congenital rubella syndrome?",
       "choices": [
@@ -1679,11 +1528,9 @@
       "id": "wizari-2025-ped-083",
       "origin": "Wizari 2025 Second Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Hematology",
-        "SCA, Thalassemia & Hereditary Spherocytosis",
-        "Dr. Ahmed Shemran"
+        "Dr. Ahmed Shemran",
+        "Anemia 3"
       ],
       "stem": "A 5-year-old boy with a family history of lifelong anemia and early cholecystectomy presents with pallor and mild jaundice. Labs show microcytosis, MCHC 37 g/dL, reticulocytosis, and a negative direct Coombs test. Which specialized laboratory test is classically used to confirm hereditary spherocytosis?",
       "choices": [
@@ -1700,11 +1547,9 @@
       "id": "wizari-2025-ped-084",
       "origin": "Wizari 2025 Second Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Nephrology",
-        "Proteinuria",
-        "Dr. Ali Althabhawi"
+        "Dr. Ali Althabhawi",
+        "Proteinuria"
       ],
       "stem": "A 2-year-old child presents with fever, severe abdominal pain, abdominal distension, repeated vomiting, generalized edema, heavy proteinuria, and hypoalbuminemia. Which complication is most likely?",
       "choices": [
@@ -1721,11 +1566,9 @@
       "id": "wizari-2025-ped-085",
       "origin": "Wizari 2025 Second Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Nephrology",
-        "Proteinuria",
-        "Dr. Ali Althabhawi"
+        "Dr. Ali Althabhawi",
+        "Proteinuria"
       ],
       "stem": "A 5-year-old boy with steroid-sensitive nephrotic syndrome is started on high-dose oral prednisone. Which single daily parameter best indicates the patient is responding to initial steroid therapy?",
       "choices": [
@@ -1742,11 +1585,9 @@
       "id": "wizari-2025-ped-086",
       "origin": "Wizari 2025 Second Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Gastroenterology & Nutrition",
-        "Acute Diarrhea",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Acute Diarrhea"
       ],
       "stem": "A 2-year-old girl presents with 3 days of fever, abdominal cramps, and frequent loose stools containing visible blood and mucus, with numerous fecal leukocytes on microscopy. Which pathogen is NOT causing this presentation?",
       "choices": [
@@ -1763,10 +1604,9 @@
       "id": "wizari-2025-ped-087",
       "origin": "Wizari 2025 Second Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Rickets",
-        "Dr. Qusay Nasser"
+        "Dr. Qusay Nasser",
+        "Rickets"
       ],
       "stem": "A 10-month-old exclusively breastfed girl is brought after an episode of limb twitching (hypocalcemic tetany). Examination shows frontal bossing and a wide anterior fontanelle. Which additional physical finding would you most likely expect?",
       "choices": [
@@ -1783,11 +1623,9 @@
       "id": "wizari-2025-ped-088",
       "origin": "Wizari 2025 Second Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Respiratory",
-        "Upper Respiratory Tract Disorders",
-        "Dr. Ahmed Mohsen Al-Shimary"
+        "Dr. Ahmed Mohsen Al-Shimary",
+        "Upper Respiratory Tract Disorders"
       ],
       "stem": "A 2-year-old boy presents with a few hours of barking cough, inspiratory stridor, hoarse voice, and mild suprasternal retractions. He is afebrile and maintains good oxygen saturation. Which treatment is most appropriate?",
       "choices": [
@@ -1804,11 +1642,9 @@
       "id": "wizari-2025-ped-089",
       "origin": "Wizari 2025 Second Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Respiratory",
-        "Upper Respiratory Tract Disorders",
-        "Dr. Ahmed Mohsen Al-Shimary"
+        "Dr. Ahmed Mohsen Al-Shimary",
+        "Upper Respiratory Tract Disorders"
       ],
       "stem": "A previously healthy 2-year-old boy suddenly starts coughing and choking while eating peanuts. He is alert with persistent cough, right-sided unilateral wheeze, SpO2 95%, and mild right-sided hyperinflation on chest X-ray. What is the most appropriate next step in management?",
       "choices": [
@@ -1825,11 +1661,9 @@
       "id": "wizari-2025-ped-090",
       "origin": "Wizari 2025 Second Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Gastroenterology & Nutrition",
-        "Malnutrition",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Malnutrition"
       ],
       "stem": "A 14-month-old boy with severe acute malnutrition is profoundly wasted, hypothermic, bradycardic, and lethargic. He has watery diarrhea but can still drink small amounts. What is the most appropriate initial feeding/management step?",
       "choices": [
@@ -1846,11 +1680,9 @@
       "id": "wizari-2025-ped-091",
       "origin": "Wizari 2025 Second Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Respiratory",
-        "Bronchiolitis & Bronchiectasis",
-        "Dr. Ahmed Mohsen Al-Shimary"
+        "Dr. Ahmed Mohsen Al-Shimary",
+        "Bronchiolitis & Bronchiectasis"
       ],
       "stem": "A 7-year-old girl is diagnosed with non-cystic fibrosis bronchiectasis following severe Mycoplasma pneumonia 4 years ago. She is stable but coughs up daily sputum. What is the most critical component of long-term medical management?",
       "choices": [
@@ -1867,11 +1699,9 @@
       "id": "wizari-2025-ped-092",
       "origin": "Wizari 2025 Second Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Nephrology",
-        "Hematuria",
-        "Dr. Ali Althabhawi"
+        "Dr. Ali Althabhawi",
+        "Hematuria"
       ],
       "stem": "A 3-year-old girl is hospitalized with hemolytic uremic syndrome (HUS) following Shiga toxin-producing E. coli diarrhea. She is anemic and thrombocytopenic and now has established oliguria with rising BUN and creatinine. Which fluid strategy is most appropriate?",
       "choices": [
@@ -1888,11 +1718,9 @@
       "id": "wizari-2025-ped-093",
       "origin": "Wizari 2025 Second Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Gastroenterology & Nutrition",
-        "Formula Feeding & Weaning",
-        "Dr. Mudher Al-Aaraji"
+        "Dr. Mudher Al-Aaraji",
+        "Formula Feeding"
       ],
       "stem": "A 7-month-old infant develops a cough, and a relative recommends giving raw honey mixed with warm water. What is the primary and most serious risk associated with giving honey to an infant under 12 months of age?",
       "choices": [
@@ -1909,11 +1737,9 @@
       "id": "wizari-2025-ped-094",
       "origin": "Wizari 2025 Second Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Hematology",
-        "ITP & Fanconi Anemia",
-        "Dr. Ahmed Shemran"
+        "Dr. Ahmed Shemran",
+        "ITP, Fanconi & Aplastic Anemia"
       ],
       "stem": "A 12-year-old girl presents with fatigue, epistaxis, recurrent infections, and petechiae. CBC shows pancytopenia, bone marrow biopsy reveals <5% cellularity without malignant infiltration, and chromosomal breakage testing is negative. Which management offers the best chance of cure?",
       "choices": [
@@ -1930,11 +1756,9 @@
       "id": "wizari-2025-ped-095",
       "origin": "Wizari 2025 Second Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Hematology",
-        "Hemophilia & VWD",
-        "Dr. Ahmed Shemran"
+        "Dr. Ahmed Shemran",
+        "Hemophilia & Hereditary Bleeding Disorders"
       ],
       "stem": "A male newborn presents on day 2 of life with persistent bleeding from the umbilical stump. His maternal uncle has a severe bleeding disorder. Labs show a prolonged aPTT and a normal PT. What is the most likely diagnosis?",
       "choices": [
@@ -1951,10 +1775,9 @@
       "id": "wizari-2025-ped-096",
       "origin": "Wizari 2025 Second Round",
       "tags": [
-        "Wizari",
         "Wizari 2025",
-        "Growth Assessment",
-        "Dr. Qusay Nasser"
+        "Dr. Qusay Nasser",
+        "Growth Assessment"
       ],
       "stem": "An 11-year-old boy has always been short, with a normal growth velocity of 6 cm/year, height at the 5th percentile, weight at the 50th percentile, normal physical exam and labs, and a bone age of 11 years. His father is 160 cm and his mother is 150 cm. Which diagnosis best fits this profile?",
       "choices": [
