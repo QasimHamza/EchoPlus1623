@@ -318,9 +318,9 @@
         "Sickle cell crisis",
         "Rheumatic fever",
         "All of the above are differential diagnoses",
-        "None of the above"
+        "None of the above are differential diagnoses"
       ],
-      "answer": 4,
+      "answer": 3,
       "explanation": "Cellulitis, sickle cell vaso-occlusive crisis, and rheumatic fever are all classic differential diagnoses for acute hematogenous osteomyelitis."
     },
     {
