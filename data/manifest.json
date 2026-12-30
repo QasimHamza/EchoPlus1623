@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T21:49:22Z",
-  "version": "v1.1.0",
+  "generatedAt": "2026-12-30T05:52:13Z",
+  "version": "v1.0.0",
   "banks": [
     {
       "id": "6th-stage-exam-1",
@@ -292,6 +292,121 @@
       "path": "./data/orthopedics/upper-limb.json"
     },
     {
+      "id": "bucom-2012-2016-radiology-combined",
+      "subject": "radiology",
+      "subtopic": "Past Papers Combined (2012–2016)",
+      "title": "BUCOM 2012–2016 — Diagnostic Radiology Combined Past Papers",
+      "description": "38 unique, deduplicated, course-relevant Radiology MCQs extracted from اسئلة اشعة .pdf (2012–2016) with verified answer keys, explanations, and Professor + Lecture tags.",
+      "tags": [
+        "BUCOM 2012-2016",
+        "Radiology",
+        "Past Papers"
+      ],
+      "version": "1.0.0",
+      "updatedAt": "2026-12-30T00:00:00Z",
+      "questionCount": 38,
+      "path": "./data/radiology/2012-2015.json"
+    },
+    {
+      "id": "bucom-2016-radiology-final",
+      "subject": "radiology",
+      "subtopic": "Final Exam (2015-2016, First Round)",
+      "title": "BUCOM 2016 — Diagnostic Radiology Final Exam (Fifth Stage)",
+      "description": "42 verified, course-relevant Radiology MCQs from BUCOM 2016 (فاينل اشعة 2016 محلول .pdf) with explanations and Professor + Lecture tags.",
+      "tags": [
+        "BUCOM 2016",
+        "Radiology",
+        "Final Exam"
+      ],
+      "version": "1.0.0",
+      "updatedAt": "2026-12-30T00:00:00Z",
+      "questionCount": 42,
+      "path": "./data/radiology/2016.json"
+    },
+    {
+      "id": "bucom-2017-radiology-combined",
+      "subject": "radiology",
+      "subtopic": "Mid-Year & Final Exams (2016-2017)",
+      "title": "BUCOM 2017 — Diagnostic Radiology Combined (Mid-Year & Final)",
+      "description": "Combined 81 verified, course-relevant Radiology MCQs from BUCOM 2016-2017 (46 Mid-Year + 35 Final) with explanations and Professor + Lecture tags.",
+      "tags": [
+        "BUCOM 2017",
+        "Radiology",
+        "Mid-Year Exam",
+        "Final Exam"
+      ],
+      "version": "1.0.0",
+      "updatedAt": "2026-12-30T00:00:00Z",
+      "questionCount": 81,
+      "path": "./data/radiology/2017.json"
+    },
+    {
+      "id": "bucom-2018-radiology-combined",
+      "subject": "radiology",
+      "subtopic": "Mid-Year & Final Exams (2017-2018)",
+      "title": "BUCOM 2018 — Diagnostic Radiology Combined (Mid-Year & Final)",
+      "description": "Combined 76 verified, course-relevant Radiology MCQs from BUCOM 2017-2018 (43 Mid-Year + 33 Final) with explanations and Professor + Lecture tags.",
+      "tags": [
+        "BUCOM 2018",
+        "Radiology",
+        "Mid-Year Exam",
+        "Final Exam"
+      ],
+      "version": "1.0.0",
+      "updatedAt": "2026-12-30T00:00:00Z",
+      "questionCount": 76,
+      "path": "./data/radiology/2018.json"
+    },
+    {
+      "id": "bucom-2020-radiology-final",
+      "subject": "radiology",
+      "subtopic": "First Course Final Exam (2020)",
+      "title": "BUCOM 2020 — Radiology First Course (First Round)",
+      "description": "46 unique, deduplicated Radiology MCQs from اشعة.pdf (BUCOM 2020) including converted True/False matrices, corrected answer keys, explanations, and Professor + Lecture tags.",
+      "tags": [
+        "BUCOM 2020",
+        "Radiology",
+        "Final Exam"
+      ],
+      "version": "1.0.0",
+      "updatedAt": "2026-12-30T00:00:00Z",
+      "questionCount": 46,
+      "path": "./data/radiology/2020.json"
+    },
+    {
+      "id": "bucom-2021-radiology-combined",
+      "subject": "radiology",
+      "subtopic": "Mid-Course & Final Exams (2021 Batch)",
+      "title": "BUCOM 2021 Batch — Radiology Combined (Mid-Course & Final)",
+      "description": "Combined 64 unique Radiology MCQs from the 2021 Batch (17 Mid-Course + 47 Final; exact duplicate final PDF removed) with corrected answer keys, explanations, and Professor + Lecture tags.",
+      "tags": [
+        "BUCOM 2021",
+        "Radiology",
+        "Mid-Course",
+        "Final Exam"
+      ],
+      "version": "1.0.0",
+      "updatedAt": "2026-12-30T00:00:00Z",
+      "questionCount": 62,
+      "path": "./data/radiology/2021.json"
+    },
+    {
+      "id": "bucom29-radiology-final-2026",
+      "subject": "radiology",
+      "subtopic": "Final Exam Recall (BUCOM 29)",
+      "title": "BUCOM 29 — Final Exam: Radiology (Fifth Stage - C1)",
+      "description": "42 standardized Radiology final exam recall MCQs (BUCOM 29, 2026) with grounded fillers from lecture PDFs, verified answer keys, explanations, and Professor + Lecture tags.",
+      "tags": [
+        "BUCOM 29 (2026)",
+        "Radiology",
+        "Final Exam"
+      ],
+      "version": "1.0.0",
+      "updatedAt": "2026-12-30T00:00:00Z",
+      "questionCount": 42,
+      "path": "./data/radiology/2026.json"
+    },
+    {
       "id": "rad-cxr-essentials",
       "subject": "radiology",
       "subtopic": "Chest Radiology",
@@ -308,6 +423,62 @@
     }
   ],
   "updates": [
+    {
+      "id": "upd-bucom-2012-2016-radiology-combined-1.0.0-38",
+      "type": "ADDED",
+      "title": "Radiology: BUCOM 2012–2016 — Diagnostic Radiology Combined Past Papers (38 Qs)",
+      "date": "2026-12-30",
+      "version": "v1.0.0",
+      "bankId": "bucom-2012-2016-radiology-combined"
+    },
+    {
+      "id": "upd-bucom-2016-radiology-final-1.0.0-42",
+      "type": "ADDED",
+      "title": "Radiology: BUCOM 2016 — Diagnostic Radiology Final Exam (Fifth Stage) (42 Qs)",
+      "date": "2026-12-30",
+      "version": "v1.0.0",
+      "bankId": "bucom-2016-radiology-final"
+    },
+    {
+      "id": "upd-bucom-2017-radiology-combined-1.0.0-81",
+      "type": "ADDED",
+      "title": "Radiology: BUCOM 2017 — Diagnostic Radiology Combined (Mid-Year & Final) (81 Qs)",
+      "date": "2026-12-30",
+      "version": "v1.0.0",
+      "bankId": "bucom-2017-radiology-combined"
+    },
+    {
+      "id": "upd-bucom-2018-radiology-combined-1.0.0-76",
+      "type": "ADDED",
+      "title": "Radiology: BUCOM 2018 — Diagnostic Radiology Combined (Mid-Year & Final) (76 Qs)",
+      "date": "2026-12-30",
+      "version": "v1.0.0",
+      "bankId": "bucom-2018-radiology-combined"
+    },
+    {
+      "id": "upd-bucom-2020-radiology-final-1.0.0-46",
+      "type": "ADDED",
+      "title": "Radiology: BUCOM 2020 — Radiology First Course (First Round) (46 Qs)",
+      "date": "2026-12-30",
+      "version": "v1.0.0",
+      "bankId": "bucom-2020-radiology-final"
+    },
+    {
+      "id": "upd-bucom-2021-radiology-combined-1.0.0-62",
+      "type": "ADDED",
+      "title": "Radiology: BUCOM 2021 Batch — Radiology Combined (Mid-Course & Final) (62 Qs)",
+      "date": "2026-12-30",
+      "version": "v1.0.0",
+      "bankId": "bucom-2021-radiology-combined"
+    },
+    {
+      "id": "upd-bucom29-radiology-final-2026-1.0.0-42",
+      "type": "ADDED",
+      "title": "Radiology: BUCOM 29 — Final Exam: Radiology (Fifth Stage - C1) (42 Qs)",
+      "date": "2026-12-30",
+      "version": "v1.0.0",
+      "bankId": "bucom29-radiology-final-2026"
+    },
     {
       "id": "upd-wizari-2026-first-round-1.1.0-46",
       "type": "REVISED",
@@ -451,14 +622,6 @@
       "date": "2026-12-17",
       "version": "v1.1.4",
       "bankId": "rad-cxr-essentials"
-    },
-    {
-      "id": "upd-oph-red-eye-1.1.3-1",
-      "type": "REVISED",
-      "title": "Ophthalmology: Differential of Acute Red Eye (1 Qs)",
-      "date": "2026-12-16",
-      "version": "v1.1.3",
-      "bankId": "oph-red-eye"
     }
   ]
 }
