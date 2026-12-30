@@ -1,0 +1,1062 @@
+{
+  "id": "bucom-2012-2018-orthopedics",
+  "subject": "orthopedics",
+  "subtopic": "Fifth Stage Past Papers (2012–2018)",
+  "title": "BUCOM 2012–2018 — Orthopedics Past Papers",
+  "description": "70 unique, deduplicated, course-relevant Orthopedics MCQs compiled from University of Babylon 2012–2018 exams with verified answer keys, explanations, and Professor + Lecture tags.",
+  "tags": ["BUCOM 2012–2018", "Orthopedics", "Past Papers"],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-30T00:00:00Z",
+  "questions": [
+    {
+      "id": "bucom1218-ortho-001",
+      "origin": "2016-2017 Mid-Year",
+      "tags": ["Dr. Ibrahim Witit", "Principles of Fractures"],
+      "stem": "Bone healing after a fracture includes all of the following stages EXCEPT:",
+      "choices": [
+        "Tissue injury and hematoma formation",
+        "Inflammation",
+        "Immobilization",
+        "Callus formation",
+        "Consolidation"
+      ],
+      "answer": 2,
+      "explanation": "The five biological stages of fracture healing are hematoma formation, inflammation, callus formation, consolidation, and remodeling. Immobilization is a treatment step, not a healing stage."
+    },
+    {
+      "id": "bucom1218-ortho-002",
+      "origin": "2016-2017 Mid-Year",
+      "tags": ["Dr. Ibrahim Witit", "Principles of Fractures"],
+      "stem": "Regarding continuous traction, all of the following are true EXCEPT:",
+      "choices": [
+        "Commonly used in lower limb fractures",
+        "Includes skin and skeletal traction",
+        "Used for reduction and immobilization of fractures",
+        "May cause compartment syndrome",
+        "Maximum weight in skeletal traction is up to 5 kg"
+      ],
+      "answer": 4,
+      "explanation": "The 5 kg maximum limit applies to skin traction (otherwise it slips or damages skin); skeletal traction can carry significantly greater weights (typically 7–15 kg)."
+    },
+    {
+      "id": "bucom1218-ortho-003",
+      "origin": "2016-2017 Mid-Year",
+      "tags": ["Dr. Ibrahim Witit", "Principles of Fractures"],
+      "stem": "Regarding methods of fracture fixation, all of the following are true EXCEPT:",
+      "choices": [
+        "Unstable fractures may require internal fixation",
+        "Open fractures need plates and screws for fixation",
+        "Infected fractures are best stabilized with external fixation",
+        "POP casting can be used for simple forearm fractures",
+        "Functional braces are useful to reduce the risk of joint stiffness"
+      ],
+      "answer": 1,
+      "explanation": "Internal fixation with plates and screws is generally contraindicated in contaminated open fractures due to infection risk; external fixation is preferred."
+    },
+    {
+      "id": "bucom1218-ortho-004",
+      "origin": "2016-2017 Mid-Year",
+      "tags": ["Dr. Ibrahim Witit", "Compound Fractures & General Complications"],
+      "stem": "All of the following are general complications of fractures EXCEPT:",
+      "choices": [
+        "Crush syndrome",
+        "Fat embolism",
+        "Hemarthrosis",
+        "Shock",
+        "Deep venous thrombosis (DVT)"
+      ],
+      "answer": 2,
+      "explanation": "Hemarthrosis (blood within a joint cavity) is a local joint complication of fractures, not a general systemic complication."
+    },
+    {
+      "id": "bucom1218-ortho-005",
+      "origin": "2016-2017 Mid-Year",
+      "tags": ["Dr. Ibrahim Witit", "Local Complications of Fractures"],
+      "stem": "Regarding fracture non-union, which of the following statements is TRUE?",
+      "choices": [
+        "May be caused by soft tissue interposition",
+        "Defined as a healed fracture with unacceptable angulation",
+        "Common in children",
+        "Common in the vertebral body",
+        "Routinely treated by corrective osteotomy alone"
+      ],
+      "answer": 0,
+      "explanation": "Soft tissue interposition (muscle, periosteum, or cartilage) between bone ends is a classic cause of fracture non-union. Healed angulation is malunion."
+    },
+    {
+      "id": "bucom1218-ortho-006",
+      "origin": "2016-2017 Mid-Year",
+      "tags": ["Dr. Ibrahim Witit", "Amputation & Prostheses"],
+      "stem": "Regarding amputation, which of the following statements is TRUE?",
+      "choices": [
+        "Peripheral vascular disease is the most common cause",
+        "Syme's amputation is performed just above the ankle",
+        "Breakdown of skin flap is an early complication",
+        "Phantom limb is a late complication",
+        "All of the above"
+      ],
+      "answer": 4,
+      "explanation": "Peripheral vascular disease accounts for the vast majority of amputations, Syme's is a definitive end-bearing above-ankle amputation, flap breakdown occurs early, and phantom limb is a late complication."
+    },
+    {
+      "id": "bucom1218-ortho-007",
+      "origin": "2016-2017 Mid-Year",
+      "tags": ["Dr. Alaa Al-Algawy", "Upper Limb 1 (Clavicle & Shoulder Girdle)"],
+      "stem": "All of the following are true regarding clavicle fractures EXCEPT:",
+      "choices": [
+        "In children they almost always unite rapidly without complications",
+        "A fall on the shoulder or outstretched hand may break the clavicle",
+        "Outer third fractures may be mistaken for acromioclavicular joint injuries",
+        "Outer third fractures are the commonest type",
+        "Imaging requires at least an AP view and a 30-degree cephalic tilt view"
+      ],
+      "answer": 3,
+      "explanation": "Middle-third (Group I) fractures are by far the commonest type of clavicular fracture, not outer-third fractures."
+    },
+    {
+      "id": "bucom1218-ortho-008",
+      "origin": "2016-2017 Mid-Year",
+      "tags": ["Dr. Alaa Al-Algawy", "Upper Limb 1 (Clavicle & Shoulder Girdle)"],
+      "stem": "All of the following are true regarding anterior shoulder dislocation EXCEPT:",
+      "choices": [
+        "The shoulder is the major joint that most commonly dislocates",
+        "Usually caused by a fall on the extended hand",
+        "On AP X-ray, the humeral head usually lies below and medial to the glenoid",
+        "The radial nerve is most commonly injured",
+        "It is much more common than posterior dislocation"
+      ],
+      "answer": 3,
+      "explanation": "The axillary nerve (not the radial nerve) is the most commonly injured nerve in anterior glenohumeral dislocation."
+    },
+    {
+      "id": "bucom1218-ortho-009",
+      "origin": "2016-2017 Mid-Year",
+      "tags": ["Dr. Alaa Al-Algawy", "Upper Limb 2 (Humerus & Elbow Fractures)"],
+      "stem": "All of the following are indications for surgical fixation of a humeral shaft fracture EXCEPT:",
+      "choices": [
+        "An open fracture",
+        "Segmental fracture",
+        "Pathological fracture",
+        "Severe multiple injuries",
+        "Patients who find a hanging cast uncomfortable"
+      ],
+      "answer": 4,
+      "explanation": "Discomfort with a hanging cast is not a surgical indication; operative indications include open, segmental, pathological, vascular-injured, bilateral, or polytrauma humeral fractures."
+    },
+    {
+      "id": "bucom1218-ortho-010",
+      "origin": "2016-2017 Mid-Year",
+      "tags": ["Dr. Alaa Al-Algawy", "Upper Limb 3 (Olecranon, Radial Head & Forearm)"],
+      "stem": "All of the following are true regarding radial head fractures EXCEPT:",
+      "choices": [
+        "Common in children but hardly ever seen in adults",
+        "May occur during elbow dislocation",
+        "This fracture is sometimes missed on initial X-ray",
+        "Type III refers to a comminuted radial head broken into several fragments",
+        "Excision of the radial head is contraindicated in children"
+      ],
+      "answer": 0,
+      "explanation": "Radial head fractures are common in adults and rare in children (the opposite of statement A)."
+    },
+    {
+      "id": "bucom1218-ortho-011",
+      "origin": "2016-2017 Mid-Year",
+      "tags": ["Dr. Alaa Al-Algawy", "Upper Limb 4 (Forearm Fracture-Dislocations & Wrist)"],
+      "stem": "All of the following are true regarding Galeazzi fracture-dislocation EXCEPT:",
+      "choices": [
+        "More common in adults",
+        "Piano-key sign is a characteristic clinical sign",
+        "In adults, closed reduction is often successful",
+        "It is a distal third radial shaft fracture with DRUJ dislocation",
+        "May be complicated by compartment syndrome"
+      ],
+      "answer": 2,
+      "explanation": "In adults, Galeazzi fracture-dislocations are unstable and require open reduction and internal fixation (ORIF) of the radius; closed reduction usually fails."
+    },
+    {
+      "id": "bucom1218-ortho-012",
+      "origin": "2016-2017 Mid-Year",
+      "tags": ["Dr. Alaa Al-Algawy", "Upper Limb 2 (Humerus & Elbow Fractures)"],
+      "stem": "All of the following are true regarding supracondylar fracture of the humerus in children EXCEPT:",
+      "choices": [
+        "95% of all cases are extension-type with posterior displacement",
+        "Posterior displacement is rare and due to direct violence",
+        "S-deformity of the elbow may be obvious with abnormal landmarks",
+        "It is essential to check the radial pulse and capillary return",
+        "Type III (completely displaced) is unstable with high neurovascular risk"
+      ],
+      "answer": 1,
+      "explanation": "Posterior displacement (extension type) accounts for ~95% of pediatric supracondylar fractures; anterior displacement (flexion type) is the rare pattern caused by direct violence."
+    },
+    {
+      "id": "bucom1218-ortho-013",
+      "origin": "2016-2017 Mid-Year",
+      "tags": ["Dr. Alaa Al-Algawy", "Upper Limb 5 (Carpal, Metacarpal & Phalanges)"],
+      "stem": "All of the following are true regarding scaphoid fractures EXCEPT:",
+      "choices": [
+        "Account for ~75–80% of carpal bone fractures",
+        "Present with tenderness and fullness in the anatomical snuffbox",
+        "Recent fractures are best visualized on oblique scaphoid views",
+        "Relative sclerosis of the proximal pole indicates avascular necrosis",
+        "Rarely complicated by avascular necrosis or non-union"
+      ],
+      "answer": 4,
+      "explanation": "Because the scaphoid's blood supply enters distally, waist and proximal pole fractures are frequently complicated by AVN and non-union."
+    },
+    {
+      "id": "bucom1218-ortho-014",
+      "origin": "2016-2017 Mid-Year",
+      "tags": ["Dr. Adil Hasan Alhindawi", "Peripheral Nerve Injuries"],
+      "stem": "A 45-year-old hypertensive man sits in his office chair for a few hours. On standing, his lower limb feels numb and weak ('went to sleep') and completely recovers after 15 minutes. What is the most likely mechanism?",
+      "choices": [
+        "Massive deep venous thrombosis from immobilization",
+        "Lymphatic stasis causing limb heaviness",
+        "Segmental demyelination of the sciatic nerve",
+        "Transient endoneurial ischemia/anoxia leaving no permanent nerve damage",
+        "Cerebral transient ischemic attack (TIA)"
+      ],
+      "answer": 3,
+      "explanation": "Brief mechanical compression causes transient ischemia with reversible numbness and weakness that resolves completely within minutes without structural damage."
+    },
+    {
+      "id": "bucom1218-ortho-015",
+      "origin": "2016-2017 Mid-Year",
+      "tags": ["Dr. Adil Hasan Alhindawi", "Peripheral Nerve Injuries"],
+      "stem": "Regarding neurotmesis, which of the following statements is most accurate?",
+      "choices": [
+        "Complete motor loss with sparing of sensory and autonomic function",
+        "Axonal interruption with intact endoneurial connective tissue tubes",
+        "The ends of regenerating axons may form painful neuromas",
+        "Temporary conduction block due to segmental demyelination",
+        "The more distal the injury, the longer it takes to recover"
+      ],
+      "answer": 2,
+      "explanation": "In neurotmesis the entire nerve trunk (axons and connective tissue sheaths) is divided; spontaneous recovery is unlikely and regenerating proximal axons form a neuroma."
+    },
+    {
+      "id": "bucom1218-ortho-016",
+      "origin": "2016-2017 Mid-Year",
+      "tags": ["Dr. Adil Hasan Alhindawi", "Peripheral Nerve Injuries"],
+      "stem": "Regarding obstetrical brachial plexus injuries, which of the following statements is most accurate?",
+      "choices": [
+        "Erb's palsy (C5–C6) typically follows breech delivery with hyperabduction",
+        "Klumpke's palsy (C8–T1) follows neck stretching during vertex delivery",
+        "Involvement of the sympathetic chain (Horner's syndrome) may accompany Klumpke's palsy",
+        "Surgical exploration must always be performed within the first month",
+        "Repaired peripheral nerves regenerate at 8–10 mm/day"
+      ],
+      "answer": 2,
+      "explanation": "Klumpke's palsy (C8–T1) affects the lower roots and may be accompanied by unilateral Horner's syndrome. Nerve regeneration occurs at ~1–3 mm/day, not 8–10 mm/day."
+    },
+    {
+      "id": "bucom1218-ortho-017",
+      "origin": "2016-2017 Mid-Year",
+      "tags": ["Dr. Abdul Lattif Al-Zaydi", "Calcaneus & Foot Injuries"],
+      "stem": "All of the following are recognized complications of a calcaneal fracture EXCEPT:",
+      "choices": [
+        "Sural nerve injury",
+        "Subtalar joint arthrosis",
+        "Non-union",
+        "Malunion (heel widening/varus)",
+        "Peroneal tendon dislocation or impingement"
+      ],
+      "answer": 2,
+      "explanation": "The calcaneus is well-vascularized cancellous bone, so non-union is rare; malunion, subtalar arthrosis, and peroneal tendon impingement are common."
+    },
+    {
+      "id": "bucom1218-ortho-018",
+      "origin": "2016-2017 Mid-Year",
+      "tags": ["Dr. Abdul Lattif Al-Zaydi", "Injuries of Thigh & Knee"],
+      "stem": "A 22-year-old man presents with a tender, swollen anterior right knee after a direct blow and inability to actively extend the knee. What is the most likely injury?",
+      "choices": [
+        "Tibial plateau fracture",
+        "Distal femur fracture",
+        "Patella fracture",
+        "Medial meniscus tear",
+        "Common peroneal nerve injury"
+      ],
+      "answer": 2,
+      "explanation": "Direct anterior trauma with inability to perform active knee extension indicates an extensor mechanism disruption, most commonly a transverse displaced patella fracture."
+    },
+    {
+      "id": "bucom1218-ortho-019",
+      "origin": "2016-2017 Mid-Year",
+      "tags": ["Dr. Abdul Lattif Al-Zaydi", "Knee Injuries (Ligaments, Menisci & Tibia)"],
+      "stem": "Regarding the Schatzker classification of tibial plateau fractures, all are true EXCEPT:",
+      "choices": [
+        "Type I: lateral split",
+        "Type II: lateral split depression",
+        "Type III: medial depression",
+        "Type IV: medial plateau (possible knee dislocation equivalent)",
+        "Type V: bicondylar"
+      ],
+      "answer": 2,
+      "explanation": "Schatzker Type III is pure LATERAL plateau depression (not medial depression)."
+    },
+    {
+      "id": "bucom1218-ortho-020",
+      "origin": "2016-2017 Mid-Year",
+      "tags": ["Dr. Abdul Lattif Al-Zaydi", "Calcaneus & Foot Injuries"],
+      "stem": "A pseudo-Jones fracture (Zone I fifth metatarsal fracture) is defined as:",
+      "choices": [
+        "Metadiaphyseal fracture extending into the 4th–5th intermetatarsal joint",
+        "Avulsion fracture of the proximal 5th metatarsal tuberosity",
+        "Diaphyseal stress fracture distal to the 4th–5th intermetatarsal joint",
+        "Mid-shaft fracture of the 5th metatarsal",
+        "Fracture of the neck of the 5th metatarsal"
+      ],
+      "answer": 1,
+      "explanation": "Zone I (pseudo-Jones) is an avulsion fracture of the 5th metatarsal tuberosity caused by pull of the peroneus brevis and/or lateral band of plantar fascia."
+    },
+    {
+      "id": "bucom1218-ortho-021",
+      "origin": "2016-2017 Mid-Year",
+      "tags": ["Dr. Adil Hasan Alhindawi", "Bone and Joint Infections"],
+      "stem": "Which of the following is NOT a differential diagnosis of acute hematogenous osteomyelitis?",
+      "choices": [
+        "Cellulitis",
+        "Sickle cell crisis",
+        "Rheumatic fever",
+        "All of the above are differential diagnoses",
+        "None of the above"
+      ],
+      "answer": 4,
+      "explanation": "Cellulitis, sickle cell vaso-occlusive crisis, and rheumatic fever are all classic differential diagnoses for acute hematogenous osteomyelitis."
+    },
+    {
+      "id": "bucom1218-ortho-022",
+      "origin": "2016-2017 Mid-Year",
+      "tags": ["Dr. Adil Hasan Alhindawi", "Bone and Joint Infections"],
+      "stem": "All of the following are complications of acute hematogenous osteomyelitis EXCEPT:",
+      "choices": [
+        "Metastatic infection",
+        "Suppurative arthritis",
+        "Physeal damage with shortening or deformity",
+        "Chronic osteomyelitis",
+        "Osteosarcoma"
+      ],
+      "answer": 4,
+      "explanation": "Osteosarcoma is a primary malignant bone tumor, not a complication of acute hematogenous osteomyelitis."
+    },
+    {
+      "id": "bucom1218-ortho-023",
+      "origin": "2016-2017 Mid-Year",
+      "tags": ["Dr. Adil Hasan Alhindawi", "Bone and Joint Infections"],
+      "stem": "All of the following are established treatments for chronic osteomyelitis EXCEPT:",
+      "choices": [
+        "Abscess drainage",
+        "Intermittent antibiotic tube irrigation for 3 weeks",
+        "Gentamicin-impregnated beads",
+        "Sequestrectomy",
+        "Radiotherapy"
+      ],
+      "answer": 4,
+      "explanation": "Radiotherapy has no role in the treatment of chronic osteomyelitis."
+    },
+    {
+      "id": "bucom1218-ortho-024",
+      "origin": "2016-2017 Mid-Year",
+      "tags": ["Dr. Adil Hasan Alhindawi", "Bone and Joint Infections"],
+      "stem": "All of the following are possible outcomes of acute suppurative (septic) arthritis EXCEPT:",
+      "choices": [
+        "Complete resolution (if treated early)",
+        "Partial loss of articular cartilage",
+        "Complete loss of articular cartilage",
+        "Bone destruction",
+        "Malignant change"
+      ],
+      "answer": 4,
+      "explanation": "Septic arthritis can resolve or destroy cartilage and bone, causing OA or ankylosis—it does not undergo malignant transformation."
+    },
+    {
+      "id": "bucom1218-ortho-025",
+      "origin": "2016-2017 Mid-Year",
+      "tags": ["Dr. Adil Hasan Alhindawi", "Bone and Joint Infections"],
+      "stem": "The most common site of skeletal tuberculosis in adults is the:",
+      "choices": [
+        "Dorsolumbar (thoracolumbar) spine",
+        "Pelvis",
+        "Skull",
+        "Facial bones",
+        "Carpal bones"
+      ],
+      "answer": 0,
+      "explanation": "The thoracolumbar spine (Pott's disease) is the commonest site of skeletal tuberculosis."
+    },
+    {
+      "id": "bucom1218-ortho-026",
+      "origin": "2016-2017 Mid-Year",
+      "tags": ["Dr. Mushtaq Talib", "Spine Injuries"],
+      "stem": "Which of the following is NOT a feature of Jefferson's fracture?",
+      "choices": [
+        "It is a burst fracture of the second cervical vertebra (C2)",
+        "It is caused by a sudden severe axial load on the top of the head",
+        "The patient presents with severe neck pain and stiffness",
+        "Usually there is no neurological damage",
+        "It can be diagnosed on an open-mouth X-ray view"
+      ],
+      "answer": 0,
+      "explanation": "Jefferson's fracture is a burst fracture of the ring of the FIRST cervical vertebra (C1 / atlas), not C2."
+    },
+    {
+      "id": "bucom1218-ortho-027",
+      "origin": "2016-2017 Mid-Year",
+      "tags": ["Dr. Mushtaq Talib", "Spine Injuries"],
+      "stem": "Which of the following is NOT a feature of a burst fracture of a vertebral body?",
+      "choices": [
+        "Occurs due to vertical axial compression",
+        "Rupture of the vertebral body and intervertebral disc",
+        "It is a stable fracture",
+        "Posterior ligament may remain intact",
+        "Spinal cord is liable to injury by retropulsed bone fragments"
+      ],
+      "answer": 2,
+      "explanation": "Burst fractures involve failure of both the anterior and middle columns with potential retropulsion into the spinal canal, making them unstable."
+    },
+    {
+      "id": "bucom1218-ortho-028",
+      "origin": "2016-2017 Mid-Year",
+      "tags": ["Dr. Mushtaq Talib", "Spine Injuries"],
+      "stem": "The commonest fracture of the thoracic spine is a:",
+      "choices": [
+        "Wedge compression fracture",
+        "Burst fracture",
+        "Fracture-dislocation",
+        "Facet subluxation",
+        "Transverse process fracture"
+      ],
+      "answer": 0,
+      "explanation": "Anterior wedge compression fracture (flexion-compression) is by far the most common thoracic/thoracolumbar vertebral fracture."
+    },
+    {
+      "id": "bucom1218-ortho-029",
+      "origin": "2016-2017 Mid-Year",
+      "tags": ["Dr. Mushtaq Talib", "Spine Injuries"],
+      "stem": "Spinal shock following spinal cord injury is characterized by all of the following EXCEPT:",
+      "choices": [
+        "Occurs immediately after cord injury",
+        "Typically lasts up to 24–48 hours",
+        "Spastic paralysis of affected muscles",
+        "Complete sensory loss below the level of injury",
+        "Urinary retention"
+      ],
+      "answer": 2,
+      "explanation": "During spinal shock, muscles below the level of injury are FLACCID (areflexic), not spastic. Spasticity develops weeks later after shock resolves."
+    },
+    {
+      "id": "bucom1218-ortho-030",
+      "origin": "2016-2017 Mid-Year",
+      "tags": ["Dr. Mushtaq Talib", "Pelvic & Acetabular Injuries"],
+      "stem": "All of the following are recognized visceral complications of a pelvic fracture EXCEPT:",
+      "choices": [
+        "Rupture of the urethra",
+        "Rupture of the urinary bladder",
+        "Injury of the rectum",
+        "Injury of the appendix",
+        "Injury of the uterus"
+      ],
+      "answer": 3,
+      "explanation": "The appendix is mobile and intraperitoneal, making it not typically injured by pelvic ring fractures compared to the fixed urethra, bladder, rectum, and uterus."
+    },
+    {
+      "id": "bucom1218-ortho-031",
+      "origin": "2017-2018 Mid-Year",
+      "tags": ["Dr. Ibrahim Witit", "Introduction to Orthopedic Surgery"],
+      "stem": "Regarding musculoskeletal imaging, which of the following statements is TRUE?",
+      "choices": [
+        "CT scan does not use ionizing radiation",
+        "CT scan gives superior soft-tissue contrast compared to MRI",
+        "MRI is contraindicated in patients with cardiac pacemakers or intraocular metallic foreign bodies",
+        "Radioisotope bone scan is routinely used to diagnose prolapsed intervertebral discs",
+        "Plain X-ray is more sensitive than bone scan for missed stress fractures"
+      ],
+      "answer": 2,
+      "explanation": "Ferromagnetic metallic implants (e.g., pacemakers, intraocular metallic foreign bodies, certain aneurysm clips) are strict contraindications to MRI."
+    },
+    {
+      "id": "bucom1218-ortho-032",
+      "origin": "2017-2018 Mid-Year",
+      "tags": ["Dr. Ibrahim Witit", "Principles of Fractures"],
+      "stem": "Regarding fractures and healing, which of the following statements is TRUE?",
+      "choices": [
+        "Pathological fractures usually heal quickly in children with simple splinting",
+        "Transverse fractures heal faster than spiral fractures per Perkin's timetable",
+        "There must be clinical and radiological evidence of consolidation before full un-splinted stress",
+        "Union represents complete repair with mature lamellar bone",
+        "Greenstick fractures are common in elderly osteoporotic patients"
+      ],
+      "answer": 2,
+      "explanation": "Consolidation (not union) represents complete repair with mature bone; full unprotected loading should wait until consolidation is confirmed."
+    },
+    {
+      "id": "bucom1218-ortho-033",
+      "origin": "2017-2018 Mid-Year",
+      "tags": ["Dr. Ibrahim Witit", "Principles of Fractures"],
+      "stem": "Internal fixation of a fracture is strongly indicated in:",
+      "choices": [
+        "Open fracture of the tibia due to shell injury",
+        "Closed greenstick fracture of the tibia in a child",
+        "Displaced intra-articular fracture of the distal femur",
+        "Pathological fracture due to active osteomyelitis",
+        "Neglected intracapsular femoral neck fracture in an elderly patient"
+      ],
+      "answer": 2,
+      "explanation": "Displaced intra-articular fractures require anatomical open reduction and rigid internal fixation to restore joint congruency and allow early motion."
+    },
+    {
+      "id": "bucom1218-ortho-034",
+      "origin": "2017-2018 Mid-Year",
+      "tags": ["Dr. Ibrahim Witit", "Compound Fractures & General Complications"],
+      "stem": "Regarding the Gustilo classification of open fractures, which statement is TRUE?",
+      "choices": [
+        "Type I always ends in severe infection",
+        "Type IIIB does not need plastic/reconstructive surgery",
+        "Type IIIA always requires vascular surgery",
+        "Type II specifically means intra-articular involvement",
+        "External fixation is the preferred stabilization for Type III open fractures"
+      ],
+      "answer": 4,
+      "explanation": "External fixation is the gold standard for stabilizing severe Gustilo Type III open fractures without introducing hardware into a contaminated wound."
+    },
+    {
+      "id": "bucom1218-ortho-035",
+      "origin": "2017-2018 Mid-Year",
+      "tags": ["Dr. Ibrahim Witit", "Physeal, Joint & Gunshot Injuries"],
+      "stem": "In the emergency room management of an open fracture from a gunshot wound, which statement is TRUE?",
+      "choices": [
+        "Suture all bleeding wounds tightly to prevent blood loss",
+        "Apply a complete circumferential POP cast immediately",
+        "Keep a tourniquet inflated indefinitely while awaiting the OR",
+        "Tetanus vaccine is given only for high-velocity injuries",
+        "Broad-spectrum antibiotics are routinely given for high-velocity gunshot injuries"
+      ],
+      "answer": 4,
+      "explanation": "Early broad-spectrum IV antibiotics and tetanus prophylaxis are mandatory in open gunshot fractures."
+    },
+    {
+      "id": "bucom1218-ortho-036",
+      "origin": "2017-2018 Mid-Year",
+      "tags": ["Dr. Ibrahim Witit", "Local Complications of Fractures"],
+      "stem": "All of the following are common complications of fractures EXCEPT:",
+      "choices": [
+        "Infection",
+        "Fracture blister",
+        "Non-union",
+        "Cardiac tamponade",
+        "Avascular necrosis"
+      ],
+      "answer": 3,
+      "explanation": "Cardiac tamponade is a life-threatening penetrating/blunt chest trauma emergency, not a complication of extremity fractures."
+    },
+    {
+      "id": "bucom1218-ortho-037",
+      "origin": "2017-2018 Mid-Year",
+      "tags": ["Dr. Ibrahim Witit", "Physeal, Joint & Gunshot Injuries"],
+      "stem": "Regarding fractures caused by high-velocity bullet injuries, which statement is TRUE?",
+      "choices": [
+        "There is minimal tissue destruction and cavitation",
+        "Anti-tetanus vaccination is unnecessary unless symptoms appear",
+        "Cut tendons and nerves must always be definitively repaired at initial debridement",
+        "External fixation is the rule for bone immobilization",
+        "The patient can be discharged home after ER wound cleaning"
+      ],
+      "answer": 3,
+      "explanation": "High-velocity gunshot fractures are treated as Gustilo III open injuries with thorough debridement and external fixation."
+    },
+    {
+      "id": "bucom1218-ortho-038",
+      "origin": "2017-2018 Mid-Year",
+      "tags": ["Dr. Mushtaq Talib", "Spine Injuries"],
+      "stem": "All of the following statements regarding spine injuries are true EXCEPT:",
+      "choices": [
+        "The middle column is the most important element in stability",
+        "A stable injury will not displace under normal physiological movements",
+        "Adequate oxygenation and circulation minimize secondary cord injury",
+        "The most common mechanism of spinal injury is direct penetrating trauma",
+        "Spinal injuries may damage both bone and soft tissue"
+      ],
+      "answer": 3,
+      "explanation": "Indirect trauma (axial load, flexion, extension, rotation) is the most common mechanism of significant spinal injury—not direct penetrating trauma."
+    },
+    {
+      "id": "bucom1218-ortho-039",
+      "origin": "2017-2018 Mid-Year",
+      "tags": ["Dr. Mushtaq Talib", "Spine Injuries"],
+      "stem": "All of the following statements regarding patients with spine injuries are true EXCEPT:",
+      "choices": [
+        "The patient should be moved with flexion and rotation of the thoracolumbar spine",
+        "Intact perianal sensation suggests an incomplete rather than complete lesion",
+        "Unconscious head-injury patients must be assumed to have a cervical spine injury",
+        "Normal radiographs in children do not exclude spinal cord injury",
+        "Limb pain or paresthesia is a significant warning symptom"
+      ],
+      "answer": 0,
+      "explanation": "Patients with suspected thoracolumbar injury must be moved using log-rolling without ANY flexion or rotation of the spine."
+    },
+    {
+      "id": "bucom1218-ortho-040",
+      "origin": "2017-2018 Mid-Year",
+      "tags": ["Dr. Mushtaq Talib", "Spine Injuries"],
+      "stem": "Regarding Hangman's fracture (C2 pars interarticularis), all of the following are true EXCEPT:",
+      "choices": [
+        "It is a fracture of the pars interarticularis of C1 (atlas)",
+        "Commonly occurs in elderly osteoporotic patients from low-energy falls",
+        "Neurological damage is unusual because the posterior arch separates and decompresses the cord",
+        "The classic mechanism is extension with distraction",
+        "There are bilateral fractures of the C2 pars interarticularis with C2/C3 disc disruption"
+      ],
+      "answer": 0,
+      "explanation": "Hangman's fracture involves bilateral fractures of the pars interarticularis of C2 (axis), NOT C1 (atlas)."
+    },
+    {
+      "id": "bucom1218-ortho-041",
+      "origin": "2017-2018 Mid-Year",
+      "tags": ["Dr. Abdul Lattif Al-Zaydi", "Hip Injuries"],
+      "stem": "The highest incidence of avascular necrosis (AVN) of the femoral head occurs in:",
+      "choices": [
+        "Basicervical more than subcapital femoral neck fracture",
+        "Garden stage IV more than Garden stage II femoral neck fracture",
+        "Garden stage I more than Garden stage III femoral neck fracture",
+        "Central more than posterior hip dislocation",
+        "Anterior more than central hip dislocation"
+      ],
+      "answer": 1,
+      "explanation": "Complete, widely displaced femoral neck fractures (Garden III & IV) disrupt the retinacular vessels and carry a much higher risk of AVN than nondisplaced Garden I & II fractures."
+    },
+    {
+      "id": "bucom1218-ortho-042",
+      "origin": "2017-2018 Mid-Year",
+      "tags": ["Dr. Abdul Lattif Al-Zaydi", "Knee Disorders & Deformities"],
+      "stem": "Acute hemarthrosis of the knee joint is a recognized feature of a fracture involving the:",
+      "choices": [
+        "Patella",
+        "Tibial spine",
+        "Femoral condyle",
+        "Tibial plateau",
+        "All of the above"
+      ],
+      "answer": 4,
+      "explanation": "All four are intra-articular knee fractures that bleed directly into the joint cavity, causing acute tense hemarthrosis."
+    },
+    {
+      "id": "bucom1218-ortho-043",
+      "origin": "2017-2018 Mid-Year",
+      "tags": ["Dr. Abdul Lattif Al-Zaydi", "Ankle Injuries & Talus Fractures"],
+      "stem": "Regarding ankle injuries, which of the following statements is TRUE?",
+      "choices": [
+        "Maisonneuve fracture is classified as Danis-Weber type C",
+        "Posterior malleolus fracture can occur in Weber types B and C",
+        "Inferior tibiofibular syndesmosis tear can occur in Weber types B and C",
+        "Undisplaced Danis-Weber type A fractures can be treated conservatively",
+        "All of the above"
+      ],
+      "answer": 4,
+      "explanation": "All listed statements accurately describe Danis-Weber ankle fracture mechanics and syndesmotic involvement."
+    },
+    {
+      "id": "bucom1218-ortho-044",
+      "origin": "2017-2018 Mid-Year",
+      "tags": ["Dr. Abdul Lattif Al-Zaydi", "Calcaneus & Foot Injuries"],
+      "stem": "Regarding foot injuries, which of the following statements is TRUE?",
+      "choices": [
+        "The mid-tarsal (Chopart) joint consists of the calcaneocuboid and talonavicular joints",
+        "Normal Böhler's angle is 40–60 degrees",
+        "AVN of the talar body occurs in only 10% of severely displaced talar neck fractures",
+        "All of the above",
+        "None of the above"
+      ],
+      "answer": 0,
+      "explanation": "The mid-tarsal joint comprises the calcaneocuboid and talonavicular joints. Normal Böhler's angle is 20–40°, and AVN in Hawkins III/IV talar fractures is much higher than 10%."
+    },
+    {
+      "id": "bucom1218-ortho-045",
+      "origin": "2017-2018 Mid-Year",
+      "tags": ["Dr. Abdul Lattif Al-Zaydi", "Knee Injuries (Ligaments, Menisci & Tibia)"],
+      "stem": "Regarding fractures of the tibia and fibula (leg fractures), which statement is TRUE?",
+      "choices": [
+        "Skin degloving in a closed fracture may progress to skin necrosis",
+        "High-energy injuries are often comminuted and open (Gustilo IIIA–C)",
+        "Low-energy stable fractures are usually treated by casting",
+        "All of the above are true",
+        "None of the above"
+      ],
+      "answer": 3,
+      "explanation": "Because the tibia is subcutaneous, closed degloving risks necrosis, high-energy trauma causes Gustilo III open fractures, and stable low-energy fractures respond well to casting."
+    },
+    {
+      "id": "bucom1218-ortho-046",
+      "origin": "2017-2018 Mid-Year",
+      "tags": ["Dr. Alaa Al-Algawy", "Upper Limb 3 (Olecranon, Radial Head & Forearm)"],
+      "stem": "All of the following are true regarding olecranon fractures EXCEPT:",
+      "choices": [
+        "Usually caused by a direct fall onto the elbow",
+        "A palpable gap may be felt between the olecranon and ulnar shaft",
+        "Rarely associated with hemarthrosis",
+        "May be complicated by anterior elbow dislocation",
+        "Displaced fractures typically require operative fixation (tension-band wiring)"
+      ],
+      "answer": 2,
+      "explanation": "Because olecranon fractures are intra-articular, they are frequently associated with elbow hemarthrosis."
+    },
+    {
+      "id": "bucom1218-ortho-047",
+      "origin": "2017-2018 Mid-Year",
+      "tags": ["Dr. Alaa Al-Algawy", "Upper Limb 5 (Carpal, Metacarpal & Phalanges)"],
+      "stem": "A Bennett's fracture is best described as a:",
+      "choices": [
+        "Reversed Colles' fracture",
+        "Fracture of the carpal scaphoid",
+        "Intra-articular fracture of the radial styloid",
+        "Intra-articular fracture-dislocation at the base of the first (thumb) metacarpal",
+        "Avulsion injury causing mallet finger"
+      ],
+      "answer": 3,
+      "explanation": "Bennett's fracture is an unstable partial intra-articular fracture-subluxation at the base of the thumb metacarpal pulled proximally by the APL tendon."
+    },
+    {
+      "id": "bucom1218-ortho-048",
+      "origin": "2017-2018 Mid-Year",
+      "tags": ["Dr. Alaa Al-Algawy", "Upper Limb 5 (Carpal, Metacarpal & Phalanges)"],
+      "stem": "Which carpal bone is the most commonly fractured?",
+      "choices": [
+        "Triquetrum",
+        "Hamate",
+        "Capitate",
+        "Scaphoid",
+        "Pisiform"
+      ],
+      "answer": 3,
+      "explanation": "The scaphoid is the most commonly fractured carpal bone, typically in young adult males falling on an outstretched hand."
+    },
+    {
+      "id": "bucom1218-ortho-049",
+      "origin": "2017-2018 Mid-Year",
+      "tags": ["Dr. Alaa Al-Algawy", "Upper Limb 1 (Clavicle & Shoulder Girdle)"],
+      "stem": "Which major joint is most prone to recurrent dislocation?",
+      "choices": [
+        "Ankle",
+        "Knee",
+        "Shoulder (glenohumeral joint)",
+        "Hip",
+        "Elbow"
+      ],
+      "answer": 2,
+      "explanation": "The glenohumeral joint sacrifices stability for mobility and has the highest rate of recurrent dislocation (up to ~80% in patients under 20 years)."
+    },
+    {
+      "id": "bucom1218-ortho-050",
+      "origin": "2017-2018 Mid-Year",
+      "tags": ["Dr. Alaa Al-Algawy", "Upper Limb 1 (Clavicle & Shoulder Girdle)"],
+      "stem": "Which of the following is TRUE regarding clavicular fractures?",
+      "choices": [
+        "Non-union is relatively rare overall",
+        "Mild malunion is usually of little functional significance",
+        "Closed reduction, even if achieved, is difficult to maintain",
+        "Neurovascular injury is rare",
+        "All of the above are true"
+      ],
+      "answer": 4,
+      "explanation": "All four statements are classic clinical truths about middle-third clavicle fractures."
+    },
+    {
+      "id": "bucom1218-ortho-051",
+      "origin": "2017-2018 Mid-Year",
+      "tags": ["Dr. Ibrahim Witit", "Local Complications of Fractures"],
+      "stem": "An elderly woman develops severe continuous pain, stiffness, coldness, and cyanosis of the hand after a properly reduced Colles' fracture. X-ray shows patchy diffuse osteopenia. What is the diagnosis?",
+      "choices": [
+        "Raynaud phenomenon",
+        "Tuberculous arthritis of the wrist",
+        "Traumatic tenosynovitis",
+        "Sudeck's atrophy (reflex sympathetic dystrophy / CRPS)",
+        "Primary osteoarthritis of the wrist"
+      ],
+      "answer": 3,
+      "explanation": "Sudeck's atrophy (CRPS) classically presents after distal radial fracture with burning pain, swelling, vasomotor/skin changes, stiffness, and patchy osteoporosis on X-ray."
+    },
+    {
+      "id": "bucom1218-ortho-052",
+      "origin": "BUCOM 2012–2018 Past Papers",
+      "tags": ["Dr. Adil Hasan Alhindawi", "The Wrist"],
+      "stem": "All of the following statements regarding carpal tunnel syndrome are correct EXCEPT:",
+      "choices": [
+        "Always due to compression of the median nerve in the carpal tunnel",
+        "May follow a distal radial (wrist) fracture",
+        "May occur in patients with rheumatoid arthritis",
+        "Frequently first appears during pregnancy",
+        "Is often associated with vascular disorders"
+      ],
+      "answer": 4,
+      "explanation": "Carpal tunnel syndrome is a compressive neuropathy of the median nerve (idiopathic, pregnancy, RA, hypothyroidism, DM, Colles' malunion), not primarily a vascular disorder."
+    },
+    {
+      "id": "bucom1218-ortho-053",
+      "origin": "BUCOM 2012–2018 Past Papers",
+      "tags": ["Dr. Mushtaq Talib", "Rheumatic & Metabolic Bone Disorders"],
+      "stem": "A 68-year-old postmenopausal woman with primary osteoporosis will characteristically have:",
+      "choices": [
+        "Elevated serum calcium",
+        "Secondary osteoporosis by definition",
+        "Low bone mineral density on DEXA scan",
+        "Markedly reduced serum alkaline phosphatase",
+        "Diagnostic Bence-Jones proteinuria"
+      ],
+      "answer": 2,
+      "explanation": "Primary osteoporosis has normal serum/urinary biochemistry with decreased bone mineral density demonstrated on DEXA scan."
+    },
+    {
+      "id": "bucom1218-ortho-054",
+      "origin": "BUCOM 2012–2018 Past Papers",
+      "tags": ["Dr. Abdul Lattif Al-Zaydi", "Knee Disorders & Deformities"],
+      "stem": "Which of the following is NOT a predisposing factor for recurrent lateral dislocation of the patella?",
+      "choices": [
+        "Genu varum (bow legs)",
+        "Genu valgum (knock knees)",
+        "Abnormal/small/high-riding patella",
+        "Generalized ligamentous laxity",
+        "Primary muscle defect / underdevelopment of lateral femoral condyle"
+      ],
+      "answer": 0,
+      "explanation": "Genu valgum (increased Q-angle) predisposes to lateral patellar dislocation, NOT genu varum."
+    },
+    {
+      "id": "bucom1218-ortho-055",
+      "origin": "BUCOM 2012–2018 Past Papers",
+      "tags": ["Dr. Abdul Lattif Al-Zaydi", "Knee Injuries (Ligaments, Menisci & Tibia)"],
+      "stem": "All of the following are correct regarding a meniscal tear EXCEPT:",
+      "choices": [
+        "The patient is usually a young active adult",
+        "History of twisting injury during sport",
+        "The knee may lock and fail to extend fully",
+        "Joint swelling appears immediately after the injury",
+        "Grinding/McMurray's test is positive"
+      ],
+      "answer": 3,
+      "explanation": "Because the meniscus is mostly avascular, a meniscal tear produces a DELAYED fluctuant synovial effusion (hours later), whereas immediate tense swelling (hemarthrosis) suggests ACL/ligament or intra-articular fracture."
+    },
+    {
+      "id": "bucom1218-ortho-056",
+      "origin": "BUCOM 2012–2018 Past Papers",
+      "tags": ["Dr. Abdul Lattif Al-Zaydi", "Elbow Orthopedic Problems"],
+      "stem": "All of the following are true regarding tennis elbow (lateral epicondylitis) EXCEPT:",
+      "choices": [
+        "Also known as lateral epicondylalgia",
+        "Tenderness over the common extensor tendon origin at the lateral epicondyle",
+        "Characteristically associated with bone chips on plain X-ray",
+        "Often treated conservatively with rest and analgesia",
+        "About 90% resolve spontaneously within 6–12 months"
+      ],
+      "answer": 2,
+      "explanation": "Tennis elbow is a tendinopathy at the lateral epicondyle without bone chips on X-ray."
+    },
+    {
+      "id": "bucom1218-ortho-057",
+      "origin": "BUCOM 2012–2018 Past Papers",
+      "tags": ["Dr. Mushtaq Talib", "Spine Injuries"],
+      "stem": "In Brown-Séquard syndrome (hemisection of the spinal cord), all of the following occur EXCEPT:",
+      "choices": [
+        "Loss of ipsilateral dorsal column function (proprioception/joint position)",
+        "Loss of contralateral spinothalamic sensation (pain and temperature)",
+        "Loss of contralateral dorsal column function (proprioception/joint position)",
+        "Loss of ipsilateral motor power (corticospinal tract)",
+        "Classically follows penetrating/stabbing thoracic injuries"
+      ],
+      "answer": 2,
+      "explanation": "Dorsal column fibers ascend ipsilaterally before decussating in the medulla, so proprioception is lost on the SAME side (not the opposite side)."
+    },
+    {
+      "id": "bucom1218-ortho-058",
+      "origin": "BUCOM 2012–2018 Past Papers",
+      "tags": ["Dr. Ibrahim Witit", "Compound Fractures & General Complications"],
+      "stem": "Regarding fat embolism syndrome, all of the following are true EXCEPT:",
+      "choices": [
+        "More common following closed long-bone (femoral shaft) fractures in young adults",
+        "May cause acute respiratory distress syndrome (ARDS)",
+        "May present with conjunctival and skin petechiae",
+        "Oxygen therapy / assisted ventilation is the mainstay of treatment",
+        "More common following open fractures than closed fractures"
+      ],
+      "answer": 4,
+      "explanation": "Fat embolism is classically more common after closed long-bone fractures (where intramedullary pressure forces fat globules into veins) than open fractures."
+    },
+    {
+      "id": "bucom1218-ortho-059",
+      "origin": "BUCOM 2012–2018 Past Papers",
+      "tags": ["Dr. Ibrahim Witit", "Physeal, Joint & Gunshot Injuries"],
+      "stem": "A greenstick fracture is best defined as:",
+      "choices": [
+        "A fracture occurring chiefly in the elderly",
+        "A spiral fracture of a tubular long bone",
+        "An incomplete fracture in children where one cortex breaks and the opposite bends/buckles",
+        "A severely comminuted fracture",
+        "A fracture caused by a stick blow"
+      ],
+      "answer": 2,
+      "explanation": "Greenstick fractures are incomplete pediatric fractures characteristic of elastic young bone."
+    },
+    {
+      "id": "bucom1218-ortho-060",
+      "origin": "BUCOM 2012–2018 Past Papers",
+      "tags": ["Dr. Adil Hasan Alhindawi", "Bone Tumors"],
+      "stem": "Which imaging modality is most useful for detecting small bone tumors and 'skip lesions' across the skeleton?",
+      "choices": [
+        "Radionuclide (99mTc) bone scan",
+        "Plain X-ray",
+        "Ultrasound",
+        "Arthrography",
+        "Angiography"
+      ],
+      "answer": 0,
+      "explanation": "Tc-99m bone scan is highly sensitive for detecting small tumors, skip lesions, and silent skeletal metastases."
+    },
+    {
+      "id": "bucom1218-ortho-061",
+      "origin": "BUCOM 2012–2018 Past Papers",
+      "tags": ["Dr. Adil Hasan Alhindawi", "Bone Tumors"],
+      "stem": "A 10-year-old boy has an incidental well-defined central metaphyseal lytic lesion in the proximal humerus. Blood tests are normal, and there is no pain or fever. What is the most likely diagnosis?",
+      "choices": [
+        "Giant cell tumor",
+        "Simple (unicameral) bone cyst",
+        "Osteosarcoma",
+        "Tuberculosis of the proximal humerus",
+        "Osteoid osteoma"
+      ],
+      "answer": 1,
+      "explanation": "Simple bone cysts occur in children at the proximal humeral or femoral metaphysis, are asymptomatic until discovered incidentally or after pathological fracture, and have normal labs."
+    },
+    {
+      "id": "bucom1218-ortho-062",
+      "origin": "BUCOM 2012–2018 Past Papers",
+      "tags": ["Dr. Ibrahim Witit", "Hip 1 (Assessment & DDH)"],
+      "stem": "Ortolani's test in a newborn is used to diagnose a:",
+      "choices": [
+        "Normal stable hip",
+        "Subluxated hip only",
+        "Dislocated (reducible) hip",
+        "Dislocatable hip (Barlow's test)",
+        "Septic hip"
+      ],
+      "answer": 2,
+      "explanation": "Ortolani's test reduces an already dislocated hip with abduction; Barlow's test provokes dislocation of an unstable/dislocatable hip with adduction."
+    },
+    {
+      "id": "bucom1218-ortho-063",
+      "origin": "BUCOM 2012–2018 Past Papers",
+      "tags": ["Dr. Abdul Lattif Al-Zaydi", "Hip Injuries"],
+      "stem": "A patient arrives in the ER with shortening, adduction, and internal rotation of the right leg following a motor vehicle collision. What is the most likely diagnosis?",
+      "choices": [
+        "Intertrochanteric fracture",
+        "Femoral neck fracture",
+        "Subtrochanteric fracture",
+        "Posterior hip dislocation",
+        "Anterior hip dislocation"
+      ],
+      "answer": 3,
+      "explanation": "Posterior hip dislocation (90% of hip dislocations) presents classically with flexion, adduction, internal rotation, and shortening of the limb."
+    },
+    {
+      "id": "bucom1218-ortho-064",
+      "origin": "BUCOM 2012–2018 Past Papers",
+      "tags": ["Dr. Alaa Al-Algawy", "Upper Limb 2 (Humerus & Elbow Fractures)"],
+      "stem": "A fracture of the distal third of the humeral shaft associated with radial nerve palsy is known as a:",
+      "choices": [
+        "Monteggia fracture",
+        "Galeazzi fracture",
+        "Holstein-Lewis fracture",
+        "Bennett's fracture",
+        "Barton's fracture"
+      ],
+      "answer": 2,
+      "explanation": "The Holstein-Lewis fracture is a distal-third humeral shaft fracture associated with a ~12% risk of radial nerve palsy."
+    },
+    {
+      "id": "bucom1218-ortho-065",
+      "origin": "BUCOM 2012–2018 Past Papers",
+      "tags": ["Dr. Alaa Al-Algawy", "Upper Limb 2 (Humerus & Elbow Fractures)"],
+      "stem": "Non-union of a lateral condyle fracture of the humerus in a child most commonly leads to which deformity and nerve complication?",
+      "choices": [
+        "Cubitus valgus and tardy ulnar nerve palsy",
+        "Cubitus varus and radial nerve palsy",
+        "Gun-stock deformity and median nerve palsy",
+        "Volkmann's contracture",
+        "Pulled elbow"
+      ],
+      "answer": 0,
+      "explanation": "Non-union of a lateral humeral condyle fracture produces progressive cubitus valgus, which stretches the ulnar nerve over time causing tardy ulnar nerve palsy."
+    },
+    {
+      "id": "bucom1218-ortho-066",
+      "origin": "BUCOM 2012–2018 Past Papers",
+      "tags": ["Dr. Abdul Lattif Al-Zaydi", "Knee Disorders & Deformities"],
+      "stem": "All of the following are true regarding Blount's disease EXCEPT:",
+      "choices": [
+        "Progressive bow-leg (varus) deformity",
+        "Progressive knock-knee (valgus) deformity",
+        "Bilateral in ~80% of cases",
+        "Abnormal growth of the posteromedial proximal tibia",
+        "Usually requires corrective osteotomy"
+      ],
+      "answer": 1,
+      "explanation": "Blount's disease causes progressive genu varum (bow legs), not genu valgum (knock knees)."
+    },
+    {
+      "id": "bucom1218-ortho-067",
+      "origin": "BUCOM 2012–2018 Past Papers",
+      "tags": ["Dr. Alaa Al-Algawy", "Spine 1 (Assessment, Scoliosis & Kyphosis)"],
+      "stem": "Regarding adolescent idiopathic scoliosis, which of the following statements is INCORRECT?",
+      "choices": [
+        "More common in girls than boys",
+        "The thoracic curve is usually convex to the left",
+        "Typically presents after age 10 years",
+        "There may be a compensatory curve above or below the primary curve",
+        "Surgery is considered for progressive curves greater than 30°"
+      ],
+      "answer": 1,
+      "explanation": "The thoracic curve in adolescent idiopathic scoliosis is usually convex to the RIGHT (not left)."
+    },
+    {
+      "id": "bucom1218-ortho-068",
+      "origin": "BUCOM 2012–2018 Past Papers",
+      "tags": ["Dr. Alaa Al-Algawy", "The Hand"],
+      "stem": "Which statement regarding Dupuytren's contracture is FALSE?",
+      "choices": [
+        "It is a contracture of the flexor tendons to the ring and little fingers",
+        "It is a contracture of the palmar aponeurosis (superficial palmar fascia)",
+        "It may also affect the plantar fascia",
+        "It typically starts as a painless palmar nodule",
+        "Early radiotherapy may decrease recurrence"
+      ],
+      "answer": 0,
+      "explanation": "Dupuytren's contracture involves the palmar aponeurosis (fascia), NOT the flexor tendons."
+    },
+    {
+      "id": "bucom1218-ortho-069",
+      "origin": "BUCOM 2012–2018 Past Papers",
+      "tags": ["Dr. Ibrahim Witit", "Local Complications of Fractures"],
+      "stem": "The single most dependable early clinical sign of acute compartment syndrome is:",
+      "choices": [
+        "Cyanosis of the fingers or toes",
+        "Loss of distal pulses",
+        "Paralysis of compartment muscles",
+        "Pallor of the digits",
+        "Severe pain out of proportion to injury (especially on passive stretch)"
+      ],
+      "answer": 4,
+      "explanation": "Pain out of proportion to injury (exacerbated by passive stretch of the muscles in the affected compartment) is the earliest and most dependable clinical warning sign; pulselessness is a late sign."
+    },
+    {
+      "id": "bucom1218-ortho-070",
+      "origin": "BUCOM 2012–2018 Past Papers",
+      "tags": ["Dr. Ibrahim Witit", "Physeal, Joint & Gunshot Injuries"],
+      "stem": "Which type of Salter-Harris physeal injury carries the highest risk of severe growth arrest and is often diagnosed retrospectively?",
+      "choices": [
+        "Type I (transverse separation through the physis)",
+        "Type II (physis plus metaphyseal corner fragment)",
+        "Type III (intra-articular epiphyseal split)",
+        "Type IV (epiphysis, physis, and metaphysis)",
+        "Type V (crush injury compressing the physis without displacement)"
+      ],
+      "answer": 4,
+      "explanation": "Salter-Harris Type V is a longitudinal crushing injury of the growth plate that is rarely visible on initial radiographs and leads to premature physeal fusion and growth arrest."
+    }
+  ]
+}

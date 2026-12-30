@@ -1,0 +1,732 @@
+{
+  "id": "bucom-29-2026-orthopedics",
+  "subject": "orthopedics",
+  "subtopic": "Fifth Stage C1 Final Exam (2026)",
+  "title": "BUCOM 29 (2026) — Orthopedics Final Exam",
+  "description": "48 deduplicated, verified Orthopedics MCQs from BUCOM 29 (Fifth Stage C1, 2026) with explanations and Professor + Lecture tags.",
+  "tags": ["BUCOM 29 (2026)", "Orthopedics", "Final Exam"],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-30T00:00:00Z",
+  "questions": [
+    {
+      "id": "bucom29-ortho-001",
+      "origin": "BUCOM 29 (2026) Final",
+      "tags": ["Dr. Abdul Lattif Al-Zaydi", "Hip Injuries"],
+      "stem": "Which of the following proximal femoral fractures is classified as extracapsular?",
+      "choices": [
+        "Capital fracture",
+        "Subcapital fracture",
+        "Basicervical fracture",
+        "Transcervical fracture",
+        "Intertrochanteric fracture"
+      ],
+      "answer": 4,
+      "explanation": "Intertrochanteric fractures occur between the greater and lesser trochanters outside the hip joint capsule, giving them a better blood supply and lower risk of avascular necrosis compared to intracapsular femoral neck fractures."
+    },
+    {
+      "id": "bucom29-ortho-002",
+      "origin": "BUCOM 29 (2026) Final",
+      "tags": ["Dr. Abdul Lattif Al-Zaydi", "Hip Injuries"],
+      "stem": "A patient presents with hip pain following minor trauma but retains the ability to bear weight on the affected limb. What is the most likely diagnosis?",
+      "choices": [
+        "Pathological fracture",
+        "Complete displaced femoral neck fracture",
+        "Impacted femoral neck fracture",
+        "Acetabular fracture",
+        "Complete femoral shaft fracture"
+      ],
+      "answer": 2,
+      "explanation": "In a valgus-impacted (Garden type I) femoral neck fracture, the bone ends are wedged together so the patient may still be able to walk and bear weight despite hip pain."
+    },
+    {
+      "id": "bucom29-ortho-003",
+      "origin": "BUCOM 29 (2026) Final",
+      "tags": ["Dr. Adil Hasan Alhindawi", "Bone Tumors"],
+      "stem": "A 60-year-old woman falls to the ground and sustains a humeral fracture. Plain X-ray reveals a lytic lesion at the fracture site. What is the most common cause of this bone lesion?",
+      "choices": [
+        "Osteoporosis",
+        "Metastatic (secondary) bone tumor",
+        "Osteoid osteoma",
+        "Osteomyelitis",
+        "Osteochondroma"
+      ],
+      "answer": 1,
+      "explanation": "In patients over 50–60 years of age, metastatic (secondary) carcinoma is by far the most common malignant bone lesion presenting with a pathological fracture and an osteolytic X-ray defect."
+    },
+    {
+      "id": "bucom29-ortho-004",
+      "origin": "BUCOM 29 (2026) Final",
+      "tags": ["Dr. Ibrahim Witit", "Principles of Fractures"],
+      "stem": "A child with a femoral shaft fracture is treated with a hip spica cast. Which stage of fracture healing is expected to be seen at 2 weeks?",
+      "choices": [
+        "Soft callus formation",
+        "Hard callus (mineralized) formation",
+        "Remodeling",
+        "Hematoma formation",
+        "Consolidation"
+      ],
+      "answer": 0,
+      "explanation": "Following hematoma and inflammation (first 1–2 weeks), proliferating cells differentiate into cartilage and immature bone to form soft callus during weeks 2–3."
+    },
+    {
+      "id": "bucom29-ortho-005",
+      "origin": "BUCOM 29 (2026) Final",
+      "tags": ["Dr. Adil Hasan Alhindawi", "Peripheral Nerve Injuries"],
+      "stem": "Which peripheral nerve is most commonly harvested as an autograft to bridge a gap between two cut ends of an injured nerve?",
+      "choices": [
+        "Sciatic nerve",
+        "Median nerve",
+        "Ulnar nerve",
+        "Radial nerve",
+        "Sural nerve"
+      ],
+      "answer": 4,
+      "explanation": "The sural nerve is a pure sensory nerve providing a long expendable graft segment with minimal donor-site morbidity, making it the standard choice for nerve grafting."
+    },
+    {
+      "id": "bucom29-ortho-006",
+      "origin": "BUCOM 29 (2026) Final",
+      "tags": ["Dr. Adil Hasan Alhindawi", "Bone and Joint Infections"],
+      "stem": "A patient presents with chronic knee swelling, a positive Mantoux test, and turbid synovial fluid on aspiration. Which investigation is the most reliable for confirming the diagnosis of tuberculous arthritis?",
+      "choices": [
+        "Blood culture",
+        "Gram stain of synovial fluid",
+        "Synovial biopsy for histology and culture",
+        "Synovial fluid ESR",
+        "Peripheral white blood cell count"
+      ],
+      "answer": 2,
+      "explanation": "Synovial fluid AFB smear is positive in only ~20% and culture in ~50% of cases, whereas synovial biopsy is diagnostic in approximately 80% of skeletal tuberculosis cases."
+    },
+    {
+      "id": "bucom29-ortho-007",
+      "origin": "BUCOM 29 (2026) Final",
+      "tags": ["Dr. Alaa Al-Algawy", "Upper Limb 2 (Humerus & Elbow Fractures)"],
+      "stem": "A child develops a cubitus varus (gun-stock) deformity following a supracondylar fracture of the humerus. Which of the following is the most common cause of this deformity?",
+      "choices": [
+        "Proximal displacement",
+        "Posterior displacement",
+        "Medial displacement",
+        "Rotational malalignment (malunion)",
+        "Epiphyseal plate injury"
+      ],
+      "answer": 3,
+      "explanation": "Cubitus varus results from malunion of a supracondylar humeral fracture—typically combining medial tilt, medial shift, and rotational malalignment."
+    },
+    {
+      "id": "bucom29-ortho-008",
+      "origin": "BUCOM 29 (2026) Final",
+      "tags": ["Dr. Alaa Al-Algawy", "The Hand"],
+      "stem": "All of the following can cause a swan-neck deformity of the finger (hyperextension of PIPJ and flexion of DIPJ) EXCEPT:",
+      "choices": [
+        "Mallet finger deformity (terminal extensor disruption)",
+        "Rheumatoid arthritis",
+        "Volar plate laxity",
+        "Intrinsic muscle tightness",
+        "Isolated distal interphalangeal joint osteoarthritis alone"
+      ],
+      "answer": 4,
+      "explanation": "Mallet finger, rheumatoid arthritis, volar plate laxity, and intrinsic tightness can all produce swan-neck deformity, whereas simple DIPJ OA typically causes Heberden's nodes rather than swan-neck deformity."
+    },
+    {
+      "id": "bucom29-ortho-009",
+      "origin": "BUCOM 29 (2026) Final",
+      "tags": ["Dr. Alaa Al-Algawy", "Upper Limb 2 (Humerus & Elbow Fractures)"],
+      "stem": "A 60-year-old patient sustains a severely comminuted intra-articular fracture of the distal humerus that is difficult to reconstruct anatomically. What is the preferred surgical alternative to internal fixation?",
+      "choices": [
+        "Total elbow arthroplasty (TEA)",
+        "Excision of the distal humerus",
+        "Hanging arm cast alone",
+        "External fixation across the wrist",
+        "Radial head excision alone"
+      ],
+      "answer": 0,
+      "explanation": "In older patients with osteoporotic, severely comminuted distal humeral fractures where anatomical internal fixation is difficult, total elbow arthroplasty (TEA) is an established alternative."
+    },
+    {
+      "id": "bucom29-ortho-010",
+      "origin": "BUCOM 29 (2026) Final",
+      "tags": ["Dr. Ibrahim Witit", "Compound Fractures & General Complications"],
+      "stem": "Which of the following statements is TRUE regarding a Gustilo type IIIB open (compound) fracture?",
+      "choices": [
+        "Contamination is uncommon",
+        "There is adequate soft tissue coverage over the fracture",
+        "There is inadequate soft tissue coverage requiring reconstructive surgery",
+        "The wound is small (<1 cm) and clean",
+        "Associated soft tissue damage is minimal"
+      ],
+      "answer": 2,
+      "explanation": "Gustilo type IIIB open fractures involve extensive soft tissue loss with periosteal stripping and contamination such that the bone cannot be closed primarily and requires reconstructive flap coverage."
+    },
+    {
+      "id": "bucom29-ortho-011",
+      "origin": "BUCOM 29 (2026) Final",
+      "tags": ["Dr. Abdul Lattif Al-Zaydi", "Ankle Injuries & Talus Fractures"],
+      "stem": "Failure to diagnose and properly treat an acute ankle syndesmotic (inferior tibiofibular ligament) injury most commonly leads to:",
+      "choices": [
+        "Plantar fasciitis",
+        "Chronic ankle instability and osteoarthritis",
+        "Hallux valgus",
+        "Flat foot",
+        "Calcaneal heel spur"
+      ],
+      "answer": 1,
+      "explanation": "Untreated syndesmotic diastasis widens the ankle mortise, producing chronic ankle instability, persistent pain, and secondary osteoarthritis."
+    },
+    {
+      "id": "bucom29-ortho-012",
+      "origin": "BUCOM 29 (2026) Final",
+      "tags": ["Dr. Abdul Lattif Al-Zaydi", "Calcaneus & Foot Injuries"],
+      "stem": "A patient develops severe, escalating foot pain and tense swelling following a crush injury of the foot. What is the most critical complication to suspect immediately?",
+      "choices": [
+        "Plantar fasciitis",
+        "Stress fracture",
+        "Compartment syndrome of the foot",
+        "Tarsal coalition",
+        "Morton's neuroma"
+      ],
+      "answer": 2,
+      "explanation": "Severe pain out of proportion to injury with tense swelling after a crush injury is a classic warning sign of acute compartment syndrome, a surgical emergency requiring fasciotomy."
+    },
+    {
+      "id": "bucom29-ortho-013",
+      "origin": "BUCOM 29 (2026) Final",
+      "tags": ["Dr. Mushtaq Talib", "Pelvic & Acetabular Injuries"],
+      "stem": "A 30-year-old front-seat passenger sustains a dashboard injury with right groin pain and a short, flexed right thigh. X-ray shows an acetabular fracture. Which statement is INCORRECT?",
+      "choices": [
+        "The patient may be severely shocked, and rectal examination is essential",
+        "CT and 3-dimensional reformation scans are particularly helpful for planning",
+        "Conservative treatment is indicated in undisplaced or minimally displaced fractures (<3 mm)",
+        "Secondary osteoarthritis is a common complication of displaced acetabular fractures",
+        "Anterior column fractures are the most common type"
+      ],
+      "answer": 4,
+      "explanation": "Anterior column fractures are uncommon and spare the weight-bearing dome, whereas posterior wall/column injuries are much more common after dashboard axial-load trauma."
+    },
+    {
+      "id": "bucom29-ortho-014",
+      "origin": "BUCOM 29 (2026) Final",
+      "tags": ["Dr. Alaa Al-Algawy", "Upper Limb 1 (Clavicle & Shoulder Girdle)"],
+      "stem": "A 25-year-old woman presents after a seizure during which she fell onto her shoulder. On examination, the shoulder is fixed in internal rotation and cannot be externally rotated. What is the most likely diagnosis?",
+      "choices": [
+        "Anterior glenohumeral dislocation",
+        "Posterior glenohumeral dislocation",
+        "Acromioclavicular dislocation",
+        "Isolated glenoid labrum tear",
+        "Clavicular fracture"
+      ],
+      "answer": 1,
+      "explanation": "Posterior shoulder dislocation is classically associated with epileptic seizures or electric shocks and presents with the arm locked in fixed internal rotation."
+    },
+    {
+      "id": "bucom29-ortho-015",
+      "origin": "BUCOM 29 (2026) Final",
+      "tags": ["Dr. Mushtaq Talib", "Pelvic & Acetabular Injuries"],
+      "stem": "A 35-year-old pedestrian struck by a car has diastasis of the pubic symphysis, a right iliac wing fracture, and blood at the external urethral meatus. Which of the following should be AVOIDED in initial management?",
+      "choices": [
+        "Inserting two large-bore IV cannulae",
+        "Drawing blood for cross-matching",
+        "Applying skin traction",
+        "Passing a Foley (urethral) catheter",
+        "Applying an external fixator"
+      ],
+      "answer": 3,
+      "explanation": "Blood at the urethral meatus indicates a suspected urethral injury; passing a diagnostic Foley catheter risks converting a partial urethral tear into a complete rupture."
+    },
+    {
+      "id": "bucom29-ortho-016",
+      "origin": "BUCOM 29 (2026) Final",
+      "tags": ["Dr. Ibrahim Witit", "Hip 2 (Anteversion, Coxa Vara & Perthes)"],
+      "stem": "A child presents with delayed-onset hip pain and limping following minor trauma. Which of the following is the most likely diagnosis?",
+      "choices": [
+        "Irritable hip syndrome (transient synovitis)",
+        "Congenital coxa vara",
+        "Osteosarcoma of the pelvis",
+        "Protrusio acetabuli",
+        "Hip dislocation"
+      ],
+      "answer": 0,
+      "explanation": "Transient synovitis (irritable hip) is the commonest cause of hip pain and limping in children, often presenting after minor trauma or a viral upper respiratory infection."
+    },
+    {
+      "id": "bucom29-ortho-017",
+      "origin": "BUCOM 29 (2026) Final",
+      "tags": ["Dr. Adil Hasan Alhindawi", "Bone and Joint Infections"],
+      "stem": "A 27-year-old patient presents with chronic knee pain, swelling, and restricted movement for several months. Joint tuberculosis is suspected. Which of the following investigations confirms the diagnosis?",
+      "choices": [
+        "Erythrocyte sedimentation rate (ESR)",
+        "Rheumatoid factor",
+        "Synovial fluid culture and sensitivity (and/or synovial biopsy)",
+        "Serum uric acid",
+        "Plain X-ray alone"
+      ],
+      "answer": 2,
+      "explanation": "Direct microbiological confirmation via synovial fluid culture (or synovial biopsy histology and culture, ~80% sensitivity) is required to definitively confirm tuberculous arthritis."
+    },
+    {
+      "id": "bucom29-ortho-018",
+      "origin": "BUCOM 29 (2026) Final",
+      "tags": ["Dr. Adil Hasan Alhindawi", "Bone and Joint Infections"],
+      "stem": "A 35-year-old man presents with pain, swelling, and purulent discharge at the site of a fracture treated with ORIF 3 months ago following trauma. What is the most likely diagnosis?",
+      "choices": [
+        "Septic arthritis",
+        "Acute hematogenous osteomyelitis",
+        "Post-traumatic / post-operative osteomyelitis",
+        "Primary bone tumor",
+        "Gouty arthritis"
+      ],
+      "answer": 2,
+      "explanation": "Purulent discharge and pain developing months after an open fracture or internal fixation (ORIF) indicate post-traumatic/post-operative osteomyelitis, often complicated by implant biofilm."
+    },
+    {
+      "id": "bucom29-ortho-019",
+      "origin": "BUCOM 29 (2026) Final",
+      "tags": ["Dr. Abdul Lattif Al-Zaydi", "Knee Injuries (Ligaments, Menisci & Tibia)"],
+      "stem": "A positive valgus stress test elicited at 30° of knee flexion indicates an injury to which structure?",
+      "choices": [
+        "Anterior cruciate ligament (ACL)",
+        "Lateral collateral ligament (LCL)",
+        "Medial collateral ligament (MCL)",
+        "Posterior cruciate ligament (PCL)",
+        "Lateral meniscus"
+      ],
+      "answer": 2,
+      "explanation": "Opening of the medial joint line with valgus stress applied at 30° of flexion isolates a tear of the medial collateral ligament (MCL)."
+    },
+    {
+      "id": "bucom29-ortho-020",
+      "origin": "BUCOM 29 (2026) Final",
+      "tags": ["Dr. Abdul Lattif Al-Zaydi", "Knee Injuries (Ligaments, Menisci & Tibia)"],
+      "stem": "Which ligament is the primary restraint preventing posterior translation of the tibia on the femur?",
+      "choices": [
+        "Anterior cruciate ligament (ACL)",
+        "Posterior cruciate ligament (PCL)",
+        "Medial collateral ligament (MCL)",
+        "Lateral collateral ligament (LCL)",
+        "Patellar ligament"
+      ],
+      "answer": 1,
+      "explanation": "The posterior cruciate ligament (PCL) resists posterior displacement of the tibia; its disruption produces a positive posterior sag sign."
+    },
+    {
+      "id": "bucom29-ortho-021",
+      "origin": "BUCOM 29 (2026) Final",
+      "tags": ["Dr. Mushtaq Talib", "Pelvic & Acetabular Injuries"],
+      "stem": "Which of the following bones is NOT a component of the pelvic ring?",
+      "choices": [
+        "Sacrum",
+        "Ilium",
+        "Pubis",
+        "Ischium",
+        "Coccyx"
+      ],
+      "answer": 4,
+      "explanation": "The pelvic ring is composed of the two innominate bones (each formed by ilium, ischium, and pubis) and the sacrum; the coccyx is not part of the weight-bearing ring."
+    },
+    {
+      "id": "bucom29-ortho-022",
+      "origin": "BUCOM 29 (2026) Final",
+      "tags": ["Dr. Ibrahim Witit", "Orthopedic Operations"],
+      "stem": "A patient sustains severe, irreparable articular destruction following a compound fracture. Which surgical procedure achieves permanent joint fusion?",
+      "choices": [
+        "Arthroplasty",
+        "Arthrodesis",
+        "Osteotomy",
+        "Bone grafting alone",
+        "Microsurgery"
+      ],
+      "answer": 1,
+      "explanation": "Arthrodesis is surgical fusion of a joint to provide pain relief and stability when motion can be sacrificed."
+    },
+    {
+      "id": "bucom29-ortho-023",
+      "origin": "BUCOM 29 (2026) Final",
+      "tags": ["Dr. Ibrahim Witit", "Genetic Disorders & Skeletal Dysplasia"],
+      "stem": "A child presents with recurrent long-bone fractures after minor trauma, osteopenia, and blue sclerae. What is the most likely underlying diagnosis?",
+      "choices": [
+        "Osteomyelitis",
+        "Rickets",
+        "Osteogenesis imperfecta",
+        "Metaphyseal dysplasia",
+        "Osteomalacia"
+      ],
+      "answer": 2,
+      "explanation": "Osteogenesis imperfecta (brittle bone disease) is a collagen disorder presenting with recurrent fractures from trivial trauma, osteopenia, ligament laxity, and blue/grey sclerae."
+    },
+    {
+      "id": "bucom29-ortho-024",
+      "origin": "BUCOM 29 (2026) Final",
+      "tags": ["Dr. Adil Hasan Alhindawi", "Peripheral Nerve Injuries"],
+      "stem": "A patient sustains trauma around the lateral aspect of the knee joint and subsequently develops weak ankle dorsiflexion (foot drop). Which nerve is most likely injured?",
+      "choices": [
+        "Tibial nerve",
+        "Common peroneal nerve",
+        "Femoral nerve",
+        "Obturator nerve",
+        "Saphenous nerve"
+      ],
+      "answer": 1,
+      "explanation": "The common peroneal nerve winds around the neck of the fibula, making it vulnerable in knee injuries and producing foot drop, loss of eversion, and sensory loss over the lateral leg and dorsum of the foot."
+    },
+    {
+      "id": "bucom29-ortho-025",
+      "origin": "BUCOM 29 (2026) Final",
+      "tags": ["Dr. Abdul Lattif Al-Zaydi", "Ankle Injuries & Talus Fractures"],
+      "stem": "An ankle injury presenting with severe pain during the push-off phase of gait and inability to stand on tiptoes suggests injury to which structure?",
+      "choices": [
+        "Anterior talofibular ligament (ATFL)",
+        "Calcaneofibular ligament (CFL)",
+        "Achilles tendon (tendo Achillis)",
+        "Deltoid ligament",
+        "Inferior tibiofibular syndesmosis"
+      ],
+      "answer": 2,
+      "explanation": "Rupture of the Achilles tendon disrupts plantarflexion power, causing inability to push off or rise onto tiptoes and a positive Simmonds' calf-squeeze test."
+    },
+    {
+      "id": "bucom29-ortho-026",
+      "origin": "BUCOM 29 (2026) Final",
+      "tags": ["Dr. Mushtaq Talib", "Shoulder Joint"],
+      "stem": "A 22-year-old male college athlete reports recurrent episodes of his right shoulder 'slipping out' during overhead activity after an initial basketball dislocation treated by closed reduction. Apprehension and relocation tests are positive, and MRI shows a Bankart lesion. What type of instability is this?",
+      "choices": [
+        "Multidirectional instability",
+        "Anterior traumatic instability",
+        "Posterior shoulder instability",
+        "Voluntary shoulder instability",
+        "Generalized ligamentous laxity"
+      ],
+      "answer": 1,
+      "explanation": "Recurrent anterior subluxation/dislocation following an initial traumatic episode with a positive apprehension test and a Bankart lesion on MRI is classic for anterior traumatic instability (>95% of cases)."
+    },
+    {
+      "id": "bucom29-ortho-027",
+      "origin": "BUCOM 29 (2026) Final",
+      "tags": ["Dr. Mushtaq Talib", "Shoulder Joint"],
+      "stem": "A 38-year-old male tennis player reports gradual-onset lateral shoulder pain aggravated by serving. Examination reveals full passive ROM, a painful arc at mid-abduction, intact strength, and a negative drop-arm test. What is the most likely diagnosis?",
+      "choices": [
+        "Rotator cuff tendinitis (impingement / painful arc syndrome)",
+        "Adhesive capsulitis (frozen shoulder)",
+        "Complete full-thickness rotator cuff tear",
+        "Anterior shoulder dislocation",
+        "Glenohumeral osteoarthritis"
+      ],
+      "answer": 0,
+      "explanation": "A painful arc during active mid-abduction with preserved passive ROM and intact strength indicates subacute rotator cuff/supraspinatus tendinitis (impingement syndrome)."
+    },
+    {
+      "id": "bucom29-ortho-028",
+      "origin": "BUCOM 29 (2026) Final",
+      "tags": ["Dr. Ibrahim Witit", "Hip 2 (Anteversion, Coxa Vara & Perthes)"],
+      "stem": "A 5-year-old child walks awkwardly with both feet turned inward and sits in the 'television' (W) position. What is the most likely cause?",
+      "choices": [
+        "Excessive femoral neck anteversion",
+        "Coxa vara",
+        "Legg-Calvé-Perthes disease",
+        "Protrusio acetabuli",
+        "Clubfoot (CTEV)"
+      ],
+      "answer": 0,
+      "explanation": "In children over 3 years of age, in-toeing gait accompanied by W-sitting (television position) and squinting patellae is most commonly caused by excessive femoral neck anteversion."
+    },
+    {
+      "id": "bucom29-ortho-029",
+      "origin": "BUCOM 29 (2026) Final",
+      "tags": ["Dr. Ibrahim Witit", "Hip 2 (Anteversion, Coxa Vara & Perthes)"],
+      "stem": "Legg-Calvé-Perthes disease is primarily an idiopathic avascular necrosis involving which structure?",
+      "choices": [
+        "Proximal femoral epiphysis (femoral head)",
+        "Acetabular triradiate cartilage",
+        "Greater trochanteric apophysis",
+        "Distal femoral condyles",
+        "Tibial tubercle"
+      ],
+      "answer": 0,
+      "explanation": "Perthes' disease is childhood avascular necrosis (osteonecrosis) of the proximal femoral epiphysis/femoral head, typically affecting boys aged 4–8 years."
+    },
+    {
+      "id": "bucom29-ortho-030",
+      "origin": "BUCOM 29 (2026) Final",
+      "tags": ["Dr. Alaa Al-Algawy", "Spine 2 (TB, Infections, Disc & Stenosis)"],
+      "stem": "A 19-year-old man presents with several months of low back pain, weight loss, and evening fevers. He had pulmonary tuberculosis 10 years ago. Examination shows localized lumbar tenderness and reduced ROM. What is the most likely cause?",
+      "choices": [
+        "Pott's disease (tuberculosis of the spine)",
+        "Osteoarthritis",
+        "Acute lower back sprain",
+        "Spondylolisthesis",
+        "Idiopathic scoliosis"
+      ],
+      "answer": 0,
+      "explanation": "Chronic back pain with constitutional symptoms (weight loss, evening fevers) and a prior history of pulmonary TB points directly to spinal tuberculosis (Pott's disease)."
+    },
+    {
+      "id": "bucom29-ortho-031",
+      "origin": "BUCOM 29 (2026) Final",
+      "tags": ["Dr. Mushtaq Talib", "Spine Injuries"],
+      "stem": "A 32-year-old man falls from the second floor and lands squarely on his buttocks, developing severe lower back pain. What is the most likely mechanism of spinal injury?",
+      "choices": [
+        "Axial compression",
+        "Flexion-compression",
+        "Flexion-distraction",
+        "Lateral compression",
+        "Flexion-rotation"
+      ],
+      "answer": 0,
+      "explanation": "A vertical fall from a height landing on the buttocks or feet transmits an axial compression load through the spine, typically causing a burst fracture."
+    },
+    {
+      "id": "bucom29-ortho-032",
+      "origin": "BUCOM 29 (2026) Final",
+      "tags": ["Dr. Ibrahim Witit", "Hip 1 (Assessment & DDH)"],
+      "stem": "A 2-year-old child is diagnosed with a dislocated hip due to developmental dysplasia of the hip (DDH). What is the most appropriate definitive treatment?",
+      "choices": [
+        "Pavlik harness",
+        "Closed reduction and casting alone",
+        "Open reduction (with femoral/pelvic osteotomy as needed)",
+        "Gradual skin traction alone",
+        "Total hip replacement"
+      ],
+      "answer": 2,
+      "explanation": "After 18 months of age, closed reduction is generally unsuccessful for DDH; open reduction (often combined with femoral derotation/shortening or Salter pelvic osteotomy) is indicated."
+    },
+    {
+      "id": "bucom29-ortho-033",
+      "origin": "BUCOM 29 (2026) Final",
+      "tags": ["Dr. Ibrahim Witit", "Hip 3 (SCFE, Septic Hip, AVN & Arthroplasty)"],
+      "stem": "In acute septic arthritis of the hip in children, delayed treatment significantly increases the risk of which complication?",
+      "choices": [
+        "Avascular necrosis of the femoral head",
+        "Articular cartilage and joint destruction",
+        "Pathological dislocation",
+        "Systemic sepsis",
+        "All of the above"
+      ],
+      "answer": 4,
+      "explanation": "Delayed drainage and antibiotic therapy in septic hip arthritis can rapidly lead to AVN, permanent cartilage destruction, pathological dislocation, and sepsis."
+    },
+    {
+      "id": "bucom29-ortho-034",
+      "origin": "BUCOM 29 (2026) Final",
+      "tags": ["Dr. Mushtaq Talib", "Osteoarthritis & Osteonecrosis"],
+      "stem": "A patient with poorly controlled diabetes mellitus presents with painless, progressive swelling, deformity, and instability of the midfoot/ankle joints (neuropathic Charcot arthropathy). What is the preferred management?",
+      "choices": [
+        "External splintage (e.g., caliper/brace) and offloading",
+        "Immediate total joint replacement",
+        "Prolonged high-dose systemic corticosteroids",
+        "Arthroscopic synovectomy",
+        "No immobilization with high-impact exercise"
+      ],
+      "answer": 0,
+      "explanation": "In neuropathic (Charcot) joints, the underlying disorder is managed and the affected joint is protected and stabilized with external splintage; surgery is generally avoided."
+    },
+    {
+      "id": "bucom29-ortho-035",
+      "origin": "BUCOM 29 (2026) Final",
+      "tags": ["Dr. Ibrahim Witit", "Hip 3 (SCFE, Septic Hip, AVN & Arthroplasty)"],
+      "stem": "A 30-year-old woman with SLE on high-dose corticosteroids for 3 months develops insidious right groin pain with limited internal rotation and no trauma history. X-ray shows femoral head sclerosis. What is the diagnosis?",
+      "choices": [
+        "Osteoarthritis of the hip joint",
+        "Septic arthritis of the hip joint",
+        "Osteomyelitis of the hip",
+        "Avascular necrosis (osteonecrosis) of the femoral head",
+        "Neuropathic joint disorder"
+      ],
+      "answer": 3,
+      "explanation": "Systemic corticosteroids and SLE are classic non-traumatic risk factors for AVN of the femoral head, which presents with insidious groin pain and subchondral sclerosis on plain radiograph."
+    },
+    {
+      "id": "bucom29-ortho-036",
+      "origin": "BUCOM 29 (2026) Final",
+      "tags": ["Dr. Alaa Al-Algawy", "Upper Limb 3 (Olecranon, Radial Head & Forearm)"],
+      "stem": "An adult presents with a displaced both-bone fracture of the shafts of the radius and ulna. What is the standard definitive treatment?",
+      "choices": [
+        "Open reduction and internal fixation (ORIF) with plates",
+        "Collar and cuff sling alone",
+        "Skeletal traction for 6 weeks",
+        "Below-elbow cast alone",
+        "Radial head excision"
+      ],
+      "answer": 0,
+      "explanation": "Most displaced adult mid-shaft forearm fractures are unstable and require anatomical ORIF with plates and screws to restore pronation and supination."
+    },
+    {
+      "id": "bucom29-ortho-037",
+      "origin": "BUCOM 29 (2026) Final",
+      "tags": ["Dr. Ibrahim Witit", "Hip 2 (Anteversion, Coxa Vara & Perthes)"],
+      "stem": "Which age group is most commonly affected by irritable hip syndrome (transient synovitis)?",
+      "choices": [
+        "Adult",
+        "Adolescent",
+        "Infant (<1 year)",
+        "Pre-school / school-aged child (~3–10 years)",
+        "Elderly"
+      ],
+      "answer": 3,
+      "explanation": "Transient synovitis (irritable hip) characteristically affects young pre-school and early school-aged children (boys 3× more often than girls)."
+    },
+    {
+      "id": "bucom29-ortho-038",
+      "origin": "BUCOM 29 (2026) Final",
+      "tags": ["Dr. Ibrahim Witit", "Hip 3 (SCFE, Septic Hip, AVN & Arthroplasty)"],
+      "stem": "A 50-year-old man with chronic alcohol abuse presents with bone disease. How does chronic alcohol abuse predispose to bone infection and osteonecrosis?",
+      "choices": [
+        "Direct osteomyelitis without hematogenous spread",
+        "Primary osteoarthritis",
+        "Direct toxic effect impairing bone cells and host resistance",
+        "Acute hyperparathyroidism",
+        "Complete arterial calcification"
+      ],
+      "answer": 2,
+      "explanation": "Chronic alcohol abuse lowers systemic resistance (predisposing to adult osteomyelitis) and exerts direct toxic/metabolic effects on bone marrow and microcirculation (causing osteonecrosis)."
+    },
+    {
+      "id": "bucom29-ortho-039",
+      "origin": "BUCOM 29 (2026) Final",
+      "tags": ["Dr. Adil Hasan Alhindawi", "Bone Tumors"],
+      "stem": "A young adult presents with persistent bone pain that is classically worse at night and dramatically relieved by aspirin. X-ray shows a small lytic nidus (<1.5 cm) surrounded by dense sclerosis. What is the diagnosis?",
+      "choices": [
+        "Osteoid osteoma",
+        "Osteosarcoma",
+        "Ewing's sarcoma",
+        "Enchondroma",
+        "Simple bone cyst"
+      ],
+      "answer": 0,
+      "explanation": "Osteoid osteoma features a radiolucent nidus <1.5 cm with reactive cortical sclerosis and classic pain relieved by aspirin/NSAIDs."
+    },
+    {
+      "id": "bucom29-ortho-040",
+      "origin": "BUCOM 29 (2026) Final",
+      "tags": ["Dr. Adil Hasan Alhindawi", "Bone Tumors"],
+      "stem": "Plain X-ray of the distal femur in an adolescent demonstrates an aggressive metaphyseal lesion with a 'sunburst' appearance and Codman's triangle. What is the most likely diagnosis?",
+      "choices": [
+        "Osteosarcoma",
+        "Osteochondroma",
+        "Giant cell tumor",
+        "Non-ossifying fibroma",
+        "Simple bone cyst"
+      ],
+      "answer": 0,
+      "explanation": "Sunburst periosteal reaction (radiating spicules of new bone) and Codman's triangle at the metaphysis of the distal femur in an adolescent are classic for osteosarcoma."
+    },
+    {
+      "id": "bucom29-ortho-041",
+      "origin": "BUCOM 29 (2026) Final",
+      "tags": ["Dr. Adil Hasan Alhindawi", "Bone Tumors"],
+      "stem": "What is the most common malignant bone tumor in patients around 70 years of age?",
+      "choices": [
+        "Secondary (metastatic) bone tumor",
+        "Osteosarcoma",
+        "Ewing's sarcoma",
+        "Chondroblastoma",
+        "Osteoid osteoma"
+      ],
+      "answer": 0,
+      "explanation": "Secondary (metastatic) bone tumors from primaries such as breast, prostate, lung, kidney, and thyroid are by far the most common bone malignancies in patients over 50–70 years."
+    },
+    {
+      "id": "bucom29-ortho-042",
+      "origin": "BUCOM 29 (2026) Final",
+      "tags": ["Dr. Adil Hasan Alhindawi", "Bone Tumors"],
+      "stem": "An adolescent presents with fever, leukocytosis, elevated ESR, and a lytic diaphyseal lesion of a long bone on X-ray mimicking osteomyelitis. What is the most likely diagnosis?",
+      "choices": [
+        "Ewing's sarcoma",
+        "Osteoid osteoma",
+        "Osteochondroma",
+        "Fibrous dysplasia",
+        "Chondroblastoma"
+      ],
+      "answer": 0,
+      "explanation": "Ewing's sarcoma affects the diaphysis of long bones in patients aged 10–20 years and presents with systemic signs (fever, ↑WBC, ↑ESR) that closely mimic acute osteomyelitis."
+    },
+    {
+      "id": "bucom29-ortho-043",
+      "origin": "BUCOM 29 (2026) Final",
+      "tags": ["Dr. Adil Hasan Alhindawi", "Bone Tumors"],
+      "stem": "Which benign bone tumor is most commonly associated with malignant transformation (to chondrosarcoma)?",
+      "choices": [
+        "Osteochondroma (especially multiple exostoses)",
+        "Non-ossifying fibroma",
+        "Simple bone cyst",
+        "Osteoid osteoma",
+        "Chondroblastoma"
+      ],
+      "answer": 0,
+      "explanation": "Osteochondroma carries a ~1% risk of malignant transformation to secondary chondrosarcoma in solitary lesions and ~6% in hereditary multiple exostoses."
+    },
+    {
+      "id": "bucom29-ortho-044",
+      "origin": "BUCOM 29 (2026) Final",
+      "tags": ["Dr. Adil Hasan Alhindawi", "Bone Tumors"],
+      "stem": "Which radiographic feature is most helpful in differentiating a malignant bone tumor from a benign bone lesion?",
+      "choices": [
+        "Aggressive periosteal reaction (e.g., sunburst or Codman's triangle)",
+        "Sharply defined sclerotic margin",
+        "Absence of cortical destruction",
+        "Intact medullary canal",
+        "Presence of a narrow pedicle"
+      ],
+      "answer": 0,
+      "explanation": "Aggressive periosteal reactions (sunburst, Codman's triangle, onion-peel), ill-defined margins, and cortical destruction strongly favor malignancy over benign lesions."
+    },
+    {
+      "id": "bucom29-ortho-045",
+      "origin": "BUCOM 29 (2026) Final",
+      "tags": ["Dr. Ibrahim Witit", "Amputation & Prostheses"],
+      "stem": "Which of the following is a recognized complication of limb amputation stumps?",
+      "choices": [
+        "Wound breakdown / skin flap necrosis",
+        "Tender neuroma formation",
+        "Phantom limb pain",
+        "Joint contracture proximal to the stump",
+        "All of the above"
+      ],
+      "answer": 4,
+      "explanation": "Amputation stumps may be complicated early by wound breakdown, hemorrhage, and gas gangrene, and late by tender neuroma, phantom limb, ulceration, bony spur, and proximal joint contracture."
+    },
+    {
+      "id": "bucom29-ortho-046",
+      "origin": "BUCOM 29 (2026) Final",
+      "tags": ["Dr. Ibrahim Witit", "Orthopedic Operations"],
+      "stem": "What is the most appropriate initial management for a patient with a leg-length shortening of about 3 cm?",
+      "choices": [
+        "Shoe lift (raise)",
+        "Immediate bilateral femoral lengthening",
+        "Amputation",
+        "Contralateral hip arthrodesis",
+        "No compensation is ever helpful"
+      ],
+      "answer": 0,
+      "explanation": "Leg-length discrepancy >2.5 cm and <5 cm can be effectively compensated using a shoe lift/raise before considering surgical shortening or lengthening."
+    },
+    {
+      "id": "bucom29-ortho-047",
+      "origin": "BUCOM 29 (2026) Final",
+      "tags": ["Dr. Mushtaq Talib", "Spine Injuries"],
+      "stem": "A 55-year-old woman presents after a fall with a stable C2 fracture and no neurological compromise. What is the appropriate initial management?",
+      "choices": [
+        "Immediate surgical decompression and fusion",
+        "Cervical halo-vest or rigid collar immobilization for several weeks",
+        "No treatment with immediate return to normal activity",
+        "Lumbar laminectomy",
+        "Total disc replacement"
+      ],
+      "answer": 1,
+      "explanation": "Stable C2 fractures (e.g., undisplaced odontoid fractures) without neurological deficit are treated conservatively with rigid collar or halo-vest immobilization until union."
+    },
+    {
+      "id": "bucom29-ortho-048",
+      "origin": "BUCOM 29 (2026) Final",
+      "tags": ["Dr. Mushtaq Talib", "Spine Injuries"],
+      "stem": "What is the primary diagnostic purpose of obtaining an open-mouth (odontoid) X-ray view in cervical spine trauma?",
+      "choices": [
+        "To visualize apical lung pathology",
+        "To assess the lower cervical spine (C5–C7)",
+        "To evaluate fractures of the odontoid process of C2 and the C1 lateral masses",
+        "To assess the lumbar spine",
+        "To detect retropharyngeal soft tissue swelling"
+      ],
+      "answer": 2,
+      "explanation": "The open-mouth AP view clearly visualizes the upper two cervical vertebrae (C1 ring/lateral masses and C2 odontoid process) without superimposition of the mandible or teeth."
+    }
+  ]
+}
