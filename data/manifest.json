@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T20:03:25Z",
+  "generatedAt": "2026-12-30T20:03:55Z",
   "version": "v2.0.0",
   "banks": [
     {
@@ -360,8 +360,8 @@
     {
       "id": "self-assessment-ophthalmology-batch-3",
       "subject": "ophthalmology",
-      "subtopic": "Self-Assessment — Dr. Mustafa Abou El-Oyoun (Batch 3)",
-      "title": "Ophthalmology Self-Assessment — Batch 3 (Course-Relevant)",
+      "subtopic": "Self-Assessment — (Batch 3)",
+      "title": "Ophthalmology Self-Assessment — Batch 3",
       "description": "Course-relevant, deduplicated extraction from كتاب_كان_د_مصطفى_ابو_العيون_يجيب.pdf mapped strictly to Dr. Mustafa Tawfiq and Dr. Ziyad Kamil Al-Jenabi lecture tags.",
       "tags": [
         "Self-Assessment",
@@ -595,7 +595,7 @@
     {
       "id": "upd-self-assessment-ophthalmology-batch-3-1.0.0-34",
       "type": "ADDED",
-      "title": "Ophthalmology: Ophthalmology Self-Assessment — Batch 3 (Course-Relevant) (34 Qs)",
+      "title": "Ophthalmology: Ophthalmology Self-Assessment — Batch 3 (34 Qs)",
       "date": "2026-12-30",
       "version": "v1.0.0",
       "bankId": "self-assessment-ophthalmology-batch-3"
