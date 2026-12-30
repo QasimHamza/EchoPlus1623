@@ -1,0 +1,642 @@
+{
+  "id": "bucom29-radiology-final-2026",
+  "subject": "radiology",
+  "subtopic": "Final Exam Recall (BUCOM 29)",
+  "title": "BUCOM 29 — Final Exam: Radiology (Fifth Stage - C1)",
+  "description": "42 standardized Radiology final exam recall MCQs (BUCOM 29, 2026) with grounded fillers from lecture PDFs, verified answer keys, explanations, and Professor + Lecture tags.",
+  "tags": ["BUCOM 29 (2026)", "Radiology", "Final Exam"],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-30T00:00:00Z",
+  "questions": [
+    {
+      "id": "bucom29-rad-001",
+      "origin": "BUCOM 29 (2026)",
+      "tags": ["Dr. Ousama Ayad", "Chest X-Ray 4 (The Pleura)"],
+      "stem": "A patient is diagnosed with empyema, and a chest CT demonstrates gas bubbles within the pleural fluid collection. What is the most common mechanism responsible for gas within an empyema collection?",
+      "choices": [
+        "Bronchopleural fistula",
+        "Gas-forming bacterial organism",
+        "Iatrogenic introduction during plain chest radiography",
+        "Rupture of a benign peripheral hamartoma",
+        "Lymphatic obstruction from lymphangitis carcinomatosa"
+      ],
+      "answer": 0,
+      "explanation": "Gas inside an empyema collection on CT strongly supports either a bronchopleural fistula (common) or infection with a gas-forming organism (rare)."
+    },
+    {
+      "id": "bucom29-rad-002",
+      "origin": "BUCOM 29 (2026)",
+      "tags": ["Dr. Ousama Ayad", "Chest X-Ray 4 (The Pleura)"],
+      "stem": "In a patient with emphysema, which of the following statements regarding the radiographic distinction between a pneumothorax and an emphysematous bulla is CORRECT?",
+      "choices": [
+        "Absence of vessel shadows peripherally is alone insufficient for diagnosing pneumothorax because bullae may also have few or no visible vessels",
+        "A visible visceral pleural line is unnecessary to diagnose pneumothorax if the hemithorax is hyperlucent",
+        "Emphysematous bullae always shift the mediastinum away from the affected side on expiration",
+        "Normal pulmonary vessels are always clearly visible beyond the pleural edge in a pneumothorax",
+        "Expiratory chest films make a small pneumothorax harder to distinguish from normal lung"
+      ],
+      "answer": 0,
+      "explanation": "Diagnosing pneumothorax requires identifying the visceral pleural line with a clear space beyond it; absent vessels alone are insufficient because emphysematous bullae can also be devoid of visible vessels."
+    },
+    {
+      "id": "bucom29-rad-003",
+      "origin": "BUCOM 29 (2026)",
+      "tags": ["Dr. Hassanien Albayati", "Abdominal X-Ray 1 (Systematic Approach)"],
+      "stem": "A patient with poor renal function undergoes a plain abdominal radiograph (KUB), which demonstrates multiple punctate calcifications projecting over both renal outlines within the medulla of the renal parenchyma. The visualized bones appear normal. What is the most likely diagnosis?",
+      "choices": [
+        "Nephrocalcinosis",
+        "Polycystic kidney disease",
+        "End-stage kidney failure without calcification",
+        "Unilateral ureteric calculus",
+        "Renal cell carcinoma"
+      ],
+      "answer": 0,
+      "explanation": "Multiple bilateral punctate calcifications within the renal medulla define nephrocalcinosis (associated with hyperparathyroidism, medullary sponge kidney, and renal tubular acidosis)."
+    },
+    {
+      "id": "bucom29-rad-004",
+      "origin": "BUCOM 29 (2026)",
+      "tags": ["Dr. Hassanien Albayati", "Abdominal X-Ray 1 (Systematic Approach)"],
+      "stem": "Which of the following is the commonest cause of mechanical small bowel obstruction?",
+      "choices": [
+        "Postoperative surgical adhesions",
+        "Inflammatory bowel disease (Crohn's disease)",
+        "External hernia",
+        "Gallstone ileus",
+        "Small bowel lymphoma"
+      ],
+      "answer": 0,
+      "explanation": "Postoperative surgical adhesions are the most common cause of mechanical small bowel obstruction, followed by hernias and intraluminal masses (e.g., lymphoma or gallstone ileus)."
+    },
+    {
+      "id": "bucom29-rad-005",
+      "origin": "BUCOM 29 (2026)",
+      "tags": ["Dr. Ousama Ayad", "Chest X-Ray 4 (The Pleura)"],
+      "stem": "A patient with a large loculated empyema undergoes contrast-enhanced CT, which reveals multiple gas bubbles within the pleural pus collection. What is the more likely mechanism for this gas?",
+      "choices": [
+        "Bronchopleural fistula",
+        "Gas-forming organism",
+        "Pulmonary arterial hypertension",
+        "Compensatory emphysema",
+        "Discoid atelectasis"
+      ],
+      "answer": 0,
+      "explanation": "While gas-forming organisms can occasionally produce air in an empyema, a bronchopleural fistula is the more common mechanism."
+    },
+    {
+      "id": "bucom29-rad-006",
+      "origin": "BUCOM 29 (2026)",
+      "tags": ["Dr. Ousama Ayad", "Chest X-Ray 8 (Airways, Distress, PE & Trauma)"],
+      "stem": "A patient with severe panacinar emphysema presents with worsening dyspnea. Which of the following radiographic findings is UNLIKELY to be seen as a feature of uncomplicated emphysema (even in the presence of emphysematous bullae)?",
+      "choices": [
+        "Low, flat hemidiaphragms below the 7th anterior rib",
+        "Widely spaced ribs and a narrow, elongated heart",
+        "Attenuation of peripheral pulmonary blood vessels",
+        "An air-fluid level within an uncomplicated bulla",
+        "Sharply demarcated avascular air-spaces (bullae)"
+      ],
+      "answer": 3,
+      "explanation": "Emphysema causes overinflation, vascular attenuation, and sharply demarcated avascular bullae. An air-fluid level is unlikely in uncomplicated emphysema and suggests infection (infected bulla/abscess) or hydropneumothorax."
+    },
+    {
+      "id": "bucom29-rad-007",
+      "origin": "BUCOM 29 (2026)",
+      "tags": ["Dr. Hassanien Albayati", "Hepatobiliary Imaging 2 (Pancreas & Spleen)"],
+      "stem": "Which of the following is the first-line imaging modality of choice for assessing the pancreas regardless of the amount of overlying bowel gas?",
+      "choices": [
+        "CT scan",
+        "Ultrasound",
+        "MRI",
+        "Plain abdominal X-ray",
+        "Echocardiography"
+      ],
+      "answer": 0,
+      "explanation": "CT scan is the imaging modality of choice for evaluating the pancreas because it visualizes the entire gland reliably regardless of adjacent bowel gas, which frequently obscures ultrasound."
+    },
+    {
+      "id": "bucom29-rad-008",
+      "origin": "BUCOM 29 (2026)",
+      "tags": ["Dr. Ousama Ayad", "Chest X-Ray 10 (Cardiac Radiology)"],
+      "stem": "A middle-aged woman presents with episodic positional dyspnea, a changing diastolic murmur, and constitutional symptoms. Imaging reveals a pedunculated left atrial myxoma. Which of the following statements is TRUE regarding this lesion?",
+      "choices": [
+        "Non-gated CT is superior to cardiac MRI for evaluating this mass",
+        "Ultrasound (echocardiography) is poor for detecting this mass",
+        "Cardiac-gated MRI shows detailed features of this mass and can be superior to ultrasound",
+        "Ultrasound is the only modality capable of showing prolapse into the mitral orifice",
+        "It classically mimics pulmonary arterial hypertension"
+      ],
+      "answer": 2,
+      "explanation": "Cardiac-gated MRI provides excellent precision and tissue characterization of intracardiac tumors such as left atrial myxoma—in many cases superior to ultrasound. Clinically, it mimics mitral valve disease (stenosis/regurgitation), not PAH."
+    },
+    {
+      "id": "bucom29-rad-009",
+      "origin": "BUCOM 29 (2026)",
+      "tags": ["Dr. Ousama Ayad", "Chest X-Ray 5 (Mediastinum, Hilum & Diaphragm)"],
+      "stem": "A chest CT scan of a 55-year-old man demonstrates a smooth, well-defined mass in the anterior right cardiophrenic angle measuring 0 Hounsfield units (HU) in density. What is the most likely diagnosis?",
+      "choices": [
+        "Large cardiophrenic fat pad",
+        "Bronchogenic cyst",
+        "Pericardial cyst",
+        "Morgagni hernia containing omentum",
+        "Solid thymoma"
+      ],
+      "answer": 2,
+      "explanation": "The classic benign triad in the anterior right cardiophrenic angle is fat pad (negative HU), pericardial cyst (near-water density, ~0 HU), and Morgagni hernia. Bronchogenic cysts are typically middle mediastinal/subcarinal."
+    },
+    {
+      "id": "bucom29-rad-010",
+      "origin": "BUCOM 29 (2026)",
+      "tags": ["Dr. Hassanien Albayati", "Abdominal X-Ray 2 (Gas Patterns & Calcifications)"],
+      "stem": "On plain abdominal imaging, extraluminal gas within the peritoneal cavity is best described as:",
+      "choices": [
+        "Always normal",
+        "Seen only in penetrating trauma",
+        "Normal after heavy meals",
+        "Never normal (except following recent surgery or procedure)",
+        "Best assessed on a supine abdominal radiograph"
+      ],
+      "answer": 3,
+      "explanation": "Free intraperitoneal (extraluminal) gas is abnormal and indicates hollow-viscus perforation unless there is a relevant recent post-operative or post-procedural history (typically persisting 5–7 days)."
+    },
+    {
+      "id": "bucom29-rad-011",
+      "origin": "BUCOM 29 (2026)",
+      "tags": ["Dr. Hassanien Albayati", "Abdominal X-Ray 1 (Systematic Approach)"],
+      "stem": "Which of the following is the best plain radiographic view to detect pneumoperitoneum (free intraperitoneal air under the diaphragm)?",
+      "choices": [
+        "Supine abdominal radiograph",
+        "Erect abdominal radiograph",
+        "Left lateral decubitus abdominal radiograph",
+        "Erect chest radiograph",
+        "Prone abdominal radiograph"
+      ],
+      "answer": 3,
+      "explanation": "An erect chest radiograph is the best plain-film projection for diagnosing pneumoperitoneum, demonstrating a subdiaphragmatic crescent of free air."
+    },
+    {
+      "id": "bucom29-rad-012",
+      "origin": "BUCOM 29 (2026)",
+      "tags": ["Dr. Ousama Ayad", "Chest X-Ray 4 (The Pleura)"],
+      "stem": "A patient is suspected of having a very small pleural fluid collection (likely less than 50 mL) following minor thoracic trauma. Which plain radiographic projection is most sensitive for detecting this small amount of free fluid?",
+      "choices": [
+        "Lateral decubitus view with the affected side down",
+        "Supine AP chest radiograph",
+        "Upright PA chest radiograph",
+        "Lateral decubitus view with the affected side up",
+        "Lateral chest radiograph"
+      ],
+      "answer": 0,
+      "explanation": "A lateral decubitus radiograph with the affected side down allows very small volumes of free pleural fluid to layer dependently along the lateral chest wall, making it the most sensitive plain-film view."
+    },
+    {
+      "id": "bucom29-rad-013",
+      "origin": "BUCOM 29 (2026)",
+      "tags": ["Dr. Ousama Ayad", "Chest X-Ray 4 (The Pleura)"],
+      "stem": "A 45-year-old woman presents with fever and pleuritic chest pain. Contrast-enhanced chest CT shows a pleural fluid collection that does not shift on decubitus views, with thickened and enhancing visceral and parietal pleura separated by fluid (the 'split pleura' sign). What does this indicate?",
+      "choices": [
+        "Subpulmonary free pleural effusion",
+        "Simple transudative effusion from congestive heart failure",
+        "Loculated exudative fluid, often seen in empyema",
+        "Benign calcified pleural plaque due to chronic asbestos exposure",
+        "Simple uncomplicated pneumothorax"
+      ],
+      "answer": 2,
+      "explanation": "Non-shifting fluid bordered by thickened, enhancing visceral and parietal pleura represents a loculated exudative collection, classically an empyema."
+    },
+    {
+      "id": "bucom29-rad-014",
+      "origin": "BUCOM 29 (2026)",
+      "tags": ["Dr. Hassanien Albayati", "Abdominal X-Ray 1 (Systematic Approach)"],
+      "stem": "On a plain abdominal radiograph, which of the following features reliably differentiates the large intestine from the small intestine?",
+      "choices": [
+        "Haustral markings that do not extend from wall to wall",
+        "Valvulae conniventes crossing the entire lumen",
+        "Predominantly central abdominal distribution",
+        "Normal caliber strictly less than 2.5 cm",
+        "Absence of solid fecal matter"
+      ],
+      "answer": 0,
+      "explanation": "Large bowel loops are peripheral, larger in caliber (up to ~55 mm), contain solid feces, and have haustral markings that do NOT extend from wall to wall (unlike small bowel valvulae conniventes)."
+    },
+    {
+      "id": "bucom29-rad-015",
+      "origin": "BUCOM 29 (2026)",
+      "tags": ["Dr. Hassanien Albayati", "Abdominal X-Ray 1 (Systematic Approach)"],
+      "stem": "Regarding air-fluid levels seen on a normal erect abdominal radiograph, which of the following statements is TRUE?",
+      "choices": [
+        "The stomach never shows an air-fluid level",
+        "The small intestine may normally show a few (two or three) air-fluid levels",
+        "The large bowel normally contains multiple prominent air-fluid levels",
+        "Multiple long air-fluid levels in the central abdomen are a normal finding",
+        "Air-fluid levels are best demonstrated on a supine film"
+      ],
+      "answer": 1,
+      "explanation": "On a normal erect AXR, an air-fluid level is expected in the stomach, and 2–3 small air-fluid levels may be seen in the small bowel; none are normally expected in the large bowel."
+    },
+    {
+      "id": "bucom29-rad-016",
+      "origin": "BUCOM 29 (2026)",
+      "tags": ["Dr. Hassanien Albayati", "Contrast Agents 3 (GI Agents & Barium Swallow)"],
+      "stem": "Compared with barium sulphate for gastrointestinal contrast studies, Gastrografin (water-soluble iodinated contrast) is characterized by being:",
+      "choices": [
+        "Hypertonic, irritant, and less radiopaque",
+        "Inert and more radiopaque",
+        "Preferred for routine mucosal coating of the stomach",
+        "Completely safe if aspirated into the lungs",
+        "Insoluble in water with a particle size of 0.1–3 µm"
+      ],
+      "answer": 0,
+      "explanation": "Gastrografin is hypertonic, irritant, and less radiopaque than barium sulphate, but it is used when GI perforation or leakage is suspected."
+    },
+    {
+      "id": "bucom29-rad-017",
+      "origin": "BUCOM 29 (2026)",
+      "tags": ["Dr. Hassanien Albayati", "Hepatobiliary Imaging 1 (Liver & Biliary)"],
+      "stem": "Which of the following is considered the first-line imaging modality for assessing the gallbladder and biliary system?",
+      "choices": [
+        "MRI",
+        "Ultrasound (US)",
+        "ERCP",
+        "CT scan",
+        "Percutaneous transhepatic cholangiography (PTC)"
+      ],
+      "answer": 1,
+      "explanation": "Ultrasound is the first-line investigation for the biliary system and gallbladder because it is non-invasive, widely available, has no radiation, and readily detects stones, wall thickening, and ductal dilatation."
+    },
+    {
+      "id": "bucom29-rad-018",
+      "origin": "BUCOM 29 (2026)",
+      "tags": ["Dr. Ousama Ayad", "Chest X-Ray 10 (Cardiac Radiology)"],
+      "stem": "A young adult with pectus excavatum (severely depressed sternum) and no cardiac disease undergoes a PA chest radiograph. Which radiological change is classically produced by this chest wall deformity?",
+      "choices": [
+        "Apparent enlargement of the heart outline with displacement and rotation",
+        "True concentric left ventricular hypertrophy",
+        "Diffuse bilateral bat's-wing alveolar edema",
+        "Prominent right-sided pericardial calcification",
+        "Rapid tapering of the peripheral pulmonary arteries"
+      ],
+      "answer": 0,
+      "explanation": "A depressed sternum in pectus excavatum rotates and displaces the heart, mimicking cardiomegaly and an altered cardiac contour on a PA film despite a normal heart."
+    },
+    {
+      "id": "bucom29-rad-019",
+      "origin": "BUCOM 29 (2026)",
+      "tags": ["Dr. Ousama Ayad", "Chest X-Ray 4 (The Pleura)"],
+      "stem": "Which of the following is the classic radiological feature of pleural effusions caused by congestive heart failure?",
+      "choices": [
+        "Often bilateral, and if unilateral, almost always on the right side",
+        "Always unilateral and strictly left-sided",
+        "Invariably loculated within the minor fissure",
+        "Associated with a normal heart size and bilateral calcified plaques",
+        "Always accompanied by a straight horizontal air-fluid level"
+      ],
+      "answer": 0,
+      "explanation": "Pleural effusions in heart failure are typically bilateral (often larger on the right than the left); when unilateral, they are almost always right-sided."
+    },
+    {
+      "id": "bucom29-rad-020",
+      "origin": "BUCOM 29 (2026)",
+      "tags": ["Dr. Qasim Tajj Al-Deen", "Arthritis Radiology"],
+      "stem": "All of the following are classified as erosive (inflammatory) arthritides EXCEPT:",
+      "choices": [
+        "Hemophilic arthropathy",
+        "Gout",
+        "Osteoarthritis",
+        "Ankylosing spondylitis (rheumatoid variant)",
+        "Psoriatic arthritis"
+      ],
+      "answer": 2,
+      "explanation": "Osteoarthritis is a hypertrophic (degenerative, non-inflammatory) arthritis characterized by bone production/osteophytes and sclerosis, not erosions."
+    },
+    {
+      "id": "bucom29-rad-021",
+      "origin": "BUCOM 29 (2026)",
+      "tags": ["Dr. Qasim Tajj Al-Deen", "Arthritis Radiology"],
+      "stem": "A patient presents with severe joint pain and knee radiographs show fragmentation, sclerosis, deformity, and dislocation of the joint. Which of the following is the most likely diagnosis?",
+      "choices": [
+        "Infectious (septic) arthritis",
+        "Osteoarthritis",
+        "Gout",
+        "Hemophilic arthropathy",
+        "Charcot's (neuropathic) arthropathy"
+      ],
+      "answer": 4,
+      "explanation": "The classic X-ray hallmarks of Charcot's (neuropathic) arthropathy are fragmentation, sclerosis, deformity, dislocation, soft tissue swelling, and joint destruction."
+    },
+    {
+      "id": "bucom29-rad-022",
+      "origin": "BUCOM 29 (2026)",
+      "tags": ["Dr. Qasim Tajj Al-Deen", "Arthritis Radiology"],
+      "stem": "All of the following are classic radiographic findings of hemophilic arthropathy EXCEPT:",
+      "choices": [
+        "Overgrowth of the epiphyses",
+        "Resorption of secondary trabeculae",
+        "Longitudinal striations",
+        "Widening of the intercondylar notch of the knee",
+        "Absence of joint effusion"
+      ],
+      "answer": 4,
+      "explanation": "Hemophilic arthropathy classically causes recurrent hemarthrosis, leading to joint effusion (NOT absence of effusion), hemosiderin deposition, epiphyseal overgrowth, trabecular resorption, longitudinal striations, and a widened intercondylar notch."
+    },
+    {
+      "id": "bucom29-rad-023",
+      "origin": "BUCOM 29 (2026)",
+      "tags": ["Dr. Ousama Ayad", "Chest X-Ray 6 (Infections, TB, Fungal & Sarcoid)"],
+      "stem": "A patient with confirmed COVID-19 pneumonia is in the progressive stage (around day 6). What do chest imaging studies characteristically demonstrate?",
+      "choices": [
+        "Extension of ground-glass opacities and an increased crazy-paving pattern",
+        "Completely normal lungs in all severe cases",
+        "Isolated calcified pleural plaques along the diaphragm",
+        "A single well-defined popcorn-calcified nodule",
+        "Bilaterally enlarged hilar lymph nodes alone"
+      ],
+      "answer": 0,
+      "explanation": "The progressive stage of COVID-19 pneumonia (days 5–8) classically shows extension of bilateral ground-glass opacities, consolidation, and a crazy-paving pattern."
+    },
+    {
+      "id": "bucom29-rad-024",
+      "origin": "BUCOM 29 (2026)",
+      "tags": ["Dr. Ousama Ayad", "Chest X-Ray 2 (Abnormal Chest Signs & Collapse)"],
+      "stem": "A chest radiograph demonstrates linear (discoid) atelectasis seen as a thin, horizontally oriented band of collapse at the lung base. What is the most common underlying cause?",
+      "choices": [
+        "Hypoventilation due to postoperative or post-traumatic pain",
+        "Complete obstruction of a mainstem bronchus by carcinoma",
+        "Tension pneumothorax compressing the lobe",
+        "Large bilateral pleural effusions",
+        "Acute pulmonary thromboembolism without infarction"
+      ],
+      "answer": 0,
+      "explanation": "Linear (discoid/plate-like) atelectasis is non-obstructive and results from hypoventilation—most commonly due to postoperative or post-traumatic pain."
+    },
+    {
+      "id": "bucom29-rad-025",
+      "origin": "BUCOM 29 (2026)",
+      "tags": ["Dr. Hassanien Albayati", "Hepatobiliary Imaging 1 (Liver & Biliary)"],
+      "stem": "In established liver cirrhosis, which lobe of the liver characteristically decreases in size on imaging?",
+      "choices": [
+        "Right hepatic lobe",
+        "Left lateral segment",
+        "Caudate lobe",
+        "Quadrate lobe",
+        "All lobes equally"
+      ],
+      "answer": 0,
+      "explanation": "In cirrhosis, the right hepatic lobe (and medial segment of the left lobe) typically atrophies/decreases in size, while the caudate lobe and left lateral segment often hypertrophy."
+    },
+    {
+      "id": "bucom29-rad-026",
+      "origin": "BUCOM 29 (2026)",
+      "tags": ["Dr. Hassanien Albayati", "Contrast Agents 3 (GI Agents & Barium Swallow)"],
+      "stem": "Which of the following is the preferred contrast agent for routine fluoroscopic evaluation of the gastrointestinal tract (when perforation is not suspected)?",
+      "choices": [
+        "Barium sulphate",
+        "Gastrografin",
+        "Gadolinium-based contrast agent",
+        "Microbubble ultrasound contrast",
+        "Non-ionic iodinated intravenous contrast"
+      ],
+      "answer": 0,
+      "explanation": "Barium sulphate is the preferred GI contrast agent because it is inert and provides excellent opacification and mucosal coating."
+    },
+    {
+      "id": "bucom29-rad-027",
+      "origin": "BUCOM 29 (2026)",
+      "tags": ["Dr. Hassanien Albayati", "Contrast Agents 1 (General & Safety)"],
+      "stem": "Which of the following is a recognized complication of oral or rectal barium sulphate contrast studies?",
+      "choices": [
+        "Barium solidification and fecal impaction",
+        "Nephrogenic systemic fibrosis (NSF)",
+        "Contrast-induced acute kidney injury (CI-AKI)",
+        "Lactic acidosis in patients taking metformin",
+        "Severe anaphylactic IgE-mediated shock from iodine"
+      ],
+      "answer": 0,
+      "explanation": "Because barium is insoluble, it can solidify in the bowel causing constipation/fecal impaction or convert a partial large-bowel obstruction into a complete obstruction."
+    },
+    {
+      "id": "bucom29-rad-028",
+      "origin": "BUCOM 29 (2026)",
+      "tags": ["Dr. Hassanien Albayati", "Hepatobiliary Imaging 1 (Liver & Biliary)"],
+      "stem": "What is the approximate normal diameter range of the common bile duct (CBD) on ultrasound imaging?",
+      "choices": [
+        "1–2 mm",
+        "3–8 mm (e.g., 7 mm)",
+        "10–14 mm",
+        "15–20 mm",
+        "20–25 mm"
+      ],
+      "answer": 1,
+      "explanation": "The normal common bile duct (CBD) measures approximately 3–8 mm in diameter (length 5–15 cm)."
+    },
+    {
+      "id": "bucom29-rad-029",
+      "origin": "BUCOM 29 (2026)",
+      "tags": ["Dr. Hassanien Albayati", "Abdominal X-Ray 2 (Gas Patterns & Calcifications)"],
+      "stem": "Which wall marking seen on a plain abdominal radiograph distinguishes the large bowel from the small bowel?",
+      "choices": [
+        "Haustra",
+        "Valvulae conniventes",
+        "Kerley B lines",
+        "Air bronchograms",
+        "Rigler's double-wall sign"
+      ],
+      "answer": 0,
+      "explanation": "The large bowel is characterized by haustra (which do not extend across the entire lumen), whereas the small bowel displays valvulae conniventes (which cross wall to wall)."
+    },
+    {
+      "id": "bucom29-rad-030",
+      "origin": "BUCOM 29 (2026)",
+      "tags": ["Dr. Hassanien Albayati", "Hepatobiliary Imaging 2 (Pancreas & Spleen)"],
+      "stem": "Which of the following is a characteristic imaging finding of chronic pancreatitis?",
+      "choices": [
+        "Pancreatic fibrosis (along with calcifications, stones, and pseudocysts)",
+        "Acute diffuse edematous enlargement with normal architecture",
+        "Isolated sentinel loop sign without calcification",
+        "Popcorn calcification strictly within the liver",
+        "Bilateral hilar lymphadenopathy"
+      ],
+      "answer": 0,
+      "explanation": "Chronic pancreatitis is characterized on imaging by pancreatic fibrosis, stones/calcifications, pseudocysts, and parenchymal atrophy."
+    },
+    {
+      "id": "bucom29-rad-031",
+      "origin": "BUCOM 29 (2026)",
+      "tags": ["Dr. Hassanien Albayati", "Hepatobiliary Imaging 1 (Liver & Biliary)"],
+      "stem": "On hepatic ultrasound and cross-sectional anatomy, which vascular structures divide the liver into its right and left lobes?",
+      "choices": [
+        "Portal veins (and middle hepatic vein)",
+        "Splenic vein and inferior mesenteric vein",
+        "Cystic artery and common bile duct",
+        "Right and left renal veins",
+        "Azygos vein and thoracic aorta"
+      ],
+      "answer": 0,
+      "explanation": "As described in the hepatobiliary lecture, the portal veins (along with the hepatic venous planes) divide the liver into right and left lobes and 8 functional segments."
+    },
+    {
+      "id": "bucom29-rad-032",
+      "origin": "BUCOM 29 (2026)",
+      "tags": ["Dr. Hassanien Albayati", "Abdominal X-Ray 2 (Gas Patterns & Calcifications)"],
+      "stem": "On an abdominal radiograph, extraluminal gas outside the bowel lumen is considered:",
+      "choices": [
+        "Never normal except following recent surgery or instrumentation",
+        "A normal variant in elderly patients",
+        "Expected in uncomplicated constipation",
+        "Pathognomonic of acute appendicitis perforation",
+        "A benign finding requiring no clinical correlation"
+      ],
+      "answer": 0,
+      "explanation": "Extraluminal gas is never normal unless there is recent abdominal surgery or instrumentation (note: perforated appendix classically does NOT cause free intraperitoneal air)."
+    },
+    {
+      "id": "bucom29-rad-033",
+      "origin": "BUCOM 29 (2026)",
+      "tags": ["Dr. Ousama Ayad", "Chest X-Ray 2 (Abnormal Chest Signs & Collapse)"],
+      "stem": "Forty-eight hours after an open cholecystectomy, a patient develops mild hypoxia. Chest X-ray shows a thin, horizontally oriented band of opacity at the lung base representing linear (discoid) atelectasis. What is the most likely cause?",
+      "choices": [
+        "Hypoventilation secondary to postoperative or post-traumatic pain",
+        "Intraluminal tumor obstructing the main bronchus",
+        "Large pleural effusion causing passive compression",
+        "Tension pneumothorax",
+        "Aspergillus colonization of an old cavity"
+      ],
+      "answer": 0,
+      "explanation": "Linear/discoid atelectasis at the lung bases is a classic postoperative finding caused by pain-induced hypoventilation, not bronchial obstruction."
+    },
+    {
+      "id": "bucom29-rad-034",
+      "origin": "BUCOM 29 (2026)",
+      "tags": ["Dr. Ousama Ayad", "Chest X-Ray 7 (Interstitial Fibrosis & CVD)"],
+      "stem": "Which radiological/pathological feature helps differentiate coal workers' pneumoconiosis (CWP) from silicosis?",
+      "choices": [
+        "CWP shows centriacinar emphysema surrounded by nodules",
+        "CWP is exclusively basal and peripheral",
+        "Silicosis always causes bilateral calcified pleural plaques",
+        "CWP never progresses to progressive massive fibrosis (PMF)",
+        "Silicosis causes geometric fibrosis conforming to a radiation field"
+      ],
+      "answer": 0,
+      "explanation": "Although both CWP and silicosis cause upper-zone nodules and progressive massive fibrosis (PMF), CWP is classically associated with centriacinar/focal emphysema surrounding coal dust nodules."
+    },
+    {
+      "id": "bucom29-rad-035",
+      "origin": "BUCOM 29 (2026)",
+      "tags": ["Dr. Ousama Ayad", "Chest X-Ray 5 (Mediastinum, Hilum & Diaphragm)"],
+      "stem": "A 55-year-old woman presents with fluctuating muscle weakness and diplopia. Chest CT reveals a well-defined homogeneous soft-tissue mass in the anterior mediastinum suggestive of a thymoma. Which imaging feature best differentiates an invasive from a non-invasive thymoma?",
+      "choices": [
+        "Development of pleural/drop metastases or direct invasion of adjacent mediastinal structures",
+        "Presence of a cystic component within the mass",
+        "Smooth displacement of adjacent lung parenchyma",
+        "Higher density enhancement after intravenous contrast alone",
+        "Location strictly in the anterior mediastinum"
+      ],
+      "answer": 0,
+      "explanation": "Invasive thymomas are distinguished from non-invasive thymomas on CT by direct invasion of adjacent structures/fat planes or the presence of pleural ('drop') metastases."
+    },
+    {
+      "id": "bucom29-rad-036",
+      "origin": "BUCOM 29 (2026)",
+      "tags": ["Dr. Ousama Ayad", "Chest X-Ray 5 (Mediastinum, Hilum & Diaphragm)"],
+      "stem": "Which of the following CT features of an anterior mediastinal thymoma strongly indicates malignant/invasive behavior?",
+      "choices": [
+        "Presence of pleural drop metastases",
+        "A cystic component inside the mass",
+        "Simple displacement of adjacent lung parenchyma",
+        "Uniform higher density enhancement after IV contrast",
+        "Small punctate calcification within a well-circumscribed capsule"
+      ],
+      "answer": 0,
+      "explanation": "Pleural drop metastases are a definitive CT sign of invasive (malignant) thymoma."
+    },
+    {
+      "id": "bucom29-rad-037",
+      "origin": "BUCOM 29 (2026)",
+      "tags": ["Dr. Ousama Ayad", "Chest X-Ray 9 (Lung Cancer, Mets & Lymphoma)"],
+      "stem": "A chest CT scan shows superior mediastinal lymphadenopathy involving the pre-vascular and pre-tracheal nodes, accompanied by a pulmonary mass containing an air bronchogram. Given a diagnosis of non-Hodgkin lymphoma, what is the primary mechanism of this pulmonary parenchymal involvement?",
+      "choices": [
+        "Direct extension/infiltration into the lung parenchyma (interstitial/alveolar infiltration around patent airways)",
+        "Check-valve bronchial obstruction causing air-trapping",
+        "Hematogenous septic embolization",
+        "Surfactant deficiency leading to alveolar collapse",
+        "Post-radiation geometric fibrosis"
+      ],
+      "answer": 0,
+      "explanation": "Pulmonary lymphoma typically spreads by direct extension from involved nodes or peribronchovascular infiltration, preserving patent bronchi and producing air bronchograms that mimic pneumonia."
+    },
+    {
+      "id": "bucom29-rad-038",
+      "origin": "BUCOM 29 (2026)",
+      "tags": ["Dr. Ousama Ayad", "Chest X-Ray 2 (Abnormal Chest Signs & Collapse)"],
+      "stem": "A 55-year-old male chronic smoker has a chest X-ray showing a dense triangular opacity in the right upper zone with an elevated horizontal fissure and a small right hilum. Which of the following is the DIRECT sign of lobar collapse in this picture?",
+      "choices": [
+        "Compensatory hyperinflation of the lower and middle lobes",
+        "Elevated ipsilateral hemidiaphragm",
+        "Displacement of the interlobar (horizontal) fissure",
+        "Displacement of the trachea to the affected side",
+        "Narrowing of the ipsilateral rib spaces"
+      ],
+      "answer": 2,
+      "explanation": "Displacement of the interlobar fissures is the hallmark direct sign of lobar collapse (volume loss). Tracheal shift, hemidiaphragm elevation, and compensatory hyperinflation are indirect signs."
+    },
+    {
+      "id": "bucom29-rad-039",
+      "origin": "BUCOM 29 (2026)",
+      "tags": ["Dr. Ousama Ayad", "Chest X-Ray 8 (Airways, Distress, PE & Trauma)"],
+      "stem": "In the NICU, a premature neonate develops significant respiratory distress. Chest X-ray demonstrates diffuse micro-atelectasis (fine granular opacities) with prominent air bronchograms despite patent central airways. What is the underlying pathophysiology?",
+      "choices": [
+        "Compression of the lungs by pleural effusion or pneumothorax",
+        "Obstruction of the bronchus by a foreign body or sticky meconium",
+        "Increased alveolar surface tension and alveolar collapse due to surfactant deficiency",
+        "Hypoventilation secondary to postoperative pain",
+        "Diffuse lymphangitis carcinomatosa"
+      ],
+      "answer": 2,
+      "explanation": "Hyaline membrane disease (NRDS) in premature infants is caused by surfactant deficiency, which prevents reduction of alveolar surface tension and leads to diffuse alveolar collapse (micro-atelectasis) with patent air bronchograms."
+    },
+    {
+      "id": "bucom29-rad-040",
+      "origin": "BUCOM 29 (2026)",
+      "tags": ["Dr. Ousama Ayad", "Chest X-Ray 10 (Cardiac Radiology)"],
+      "stem": "A patient presents with pulmonary arterial hypertension (PAH), and high-resolution CT (HRCT) reveals a mosaic pattern of lung attenuation. Which of the following is TRUE regarding this vascular mosaic pattern?",
+      "choices": [
+        "Areas of low attenuation contain vessels of diminished size",
+        "Areas of low attenuation contain dilated, engorged vessels",
+        "Areas of high attenuation contain no visible blood vessels",
+        "It excludes both primary and secondary pulmonary hypertension",
+        "It is exclusively seen in acute bacterial lobar pneumonia"
+      ],
+      "answer": 0,
+      "explanation": "A vascular mosaic pattern in PAH shows regional perfusion variations: areas of high attenuation contain larger-caliber vessels, whereas areas of low attenuation contain vessels of diminished size."
+    },
+    {
+      "id": "bucom29-rad-041",
+      "origin": "BUCOM 29 (2026)",
+      "tags": ["Dr. Ousama Ayad", "Chest X-Ray 6 (Infections, TB, Fungal & Sarcoid)"],
+      "stem": "On HRCT of the chest in patients with pulmonary sarcoidosis, which of the following is a hallmark early finding seen in the majority of patients (~80%)?",
+      "choices": [
+        "Bilateral symmetrical hilar and mediastinal lymphadenopathy",
+        "Unilateral anterior mediastinal mass with fat density",
+        "Lower-zone predominant subpleural honeycomb cysts alone",
+        "Multiple cavitating mid-zone masses with air-fluid levels",
+        "Bilateral calcified diaphragmatic pleural plaques"
+      ],
+      "answer": 0,
+      "explanation": "Bilateral, symmetrical hilar lymphadenopathy (often with right paratracheal/mediastinal nodes) is the classic hallmark of sarcoidosis."
+    },
+    {
+      "id": "bucom29-rad-042",
+      "origin": "BUCOM 29 (2026)",
+      "tags": ["Dr. Ousama Ayad", "Chest X-Ray 4 (The Pleura)"],
+      "stem": "A 45-year-old man with severe emphysema presents with acute dyspnea. Which of the following radiographic signs is NOT sufficient on its own to confirm the diagnosis of pneumothorax rather than a large emphysematous bulla?",
+      "choices": [
+        "Absence of peripheral pulmonary vessels",
+        "Identification of a distinct visceral pleural edge with a clear space beyond it",
+        "Mediastinal shift away from the affected side with a depressed hemidiaphragm",
+        "A straight horizontal air-fluid level in the pleural space",
+        "Increased density of the underlying collapsed lung"
+      ],
+      "answer": 0,
+      "explanation": "Absence of peripheral pulmonary vessels alone is insufficient to diagnose pneumothorax because large emphysematous bullae also lack visible vessels; a distinct visceral pleural line is mandatory."
+    }
+  ]
+}

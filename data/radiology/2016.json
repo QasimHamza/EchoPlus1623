@@ -1,0 +1,642 @@
+{
+  "id": "bucom-2016-radiology-final",
+  "subject": "radiology",
+  "subtopic": "Final Exam (2015-2016, First Round)",
+  "title": "BUCOM 2016 — Diagnostic Radiology Final Exam (Fifth Stage)",
+  "description": "42 verified, course-relevant Radiology MCQs from BUCOM 2016 (فاينل اشعة 2016 محلول .pdf) with explanations and Professor + Lecture tags.",
+  "tags": ["BUCOM 2016", "Radiology", "Final Exam"],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-30T00:00:00Z",
+  "questions": [
+    {
+      "id": "bucom2016-rad-001",
+      "origin": "BUCOM 2016",
+      "tags": ["Dr. Qasim Tajj Al-Deen", "Bone Radiology 1"],
+      "stem": "All of the following are associated with decreased bone density/osteoporosis EXCEPT:",
+      "choices": [
+        "Sclerotic bone",
+        "Rugger jersey spine",
+        "Erlenmeyer flask deformity",
+        "Osteoporosis circumscripta",
+        "Decreased bone density on plain X-ray film"
+      ],
+      "answer": 0,
+      "explanation": "Sclerotic bone represents increased bone density (e.g., Paget's disease, osteopetrosis, prostatic metastases), not osteoporosis."
+    },
+    {
+      "id": "bucom2016-rad-002",
+      "origin": "BUCOM 2016",
+      "tags": ["Dr. Qasim Tajj Al-Deen", "Bone Radiology 1"],
+      "stem": "Onion-peel (lamellated) periosteal reaction occurs in all of the following EXCEPT:",
+      "choices": [
+        "Ewing sarcoma",
+        "Infection (osteomyelitis)",
+        "Osteosarcoma",
+        "Chondrosarcoma",
+        "Lymphoma"
+      ],
+      "answer": 3,
+      "explanation": "Lamellated (onion-skin) periosteal reaction is classically seen in Ewing sarcoma, osteomyelitis, osteosarcoma, and lymphoma—not typically chondrosarcoma. (Note: Original scanned key selected osteosarcoma/C; chondrosarcoma is the classic exception.)"
+    },
+    {
+      "id": "bucom2016-rad-003",
+      "origin": "BUCOM 2016",
+      "tags": ["Dr. Qasim Tajj Al-Deen", "Arthritis Radiology"],
+      "stem": "Joint changes of rheumatoid arthritis (RA) include all of the following EXCEPT:",
+      "choices": [
+        "Periostitis",
+        "Secondary osteoarthritis",
+        "Osteoporosis",
+        "Marginal erosions",
+        "Symmetrical joint involvement"
+      ],
+      "answer": 0,
+      "explanation": "RA causes symmetrical bilateral involvement, periarticular osteoporosis, marginal erosions, and late secondary osteoarthritis—NOT periostitis (which favors Reiter's/psoriatic arthritis)."
+    },
+    {
+      "id": "bucom2016-rad-004",
+      "origin": "BUCOM 2016",
+      "tags": ["Dr. Qasim Tajj Al-Deen", "Bone Radiology 2"],
+      "stem": "Bony secondaries (metastases) are usually:",
+      "choices": [
+        "Osteolytic",
+        "Osteoblastic",
+        "Mixed",
+        "Expansile only",
+        "Both osteolytic and mixed (A and C)"
+      ],
+      "answer": 4,
+      "explanation": "Most bone metastases are osteolytic or mixed (with prostate and sometimes breast classically producing osteoblastic/sclerotic deposits)."
+    },
+    {
+      "id": "bucom2016-rad-005",
+      "origin": "BUCOM 2016",
+      "tags": ["Dr. Ousama Ayad", "Chest X-Ray 4 (The Pleura)"],
+      "stem": "Concerning pleural thickening and pleural fibrosis, which statement is TRUE?",
+      "choices": [
+        "Fibrotic pleural thickening occurs especially in the cardiophrenic angle",
+        "Almost always we can distinguish pleural effusion from thickening on conventional CXR",
+        "Pleural scarring is nearly always much smaller in volume than the original pleural effusion",
+        "Ultrasound or CT is unable to distinguish between pleural thickening and effusion",
+        "Localized plaques along the lateral chest wall commonly indicate silicosis"
+      ],
+      "answer": 2,
+      "explanation": "Pleural scarring is nearly always much smaller in volume than the original effusion and typically involves the costophrenic angles. Lateral chest-wall plaques indicate asbestos exposure."
+    },
+    {
+      "id": "bucom2016-rad-006",
+      "origin": "BUCOM 2016",
+      "tags": ["Dr. Ousama Ayad", "Chest X-Ray 7 (Interstitial Fibrosis & CVD)"],
+      "stem": "In a female patient with collagen vascular disease, which statement is TRUE?",
+      "choices": [
+        "In rheumatoid lung, the most common chest finding is hilar lymphadenopathy",
+        "In systemic lupus erythematosus (SLE), the CXR is usually normal",
+        "In rheumatoid lung, spherical nodules always exceed 3 cm",
+        "In Wegener's granulomatosis, consolidations are usually in the upper zones",
+        "In scleroderma, pleural effusion is very common"
+      ],
+      "answer": 1,
+      "explanation": "In SLE, the chest radiograph is usually normal. In RA, pleural effusion is the commonest finding and nodules rarely exceed 3 cm; Wegener's favors mid zones; effusions are rare in scleroderma."
+    },
+    {
+      "id": "bucom2016-rad-007",
+      "origin": "BUCOM 2016",
+      "tags": ["Dr. Ousama Ayad", "Chest X-Ray 5 (Mediastinum, Hilum & Diaphragm)"],
+      "stem": "Which of the following statements regarding hilar lymph node enlargement is TRUE?",
+      "choices": [
+        "Unilateral hilar LN enlargement never occurs with metastasis of bronchial carcinoma",
+        "TB is the commonest cause of unilateral hilar adenopathy in adults",
+        "Bilateral hilar LN enlargement never occurs in malignant lymphoma",
+        "Sarcoidosis is the commonest cause of bilateral hilar LN enlargement",
+        "Fungal diseases are a common cause of bilateral hilar LN enlargement"
+      ],
+      "answer": 3,
+      "explanation": "Sarcoidosis is by far the commonest cause of bilateral symmetrical hilar lymphadenopathy. TB is the commonest cause of unilateral hilar adenopathy in children."
+    },
+    {
+      "id": "bucom2016-rad-008",
+      "origin": "BUCOM 2016",
+      "tags": ["Dr. Ousama Ayad", "Chest X-Ray 6 (Infections, TB, Fungal & Sarcoid)"],
+      "stem": "Regarding postprimary tuberculosis findings on chest radiography, which statement is TRUE?",
+      "choices": [
+        "It is usually confined to the upper posterior portions of the chest",
+        "The initial lesions are multiple large areas of cavitation",
+        "It never takes the form of lower or middle lobe bronchopneumonia",
+        "Pleural effusions are rare",
+        "Unlike primary TB, postprimary TB never spreads to miliary disease"
+      ],
+      "answer": 0,
+      "explanation": "Postprimary TB classically affects the apical and posterior segments of the upper lobes (and apical segments of the lower lobes), often bilaterally."
+    },
+    {
+      "id": "bucom2016-rad-009",
+      "origin": "BUCOM 2016",
+      "tags": ["Dr. Ousama Ayad", "Chest X-Ray 6 (Infections, TB, Fungal & Sarcoid)"],
+      "stem": "Regarding pulmonary sarcoidosis, which statement is TRUE?",
+      "choices": [
+        "When paratracheal lymphadenopathy is present, it is almost invariably bilateral and symmetrical",
+        "Unlike lymphoma, lymph node enlargement is never predominant in the anterior mediastinum",
+        "Reticulonodular shadows are maximal in the lower zones",
+        "Approximately 90% of patients develop a significant degree of lung involvement",
+        "It is characterized histologically by caseating granulomas"
+      ],
+      "answer": 1,
+      "explanation": "In sarcoidosis, mediastinal lymphadenopathy is never predominant in the anterior mediastinum (unlike lymphoma), ~90% resolve without significant lung fibrosis, and fibrosis is maximal in mid/upper zones."
+    },
+    {
+      "id": "bucom2016-rad-010",
+      "origin": "BUCOM 2016",
+      "tags": ["Dr. Ousama Ayad", "Chest X-Ray 1 (Techniques & Normal Anatomy)"],
+      "stem": "The right border of the mediastinum/heart on a PA chest X-ray is formed by all of the following EXCEPT:",
+      "choices": [
+        "Right paratracheal line",
+        "Superior vena cava (SVC)",
+        "Right atrium",
+        "Inferior vena cava (IVC)",
+        "Left atrial appendage"
+      ],
+      "answer": 4,
+      "explanation": "The left atrial appendage forms part of the LEFT cardiac border (below the main pulmonary artery), not the right border."
+    },
+    {
+      "id": "bucom2016-rad-011",
+      "origin": "BUCOM 2016",
+      "tags": ["Dr. Ousama Ayad", "Chest X-Ray 6 (Infections, TB, Fungal & Sarcoid)"],
+      "stem": "A male patient undergoes laboratory investigations and is diagnosed with pulmonary tuberculosis. Which of the following is the most appropriate statement?",
+      "choices": [
+        "The Ghon focus develops in the hilar region of the lung",
+        "Miliary TB does not occur in primary TB",
+        "Postprimary TB is usually confined to the upper posterior portions of the chest",
+        "A tuberculoma is almost invariably active",
+        "Primary TB never presents as a pleural effusion alone"
+      ],
+      "answer": 2,
+      "explanation": "Postprimary TB is classically confined to the apical/posterior upper lobes. The Ghon focus is peripheral (mid/upper zone), miliary TB results from hematogenous spread of primary TB, and tuberculomas are almost always inactive."
+    },
+    {
+      "id": "bucom2016-rad-012",
+      "origin": "BUCOM 2016",
+      "tags": ["Dr. Ousama Ayad", "Chest X-Ray 5 (Mediastinum, Hilum & Diaphragm)"],
+      "stem": "Regarding mediastinal masses, which statement is TRUE?",
+      "choices": [
+        "The characteristic feature of an intrathoracic thyroid mass (goitre) is that it extends from the superior mediastinum into the neck",
+        "Lymphadenopathy is a rare cause of mediastinal swelling",
+        "Dermoid cysts are for practical purposes confined to the posterior mediastinum",
+        "Calcification invariably occurs in malignant lymphadenopathy",
+        "Neurogenic tumors are commonest in the anterior mediastinum"
+      ],
+      "answer": 0,
+      "explanation": "Intrathoracic goitre is the commonest superior mediastinal mass, extends continuously into the neck, and typically displaces the trachea."
+    },
+    {
+      "id": "bucom2016-rad-013",
+      "origin": "BUCOM 2016",
+      "tags": ["Dr. Qasim Tajj Al-Deen", "Bone Radiology 1"],
+      "stem": "Which of the following is the MOST aggressive/malignant type of periosteal reaction?",
+      "choices": [
+        "Lamellated (onion-skin)",
+        "Sunburst",
+        "Codman's triangle",
+        "Solid",
+        "Both lamellated and sunburst"
+      ],
+      "answer": 2,
+      "explanation": "Dr. Qasim's Bone Radiology lecture ranks periosteal reactions from least to most malignant as: Solid → Lamellated → Sunburst → Codman's triangle."
+    },
+    {
+      "id": "bucom2016-rad-014",
+      "origin": "BUCOM 2016",
+      "tags": ["Dr. Qasim Tajj Al-Deen", "Bone Radiology 2"],
+      "stem": "Radiological features of an osteoblastic bone tumor include all of the following EXCEPT:",
+      "choices": [
+        "Comma-shaped calcification",
+        "Fluffy appearance",
+        "Cotton-like density",
+        "Cloud-like density",
+        "Periosteal reaction"
+      ],
+      "answer": 0,
+      "explanation": "Comma-shaped, punctate, annular, or popcorn-like calcifications indicate a cartilaginous tumor matrix, whereas osteoblastic tumors produce fluffy, cotton-like, or cloud-like densities."
+    },
+    {
+      "id": "bucom2016-rad-015",
+      "origin": "BUCOM 2016",
+      "tags": ["Dr. Qasim Tajj Al-Deen", "Bone Radiology 2"],
+      "stem": "Radiological features of a malignant bone tumor include all of the following EXCEPT:",
+      "choices": [
+        "Ill-defined margin",
+        "Wide zone of transition",
+        "Irregular margin",
+        "Expansile remodeling with thin intact cortex",
+        "Soft tissue mass"
+      ],
+      "answer": 3,
+      "explanation": "Expansile remodeling with a thin intact cortex and well-defined narrow transition zone favors a benign bone lesion."
+    },
+    {
+      "id": "bucom2016-rad-016",
+      "origin": "BUCOM 2016",
+      "tags": ["Dr. Qasim Tajj Al-Deen", "Bone Radiology 2"],
+      "stem": "Which of the following is the MOST malignant/aggressive pattern of bone destruction?",
+      "choices": [
+        "Geographic destruction",
+        "Moth-eaten destruction",
+        "Permeative destruction",
+        "Both geographic and moth-eaten",
+        "Solid periosteal thickening"
+      ],
+      "answer": 2,
+      "explanation": "Patterns of bone destruction from least to most aggressive are: Geographic → Moth-eaten → Permeative."
+    },
+    {
+      "id": "bucom2016-rad-017",
+      "origin": "BUCOM 2016",
+      "tags": ["Dr. Qasim Tajj Al-Deen", "Bone Radiology 2"],
+      "stem": "A 35-year-old man has an eccentric, lytic, expansile subarticular (epiphyseal) lesion with trabeculation in the proximal tibia and a well-defined sharp margin without sclerosis. What is the most likely diagnosis?",
+      "choices": [
+        "Aneurysmal bone cyst",
+        "Osteochondroma",
+        "Giant cell tumor (GCT)",
+        "Osteoblastoma",
+        "Chondroblastoma"
+      ],
+      "answer": 2,
+      "explanation": "An eccentric, expansile, epiphyseal/subarticular lytic lesion with a sharp non-sclerotic margin in a skeletally mature adult (35 years) is classic for giant cell tumor (GCT)."
+    },
+    {
+      "id": "bucom2016-rad-018",
+      "origin": "BUCOM 2016",
+      "tags": ["Dr. Qasim Tajj Al-Deen", "MRI"],
+      "stem": "Regarding MRI, all of the following are true EXCEPT:",
+      "choices": [
+        "No ionizing radiation",
+        "No adverse biological effects from diagnostic MRI",
+        "Information can be directly imaged in any plane",
+        "Requires a shorter scanning time compared to CT scan",
+        "Motion from breathing, cardiac pulsation, and peristalsis degrades the image"
+      ],
+      "answer": 3,
+      "explanation": "MRI requires a significantly longer scanning/acquisition time than CT scan."
+    },
+    {
+      "id": "bucom2016-rad-019",
+      "origin": "BUCOM 2016",
+      "tags": ["Dr. Ousama Ayad", "Chest X-Ray 9 (Lung Cancer, Mets & Lymphoma)"],
+      "stem": "Regarding chest malignancies, which statement is TRUE?",
+      "choices": [
+        "In lytic metastases to ribs, the most reliable sign is destruction of the cortex",
+        "Pleural metastases usually give rise to supraclavicular lymph node enlargement",
+        "Lymphangitis carcinomatosa never occurs due to spread from abdominal cancers",
+        "Pulmonary metastases are typically spherical and ill-defined",
+        "In chest lymphoma, pulmonary parenchymal involvement is usual"
+      ],
+      "answer": 0,
+      "explanation": "Cortical destruction (especially the upper rib border) is the most reliable sign of lytic rib metastasis. Abdominal and breast cancers can cause lymphangitis carcinomatosa."
+    },
+    {
+      "id": "bucom2016-rad-020",
+      "origin": "BUCOM 2016",
+      "tags": ["Dr. Ousama Ayad", "Chest X-Ray 10 (Cardiac Radiology)"],
+      "stem": "Regarding cardiac disorders on chest radiography, which statement is TRUE?",
+      "choices": [
+        "The standard plain films for evaluation of cardiac disease are the PA view only",
+        "The cardiothoracic ratio is only useful when measured on erect AP films",
+        "A marked increase or decrease in transverse cardiac diameter within a week or two, particularly if no pulmonary edema occurs, is virtually diagnostic of pericardial effusion",
+        "The diameter of the left lower lobe artery at its midpoint is normally 9–16 mm",
+        "In a significant left-to-right shunt, there is pulmonary oligemia"
+      ],
+      "answer": 2,
+      "explanation": "Rapid change in the globular cardiac silhouette over 1–2 weeks without pulmonary edema is virtually diagnostic of pericardial effusion."
+    },
+    {
+      "id": "bucom2016-rad-021",
+      "origin": "BUCOM 2016",
+      "tags": ["Dr. Hassanien Albayati", "Hepatobiliary Imaging 1 (Liver & Biliary)"],
+      "stem": "Signs of liver cirrhosis on CT scan and ultrasound include all of the following EXCEPT:",
+      "choices": [
+        "Reduction in the size of the right lobe of the liver",
+        "Smooth liver surface",
+        "Splenomegaly",
+        "Ascites",
+        "Irregular/nodular liver contour"
+      ],
+      "answer": 1,
+      "explanation": "Cirrhosis classically produces a nodular, irregular liver surface—not a smooth surface."
+    },
+    {
+      "id": "bucom2016-rad-022",
+      "origin": "BUCOM 2016",
+      "tags": ["Dr. Hassanien Albayati", "Contrast Agents 1 (General & Safety)"],
+      "stem": "Low-osmolar contrast agents (LOCA) have all of the following characteristics EXCEPT:",
+      "choices": [
+        "Non-ionic structure",
+        "Lower incidence of adverse reactions",
+        "Effective iodine concentration of 300–370 mg I/mL",
+        "Lower cost than high-osmolar contrast agents (HOCA)",
+        "Better patient tolerance"
+      ],
+      "answer": 3,
+      "explanation": "Low-osmolar non-ionic contrast agents (LOCM) are more expensive than older high-osmolar ionic agents (HOCM)."
+    },
+    {
+      "id": "bucom2016-rad-023",
+      "origin": "BUCOM 2016",
+      "tags": ["Dr. Hassanien Albayati", "Hepatobiliary Imaging 1 (Liver & Biliary)"],
+      "stem": "Ultrasound features of malignant liver metastases include all of the following EXCEPT:",
+      "choices": [
+        "Multiple lesions",
+        "Peripheral distribution",
+        "Variable size",
+        "Usually hyperechoic (though may be hypoechoic)",
+        "May resemble primary liver tumors"
+      ],
+      "answer": 3,
+      "explanation": "Liver metastases are usually hypoechoic on ultrasound (though they can occasionally be hyperechoic)."
+    },
+    {
+      "id": "bucom2016-rad-024",
+      "origin": "BUCOM 2016",
+      "tags": ["Dr. Hassanien Albayati", "Contrast Agents 3 (GI Agents & Barium Swallow)"],
+      "stem": "Barium sulphate is the best contrast study of the GI tract because of all of the following EXCEPT:",
+      "choices": [
+        "Produces excellent opacification",
+        "Good coating of the mucosa",
+        "Completely inert",
+        "Becomes solid and impacted",
+        "Absorbs X-rays well (radiopaque)"
+      ],
+      "answer": 3,
+      "explanation": "Solidification and impaction are drawbacks/complications of barium sulphate, not advantages."
+    },
+    {
+      "id": "bucom2016-rad-025",
+      "origin": "BUCOM 2016",
+      "tags": ["Dr. Hassanien Albayati", "Contrast Agents 2 (Barium Meal, FT & Enema)"],
+      "stem": "Complications of a barium meal study include all of the following EXCEPT:",
+      "choices": [
+        "Leakage of barium from an unsuspected perforation",
+        "Constipation",
+        "Conversion of partial large-bowel obstruction into complete obstruction by impaction",
+        "Barium appendicitis if barium impacts in the appendix",
+        "Diarrhea"
+      ],
+      "answer": 4,
+      "explanation": "Barium causes constipation/impaction (not diarrhea), barium appendicitis, aspiration, and peritoneal leakage if perforation is present."
+    },
+    {
+      "id": "bucom2016-rad-026",
+      "origin": "BUCOM 2016",
+      "tags": ["Dr. Hassanien Albayati", "Contrast Agents 1 (General & Safety)"],
+      "stem": "Risk factors for developing adverse reactions to iodinated contrast media include all of the following EXCEPT:",
+      "choices": [
+        "Allergy/atopy",
+        "Cardiac disease",
+        "Asthma",
+        "Cough with bloody sputum",
+        "Prior contrast reaction"
+      ],
+      "answer": 3,
+      "explanation": "Allergy, asthma, cardiac disease, and prior contrast reaction are recognized risk factors for iodinated contrast reactions."
+    },
+    {
+      "id": "bucom2016-rad-027",
+      "origin": "BUCOM 2016",
+      "tags": ["Dr. Hassanien Albayati", "Contrast Agents 1 (General & Safety)"],
+      "stem": "All of the following are true regarding gadolinium-based MRI contrast agents (GBCAs) EXCEPT:",
+      "choices": [
+        "Paramagnetic agent",
+        "Excretion is 95% hepatobiliary and 5% glomerular filtration",
+        "Shortens T1 relaxation time",
+        "Typical extracellular dose ~0.1 mmol/kg",
+        "Cleared predominantly unchanged by the kidneys"
+      ],
+      "answer": 1,
+      "explanation": "Most extracellular gadolinium-based contrast agents (GBCAs) are excreted predominantly by renal glomerular filtration, not hepatobiliary clearance."
+    },
+    {
+      "id": "bucom2016-rad-028",
+      "origin": "BUCOM 2016",
+      "tags": ["Dr. Ousama Ayad", "Chest X-Ray 1 (Techniques & Normal Anatomy)"],
+      "stem": "On an erect chest X-ray, we are looking for all of the following EXCEPT:",
+      "choices": [
+        "Free air under the diaphragm",
+        "Pneumonia",
+        "Pleural effusion",
+        "Air in the stomach",
+        "Kidney outline"
+      ],
+      "answer": 4,
+      "explanation": "Renal outlines are assessed on a supine KUB/abdominal radiograph, not on an erect chest X-ray."
+    },
+    {
+      "id": "bucom2016-rad-029",
+      "origin": "BUCOM 2016",
+      "tags": ["Dr. Hassanien Albayati", "Ultrasound Physics & Instrumentation"],
+      "stem": "Regarding ultrasound physics and attenuation, all of the following are true EXCEPT:",
+      "choices": [
+        "Ultrasound transmitted through tissue undergoes reflection",
+        "Half-value layer (HVL) is a measure of attenuation depth",
+        "Higher frequencies attenuate more rapidly than lower frequencies",
+        "Air has the lowest attenuation of body tissues",
+        "Absorption, reflection, and refraction contribute to attenuation"
+      ],
+      "answer": 3,
+      "explanation": "In Dr. Hassanien's Ultrasound lecture, attenuation order is: Air (lung) > bone > muscle > soft tissue > blood > water—so air has the HIGHEST attenuation, not the lowest."
+    },
+    {
+      "id": "bucom2016-rad-030",
+      "origin": "BUCOM 2016",
+      "tags": ["Dr. Qasim Tajj Al-Deen", "Arthritis Radiology"],
+      "stem": "The 'pencil-in-cup' ('cup-and-pencil') appearance of joints is classically seen in:",
+      "choices": [
+        "Reiter's syndrome",
+        "Psoriatic arthritis",
+        "Ankylosing spondylitis",
+        "Ulcerative colitis arthropathy",
+        "Rheumatoid arthritis"
+      ],
+      "answer": 1,
+      "explanation": "Psoriatic arthritis characteristically involves the DIP joints (hands > feet) and causes pencil-in-cup deformity with terminal phalangeal resorption."
+    },
+    {
+      "id": "bucom2016-rad-031",
+      "origin": "BUCOM 2016",
+      "tags": ["Dr. Qasim Tajj Al-Deen", "Urinary System Radiology 1"],
+      "stem": "All of the following are true about adult polycystic kidney disease (PKD) EXCEPT:",
+      "choices": [
+        "Bilateral lesions",
+        "Autosomal dominant inheritance",
+        "Symptoms typically appear at 30–50 years of age",
+        "Both kidneys are enlarged with a regular outline",
+        "The calyces are grossly stretched and distorted by cysts"
+      ],
+      "answer": 3,
+      "explanation": "In adult polycystic kidney disease, both kidneys are enlarged with an IRREGULAR/lobulated outline due to multiple bulging cysts."
+    },
+    {
+      "id": "bucom2016-rad-032",
+      "origin": "BUCOM 2016",
+      "tags": ["Dr. Ousama Ayad", "Chest X-Ray 10 (Cardiac Radiology)"],
+      "stem": "Regarding pulmonary edema on chest radiography, which statement is TRUE?",
+      "choices": [
+        "Kerley B lines are horizontal lines never more than 2 mm long",
+        "In interstitial pulmonary edema, blood vessel outlines become more distinct",
+        "Alveolar pulmonary edema is more severe than interstitial pulmonary edema",
+        "In alveolar pulmonary edema, shadowing is usually less dense close to the hilum",
+        "Alveolar edema occurs without any preceding interstitial edema"
+      ],
+      "answer": 2,
+      "explanation": "Alveolar edema is the more severe stage (perihilar bat's-wing opacity) and is always accompanied by interstitial edema (Kerley B lines up to 2 cm long, indistinct vessels)."
+    },
+    {
+      "id": "bucom2016-rad-033",
+      "origin": "BUCOM 2016",
+      "tags": ["Dr. Ousama Ayad", "Chest X-Ray 10 (Cardiac Radiology)"],
+      "stem": "Regarding pulmonary venous hypertension, which statement is TRUE?",
+      "choices": [
+        "Right ventricular failure is a common cause",
+        "In normal supine persons, lower zone vessels are larger than upper zone vessels",
+        "In raised pulmonary venous pressure, lower zone vessels selectively enlarge",
+        "Eventually in pulmonary venous hypertension, pulmonary edema will supervene",
+        "Peripheral pruning is the earliest sign of pulmonary venous hypertension"
+      ],
+      "answer": 3,
+      "explanation": "In raised pulmonary venous pressure (e.g., LV failure, mitral valve disease), upper-lobe blood diversion occurs first, and pulmonary edema eventually supervenes."
+    },
+    {
+      "id": "bucom2016-rad-034",
+      "origin": "BUCOM 2016",
+      "tags": ["Dr. Ousama Ayad", "Chest X-Ray 10 (Cardiac Radiology)"],
+      "stem": "Regarding pulmonary arterial hypertension (PAH), which statement is TRUE?",
+      "choices": [
+        "Even very mild cases of PAH appear clearly on plain CXR",
+        "The peripheral vessels within the lung are markedly enlarged",
+        "Left-to-right shunts may cause pulmonary arterial hypertension",
+        "PAH is caused by decreased pulmonary vascular resistance",
+        "The main pulmonary artery is typically smaller than normal"
+      ],
+      "answer": 2,
+      "explanation": "Conditions that increase pulmonary vascular resistance—including chronic left-to-right shunts, cor pulmonale, PE, and mitral disease—cause PAH (big hila/main PA, normal or small periphery)."
+    },
+    {
+      "id": "bucom2016-rad-035",
+      "origin": "BUCOM 2016",
+      "tags": ["Dr. Ousama Ayad", "Chest X-Ray 10 (Cardiac Radiology)"],
+      "stem": "Regarding heart shape and size on chest radiography, which statement is TRUE?",
+      "choices": [
+        "The standard plain film for evaluating cardiac disease is the PA CXR only",
+        "Cardiothoracic ratio is a highly accurate, infallible method of measuring heart size",
+        "It is unusual to diagnose a pericardial effusion from a single plain CXR",
+        "On serial CXR films, changes of transverse cardiac diameter <1.5 cm are always significant",
+        "CTR should be measured on supine AP films"
+      ],
+      "answer": 2,
+      "explanation": "It is unusual to diagnose pericardial effusion from a plain CXR alone; CTR is a crude measurement on erect PA films, and changes <1.5 cm should be interpreted with caution."
+    },
+    {
+      "id": "bucom2016-rad-036",
+      "origin": "BUCOM 2016",
+      "tags": ["Dr. Ousama Ayad", "Chest X-Ray 9 (Lung Cancer, Mets & Lymphoma)"],
+      "stem": "In intrathoracic malignant lymphoma, which statement is TRUE?",
+      "choices": [
+        "Pleural effusion is a common manifestation",
+        "Pulmonary parenchymal involvement is usual",
+        "Pulmonary infection is an uncommon complication",
+        "Cavitary pulmonary lymphoma lesions are very common",
+        "Mediastinal lymphadenopathy is rare"
+      ],
+      "answer": 0,
+      "explanation": "Mediastinal/hilar lymphadenopathy and pleural effusion are common manifestations of intrathoracic lymphoma, while parenchymal involvement is unusual."
+    },
+    {
+      "id": "bucom2016-rad-037",
+      "origin": "BUCOM 2016",
+      "tags": ["Dr. Ousama Ayad", "Chest X-Ray 9 (Lung Cancer, Mets & Lymphoma)"],
+      "stem": "In a patient with known bronchial carcinoma, which statement is TRUE?",
+      "choices": [
+        "Hilar/mediastinal lymph nodes <1 cm on CT that are PET-negative need routine biopsy",
+        "Invasion of the mediastinum is best assessed by CT scan",
+        "Lymphangitis carcinomatosa on CXR is identical to alveolar pulmonary edema",
+        "Bronchial carcinoma rarely metastasizes to the ribs",
+        "Rib destruction excludes chest wall invasion"
+      ],
+      "answer": 1,
+      "explanation": "Mediastinal invasion is best assessed by CT scan. Lymphangitis mimics interstitial (not alveolar) edema, and nodes <1 cm that are PET-negative do not routinely require biopsy."
+    },
+    {
+      "id": "bucom2016-rad-038",
+      "origin": "BUCOM 2016",
+      "tags": ["Dr. Ousama Ayad", "Chest X-Ray 8 (Airways, Distress, PE & Trauma)"],
+      "stem": "Regarding trauma of the chest, which statement is TRUE?",
+      "choices": [
+        "A rib fracture can be diagnosed by noting a break in the cortex of a rib",
+        "In minor trauma, we almost always need a CT scan",
+        "Rib fractures are rarely multiple",
+        "Pneumothorax never occurs with rib fractures",
+        "CT is never indicated in major chest trauma"
+      ],
+      "answer": 0,
+      "explanation": "A break or step in the rib cortex diagnoses a rib fracture. CXR is usually sufficient in minor trauma, whereas CT is often needed in major trauma."
+    },
+    {
+      "id": "bucom2016-rad-039",
+      "origin": "BUCOM 2016",
+      "tags": ["Dr. Ousama Ayad", "Chest X-Ray 8 (Airways, Distress, PE & Trauma)"],
+      "stem": "A patient who underwent a major abdominal operation develops chest pain and is diagnosed with pulmonary embolism/infarction. Which statement is TRUE?",
+      "choices": [
+        "In all cases of pulmonary embolism, the CXR is abnormal",
+        "Radiologically, pulmonary infarcts cause consolidation based exclusively on the mediastinum",
+        "Pulmonary infarcts often affect both lungs and are indistinguishable from pneumonia",
+        "The investigation of choice to diagnose pulmonary embolism is plain CXR",
+        "A normal CXR excludes pulmonary embolism"
+      ],
+      "answer": 2,
+      "explanation": "Pulmonary infarcts appear as pleural/diaphragm-based consolidations that often affect both lungs and are radiographically indistinguishable from pneumonia; CTPA is the investigation of choice."
+    },
+    {
+      "id": "bucom2016-rad-040",
+      "origin": "BUCOM 2016",
+      "tags": ["Dr. Ousama Ayad", "Chest X-Ray 8 (Airways, Distress, PE & Trauma)"],
+      "stem": "Regarding respiratory distress syndrome in the newborn, which statement is TRUE?",
+      "choices": [
+        "Hyaline membrane disease is a very rare abnormality",
+        "In hyaline membrane disease, no air bronchograms are seen on CXR",
+        "In meconium aspiration, pulmonary shadowing is usually patchy and distinctly streaky",
+        "In meconium aspiration, air bronchograms are almost always prominent",
+        "In meconium aspiration, the diaphragm is usually higher than normal"
+      ],
+      "answer": 2,
+      "explanation": "Meconium aspiration classically shows patchy, distinctly streaky consolidations and a low diaphragm, whereas HMD shows uniform fine granular opacities with prominent air bronchograms."
+    },
+    {
+      "id": "bucom2016-rad-041",
+      "origin": "BUCOM 2016",
+      "tags": ["Dr. Ousama Ayad", "Chest X-Ray 8 (Airways, Distress, PE & Trauma)"],
+      "stem": "In a patient with cystic fibrosis on chest radiography, which statement is TRUE?",
+      "choices": [
+        "Small ill-defined consolidations are maximal in the lower zones",
+        "Bronchiectasis is maximal in the lower zones",
+        "There is no evidence of airway obstruction",
+        "The diaphragm may be low and flat",
+        "The diagnosis is confirmed solely by plain CXR"
+      ],
+      "answer": 3,
+      "explanation": "In cystic fibrosis, airways obstruction causes low flat hemidiaphragms and a narrow vertical heart, with bronchiectasis maximal in the upper zones."
+    },
+    {
+      "id": "bucom2016-rad-042",
+      "origin": "BUCOM 2016",
+      "tags": ["Dr. Ousama Ayad", "Chest X-Ray 8 (Airways, Distress, PE & Trauma)"],
+      "stem": "Regarding emphysema and bronchiectasis, which statement is TRUE?",
+      "choices": [
+        "Emphysema is defined as irreversible dilatation of the bronchi",
+        "There is decreased lung volume in emphysema",
+        "Bronchiectasis is an increase beyond normal size of air spaces distal to terminal bronchioles",
+        "In bronchiectasis, there is loss of volume of the affected lobe",
+        "Normal CXR excludes bronchiectasis"
+      ],
+      "answer": 3,
+      "explanation": "Lobar volume loss is almost invariable in bronchiectasis (irreversible dilatation of bronchi). Emphysema involves air spaces distal to terminal bronchioles and causes overinflation (increased lung volume)."
+    }
+  ]
+}
