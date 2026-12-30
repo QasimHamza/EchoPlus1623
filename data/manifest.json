@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T14:15:55Z",
-  "version": "v1.0.0",
+  "generatedAt": "2026-12-30T20:00:24Z",
+  "version": "v2.0.0",
   "banks": [
     {
       "id": "6th-stage-exam-1",
@@ -262,6 +262,118 @@
       "path": "./data/internal-medicine/acs-hf.json"
     },
     {
+      "id": "bucom-2018-ophthalmology",
+      "subject": "ophthalmology",
+      "subtopic": "Final Exam (2018)",
+      "title": "BUCOM 2018 — Ophthalmology Final Exam",
+      "description": "Cleaned and standardized Ophthalmology MCQs from BUCOM 2018 (حلول العيون.pdf), containing all 60 single-best-answer MCQs mapped to Dr. Mustafa Tawfiq and Dr. Ziyad Kamil Al-Jenabi lecture tags with verified 0-based answer keys and concise explanations.",
+      "tags": [
+        "BUCOM 2018",
+        "Ophthalmology",
+        "Final Exam"
+      ],
+      "version": "1.0.0",
+      "updatedAt": "2026-12-30T22:47:00Z",
+      "questionCount": 60,
+      "path": "./data/ophthalmology/Opthalmology 2018.json"
+    },
+    {
+      "id": "bucom-2020-ophthalmology",
+      "subject": "ophthalmology",
+      "subtopic": "Final & Mid-Year Exams (2020)",
+      "title": "BUCOM 2020 — Ophthalmology Exam Bank (Consolidated)",
+      "description": "Deduplicated and consolidated Ophthalmology MCQ bank from the 5 BUCOM 2020 screenshot PDFs (عيون (3).pdf through عيون (7).pdf). Contains all unique Single-Best-Answer MCQs, True/False statements converted to binary MCQs, and all 4 Matching sections converted to single-best-answer MCQs, mapped to Dr. Mustafa Tawfiq and Dr. Ziyad Kamil Al-Jenabi lecture tags.",
+      "tags": [
+        "BUCOM 2020",
+        "Ophthalmology",
+        "Final Exam"
+      ],
+      "version": "1.0.0",
+      "updatedAt": "2026-12-30T22:50:00Z",
+      "questionCount": 108,
+      "path": "./data/ophthalmology/Opthalmology 2020.json"
+    },
+    {
+      "id": "bucom-2021-ophthalmology",
+      "subject": "ophthalmology",
+      "subtopic": "Final Exam (2021)",
+      "title": "BUCOM 2021 — Ophthalmology Final Exam",
+      "description": "Cleaned and standardized Ophthalmology exam bank from BUCOM 2021 (عيون.pdf): 48 MCQs (Part I), 20 True/False items converted to binary MCQs (Part II), and 19 Matching items converted to single-best-answer MCQs (Part III). All items are mapped to the Dr. Mustafa Tawfiq and Dr. Ziyad Kamil Al-Jenabi 2-tag schema with verified 0-based answer keys (original Google Form selection errors corrected and noted).",
+      "tags": [
+        "BUCOM 2021",
+        "Ophthalmology",
+        "Final Exam"
+      ],
+      "version": "1.0.0",
+      "updatedAt": "2026-12-30T22:45:00Z",
+      "questionCount": 99,
+      "path": "./data/ophthalmology/Opthalmology 2021.json"
+    },
+    {
+      "id": "bucom-29-2026-ophthalmology-c1",
+      "subject": "ophthalmology",
+      "subtopic": "Fifth Stage - C1 Final Exam (2026)",
+      "title": "BUCOM 29 (2026) — Final Exam: Ophthalmology",
+      "description": "Complete Ophthalmology MCQ bank from BUCOM 29 Fifth Stage C1 Final Exam (2026), with Q11 merged into Q5 as the sole duplicate, incomplete fragments restored, and all items mapped to Dr. Mustafa Tawfiq and Dr. Ziyad Kamil Al-Jenabi lecture tags.",
+      "tags": [
+        "BUCOM 29 (2026)",
+        "Ophthalmology",
+        "Final Exam"
+      ],
+      "version": "1.1.0",
+      "updatedAt": "2026-12-30T22:40:00Z",
+      "questionCount": 39,
+      "path": "./data/ophthalmology/Opthalmology 2026.json"
+    },
+    {
+      "id": "self-assessment-ophthalmology-batch-1",
+      "subject": "ophthalmology",
+      "subtopic": "Self-Assessment — Ain Shams (Batch 1)",
+      "title": "Ophthalmology Self-Assessment — Batch 1",
+      "description": "Self-assessment MCQs from Ain Shams University Spotlight on Ophthalmology (mcq1 opthalmology.pdf): Eyelid, Lacrimal System, Conjunctiva, Cornea, and Uveal Tract.",
+      "tags": [
+        "Self-Assessment",
+        "Ophthalmology",
+        "Batch 1"
+      ],
+      "version": "2.0.0",
+      "updatedAt": "2026-12-30T22:57:00Z",
+      "questionCount": 67,
+      "path": "./data/ophthalmology/Opthalmology Self Assessment 1.json"
+    },
+    {
+      "id": "self-assessment-ophthalmology-batch-2",
+      "subject": "ophthalmology",
+      "subtopic": "Self-Assessment — Ain Shams (Batch 2: Lens to Ocular Injuries)",
+      "title": "Ophthalmology Self-Assessment — Batch 2 (Course-Relevant)",
+      "description": "Course-relevant extraction from Ain Shams University Spotlight on Ophthalmology (mcq1 opthalmology.pdf): Lens, Glaucoma, Neuro-ophthalmology, Retina, Optic Nerve, Errors of Refraction, Squint, Orbit, and Ocular Injuries. Filtered strictly against Dr. Mustafa Tawfiq and Dr. Ziyad Kamil Al-Jenabi lecture PDFs.",
+      "tags": [
+        "Self-Assessment",
+        "Ophthalmology",
+        "Batch 2"
+      ],
+      "version": "1.0.0",
+      "updatedAt": "2026-12-30T22:55:00Z",
+      "questionCount": 54,
+      "path": "./data/ophthalmology/Opthalmology Self Assessment 2.json"
+    },
+    {
+      "id": "self-assessment-ophthalmology-batch-3",
+      "subject": "ophthalmology",
+      "subtopic": "Self-Assessment — Dr. Mustafa Abou El-Oyoun (Batch 3)",
+      "title": "Ophthalmology Self-Assessment — Batch 3 (Course-Relevant)",
+      "description": "Course-relevant, deduplicated extraction from كتاب_كان_د_مصطفى_ابو_العيون_يجيب.pdf mapped strictly to Dr. Mustafa Tawfiq and Dr. Ziyad Kamil Al-Jenabi lecture tags.",
+      "tags": [
+        "Self-Assessment",
+        "Ophthalmology",
+        "Batch 3"
+      ],
+      "version": "1.0.0",
+      "updatedAt": "2026-12-30T22:56:00Z",
+      "questionCount": 34,
+      "path": "./data/ophthalmology/Opthalmology Self Assessment 3.json"
+    },
+    {
       "id": "oph-red-eye",
       "subject": "ophthalmology",
       "subtopic": "Red Eye & Cornea",
@@ -473,6 +585,62 @@
   ],
   "updates": [
     {
+      "id": "upd-self-assessment-ophthalmology-batch-1-2.0.0-67",
+      "type": "REVISED",
+      "title": "Ophthalmology: Ophthalmology Self-Assessment — Batch 1 (67 Qs)",
+      "date": "2026-12-30",
+      "version": "v2.0.0",
+      "bankId": "self-assessment-ophthalmology-batch-1"
+    },
+    {
+      "id": "upd-self-assessment-ophthalmology-batch-3-1.0.0-34",
+      "type": "ADDED",
+      "title": "Ophthalmology: Ophthalmology Self-Assessment — Batch 3 (Course-Relevant) (34 Qs)",
+      "date": "2026-12-30",
+      "version": "v1.0.0",
+      "bankId": "self-assessment-ophthalmology-batch-3"
+    },
+    {
+      "id": "upd-self-assessment-ophthalmology-batch-2-1.0.0-54",
+      "type": "ADDED",
+      "title": "Ophthalmology: Ophthalmology Self-Assessment — Batch 2 (Course-Relevant) (54 Qs)",
+      "date": "2026-12-30",
+      "version": "v1.0.0",
+      "bankId": "self-assessment-ophthalmology-batch-2"
+    },
+    {
+      "id": "upd-bucom-2020-ophthalmology-1.0.0-108",
+      "type": "ADDED",
+      "title": "Ophthalmology: BUCOM 2020 — Ophthalmology Exam Bank (Consolidated) (108 Qs)",
+      "date": "2026-12-30",
+      "version": "v1.0.0",
+      "bankId": "bucom-2020-ophthalmology"
+    },
+    {
+      "id": "upd-bucom-2018-ophthalmology-1.0.0-60",
+      "type": "ADDED",
+      "title": "Ophthalmology: BUCOM 2018 — Ophthalmology Final Exam (60 Qs)",
+      "date": "2026-12-30",
+      "version": "v1.0.0",
+      "bankId": "bucom-2018-ophthalmology"
+    },
+    {
+      "id": "upd-bucom-2021-ophthalmology-1.0.0-99",
+      "type": "ADDED",
+      "title": "Ophthalmology: BUCOM 2021 — Ophthalmology Final Exam (99 Qs)",
+      "date": "2026-12-30",
+      "version": "v1.0.0",
+      "bankId": "bucom-2021-ophthalmology"
+    },
+    {
+      "id": "upd-bucom-29-2026-ophthalmology-c1-1.1.0-39",
+      "type": "REVISED",
+      "title": "Ophthalmology: BUCOM 29 (2026) — Final Exam: Ophthalmology (39 Qs)",
+      "date": "2026-12-30",
+      "version": "v1.1.0",
+      "bankId": "bucom-29-2026-ophthalmology-c1"
+    },
+    {
       "id": "upd-bucom-2021-2023-orthopedics-1.0.0-43",
       "type": "ADDED",
       "title": "Orthopedics: BUCOM 2021 + 2023 — Orthopedics Mid-Exam & Formative Quiz (43 Qs)",
@@ -615,62 +783,6 @@
       "date": "2026-12-29",
       "version": "v1.1.0",
       "bankId": "bucom-25-26"
-    },
-    {
-      "id": "upd-bucom-23-24-1.1.0-35",
-      "type": "REVISED",
-      "title": "Pediatrics: BUCOM 23 & 24 (2019–2021) (35 Qs)",
-      "date": "2026-12-29",
-      "version": "v1.1.0",
-      "bankId": "bucom-23-24"
-    },
-    {
-      "id": "upd-6th-stage-exam-1-1.2.0-43",
-      "type": "REVISED",
-      "title": "Pediatrics: 6th Stage Exam 1 (43 Qs)",
-      "date": "2026-12-29",
-      "version": "v1.2.0",
-      "bankId": "6th-stage-exam-1"
-    },
-    {
-      "id": "upd-wizari-gynecology-2022-2026-1.0.0-149",
-      "type": "ADDED",
-      "title": "Gynecology: Wizari Gynecology (2022–2026) (149 Qs)",
-      "date": "2026-12-26",
-      "version": "v1.0.0",
-      "bankId": "wizari-gynecology-2022-2026"
-    },
-    {
-      "id": "upd-bucom-2025-6th-gynecology-exam-1.0.0-44",
-      "type": "ADDED",
-      "title": "Gynecology: BUCOM 6th Year 2025 Gynecology Exam (Filtered) (44 Qs)",
-      "date": "2026-12-26",
-      "version": "v1.0.0",
-      "bankId": "bucom-2025-6th-gynecology-exam"
-    },
-    {
-      "id": "upd-pre-2020-ancient-collection-1.0.0-55",
-      "type": "ADDED",
-      "title": "Gynecology: Pre-2020 Ancient Collection (55 Qs)",
-      "date": "2026-12-26",
-      "version": "v1.0.0",
-      "bankId": "pre-2020-ancient-collection"
-    },
-    {
-      "id": "upd-bucom-2020-gynecology-quizzes-1.0.0-60",
-      "type": "ADDED",
-      "title": "Gynecology: BUCOM 2020 Gynecology Quizzes (60 Qs)",
-      "date": "2026-12-26",
-      "version": "v1.0.0",
-      "bankId": "bucom-2020-gynecology-quizzes"
-    },
-    {
-      "id": "upd-bucom-2021-gynecology-midcourse-combined-1.0.0-35",
-      "type": "ADDED",
-      "title": "Gynecology: BUCOM 2021 Gynecology Mid-Course Combined (Rounds 1 & 2) (35 Qs)",
-      "date": "2026-12-26",
-      "version": "v1.0.0",
-      "bankId": "bucom-2021-gynecology-midcourse-combined"
     }
   ]
 }
