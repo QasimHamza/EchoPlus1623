@@ -1395,6 +1395,20 @@
       text-decoration: line-through;
       opacity: 0.65;
     }
+    /* Override eliminated dimming/strikethrough once the answer is revealed */
+    .choice-btn.eliminated.correct,
+    .choice-btn.eliminated.wrong {
+      opacity: 1;
+      border-style: solid;
+    }
+    .choice-btn.eliminated.correct .choice-text,
+    .choice-btn.eliminated.correct .choice-letter,
+    .choice-btn.eliminated.wrong .choice-text,
+    .choice-btn.eliminated.wrong .choice-letter {
+      text-decoration: none;
+      color: inherit;
+      opacity: 1;
+    }
     .choice-elim-btn {
       width: 38px;
       flex-shrink: 0;
