@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T20:00:24Z",
+  "generatedAt": "2026-12-30T20:03:25Z",
   "version": "v2.0.0",
   "banks": [
     {
@@ -344,8 +344,8 @@
     {
       "id": "self-assessment-ophthalmology-batch-2",
       "subject": "ophthalmology",
-      "subtopic": "Self-Assessment — Ain Shams (Batch 2: Lens to Ocular Injuries)",
-      "title": "Ophthalmology Self-Assessment — Batch 2 (Course-Relevant)",
+      "subtopic": "Self-Assessment — Ain Shams (Batch 2)",
+      "title": "Ophthalmology Self-Assessment — Batch 2",
       "description": "Course-relevant extraction from Ain Shams University Spotlight on Ophthalmology (mcq1 opthalmology.pdf): Lens, Glaucoma, Neuro-ophthalmology, Retina, Optic Nerve, Errors of Refraction, Squint, Orbit, and Ocular Injuries. Filtered strictly against Dr. Mustafa Tawfiq and Dr. Ziyad Kamil Al-Jenabi lecture PDFs.",
       "tags": [
         "Self-Assessment",
@@ -603,7 +603,7 @@
     {
       "id": "upd-self-assessment-ophthalmology-batch-2-1.0.0-54",
       "type": "ADDED",
-      "title": "Ophthalmology: Ophthalmology Self-Assessment — Batch 2 (Course-Relevant) (54 Qs)",
+      "title": "Ophthalmology: Ophthalmology Self-Assessment — Batch 2 (54 Qs)",
       "date": "2026-12-30",
       "version": "v1.0.0",
       "bankId": "self-assessment-ophthalmology-batch-2"
