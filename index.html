@@ -756,7 +756,7 @@
       .dash-hero-watermark { width: 88px; height: 88px; right: 12px; bottom: -8px; opacity: 0.08; }
     }
 
-     @media (max-width: 1023px) {
+    @media (max-width: 1023px) {
       .sidebar-backdrop { z-index: 50; }
       .sidebar {
         position: fixed;
@@ -772,6 +772,9 @@
         transform: translateX(0) !important;
         visibility: visible;
         pointer-events: auto;
+      }
+      body.sidebar-collapsed .sidebar.open {
+        transform: translateX(0) !important;
       }
       .mobile-topbar { display: flex; }
       .main-content { margin-left: 0; padding: 20px 20px 44px; }
@@ -4866,8 +4869,12 @@
 
 
 
-    /* Collapsible Desktop Sidebar */
+    /* Collapsible Desktop Sidebar (closes mobile drawer on small screens) */
     function toggleDesktopSidebar() {
+      if (window.innerWidth <= 1023) {
+        closeMobileDrawer();
+        return;
+      }
       const collapsed = document.body.classList.toggle("sidebar-collapsed");
       try { localStorage.setItem("echo_plus_sidebar_collapsed", collapsed ? "1" : "0"); } catch {}
     }
