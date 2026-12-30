@@ -1,0 +1,768 @@
+{
+  "id": "self-assessment-ophthalmology-batch-2",
+  "subject": "ophthalmology",
+  "subtopic": "Self-Assessment — Ain Shams (Batch 2: Lens to Ocular Injuries)",
+  "title": "Ophthalmology Self-Assessment — Batch 2 (Course-Relevant)",
+  "description": "Course-relevant extraction from Ain Shams University Spotlight on Ophthalmology (mcq1 opthalmology.pdf): Lens, Glaucoma, Neuro-ophthalmology, Retina, Optic Nerve, Errors of Refraction, Squint, Orbit, and Ocular Injuries. Filtered strictly against Dr. Mustafa Tawfiq and Dr. Ziyad Kamil Al-Jenabi lecture PDFs.",
+  "tags": ["Self-Assessment", "Ophthalmology", "Batch 2"],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-30T22:55:00Z",
+  "questions": [
+    {
+      "id": "sa-oph-081",
+      "origin": "Self-Assessment (Ain Shams — Lens)",
+      "tags": ["Dr. Mustafa Tawfiq", "Lens And Cataract"],
+      "stem": "A 5-month-old infant is brought by his mother because of defective vision in both eyes. She had fever and rash during pregnancy. The expected cause is:",
+      "choices": [
+        "Developmental (congenital) cataract",
+        "Developmental glaucoma",
+        "Congenital myopia",
+        "Retinopathy of prematurity"
+      ],
+      "answer": 0,
+      "explanation": "Maternal rubella infection during pregnancy is a classic systemic cause of bilateral congenital cataract."
+    },
+    {
+      "id": "sa-oph-082",
+      "origin": "Self-Assessment (Ain Shams — Lens)",
+      "tags": ["Dr. Mustafa Tawfiq", "Lens And Cataract"],
+      "stem": "All of the following are true about senile cataract EXCEPT:",
+      "choices": [
+        "Morgagnian cataract is a form of hypermature cataract",
+        "An increase in the refractive index of a senile nuclear cataract causes 'second sight'",
+        "It should be removed only when it has completely matured",
+        "In the incipient stage, there may be polyopia, halos, or fixed muscae"
+      ],
+      "answer": 2,
+      "explanation": "There is no need to wait for a cataract to 'ripen' or mature; surgery is indicated whenever visual symptoms reduce the patient's quality of life."
+    },
+    {
+      "id": "sa-oph-083",
+      "origin": "Self-Assessment (Ain Shams — Lens)",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "Refractive Errors"],
+      "stem": "Unilateral aphakia is likely to be corrected by any of the following EXCEPT:",
+      "choices": [
+        "Anterior chamber intraocular lens",
+        "Posterior chamber intraocular lens",
+        "Contact lens",
+        "Spectacle glasses"
+      ],
+      "answer": 3,
+      "explanation": "Aphakic spectacles cause ~30% image magnification, which creates intolerable aniseikonia in unilateral aphakia; an IOL (0% magnification) or contact lens (~1%) is used instead."
+    },
+    {
+      "id": "sa-oph-084",
+      "origin": "Self-Assessment (Ain Shams — Lens)",
+      "tags": ["Dr. Mustafa Tawfiq", "Glaucoma"],
+      "stem": "Phacolytic glaucoma is best treated by:",
+      "choices": [
+        "Fistulizing operation alone",
+        "Cataract extraction (after medical IOP control)",
+        "Cyclo-destructive procedure",
+        "Miotics and beta-blockers alone"
+      ],
+      "answer": 1,
+      "explanation": "Phacolytic glaucoma is a secondary open-angle glaucoma caused by lens proteins leaking from a hypermature cataract; definitive treatment is cataract extraction."
+    },
+    {
+      "id": "sa-oph-085",
+      "origin": "Self-Assessment (Ain Shams — Lens)",
+      "tags": ["Dr. Mustafa Tawfiq", "Lens And Cataract"],
+      "stem": "A patient complains of defective vision of the left eye (6/60) with a nuclear cataract, while the right eye is 6/6. The best management is:",
+      "choices": [
+        "ICCE + glasses",
+        "ICCE + contact lens",
+        "ECCE / phacoemulsification + IOL implant",
+        "ICCE + IOL implant"
+      ],
+      "answer": 2,
+      "explanation": "Standard modern management of a visually significant unilateral cataract is ECCE (or phacoemulsification) with intraocular lens (IOL) implantation."
+    },
+    {
+      "id": "sa-oph-086",
+      "origin": "Self-Assessment (Ain Shams — Lens)",
+      "tags": ["Dr. Mustafa Tawfiq", "Lens And Cataract"],
+      "stem": "Marked diminution of vision in a mature senile cataract results from:",
+      "choices": [
+        "Retinal changes",
+        "Optic nerve changes",
+        "Refractive changes",
+        "Density of lens opacity"
+      ],
+      "answer": 3,
+      "explanation": "Visual loss in mature cataract is directly caused by the dense opacification of the crystalline lens obstructing light transmission."
+    },
+    {
+      "id": "sa-oph-087",
+      "origin": "Self-Assessment (Ain Shams — Lens)",
+      "tags": ["Dr. Mustafa Tawfiq", "Glaucoma"],
+      "stem": "A 65-year-old patient with cataract and visual acuity 6/36 complains of sudden, severe ocular pain. Examination shows a shallow anterior chamber with high IOP. The cause is related to:",
+      "choices": [
+        "Escape of denatured lens proteins to the aqueous",
+        "Swelling of the crystalline lens (phacomorphic glaucoma)",
+        "Posterior dislocation of the crystalline lens",
+        "Trabecular meshwork sclerosis"
+      ],
+      "answer": 1,
+      "explanation": "An intumescent (swollen) cataract pushes the iris forward, shallowing the anterior chamber and causing secondary closed-angle (phacomorphic) glaucoma."
+    },
+    {
+      "id": "sa-oph-088",
+      "origin": "Self-Assessment (Ain Shams — Lens)",
+      "tags": ["Dr. Mustafa Tawfiq", "Glaucoma"],
+      "stem": "Lens-induced glaucoma is LEAST likely to occur in:",
+      "choices": [
+        "Intumescent cataract",
+        "Anterior lens dislocation",
+        "Posterior subcapsular cataract",
+        "Posterior lens dislocation"
+      ],
+      "answer": 2,
+      "explanation": "Posterior subcapsular cataract causes glare and reduced near vision but does not typically induce glaucoma."
+    },
+    {
+      "id": "sa-oph-089",
+      "origin": "Self-Assessment (Ain Shams — Lens)",
+      "tags": ["Dr. Mustafa Tawfiq", "Lens And Cataract"],
+      "stem": "A 55-year-old emmetropic driver who previously used reading glasses notices he can now read without glasses while he cannot see far street signs. Which type of cataract is most likely?",
+      "choices": [
+        "Anterior subcapsular cataract",
+        "Cortical cataract",
+        "Nuclear cataract (nuclear sclerosis)",
+        "Posterior subcapsular cataract"
+      ],
+      "answer": 2,
+      "explanation": "Nuclear sclerosis increases the lens refractive index, inducing index myopia ('second sight' for near vision)."
+    },
+    {
+      "id": "sa-oph-090",
+      "origin": "Self-Assessment (Ain Shams — Glaucoma)",
+      "tags": ["Dr. Mustafa Tawfiq", "Glaucoma"],
+      "stem": "Argon laser trabeculoplasty (ALT) is indicated in:",
+      "choices": [
+        "Chronic congestive glaucoma",
+        "Neovascular glaucoma",
+        "Primary open-angle (chronic simple) glaucoma",
+        "Congenital glaucoma"
+      ],
+      "answer": 2,
+      "explanation": "Laser trabeculoplasty enhances aqueous outflow through the trabecular meshwork in medically uncontrolled POAG."
+    },
+    {
+      "id": "sa-oph-091",
+      "origin": "Self-Assessment (Ain Shams — Glaucoma)",
+      "tags": ["Dr. Mustafa Tawfiq", "Glaucoma"],
+      "stem": "A 60-year-old patient presents with severe headache and pain in one eye. The pupil is dilated with a swollen, partially opaque lens. The best definitive treatment is:",
+      "choices": [
+        "Cataract extraction (after medical IOP lowering)",
+        "Subscleral trabeculectomy alone",
+        "Beta-blockers alone",
+        "Cyclocryotherapy"
+      ],
+      "answer": 0,
+      "explanation": "Phacomorphic glaucoma is definitively cured by extracting the swollen cataractous lens after initial medical IOP control."
+    },
+    {
+      "id": "sa-oph-092",
+      "origin": "Self-Assessment (Ain Shams — Glaucoma)",
+      "tags": ["Dr. Mustafa Tawfiq", "Glaucoma"],
+      "stem": "Topical atropine is contraindicated in:",
+      "choices": [
+        "Retinoscopy in children",
+        "Iridocyclitis",
+        "Corneal ulcer",
+        "Primary angle-closure glaucoma"
+      ],
+      "answer": 3,
+      "explanation": "Mydriatics/cycloplegics dilate the pupil and crowd the peripheral iris into the anterior chamber angle, precipitating or worsening angle-closure glaucoma."
+    },
+    {
+      "id": "sa-oph-093",
+      "origin": "Self-Assessment (Ain Shams — Glaucoma)",
+      "tags": ["Dr. Mustafa Tawfiq", "Glaucoma"],
+      "stem": "A newborn presents with a big, hazy cornea and photophobia. Management begins with:",
+      "choices": [
+        "Electrophysiological study of the retina",
+        "Syringing of the nasolacrimal duct",
+        "Fluorescein staining of the cornea",
+        "Measuring intraocular pressure (tonometry under anesthesia)"
+      ],
+      "answer": 3,
+      "explanation": "Buphthalmos (congenital glaucoma) requires examination under general anesthesia to measure IOP, corneal diameter, and angle anatomy."
+    },
+    {
+      "id": "sa-oph-094",
+      "origin": "Self-Assessment (Ain Shams — Glaucoma)",
+      "tags": ["Dr. Mustafa Tawfiq", "Glaucoma"],
+      "stem": "A 50-year-old female who complained of halos around lights in the dark suddenly develops severe headache, drop of vision, and a red painful eye. Which topical drug is valuable once IOP begins to drop?",
+      "choices": [
+        "Antibiotics",
+        "Miotics (pilocarpine)",
+        "Corticosteroids",
+        "Mydriatics"
+      ],
+      "answer": 1,
+      "explanation": "Pilocarpine constricts the pupil to pull the peripheral iris away from the trabecular meshwork once IOP is lowered enough to relieve ischemic sphincter paralysis."
+    },
+    {
+      "id": "sa-oph-095",
+      "origin": "Self-Assessment (Ain Shams — Glaucoma)",
+      "tags": ["Dr. Mustafa Tawfiq", "Glaucoma"],
+      "stem": "In acute congestive (angle-closure) glaucoma, we usually find:",
+      "choices": [
+        "Miotic pupil",
+        "Corneal edema",
+        "Cyclitic membrane",
+        "Keratic precipitates"
+      ],
+      "answer": 1,
+      "explanation": "Acute high IOP (>50 mmHg) causes corneal epithelial edema, producing halos and hazy vision."
+    },
+    {
+      "id": "sa-oph-096",
+      "origin": "Self-Assessment (Ain Shams — Glaucoma)",
+      "tags": ["Dr. Mustafa Tawfiq", "Glaucoma"],
+      "stem": "In acute angle-closure glaucoma, the pupil is typically:",
+      "choices": [
+        "Rounded, unreactive, and mid-dilated",
+        "Pinpoint constricted",
+        "Normal sized and reactive",
+        "Irregular with posterior synechiae"
+      ],
+      "answer": 0,
+      "explanation": "Ischemic paralysis of the pupillary sphincter in acute PACG leaves the pupil mid-dilated and fixed (unreactive)."
+    },
+    {
+      "id": "sa-oph-097",
+      "origin": "Self-Assessment (Ain Shams — Glaucoma)",
+      "tags": ["Dr. Mustafa Tawfiq", "Glaucoma"],
+      "stem": "Which of the following conditions requires immediate hospitalization?",
+      "choices": [
+        "Central retinal vein occlusion",
+        "Primary open-angle glaucoma",
+        "Dendritic ulcer",
+        "Acute angle-closure glaucoma"
+      ],
+      "answer": 3,
+      "explanation": "Acute primary angle-closure glaucoma is an ophthalmic emergency requiring admission and intensive IV/oral/topical IOP-lowering therapy."
+    },
+    {
+      "id": "sa-oph-098",
+      "origin": "Self-Assessment (Ain Shams — Glaucoma)",
+      "tags": ["Dr. Mustafa Tawfiq", "Glaucoma"],
+      "stem": "Which statement is TRUE about primary open-angle glaucoma (POAG)?",
+      "choices": [
+        "Hypermetropes are more prone to it",
+        "It is more common in myopes",
+        "Females are far more affected than males",
+        "It is routinely maintained with IV mannitol"
+      ],
+      "answer": 1,
+      "explanation": "Myopia (along with older age, family history, DM, HTN, and race) is a recognized risk factor for POAG."
+    },
+    {
+      "id": "sa-oph-099",
+      "origin": "Self-Assessment (Ain Shams — Glaucoma)",
+      "tags": ["Dr. Mustafa Tawfiq", "Glaucoma"],
+      "stem": "Glaucoma inversus is caused by:",
+      "choices": [
+        "Anterior lens dislocation",
+        "Posterior lens dislocation",
+        "Mild lens subluxation",
+        "Partial rupture of the lens capsule"
+      ],
+      "answer": 0,
+      "explanation": "Anterior dislocation of the crystalline lens causes secondary closed-angle glaucoma termed glaucoma inversus."
+    },
+    {
+      "id": "sa-oph-100",
+      "origin": "Self-Assessment (Ain Shams — Glaucoma)",
+      "tags": ["Dr. Mustafa Tawfiq", "Glaucoma"],
+      "stem": "If the IOP is 22 mmHg while the visual field and optic disc are completely normal, the condition is called:",
+      "choices": [
+        "Glaucoma",
+        "Ocular hypertension",
+        "Normal eye",
+        "Hypotony"
+      ],
+      "answer": 1,
+      "explanation": "Ocular hypertension is elevated IOP (>21 mmHg) without optic disc cupping or visual field defects."
+    },
+    {
+      "id": "sa-oph-101",
+      "origin": "Self-Assessment (Ain Shams — Glaucoma)",
+      "tags": ["Dr. Mustafa Tawfiq", "Glaucoma"],
+      "stem": "Management of primary acute congestive (angle-closure) glaucoma is by:",
+      "choices": [
+        "Miotics for life",
+        "Urgent surgery/laser iridotomy after medical control of IOP",
+        "Surgery only if medical treatment completely fails",
+        "Beta-blocker for life"
+      ],
+      "answer": 1,
+      "explanation": "Treatment of APAC is essentially surgical (Nd:YAG laser peripheral iridotomy or trabeculectomy) following initial medical IOP lowering."
+    },
+    {
+      "id": "sa-oph-102",
+      "origin": "Self-Assessment (Ain Shams — Glaucoma)",
+      "tags": ["Dr. Mustafa Tawfiq", "Glaucoma"],
+      "stem": "Treatment of an acute attack of primary angle-closure glaucoma includes all of the following EXCEPT:",
+      "choices": [
+        "Cycloplegics (atropine)",
+        "Carbonic anhydrase inhibitors (acetazolamide)",
+        "Pilocarpine eye drops",
+        "Beta-blockers (timolol)"
+      ],
+      "answer": 0,
+      "explanation": "Cycloplegics/mydriatics dilate the pupil and worsen angle closure."
+    },
+    {
+      "id": "sa-oph-103",
+      "origin": "Self-Assessment (Ain Shams — Glaucoma)",
+      "tags": ["Dr. Mustafa Tawfiq", "Glaucoma"],
+      "stem": "Glaucomatous visual field changes include all of the following EXCEPT:",
+      "choices": [
+        "Arcuate (Bjerrum) scotoma",
+        "Bitemporal hemianopia",
+        "Enlarged/baring of the blind spot",
+        "Seidel's / paracentral scotoma"
+      ],
+      "answer": 1,
+      "explanation": "Hemianopia respects the vertical meridian and indicates chiasmal or retrochiasmal pathology, not glaucoma."
+    },
+    {
+      "id": "sa-oph-104",
+      "origin": "Self-Assessment (Ain Shams — Glaucoma)",
+      "tags": ["Dr. Mustafa Tawfiq", "Glaucoma"],
+      "stem": "In buphthalmos (congenital glaucoma), we usually find:",
+      "choices": [
+        "Shallow anterior chamber",
+        "Large hazy cornea (>12–13 mm)",
+        "Leukocoria",
+        "Occlusio pupillae"
+      ],
+      "answer": 1,
+      "explanation": "Elasticity of the infant globe causes corneal enlargement (>12 mm), corneal edema, Haab's striae, and a deep anterior chamber."
+    },
+    {
+      "id": "sa-oph-105",
+      "origin": "Self-Assessment (Ain Shams — Glaucoma)",
+      "tags": ["Dr. Mustafa Tawfiq", "Glaucoma"],
+      "stem": "The abuse of steroid eye drops can lead to:",
+      "choices": [
+        "Angle-closure glaucoma",
+        "Pupillary block glaucoma",
+        "Open-angle glaucoma",
+        "Neovascular glaucoma"
+      ],
+      "answer": 2,
+      "explanation": "Steroid-induced glaucoma is a secondary open-angle glaucoma."
+    },
+    {
+      "id": "sa-oph-106",
+      "origin": "Self-Assessment (Ain Shams — Neuro-ophthalmology)",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "Eyelids"],
+      "stem": "A 45-year-old female complains of drooping of both upper eyelids with double vision that worsens in the evening. The best line of treatment is:",
+      "choices": [
+        "Lid surgery",
+        "Anticholinesterase drugs (medical treatment)",
+        "Prisms",
+        "Muscle surgery"
+      ],
+      "answer": 1,
+      "explanation": "Diurnal fatigable ptosis and diplopia indicate myasthenia gravis, the only type of ptosis treated medically rather than surgically."
+    },
+    {
+      "id": "sa-oph-107",
+      "origin": "Self-Assessment (Ain Shams — Neuro-ophthalmology)",
+      "tags": ["Dr. Mustafa Tawfiq", "Lens And Cataract"],
+      "stem": "A 2-month-old infant presents with bilateral dense cataract. If left untreated, he is especially liable to develop:",
+      "choices": [
+        "Primary open-angle glaucoma",
+        "Nystagmus (and dense amblyopia)",
+        "Hypermaturity alone",
+        "Optic disc edema"
+      ],
+      "answer": 1,
+      "explanation": "Bilateral congenital cataracts deprive both retinas of formed images, causing severe amblyopia and sensory nystagmus."
+    },
+    {
+      "id": "sa-oph-108",
+      "origin": "Self-Assessment (Ain Shams — Neuro-ophthalmology)",
+      "tags": ["Dr. Mustafa Tawfiq", "Optic Nerve"],
+      "stem": "Homonymous hemianopia is the result of a lesion in the:",
+      "choices": [
+        "Optic chiasm",
+        "Retina",
+        "Optic tract",
+        "Optic nerve"
+      ],
+      "answer": 2,
+      "explanation": "Retrochiasmal lesions (optic tract, optic radiation, or visual cortex) produce homonymous hemianopia."
+    },
+    {
+      "id": "sa-oph-109",
+      "origin": "Self-Assessment (Ain Shams — Neuro-ophthalmology)",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "Eyelids"],
+      "stem": "Ptosis may occur due to all of the following EXCEPT:",
+      "choices": [
+        "Horner's syndrome",
+        "Myasthenia gravis",
+        "Third nerve lesion",
+        "Thyrotoxicosis"
+      ],
+      "answer": 3,
+      "explanation": "Thyrotoxicosis (TED) causes lid RETRACTION, not ptosis."
+    },
+    {
+      "id": "sa-oph-110",
+      "origin": "Self-Assessment (Ain Shams — Neuro-ophthalmology)",
+      "tags": ["Dr. Mustafa Tawfiq", "Optic Nerve"],
+      "stem": "Early (established) stages of papilledema cause which visual field defect?",
+      "choices": [
+        "Arcuate scotoma",
+        "Enlargement of the blind spot",
+        "Ring-shaped scotoma",
+        "Seidel's scotoma"
+      ],
+      "answer": 1,
+      "explanation": "Optic disc swelling in papilledema characteristically enlarges the physiological blind spot."
+    },
+    {
+      "id": "sa-oph-111",
+      "origin": "Self-Assessment (Ain Shams — Neuro-ophthalmology)",
+      "tags": ["Dr. Mustafa Tawfiq", "Introduction to Ophthalmology"],
+      "stem": "All of the following cranial nerves are responsible for ocular motility EXCEPT:",
+      "choices": [
+        "Third nerve (oculomotor)",
+        "Fourth nerve (trochlear)",
+        "Fifth nerve (trigeminal)",
+        "Sixth nerve (abducens)"
+      ],
+      "answer": 2,
+      "explanation": "CN V is sensory to the eye/face; CN III, IV, and VI control the extraocular muscles."
+    },
+    {
+      "id": "sa-oph-112",
+      "origin": "Self-Assessment (Ain Shams — Retina)",
+      "tags": ["Dr. Mustafa Tawfiq", "Retina"],
+      "stem": "Diabetic retinopathy is classically characterized by being:",
+      "choices": [
+        "Directly related to the duration of diabetes",
+        "Present only in type 1 diabetes",
+        "Limited exclusively to uncontrolled ketoacidosis",
+        "Completely reversed by tight control of diabetes"
+      ],
+      "answer": 0,
+      "explanation": "Duration of diabetes is the most important risk factor (about 80% develop retinopathy after 20 years)."
+    },
+    {
+      "id": "sa-oph-113",
+      "origin": "Self-Assessment (Ain Shams — Retina)",
+      "tags": ["Dr. Mustafa Tawfiq", "Retina"],
+      "stem": "A diabetic patient with a history of several retinal laser treatments develops a rapid drop of vision in one eye preceded by floaters (muscae volitantes). The most probable cause is:",
+      "choices": [
+        "Diabetic maculopathy",
+        "Tractional retinal detachment",
+        "Neovascular glaucoma",
+        "Vitreous hemorrhage"
+      ],
+      "answer": 3,
+      "explanation": "Fragile new vessels in proliferative diabetic retinopathy bleed into the vitreous, causing sudden floaters and rapid visual drop."
+    },
+    {
+      "id": "sa-oph-114",
+      "origin": "Self-Assessment (Ain Shams — Retina)",
+      "tags": ["Dr. Mustafa Tawfiq", "Retina"],
+      "stem": "A 50-year-old patient complains of sudden painless loss of vision in one eye of 2 hours duration (CRAO). All of the following may be found EXCEPT:",
+      "choices": [
+        "Attenuated arterioles",
+        "Cherry-red spot at the fovea",
+        "Consecutive optic atrophy (immediately)",
+        "Visual acuity of no perception of light"
+      ],
+      "answer": 2,
+      "explanation": "Optic disc pallor/atrophy takes several weeks to develop after CRAO; it is not present at 2 hours."
+    },
+    {
+      "id": "sa-oph-115",
+      "origin": "Self-Assessment (Ain Shams — Retina)",
+      "tags": ["Dr. Mustafa Tawfiq", "Retina"],
+      "stem": "A cardiac patient complains of sudden painless loss of vision of one eye (no perception of light). The most likely fundus finding is:",
+      "choices": [
+        "Retinal hemorrhages and exudates",
+        "Pale edematous retina with a cherry-red fovea",
+        "Macular edema alone",
+        "Drusen"
+      ],
+      "answer": 1,
+      "explanation": "Embolic central retinal artery occlusion (CRAO) produces a pale, white ischemic retina with a cherry-red spot at the fovea."
+    },
+    {
+      "id": "sa-oph-116",
+      "origin": "Self-Assessment (Ain Shams — Retina)",
+      "tags": ["Dr. Mustafa Tawfiq", "Retina"],
+      "stem": "Which of the following is NOT present in an acute case of central retinal artery occlusion (CRAO)?",
+      "choices": [
+        "Profound drop in visual acuity",
+        "Cherry-red spot",
+        "Papilledema",
+        "Relative afferent pupillary defect (RAPD)"
+      ],
+      "answer": 2,
+      "explanation": "Papilledema is disc swelling from raised intracranial pressure, not a feature of CRAO."
+    },
+    {
+      "id": "sa-oph-117",
+      "origin": "Self-Assessment (Ain Shams — Retina)",
+      "tags": ["Dr. Mustafa Tawfiq", "Retina"],
+      "stem": "Regarding rhegmatogenous retinal detachment, which statement is TRUE?",
+      "choices": [
+        "It is caused by retinal breaks allowing liquefied vitreous into the subretinal space",
+        "It shows equal distribution across all refractive errors",
+        "Established bullous detachments are cured by laser alone",
+        "Intraocular pressure is usually markedly elevated"
+      ],
+      "answer": 0,
+      "explanation": "Rhegmatogenous RD occurs when a full-thickness retinal tear allows liquefied vitreous to detach the neurosensory retina from the RPE; it is much more common in high myopes."
+    },
+    {
+      "id": "sa-oph-118",
+      "origin": "Self-Assessment (Ain Shams — Retina)",
+      "tags": ["Dr. Mustafa Tawfiq", "Retina"],
+      "stem": "A high myopic patient (-15 D) complains of sudden multiple floaters with difficulty going downstairs (inferior field defect). The most probable diagnosis is:",
+      "choices": [
+        "Central retinal vein occlusion",
+        "Central retinal artery occlusion",
+        "Rhegmatogenous retinal detachment",
+        "Complicated cataract"
+      ],
+      "answer": 2,
+      "explanation": "High myopia predisposes to peripheral retinal tears and rhegmatogenous retinal detachment presenting with floaters and a curtain-like visual field defect."
+    },
+    {
+      "id": "sa-oph-119",
+      "origin": "Self-Assessment (Ain Shams — Retina)",
+      "tags": ["Dr. Mustafa Tawfiq", "Retina"],
+      "stem": "A high myopic patient receives eye trauma followed by floaters and flashes of light. On examination, there is a retinal tear WITHOUT detachment. The best prophylactic treatment is:",
+      "choices": [
+        "Glasses",
+        "Contact lens",
+        "Laser photocoagulation (or cryotherapy) around the tear",
+        "Scleral buckling"
+      ],
+      "answer": 2,
+      "explanation": "Retinal tears not associated with subretinal fluid are treated prophylactically with laser photocoagulation or cryotherapy to prevent detachment."
+    },
+    {
+      "id": "sa-oph-120",
+      "origin": "Self-Assessment (Ain Shams — Optic Nerve)",
+      "tags": ["Dr. Mustafa Tawfiq", "Optic Nerve"],
+      "stem": "A 20-year-old girl complains of rapid diminution of vision in one eye with pain on ocular movement and a relative afferent pupillary defect (RAPD). The most likely diagnosis is:",
+      "choices": [
+        "Hysterical visual loss",
+        "Retrobulbar neuritis",
+        "Acute congestive glaucoma",
+        "Central retinal artery occlusion"
+      ],
+      "answer": 1,
+      "explanation": "Young woman with painful eye movement, acute monocular visual loss, and RAPD is classic for retrobulbar optic neuritis."
+    },
+    {
+      "id": "sa-oph-121",
+      "origin": "Self-Assessment (Ain Shams — Optic Nerve)",
+      "tags": ["Dr. Mustafa Tawfiq", "Optic Nerve"],
+      "stem": "The type of optic atrophy that follows retrobulbar neuritis is:",
+      "choices": [
+        "Secondary optic atrophy",
+        "Consecutive optic atrophy",
+        "Glaucomatous optic atrophy",
+        "Primary optic atrophy"
+      ],
+      "answer": 3,
+      "explanation": "Without antecedent disc swelling, retrobulbar neuritis causes primary optic atrophy (flat, white disc with sharp margins)."
+    },
+    {
+      "id": "sa-oph-122",
+      "origin": "Self-Assessment (Ain Shams — Errors of Refraction)",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "Refractive Errors"],
+      "stem": "Index myopia may be caused by:",
+      "choices": [
+        "Nuclear sclerosis (early nuclear cataract)",
+        "Cortical cataract",
+        "Posterior dislocation of the lens",
+        "Cornea plana"
+      ],
+      "answer": 0,
+      "explanation": "Nuclear sclerosis increases the refractive index difference between the lens nucleus and cortex, causing index myopia."
+    },
+    {
+      "id": "sa-oph-123",
+      "origin": "Self-Assessment (Ain Shams — Errors of Refraction)",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "Refractive Errors"],
+      "stem": "A patient wearing glasses of +7.00 D (high hypermetropia) is more prone to:",
+      "choices": [
+        "Open-angle glaucoma",
+        "Closed-angle glaucoma",
+        "Phacolytic glaucoma",
+        "Neovascular glaucoma"
+      ],
+      "answer": 1,
+      "explanation": "Hypermetropic eyes have short axial lengths and shallow anterior chambers, predisposing to primary angle-closure glaucoma."
+    },
+    {
+      "id": "sa-oph-124",
+      "origin": "Self-Assessment (Ain Shams — Squint)",
+      "tags": ["Dr. Mustafa Tawfiq", "Squint"],
+      "stem": "A 2-year-old child has intermittent inward deviation of the eyes since age 1 year. Retinoscopy reveals hypermetropia of +8.00 D. The best initial line of treatment is:",
+      "choices": [
+        "Bilateral recession of medial recti",
+        "Bilateral resection of lateral recti",
+        "Full spectacle correction of the refractive error",
+        "Cycloplegics followed by medial recti recession"
+      ],
+      "answer": 2,
+      "explanation": "Refractive accommodative esotropia is treated initially with full cycloplegic hypermetropic spectacle correction."
+    },
+    {
+      "id": "sa-oph-125",
+      "origin": "Self-Assessment (Ain Shams — Squint)",
+      "tags": ["Dr. Mustafa Tawfiq", "Squint"],
+      "stem": "The action of the inferior oblique muscle is:",
+      "choices": [
+        "Elevation in adduction and extorsion",
+        "Elevation in abduction and extorsion",
+        "Depression in abduction and intorsion",
+        "Elevation in abduction and intorsion"
+      ],
+      "answer": 0,
+      "explanation": "The inferior oblique elevates the eye when adducted and causes extorsion."
+    },
+    {
+      "id": "sa-oph-126",
+      "origin": "Self-Assessment (Ain Shams — Squint)",
+      "tags": ["Dr. Mustafa Tawfiq", "Squint"],
+      "stem": "A 60-year-old diabetic patient suddenly develops diplopia that disappears when either eye is closed, with 6/6 vision in each eye. The most likely diagnosis is:",
+      "choices": [
+        "Complicated cataract",
+        "Optic neuritis",
+        "Paralysis of accommodation",
+        "Microvascular 6th nerve palsy"
+      ],
+      "answer": 3,
+      "explanation": "Diabetes causes microvascular cranial nerve palsies (CN III, IV, or VI), resulting in sudden binocular diplopia."
+    },
+    {
+      "id": "sa-oph-127",
+      "origin": "Self-Assessment (Ain Shams — Squint)",
+      "tags": ["Dr. Mustafa Tawfiq", "Squint"],
+      "stem": "The oculomotor nerve (CN III) innervates all of the following extraocular muscles EXCEPT:",
+      "choices": [
+        "Superior rectus",
+        "Inferior rectus",
+        "Medial rectus",
+        "Lateral rectus"
+      ],
+      "answer": 3,
+      "explanation": "The lateral rectus is innervated by the abducens nerve (CN VI)."
+    },
+    {
+      "id": "sa-oph-128",
+      "origin": "Self-Assessment (Ain Shams — Orbit)",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "Orbital Lesions"],
+      "stem": "A seriously ill, drowsy, febrile patient with right proptosis, redness, and chemosis develops limitation of movement in BOTH eyes, mastoid edema, and bilateral papilledema. The diagnosis is:",
+      "choices": [
+        "Endophthalmitis",
+        "Panophthalmitis",
+        "Orbital cellulitis",
+        "Cavernous sinus thrombosis"
+      ],
+      "answer": 3,
+      "explanation": "Rapidly progressive systemic toxicity with bilateral ophthalmoplegia, proptosis, and CN III–VI signs indicates cavernous sinus thrombosis."
+    },
+    {
+      "id": "sa-oph-129",
+      "origin": "Self-Assessment (Ain Shams — Orbit)",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "Orbit (Anatomy, TED & Cellulitis)"],
+      "stem": "Axial proptosis can be caused by all of the following EXCEPT:",
+      "choices": [
+        "Optic nerve glioma",
+        "Lacrimal gland tumor",
+        "Orbital cellulitis",
+        "Thyroid eye disease"
+      ],
+      "answer": 1,
+      "explanation": "A lacrimal gland tumor is extraconal (superotemporal) and pushes the globe inferonasally (eccentric proptosis), not axially."
+    },
+    {
+      "id": "sa-oph-130",
+      "origin": "Self-Assessment (Ain Shams — Orbit)",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "Orbit (Anatomy, TED & Cellulitis)"],
+      "stem": "The commonest cause of bilateral proptosis in adults is:",
+      "choices": [
+        "Orbital cellulitis",
+        "Dysthyroid ophthalmopathy (Thyroid Eye Disease)",
+        "Orbital emphysema",
+        "Cavernous sinus thrombosis"
+      ],
+      "answer": 1,
+      "explanation": "Thyroid eye disease is the commonest cause of both bilateral and unilateral proptosis in adults."
+    },
+    {
+      "id": "sa-oph-131",
+      "origin": "Self-Assessment (Ain Shams — Orbit)",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "Orbit (Anatomy, TED & Cellulitis)"],
+      "stem": "Proptosis is present in all of the following conditions EXCEPT:",
+      "choices": [
+        "Horner's syndrome",
+        "Orbital cellulitis",
+        "Thyroid ophthalmopathy",
+        "Cavernous sinus thrombosis"
+      ],
+      "answer": 0,
+      "explanation": "Horner's syndrome produces mild ptosis, miosis, and anhidrosis (apparent enophthalmos), never proptosis."
+    },
+    {
+      "id": "sa-oph-132",
+      "origin": "Self-Assessment (Ain Shams — Ocular Injuries)",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "Ocular & Orbital Trauma"],
+      "stem": "If a chemical substance of unknown nature accidentally enters the eye, the first line of treatment is:",
+      "choices": [
+        "Antibiotic eye drops",
+        "Atropine eye drops",
+        "Cortisone eye drops",
+        "Immediate copious washing with water or normal saline"
+      ],
+      "answer": 3,
+      "explanation": "Immediate copious irrigation for 15–30 minutes to normalize pH is the critical first step for any chemical burn."
+    },
+    {
+      "id": "sa-oph-133",
+      "origin": "Self-Assessment (Ain Shams — Ocular Injuries)",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "Ocular & Orbital Trauma"],
+      "stem": "The first-aid management of a penetrating injury of the cornea/eyeball is:",
+      "choices": [
+        "Sterile protective bandage/shield application (no pressure)",
+        "Washing with tap water",
+        "Application of eye ointment",
+        "Instillation of atropine drops"
+      ],
+      "answer": 0,
+      "explanation": "Open globe injuries require a sterile non-pressure shield/dressing to protect the eye and urgent surgical repair."
+    },
+    {
+      "id": "sa-oph-134",
+      "origin": "Self-Assessment (Ain Shams — Ocular Injuries)",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "Ocular & Orbital Trauma"],
+      "stem": "Chalcosis results from a retained intraocular foreign body made of:",
+      "choices": [
+        "Copper",
+        "Silver",
+        "Iron",
+        "Gold"
+      ],
+      "answer": 0,
+      "explanation": "Copper causes chalcosis; iron causes siderosis."
+    }
+  ]
+}

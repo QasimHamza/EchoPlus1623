@@ -1,0 +1,597 @@
+{
+  "id": "bucom-29-2026-ophthalmology-c1",
+  "subject": "ophthalmology",
+  "subtopic": "Fifth Stage - C1 Final Exam (2026)",
+  "title": "BUCOM 29 (2026) — Final Exam: Ophthalmology",
+  "description": "Complete Ophthalmology MCQ bank from BUCOM 29 Fifth Stage C1 Final Exam (2026), with Q11 merged into Q5 as the sole duplicate, incomplete fragments restored, and all items mapped to Dr. Mustafa Tawfiq and Dr. Ziyad Kamil Al-Jenabi lecture tags.",
+  "tags": ["BUCOM 29 (2026)", "Ophthalmology", "Final Exam"],
+  "version": "1.1.0",
+  "updatedAt": "2026-12-30T22:40:00Z",
+  "questions": [
+    {
+      "id": "bucom29-oph-001",
+      "origin": "BUCOM 29 (2026)",
+      "tags": ["Dr. Mustafa Tawfiq", "Squint"],
+      "stem": "The initial treatment of accommodative esotropia is:",
+      "choices": [
+        "Corrective glasses (full cycloplegic hypermetropic correction)",
+        "Prism glasses",
+        "Eye patching alone",
+        "Strabismus surgery",
+        "Topical steroids"
+      ],
+      "answer": 0,
+      "explanation": "Accommodative esotropia is driven by excessive accommodative effort due to hypermetropia; initial treatment is full optical correction of the refractive error with glasses (plus bifocals if convergence excess is present)."
+    },
+    {
+      "id": "bucom29-oph-002",
+      "origin": "BUCOM 29 (2026)",
+      "tags": ["Dr. Mustafa Tawfiq", "Squint"],
+      "stem": "Which of the following is characteristic of congenital (early-onset/infantile) esotropia?",
+      "choices": [
+        "Occasional misalignment that resolves spontaneously with increasing age",
+        "Constant, large-angle inward deviation of one or both eyes starting within the first 6 months of life",
+        "Occurs in adults only",
+        "Sudden onset exclusively after ocular trauma",
+        "Always associated with high hypermetropia (>+5.00 D)"
+      ],
+      "answer": 1,
+      "explanation": "Early-onset (congenital/essential infantile) esotropia presents within the first 6 months of life with a large (>30 prism diopters), constant, stable inward deviation and normal refraction for age."
+    },
+    {
+      "id": "bucom29-oph-003",
+      "origin": "BUCOM 29 (2026)",
+      "tags": ["Dr. Mustafa Tawfiq", "Squint"],
+      "stem": "Exotropia is best defined as:",
+      "choices": [
+        "Outward deviation of the eye, which may be intermittent (especially when tired or daydreaming)",
+        "Constant vertical misalignment of the eyes",
+        "Upward direction of the eye",
+        "Inward direction of the eye",
+        "Latent deviation present only when fusion is broken"
+      ],
+      "answer": 0,
+      "explanation": "Exotropia is a manifest outward (divergent) deviation of the eye; intermittent exotropia classically breaks down during fatigue, bright light, or visual inattention."
+    },
+    {
+      "id": "bucom29-oph-004",
+      "origin": "BUCOM 29 (2026)",
+      "tags": ["Dr. Mustafa Tawfiq", "Lacrimal Drainage System"],
+      "stem": "What is the commonest cause of acute dacryocystitis?",
+      "choices": [
+        "Bacterial infection (usually Staphylococcus)",
+        "Viral infection",
+        "Fungal infection",
+        "Direct orbital trauma",
+        "Allergic reaction"
+      ],
+      "answer": 0,
+      "explanation": "Dacryocystitis occurs when obstruction of the nasolacrimal duct leads to stagnation and bacterial infection of the lacrimal sac, most commonly by Staphylococcus."
+    },
+    {
+      "id": "bucom29-oph-005",
+      "origin": "BUCOM 29 (2026)",
+      "tags": ["Dr. Mustafa Tawfiq", "Lacrimal Drainage System"],
+      "stem": "A newborn presents with excessive tearing (epiphora) and blockage of tear drainage without conjunctival inflammation. What is the most likely diagnosis?",
+      "choices": [
+        "Congenital nasolacrimal duct obstruction",
+        "Chronic blepharitis",
+        "Bacterial conjunctivitis",
+        "Congenital glaucoma",
+        "Corneal abrasion"
+      ],
+      "answer": 0,
+      "explanation": "Failure of the distal nasolacrimal duct to fully canalize at birth is the most common cause of a watery, sticky eye in a newborn with a quiet (uninflamed) conjunctiva. (Duplicate recall Q11 merged here.)"
+    },
+    {
+      "id": "bucom29-oph-006",
+      "origin": "BUCOM 29 (2026)",
+      "tags": ["Dr. Mustafa Tawfiq", "Glaucoma"],
+      "stem": "What is the primary goal of glaucoma filtration surgery (trabeculectomy)?",
+      "choices": [
+        "To lower intraocular pressure (IOP) by creating a new aqueous drainage pathway",
+        "To correct refractive error",
+        "To directly improve visual acuity",
+        "To treat optic nerve inflammation",
+        "To prevent cataract formation"
+      ],
+      "answer": 0,
+      "explanation": "Trabeculectomy (sub-scleral trabeculectomy) creates a fistula between the anterior chamber and the subconjunctival space to drain aqueous humor and lower IOP."
+    },
+    {
+      "id": "bucom29-oph-007",
+      "origin": "BUCOM 29 (2026)",
+      "tags": ["Dr. Mustafa Tawfiq", "Glaucoma"],
+      "stem": "What is the role of laser trabeculoplasty in the management of glaucoma?",
+      "choices": [
+        "To remove an associated cataract",
+        "To decrease IOP by creating a full-thickness scleral fistula",
+        "To open up a closed angle in acute angle-closure glaucoma",
+        "To regenerate damaged optic nerve fibers",
+        "To decrease IOP by increasing aqueous outflow through the trabecular meshwork"
+      ],
+      "answer": 4,
+      "explanation": "Argon or selective laser trabeculoplasty targets the trabecular meshwork in open-angle glaucoma to enhance aqueous outflow and lower IOP by about 25%."
+    },
+    {
+      "id": "bucom29-oph-008",
+      "origin": "BUCOM 29 (2026)",
+      "tags": ["Dr. Mustafa Tawfiq", "Lacrimal Drainage System"],
+      "stem": "Which structure is responsible for draining tears from the lacrimal sac into the inferior meatus of the nose?",
+      "choices": [
+        "Nasolacrimal duct",
+        "Superior canaliculus",
+        "Lacrimal punctum",
+        "Lacrimal gland",
+        "Meibomian gland"
+      ],
+      "answer": 0,
+      "explanation": "The nasolacrimal duct passes from the lacrimal sac downward to open into the inferior meatus of the nasal cavity."
+    },
+    {
+      "id": "bucom29-oph-009",
+      "origin": "BUCOM 29 (2026)",
+      "tags": ["Dr. Mustafa Tawfiq", "Lacrimal Drainage System"],
+      "stem": "What is the primary function of the lacrimal puncta?",
+      "choices": [
+        "To collect tears from the ocular surface and allow entry into the lacrimal drainage system",
+        "To secrete the aqueous layer of the tear film",
+        "To secrete the lipid layer of the tear film",
+        "To produce mucin for tear film stability",
+        "To drain aqueous humor from the anterior chamber"
+      ],
+      "answer": 0,
+      "explanation": "Tears drain from the ocular surface into the upper and lower puncta, then travel through the canaliculi into the lacrimal sac."
+    },
+    {
+      "id": "bucom29-oph-010",
+      "origin": "BUCOM 29 (2026)",
+      "tags": ["Dr. Mustafa Tawfiq", "Lacrimal Drainage System"],
+      "stem": "Obstruction of which component of the lacrimal drainage system most directly predisposes to dacryocystitis?",
+      "choices": [
+        "Nasolacrimal duct",
+        "Lacrimal gland ductules",
+        "Meibomian gland orifices",
+        "Glands of Zeis",
+        "Conjunctival goblet cells"
+      ],
+      "answer": 0,
+      "explanation": "Blockage of the nasolacrimal duct causes stasis of tears within the lacrimal sac, predisposing it to bacterial infection (acute or chronic dacryocystitis)."
+    },
+    {
+      "id": "bucom29-oph-012",
+      "origin": "BUCOM 29 (2026)",
+      "tags": ["Dr. Mustafa Tawfiq", "Lacrimal Drainage System"],
+      "stem": "A 50-year-old patient presents with painful swelling and tenderness at the medial canthus with purulent discharge. What is the most likely diagnosis?",
+      "choices": [
+        "Acute dacryocystitis",
+        "External hordeolum (stye)",
+        "Chalazion",
+        "Anterior blepharitis",
+        "Orbital cellulitis"
+      ],
+      "answer": 0,
+      "explanation": "Acute dacryocystitis presents with a painful, tender swelling over the lacrimal sac on the medial side of the orbit, often with purulent discharge or regurgitation."
+    },
+    {
+      "id": "bucom29-oph-013",
+      "origin": "BUCOM 29 (2026)",
+      "tags": ["Dr. Mustafa Tawfiq", "Sclera"],
+      "stem": "Which of the following statements about the sclera is TRUE?",
+      "choices": [
+        "It is a transparent structure",
+        "It is highly vascular like the choroid",
+        "It forms part of the outermost fibrous protective layer of the eye",
+        "It can actively change shape for accommodation",
+        "It contains smooth muscle fibers"
+      ],
+      "answer": 2,
+      "explanation": "The sclera is the opaque, fibrous outer protective coat forming the posterior 5/6 of the outer layer of the eyeball (the cornea forms the anterior 1/6)."
+    },
+    {
+      "id": "bucom29-oph-014",
+      "origin": "BUCOM 29 (2026)",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "The Uvea"],
+      "stem": "All of the following systemic conditions are recognized causes or associations of uveitis EXCEPT:",
+      "choices": [
+        "Systemic hypertension",
+        "Multiple sclerosis",
+        "Psoriatic arthritis (psoriasis)",
+        "Spondyloarthropathies (e.g., ankylosing spondylitis)",
+        "Sarcoidosis"
+      ],
+      "answer": 0,
+      "explanation": "Spondyloarthropathies, psoriatic arthritis, Behçet's disease, sarcoidosis, and multiple sclerosis are associated with uveitis; systemic hypertension is not a cause of uveitis."
+    },
+    {
+      "id": "bucom29-oph-015",
+      "origin": "BUCOM 29 (2026)",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "Orbital Lesions"],
+      "stem": "Evaluation and localization of an orbital tumor (space-occupying lesion) is best performed initially by:",
+      "choices": [
+        "Orbital imaging (CT or MRI)",
+        "Plain skull X-ray alone",
+        "Direct ophthalmoscopy alone",
+        "Tonometry",
+        "Fluorescein staining"
+      ],
+      "answer": 0,
+      "explanation": "High-resolution CT and MRI are the gold-standard investigations for localizing orbital tumors, defining their consistency, and assessing bony erosion or intracranial extension."
+    },
+    {
+      "id": "bucom29-oph-016",
+      "origin": "BUCOM 29 (2026)",
+      "tags": ["Dr. Mustafa Tawfiq", "Cornea"],
+      "stem": "What is the most important/common complication following penetrating keratoplasty (corneal transplantation)?",
+      "choices": [
+        "Graft rejection",
+        "Hyphema",
+        "Anterior uveitis only",
+        "Optic nerve atrophy",
+        "Retinal vein occlusion"
+      ],
+      "answer": 0,
+      "explanation": "Corneal graft rejection (presenting with redness, pain, and reduced vision) is a major complication of keratoplasty and constitutes an ophthalmic emergency."
+    },
+    {
+      "id": "bucom29-oph-017",
+      "origin": "BUCOM 29 (2026)",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "Pupils"],
+      "stem": "A patient with a history of neurosyphilis presents with small, constricted pupils that do not constrict to light but constrict during near vision (light-near dissociation). What is this called?",
+      "choices": [
+        "Argyll Robertson pupil",
+        "Horner syndrome",
+        "Pharmacological mydriasis",
+        "Adie tonic pupil",
+        "Relative afferent pupillary defect (Marcus Gunn pupil)"
+      ],
+      "answer": 0,
+      "explanation": "Damage to the internuncial neurons between the pretectal nucleus and Edinger-Westphal nucleus produces light-near dissociation, classically seen in neurosyphilis (Argyll Robertson pupil)."
+    },
+    {
+      "id": "bucom29-oph-018",
+      "origin": "BUCOM 29 (2026)",
+      "tags": ["Dr. Mustafa Tawfiq", "Lens And Cataract"],
+      "stem": "Which of the following is the most common structural change in the crystalline lens associated with aging?",
+      "choices": [
+        "Gradual loss of clarity leading to age-related cataract formation",
+        "Complete liquefaction and resorption of the lens capsule",
+        "Vascularization of the lens nucleus",
+        "Progressive flattening and thinning with increased elasticity",
+        "Migration of the lens anteriorly into the corneal stroma"
+      ],
+      "answer": 0,
+      "explanation": "The lens grows throughout life; with aging, older central fibers become compressed/sclerosed and opacify, leading to age-related cataract (nuclear, cortical, or subcapsular)."
+    },
+    {
+      "id": "bucom29-oph-019",
+      "origin": "BUCOM 29 (2026)",
+      "tags": ["Dr. Mustafa Tawfiq", "Introduction to Ophthalmology"],
+      "stem": "What is the primary optical function of the crystalline lens?",
+      "choices": [
+        "To bend (refract) light rays and focus them onto the retina",
+        "To regulate the amount of light entering the eye",
+        "To produce aqueous humor",
+        "To protect the outer surface of the cornea",
+        "To convert light energy into electrical impulses"
+      ],
+      "answer": 0,
+      "explanation": "The lens is the second most powerful refractive element of the eye (after the cornea) and accommodates to focus light onto the retina."
+    },
+    {
+      "id": "bucom29-oph-020",
+      "origin": "BUCOM 29 (2026)",
+      "tags": ["Dr. Mustafa Tawfiq", "Lens And Cataract"],
+      "stem": "Which structure holds the crystalline lens in place and transmits changes from the ciliary muscle?",
+      "choices": [
+        "Ciliary processes",
+        "Suspensory ligaments (zonules of Zinn)",
+        "Cornea",
+        "Retina",
+        "Iris"
+      ],
+      "answer": 1,
+      "explanation": "The lens is suspended from the ciliary body by zonular fibers (suspensory ligaments), which transmit ciliary muscle tension for accommodation."
+    },
+    {
+      "id": "bucom29-oph-021",
+      "origin": "BUCOM 29 (2026)",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "Refractive Errors"],
+      "stem": "The most common optical treatment for hypermetropia (hyperopia) is:",
+      "choices": [
+        "Convex (+ve) lenses",
+        "Concave (-ve) lenses",
+        "Cylindrical lenses",
+        "Bifocal prism lenses",
+        "Plane glass"
+      ],
+      "answer": 0,
+      "explanation": "Hypermetropia focuses parallel rays behind the retina and is corrected with converging convex (+ve) lenses to bring the focal point onto the retina."
+    },
+    {
+      "id": "bucom29-oph-022",
+      "origin": "BUCOM 29 (2026)",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "Refractive Errors"],
+      "stem": "During LASIK refractive surgery, which ocular structure is reshaped with the excimer laser?",
+      "choices": [
+        "Cornea",
+        "Lens",
+        "Retina",
+        "Sclera",
+        "Iris"
+      ],
+      "answer": 0,
+      "explanation": "In LASIK, a corneal flap is created and the underlying corneal stroma is reshaped by an excimer laser to alter corneal refractive power."
+    },
+    {
+      "id": "bucom29-oph-023",
+      "origin": "BUCOM 29 (2026)",
+      "tags": ["Dr. Mustafa Tawfiq", "Conjunctiva"],
+      "stem": "A patient presents with redness, ocular irritation, purulent discharge, and crusting of the eyelids upon waking in the morning. What is the most likely diagnosis?",
+      "choices": [
+        "Bacterial conjunctivitis",
+        "Acute angle-closure glaucoma",
+        "Anterior uveitis",
+        "Central retinal artery occlusion",
+        "Optic neuritis"
+      ],
+      "answer": 0,
+      "explanation": "Bacterial conjunctivitis classically presents with redness, mild irritation, and purulent discharge causing morning crusting and sticking of the eyelids."
+    },
+    {
+      "id": "bucom29-oph-024",
+      "origin": "BUCOM 29 (2026)",
+      "tags": ["Dr. Mustafa Tawfiq", "Conjunctiva"],
+      "stem": "Which of the following is the most characteristic symptom/sign of viral conjunctivitis?",
+      "choices": [
+        "Thick, yellow purulent discharge",
+        "Watery discharge",
+        "Severe deep boring eye pain",
+        "Sudden painless total vision loss",
+        "Prominent floaters and flashes"
+      ],
+      "answer": 1,
+      "explanation": "Viral conjunctivitis (most commonly adenovirus) is distinguished from bacterial conjunctivitis by watery discharge, conjunctival follicles, and pre-auricular lymphadenopathy."
+    },
+    {
+      "id": "bucom29-oph-025",
+      "origin": "BUCOM 29 (2026)",
+      "tags": ["Dr. Mustafa Tawfiq", "Sclera"],
+      "stem": "Which of the following anatomical descriptions accurately characterizes the sclera?",
+      "choices": [
+        "Transparent anterior 1/6 of the outer coat",
+        "Opaque, dense fibrous posterior 5/6 of the outer coat",
+        "Highly vascular middle uveal tunic",
+        "Innermost neural sensory layer",
+        "Elastic membrane responsible for accommodation"
+      ],
+      "answer": 1,
+      "explanation": "The sclera is formed from dense, interwoven collagen fibrils and constitutes the opaque posterior 5/6 of the outer protective coat of the eye."
+    },
+    {
+      "id": "bucom29-oph-026",
+      "origin": "BUCOM 29 (2026)",
+      "tags": ["Dr. Mustafa Tawfiq", "Sclera"],
+      "stem": "Yellowish discoloration of the sclera associated with liver disease is termed:",
+      "choices": [
+        "Scleral icterus (jaundice)",
+        "Arcus senilis",
+        "Kayser-Fleischer ring",
+        "Pinguecula",
+        "Subconjunctival hemorrhage"
+      ],
+      "answer": 0,
+      "explanation": "Deposition of bilirubin in the sclera/conjunctiva causes yellowish discoloration known as scleral icterus (jaundice)."
+    },
+    {
+      "id": "bucom29-oph-027",
+      "origin": "BUCOM 29 (2026)",
+      "tags": ["Dr. Mustafa Tawfiq", "Introduction to Ophthalmology"],
+      "stem": "What is the primary function of the bony orbital cavity?",
+      "choices": [
+        "To produce the aqueous layer of tears",
+        "To house and protect the eyeball",
+        "To control pupillary constriction",
+        "To refract incoming light rays",
+        "To drain aqueous humor directly into the nose"
+      ],
+      "answer": 1,
+      "explanation": "The bony orbit is a ~30 mL cavity whose primary role is to house, support, and protect the globe and its associated adnexal structures."
+    },
+    {
+      "id": "bucom29-oph-028",
+      "origin": "BUCOM 29 (2026)",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "Orbit (Anatomy, TED & Cellulitis)"],
+      "stem": "Which of the following is the commonest cause of orbital inflammation (and proptosis) in adults?",
+      "choices": [
+        "Orbital cellulitis",
+        "Graves' disease (Thyroid Eye Disease)",
+        "Sarcoidosis",
+        "Orbital hemangioma",
+        "Rhabdomyosarcoma"
+      ],
+      "answer": 1,
+      "explanation": "Thyroid Eye Disease (Graves' ophthalmopathy) is a very common orbital inflammatory disorder and the most common cause of both bilateral and unilateral proptosis in adults."
+    },
+    {
+      "id": "bucom29-oph-029",
+      "origin": "BUCOM 29 (2026)",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "Eyelids"],
+      "stem": "Involuntary, sustained closure of the eyelids is termed:",
+      "choices": [
+        "Ptosis",
+        "Blepharospasm",
+        "Ectropion",
+        "Entropion",
+        "Lagophthalmos"
+      ],
+      "answer": 1,
+      "explanation": "Blepharospasm is involuntary sustained closure of the eyelids, either spontaneous (essential) or reflex to sensory irritation."
+    },
+    {
+      "id": "bucom29-oph-030",
+      "origin": "BUCOM 29 (2026)",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "Eyelids"],
+      "stem": "Which of the following is a recognized complication of untreated chronic blepharitis?",
+      "choices": [
+        "Marginal keratitis",
+        "Retinal detachment",
+        "Optic neuritis",
+        "Nuclear cataract",
+        "Vitreous hemorrhage"
+      ],
+      "answer": 0,
+      "explanation": "Anterior chronic blepharitis can be complicated by external hordeolum (stye), tear film instability, papillary conjunctivitis, punctate epitheliopathy, and marginal keratitis."
+    },
+    {
+      "id": "bucom29-oph-031",
+      "origin": "BUCOM 29 (2026)",
+      "tags": ["Dr. Mustafa Tawfiq", "Retina"],
+      "stem": "Which of the following is the surgical treatment for persistent, non-clearing vitreous hemorrhage in advanced proliferative diabetic retinopathy?",
+      "choices": [
+        "Observation and monitoring indefinitely",
+        "Laser photocoagulation alone",
+        "Pars plana vitrectomy",
+        "Cataract extraction",
+        "Topical beta-blocker drops"
+      ],
+      "answer": 2,
+      "explanation": "A vitreous hemorrhage in proliferative diabetic retinopathy that fails to clear after a few months (or is accompanied by tractional retinal detachment) requires surgical vitrectomy."
+    },
+    {
+      "id": "bucom29-oph-032",
+      "origin": "BUCOM 29 (2026)",
+      "tags": ["Dr. Mustafa Tawfiq", "Introduction to Ophthalmology"],
+      "stem": "What is the primary function of the vitreous humor?",
+      "choices": [
+        "To supply active nutrients directly to the cornea",
+        "To maintain the shape and volume of the posterior eyeball",
+        "To assist active movement of the iris",
+        "To provide the primary refractive power of the eye",
+        "To secrete lysozyme and IgA"
+      ],
+      "answer": 1,
+      "explanation": "The vitreous humor is a clear, avascular gel making up 2/3 of the eye's volume (99% water, 1% hyaluronic acid and collagen) that helps maintain the shape and structural integrity of the globe."
+    },
+    {
+      "id": "bucom29-oph-033",
+      "origin": "BUCOM 29 (2026)",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "Refractive Errors"],
+      "stem": "A patient with uncorrected refractive errors will most commonly complain of:",
+      "choices": [
+        "Blurred vision",
+        "Severe deep orbital pain",
+        "Purulent ocular discharge",
+        "Painful red eye",
+        "Complete night blindness"
+      ],
+      "answer": 0,
+      "explanation": "The most common presenting complaint of uncorrected refractive errors (myopia, hypermetropia, astigmatism) is blurred vision (sometimes accompanied by eye strain/headache)."
+    },
+    {
+      "id": "bucom29-oph-034",
+      "origin": "BUCOM 29 (2026)",
+      "tags": ["Dr. Mustafa Tawfiq", "Sclera"],
+      "stem": "What is the normal color of the healthy adult sclera?",
+      "choices": [
+        "White (opaque porcelain white)",
+        "Deep yellow",
+        "Bright red",
+        "Translucent blue",
+        "Brownish black"
+      ],
+      "answer": 0,
+      "explanation": "The healthy adult sclera is opaque white due to its dense, irregularly arranged collagen fibers (it may appear bluish in infants or thinning disorders like buphthalmos)."
+    },
+    {
+      "id": "bucom29-oph-039",
+      "origin": "BUCOM 29 (2026)",
+      "tags": ["Dr. Mustafa Tawfiq", "Introduction to Ophthalmology"],
+      "stem": "Which age-related change occurs in the crystalline lens leading to presbyopia?",
+      "choices": [
+        "It becomes denser, more rigid (less elastic), and loses its ability to change shape",
+        "It becomes completely liquid and thinner",
+        "It migrates anteriorly into the anterior chamber",
+        "It becomes vascularized",
+        "It increases its accommodative amplitude"
+      ],
+      "answer": 0,
+      "explanation": "With advancing age, the lens becomes denser and less elastic (sclerosis), decreasing the amplitude of accommodation and causing presbyopia."
+    },
+    {
+      "id": "bucom29-oph-040",
+      "origin": "BUCOM 29 (2026)",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "Eyelids"],
+      "stem": "Where are the Meibomian glands located within the eyelid?",
+      "choices": [
+        "Tarsal plate",
+        "Subcutaneous tissue",
+        "Palpebral conjunctival epithelium",
+        "Skin dermis",
+        "Orbital septum"
+      ],
+      "answer": 0,
+      "explanation": "Meibomian (tarsal) glands are modified sebaceous glands embedded within the tarsal plate (30–40 in the upper lid, 20–30 in the lower lid)."
+    },
+    {
+      "id": "bucom29-oph-041",
+      "origin": "BUCOM 29 (2026)",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "The Uvea"],
+      "stem": "During stress or excitement, activation of the sympathetic nervous system acts on the radial dilator pupillae muscle to cause:",
+      "choices": [
+        "Pupillary dilation (mydriasis)",
+        "Pupillary constriction (miosis)",
+        "Complete accommodation spasm",
+        "Loss of the near reflex",
+        "Tonic pupil"
+      ],
+      "answer": 0,
+      "explanation": "Sympathetic fibers innervate the radial dilator pupillae muscle of the iris, producing pupillary dilation (mydriasis) during stress or excitement."
+    },
+    {
+      "id": "bucom29-oph-042",
+      "origin": "BUCOM 29 (2026)",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "Pupils"],
+      "stem": "Which of the following pupillary responses occurs physiologically during sympathetic activation?",
+      "choices": [
+        "Miosis (constriction)",
+        "Mydriasis (dilation)",
+        "Light-near dissociation",
+        "Vermiform pupillary movements",
+        "Relative afferent pupillary defect"
+      ],
+      "answer": 1,
+      "explanation": "Sympathetic stimulation dilates the pupil (mydriasis); loss of sympathetic tone (as in Horner syndrome) causes miosis."
+    },
+    {
+      "id": "bucom29-oph-043",
+      "origin": "BUCOM 29 (2026)",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "The Uvea"],
+      "stem": "Which of the following is the most common site of distant metastasis for choroidal melanoma?",
+      "choices": [
+        "Liver",
+        "Brain",
+        "Bone",
+        "Kidney",
+        "Spleen"
+      ],
+      "answer": 0,
+      "explanation": "Because the uveal tract lacks lymphatics, choroidal melanoma spreads hematogenously, most commonly metastasizing to the liver."
+    },
+    {
+      "id": "bucom29-oph-044",
+      "origin": "BUCOM 29 (2026)",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "The Uvea"],
+      "stem": "All of the following are components of the uveal tract EXCEPT:",
+      "choices": [
+        "Iris",
+        "Ciliary body",
+        "Choroid",
+        "Retina",
+        "None of the above"
+      ],
+      "answer": 3,
+      "explanation": "The uveal tract (middle vascular coat) consists of the iris, ciliary body, and choroid. The retina is the innermost neural layer."
+    }
+  ]
+}

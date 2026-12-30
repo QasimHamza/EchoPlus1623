@@ -1,0 +1,1383 @@
+{
+  "id": "bucom-2020-ophthalmology",
+  "subject": "ophthalmology",
+  "subtopic": "Final & Mid-Year Exams (2020)",
+  "title": "BUCOM 2020 — Ophthalmology Exam Bank (Consolidated)",
+  "description": "Deduplicated and consolidated Ophthalmology MCQ bank from the 5 BUCOM 2020 screenshot PDFs (عيون (3).pdf through عيون (7).pdf). Contains all unique Single-Best-Answer MCQs, True/False statements converted to binary MCQs, and all 4 Matching sections converted to single-best-answer MCQs, mapped to Dr. Mustafa Tawfiq and Dr. Ziyad Kamil Al-Jenabi lecture tags.",
+  "tags": ["BUCOM 2020", "Ophthalmology", "Final Exam"],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-30T22:50:00Z",
+  "questions": [
+    {
+      "id": "bucom2020-oph-001",
+      "origin": "BUCOM 2020",
+      "tags": ["Dr. Mustafa Tawfiq", "Introduction to Ophthalmology"],
+      "stem": "The oculomotor nerve (CN III) supplies all of the following muscles EXCEPT:",
+      "choices": [
+        "Ciliary muscle",
+        "Medial rectus muscle",
+        "Superior oblique muscle",
+        "Sphincter pupillae muscle",
+        "Levator palpebrae superioris muscle"
+      ],
+      "answer": 2,
+      "explanation": "The superior oblique muscle is supplied by the trochlear nerve (CN IV). Remember: SO4, LR6, REST 3."
+    },
+    {
+      "id": "bucom2020-oph-002",
+      "origin": "BUCOM 2020",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "Orbit (Anatomy, TED & Cellulitis)"],
+      "stem": "The most common cause of unilateral proptosis in adults is:",
+      "choices": [
+        "Carotid-cavernous sinus fistula",
+        "Lymphoma",
+        "Thyroid-related orbitopathy (Graves' eye disease)",
+        "Optic nerve glioma",
+        "Cavernous hemangioma"
+      ],
+      "answer": 2,
+      "explanation": "Thyroid eye disease is the most common cause of both unilateral and bilateral proptosis in adults."
+    },
+    {
+      "id": "bucom2020-oph-003",
+      "origin": "BUCOM 2020",
+      "tags": ["Dr. Mustafa Tawfiq", "Cornea"],
+      "stem": "Keratoconus can be treated by all of the following EXCEPT:",
+      "choices": [
+        "Rigid contact lenses",
+        "Photorefractive keratectomy (PRK) or LASIK",
+        "Glasses",
+        "Keratoplasty",
+        "Corneal cross-linking (CXL)"
+      ],
+      "answer": 1,
+      "explanation": "PRK and LASIK remove corneal stromal tissue and are contraindicated in keratoconus because they worsen thinning and ectasia."
+    },
+    {
+      "id": "bucom2020-oph-004",
+      "origin": "BUCOM 2020",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "Ocular & Orbital Trauma"],
+      "stem": "Regarding the severity of chemical burns, which statement is FALSE?",
+      "choices": [
+        "Related associated effect (e.g., thermal effect)",
+        "Chemical properties (acid is more severe than alkali)",
+        "Amount of limbal involvement",
+        "Duration of exposure and retained material",
+        "Area affected"
+      ],
+      "answer": 1,
+      "explanation": "Alkali burns are more severe than acid burns because alkalis cause saponification and penetrate deeper, whereas acids coagulate surface proteins forming a protective barrier."
+    },
+    {
+      "id": "bucom2020-oph-005",
+      "origin": "BUCOM 2020",
+      "tags": ["Dr. Mustafa Tawfiq", "Retina"],
+      "stem": "The commonest presentation of retinoblastoma is:",
+      "choices": [
+        "Red eye",
+        "Secondary glaucoma",
+        "Proptosis",
+        "Leukocoria",
+        "Tumor-induced uveitis"
+      ],
+      "answer": 3,
+      "explanation": "Leukocoria (white pupillary reflex) is the most common presenting sign of retinoblastoma."
+    },
+    {
+      "id": "bucom2020-oph-006",
+      "origin": "BUCOM 2020",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "Ocular & Orbital Trauma"],
+      "stem": "You evaluate a patient who received a knife wound to the right upper eyelid 1 hour ago. Examination reveals a horizontal 15 mm long laceration 12 mm above the lash line, 7 mm of ptosis, and mild swelling and ecchymosis. The globe is not injured. The best treatment is:",
+      "choices": [
+        "Dressing of the wound only",
+        "Explore the wound, reattach the levator aponeurosis to tarsus if detached, and then repair the laceration",
+        "Repair the laceration and immobilize the right upper lid with a suture",
+        "Start oral antibiotics, clean the wound, and allow swelling to subside for 24–72 hours prior to repair",
+        "Repair the skin laceration and wait for the ptosis to resolve over the next few months"
+      ],
+      "answer": 1,
+      "explanation": "A deep horizontal upper lid laceration with severe ptosis indicates likely levator aponeurosis injury requiring prompt exploration and reattachment."
+    },
+    {
+      "id": "bucom2020-oph-007",
+      "origin": "BUCOM 2020",
+      "tags": ["Dr. Mustafa Tawfiq", "Glaucoma"],
+      "stem": "The abuse of topical steroid eye drops can lead to:",
+      "choices": [
+        "Pupillary block glaucoma",
+        "Neovascular glaucoma",
+        "Angle-closure glaucoma",
+        "Uveitic glaucoma",
+        "Open-angle glaucoma"
+      ],
+      "answer": 4,
+      "explanation": "Steroid-induced glaucoma is a secondary open-angle glaucoma caused by decreased aqueous outflow through the trabecular meshwork."
+    },
+    {
+      "id": "bucom2020-oph-008",
+      "origin": "BUCOM 2020",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "Ocular & Orbital Trauma"],
+      "stem": "Regarding the pathophysiology of chemical burns, which statement is FALSE?",
+      "choices": [
+        "Necrosis of the conjunctival and corneal epithelium with occlusion of limbal blood vessels",
+        "Deeper penetration causes stromal opacification",
+        "If the ciliary body is damaged, glaucoma develops",
+        "Anterior chamber penetration causes iris and lens damage",
+        "If limbal stem cells are damaged, this will affect epithelial healing"
+      ],
+      "answer": 2,
+      "explanation": "Ciliary body damage lowers aqueous production, causing hypotony and phthisis bulbi—not glaucoma."
+    },
+    {
+      "id": "bucom2020-oph-009",
+      "origin": "BUCOM 2020",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "Eyelids"],
+      "stem": "Chronic blepharitis can be associated with all of the following EXCEPT:",
+      "choices": [
+        "Acne rosacea",
+        "Viral warts",
+        "Lid margin scales",
+        "Tear film instability",
+        "Atopic keratoconjunctivitis"
+      ],
+      "answer": 1,
+      "explanation": "Chronic blepharitis is associated with acne rosacea, atopic dermatitis, lid margin scales, and tear film instability—not viral warts."
+    },
+    {
+      "id": "bucom2020-oph-010",
+      "origin": "BUCOM 2020",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "Orbit (Anatomy, TED & Cellulitis)"],
+      "stem": "Features serving to differentiate preseptal cellulitis from orbital cellulitis include all of the following EXCEPT:",
+      "choices": [
+        "Pain with eye movement",
+        "Decreased visual acuity",
+        "Diplopia with limitation in eye movement",
+        "Marked warmth and tenderness of periorbital tissue",
+        "Afferent pupillary defect"
+      ],
+      "answer": 3,
+      "explanation": "Both preseptal and orbital cellulitis present with eyelid erythema, warmth, and tenderness. Ophthalmoplegia, pain on eye movement, decreased VA, and RAPD point to orbital cellulitis."
+    },
+    {
+      "id": "bucom2020-oph-011",
+      "origin": "BUCOM 2020",
+      "tags": ["Dr. Mustafa Tawfiq", "Lens And Cataract"],
+      "stem": "Clinical features of lens diseases include all of the following EXCEPT:",
+      "choices": [
+        "Cataract",
+        "Patient becomes myopic due to nuclear sclerosis",
+        "Reduced visual acuity",
+        "Presbyopia",
+        "Binocular diplopia"
+      ],
+      "answer": 4,
+      "explanation": "Lens opacities or subluxation can cause monocular diplopia, whereas binocular diplopia is caused by ocular misalignment/strabismus."
+    },
+    {
+      "id": "bucom2020-oph-012",
+      "origin": "BUCOM 2020",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "The Uvea"],
+      "stem": "A 45-year-old female presents to the emergency room with pain for the last 5 hours accompanied by a drop in vision in her right eye. She reports one similar attack before in the same eye. The pupil is markedly constricted on the right side. The key to diagnosis is:",
+      "choices": [
+        "The pupil in the fellow eye",
+        "The constituents of the anterior chamber (cells and flare)",
+        "The angle of the anterior chamber",
+        "The optic nerve examination",
+        "The intraocular pressure"
+      ],
+      "answer": 1,
+      "explanation": "Recurrent painful red eye with a markedly constricted (miotic) pupil points to acute anterior uveitis, diagnosed by slit-lamp evaluation of the anterior chamber for cells and flare."
+    },
+    {
+      "id": "bucom2020-oph-013",
+      "origin": "BUCOM 2020",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "Ocular & Orbital Trauma"],
+      "stem": "Clinical features of a blowout fracture of the orbit include all of the following EXCEPT:",
+      "choices": [
+        "Exophthalmos",
+        "Chemosis",
+        "Periocular subcutaneous emphysema",
+        "Infraorbital nerve anesthesia involving the lower lid",
+        "Diplopia"
+      ],
+      "answer": 0,
+      "explanation": "Orbital floor blowout fractures cause herniation of orbital contents into the maxillary sinus, resulting in enophthalmos (not exophthalmos)."
+    },
+    {
+      "id": "bucom2020-oph-014",
+      "origin": "BUCOM 2020",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "The Uvea"],
+      "stem": "The most common cause of anterior uveitis in the adult population is:",
+      "choices": [
+        "Idiopathic iridocyclitis",
+        "HLA-B27 iridocyclitis",
+        "Syphilitic uveitis",
+        "TB uveitis",
+        "Herpes simplex keratouveitis"
+      ],
+      "answer": 0,
+      "explanation": "Idiopathic cases account for more than 50% of all cases of uveitis."
+    },
+    {
+      "id": "bucom2020-oph-015",
+      "origin": "BUCOM 2020",
+      "tags": ["Dr. Mustafa Tawfiq", "Retina"],
+      "stem": "Rhegmatogenous retinal detachment classically presents with:",
+      "choices": [
+        "Visual loss",
+        "High intraocular pressure",
+        "Amaurosis fugax",
+        "Photopsia and floaters",
+        "Ocular pain"
+      ],
+      "answer": 3,
+      "explanation": "Rhegmatogenous RD is commonly preceded by posterior vitreous detachment symptoms including photopsia (flashing lights) and floaters."
+    },
+    {
+      "id": "bucom2020-oph-016",
+      "origin": "BUCOM 2020",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "Orbit (Anatomy, TED & Cellulitis)"],
+      "stem": "Ophthalmoplegia (defective ocular motility) may be caused by all of the following EXCEPT:",
+      "choices": [
+        "Restrictive myopathy as in thyroid eye disease",
+        "Entrapment of the muscle or its fascia in a blowout fracture",
+        "Ocular motor nerve lesion",
+        "Optic atrophy",
+        "Orbital mass"
+      ],
+      "answer": 3,
+      "explanation": "Optic atrophy affects the sensory optic nerve (CN II) and does not cause extraocular muscle paralysis (ophthalmoplegia)."
+    },
+    {
+      "id": "bucom2020-oph-017",
+      "origin": "BUCOM 2020",
+      "tags": ["Dr. Mustafa Tawfiq", "Retina"],
+      "stem": "Regarding the retinal pigment epithelium (RPE), which statement is FALSE?",
+      "choices": [
+        "Plays a critical role in retinal metabolism and photochemistry",
+        "Actively pumps ions and water out of the subretinal space",
+        "Provides mechanical support to photoreceptors (rods & cones)",
+        "It forms the inner blood-retinal barrier preventing extracellular fluid from the choroid entering the subretinal space",
+        "It lies below the neurosensory retina"
+      ],
+      "answer": 3,
+      "explanation": "The RPE forms the OUTER blood-retinal barrier (not the inner; retinal capillary endothelial tight junctions form the inner blood-retinal barrier)."
+    },
+    {
+      "id": "bucom2020-oph-018",
+      "origin": "BUCOM 2020",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "Refractive Errors"],
+      "stem": "All of the following are refractive surgeries EXCEPT:",
+      "choices": [
+        "Clear lens extraction",
+        "LASIK",
+        "Radial keratotomy",
+        "Trabeculotomy",
+        "Keratectomy"
+      ],
+      "answer": 3,
+      "explanation": "Trabeculotomy is a surgical procedure for congenital glaucoma, not a refractive surgery."
+    },
+    {
+      "id": "bucom2020-oph-019",
+      "origin": "BUCOM 2020",
+      "tags": ["Dr. Mustafa Tawfiq", "Lens And Cataract"],
+      "stem": "The commonest cause of cataract is:",
+      "choices": [
+        "Age-related (senile) cataract",
+        "Steroid-related cataract",
+        "Congenital cataract",
+        "Secondary cataract",
+        "Traumatic cataract"
+      ],
+      "answer": 0,
+      "explanation": "Age-related (senile) cataract is the most common form of cataract."
+    },
+    {
+      "id": "bucom2020-oph-020",
+      "origin": "BUCOM 2020",
+      "tags": ["Dr. Mustafa Tawfiq", "Retina"],
+      "stem": "Which of the following is a classic symptom of retinal disease?",
+      "choices": [
+        "Redness of the eye",
+        "Visual acuity is reduced and impaired color vision if the rods are involved",
+        "Painful visual disturbance",
+        "Flashes of light (photopsia)",
+        "Night blindness (if cones are involved) called nyctalopia"
+      ],
+      "answer": 3,
+      "explanation": "Photopsia (flashes of light) is a classic symptom of retinal traction/disease."
+    },
+    {
+      "id": "bucom2020-oph-021",
+      "origin": "BUCOM 2020",
+      "tags": ["Dr. Mustafa Tawfiq", "Glaucoma"],
+      "stem": "A 60-year-old female comes to the outpatient clinic with headache, red eye, mid-dilated unreactive pupil, and corneal haze. The first-line initial medical treatment should be:",
+      "choices": [
+        "Mydriatic drops",
+        "Laser iridotomy",
+        "Cyclo-cryotherapy",
+        "Carbonic anhydrase inhibitor (e.g., acetazolamide)",
+        "Filtering operation"
+      ],
+      "answer": 3,
+      "explanation": "Immediate medical IOP lowering (acetazolamide, hyperosmotic agents, beta-blocker, pilocarpine) is required first to clear corneal edema before Nd:YAG laser peripheral iridotomy."
+    },
+    {
+      "id": "bucom2020-oph-022",
+      "origin": "BUCOM 2020",
+      "tags": ["Dr. Mustafa Tawfiq", "Retina"],
+      "stem": "Which of the following is NOT related to hypertensive retinopathy?",
+      "choices": [
+        "Cotton wool spots",
+        "Deeply seated retinal exudates",
+        "Attenuation of the retinal arteries",
+        "Segmentation of the blood column of the retinal veins",
+        "Disc swelling"
+      ],
+      "answer": 3,
+      "explanation": "Segmentation of the blood column ('cattle-trucking/boxcarring') is a sign of retinal artery occlusion, not hypertensive retinopathy."
+    },
+    {
+      "id": "bucom2020-oph-023",
+      "origin": "BUCOM 2020",
+      "tags": ["Dr. Mustafa Tawfiq", "Lens And Cataract"],
+      "stem": "Lens extraction may be indicated in all of the following EXCEPT:",
+      "choices": [
+        "Primary closed-angle glaucoma",
+        "Correction of high myopia (as routine first-line)",
+        "Dislocated lens",
+        "Anterior capsular rupture",
+        "Phacomorphic glaucoma"
+      ],
+      "answer": 1,
+      "explanation": "Clear lens extraction for high myopia is generally reserved and not routine first-line compared to non-invasive optical or corneal refractive options."
+    },
+    {
+      "id": "bucom2020-oph-024",
+      "origin": "BUCOM 2020",
+      "tags": ["Dr. Mustafa Tawfiq", "Conjunctiva"],
+      "stem": "A painful red eye is seen in all of the following conditions EXCEPT:",
+      "choices": [
+        "Endophthalmitis",
+        "Keratitis",
+        "Acute glaucoma",
+        "Subconjunctival hemorrhage",
+        "Anterior uveitis"
+      ],
+      "answer": 3,
+      "explanation": "Subconjunctival hemorrhage is painless."
+    },
+    {
+      "id": "bucom2020-oph-025",
+      "origin": "BUCOM 2020",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "The Uvea"],
+      "stem": "Investigations for choroidal melanoma include all of the following EXCEPT:",
+      "choices": [
+        "Electroretinogram (ERG)",
+        "Ultrasonography (U/S)",
+        "OCT",
+        "Fluorescein angiography (FA)",
+        "MRI"
+      ],
+      "answer": 0,
+      "explanation": "ERG is not used to diagnose choroidal melanoma."
+    },
+    {
+      "id": "bucom2020-oph-026",
+      "origin": "BUCOM 2020",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "Pupils"],
+      "stem": "Horner syndrome has all of the following features EXCEPT:",
+      "choices": [
+        "Normal visual acuity",
+        "Normal reaction to light",
+        "Severe ptosis",
+        "Miosis",
+        "Anhidrosis"
+      ],
+      "answer": 2,
+      "explanation": "Horner syndrome causes MILD ptosis (1–2 mm) due to weakness of Müller's muscle, not severe ptosis."
+    },
+    {
+      "id": "bucom2020-oph-027",
+      "origin": "BUCOM 2020",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "Ocular & Orbital Trauma"],
+      "stem": "In the setting of acute eyelid trauma, a reliable sign that the orbital septum has been penetrated is:",
+      "choices": [
+        "Fat herniation",
+        "Lid chemosis",
+        "Entropion",
+        "Ectropion",
+        "Ptosis"
+      ],
+      "answer": 0,
+      "explanation": "Fat herniation/prolapse through the wound indicates penetration of the orbital septum."
+    },
+    {
+      "id": "bucom2020-oph-028",
+      "origin": "BUCOM 2020",
+      "tags": ["Dr. Mustafa Tawfiq", "Cornea"],
+      "stem": "Which statement about the cornea is TRUE?",
+      "choices": [
+        "The epithelium is keratinized",
+        "Is a highly vascular tissue",
+        "Plays a minor role in the refractive power of the eye",
+        "The endothelial cell layer is essential in keeping the cornea dehydrated",
+        "Contains myelinated nerves"
+      ],
+      "answer": 3,
+      "explanation": "The corneal endothelium actively pumps excess water out of the stroma to maintain relative dehydration (deturgescence) and transparency."
+    },
+    {
+      "id": "bucom2020-oph-029",
+      "origin": "BUCOM 2020",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "Ocular & Orbital Trauma"],
+      "stem": "In traumatic hyphema, all of the following are correct EXCEPT:",
+      "choices": [
+        "Surgical intervention may be indicated",
+        "Rebleeding occurs mostly between day 2 and day 5",
+        "Aminocaproic acid may be used if rebleeding occurs",
+        "Carbonic anhydrase inhibitors are used in all hyphema patients to control IOP",
+        "Topical beta-blockers are used for intraocular pressure (IOP) control"
+      ],
+      "answer": 3,
+      "explanation": "Acetazolamide (carbonic anhydrase inhibitor) is contraindicated in sickle cell disease/trait because it worsens sickling and IOP."
+    },
+    {
+      "id": "bucom2020-oph-030",
+      "origin": "BUCOM 2020",
+      "tags": ["Dr. Mustafa Tawfiq", "Glaucoma"],
+      "stem": "The abuse of steroid eye drops is most likely to cause a rise in IOP in:",
+      "choices": [
+        "Presence of pseudoexfoliation",
+        "Only in steroid responders",
+        "Patients with history of ocular surgery",
+        "Patients with narrow angles",
+        "Patients with early cataract"
+      ],
+      "answer": 1,
+      "explanation": "Clinically significant steroid-induced IOP elevation occurs in susceptible 'steroid responders'."
+    },
+    {
+      "id": "bucom2020-oph-031",
+      "origin": "BUCOM 2020",
+      "tags": ["Dr. Mustafa Tawfiq", "Cornea"],
+      "stem": "A corneal graft (keratoplasty) has a good prognosis in:",
+      "choices": [
+        "Rubella keratopathy",
+        "Congenital glaucoma",
+        "Keratoconus",
+        "Keratopathy following chemical burn",
+        "Corneal neovascularization"
+      ],
+      "answer": 2,
+      "explanation": "Keratoconus is avascular and uninflamed, providing an excellent prognosis for keratoplasty."
+    },
+    {
+      "id": "bucom2020-oph-032",
+      "origin": "BUCOM 2020",
+      "tags": ["Dr. Mustafa Tawfiq", "Retina"],
+      "stem": "The commonest virus causing retinitis in AIDS is:",
+      "choices": [
+        "German measles",
+        "Herpes simplex virus",
+        "Cytomegalovirus (CMV)",
+        "COVID-19",
+        "Herpes zoster virus"
+      ],
+      "answer": 2,
+      "explanation": "CMV retinitis is the commonest viral retinitis in patients with AIDS."
+    },
+    {
+      "id": "bucom2020-oph-033",
+      "origin": "BUCOM 2020",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "Orbital Lesions"],
+      "stem": "All of the following disorders typically present with a rapid onset EXCEPT:",
+      "choices": [
+        "Rhabdomyosarcoma",
+        "Retinal detachment",
+        "Ruptured dermoid cyst",
+        "Orbital cellulitis",
+        "Pleomorphic adenoma of the lacrimal gland"
+      ],
+      "answer": 4,
+      "explanation": "Pleomorphic adenoma presents with a painless, slowly progressive swelling/proptosis over more than 1 year."
+    },
+    {
+      "id": "bucom2020-oph-034",
+      "origin": "BUCOM 2020",
+      "tags": ["Dr. Mustafa Tawfiq", "Lacrimal Drainage System"],
+      "stem": "A watery eye at birth could be caused by all of the following EXCEPT:",
+      "choices": [
+        "Ophthalmia neonatorum",
+        "Birth trauma",
+        "Nasolacrimal duct obstruction",
+        "Congenital cataract",
+        "Congenital glaucoma"
+      ],
+      "answer": 3,
+      "explanation": "Congenital cataract causes leukocoria and amblyopia—not tearing/epiphora."
+    },
+    {
+      "id": "bucom2020-oph-035",
+      "origin": "BUCOM 2020",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "The Uvea"],
+      "stem": "Topical cycloplegic drugs (atropine) can be used in all of the following conditions EXCEPT:",
+      "choices": [
+        "Refraction in children",
+        "Acute angle-closure glaucoma",
+        "Ulcerative keratitis",
+        "Ciliary spasm",
+        "Uveitis"
+      ],
+      "answer": 1,
+      "explanation": "Atropine is contraindicated in acute angle-closure glaucoma because pupil dilation crowds the iris into the angle."
+    },
+    {
+      "id": "bucom2020-oph-036",
+      "origin": "BUCOM 2020",
+      "tags": ["Dr. Mustafa Tawfiq", "Retina"],
+      "stem": "Cotton wool spots are:",
+      "choices": [
+        "Degenerative retinal changes",
+        "Micro-infarcts of the nerve fiber layer",
+        "Commonly seen in normal individuals",
+        "Indicate poor venous retinal outflow",
+        "Seen with retinitis pigmentosa"
+      ],
+      "answer": 1,
+      "explanation": "Cotton wool spots are micro-infarcts of the retinal nerve fiber layer with axonal debris build-up."
+    },
+    {
+      "id": "bucom2020-oph-037",
+      "origin": "BUCOM 2020",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "Eyelids"],
+      "stem": "Surgical procedures for ectropion of the eyelid include all of the following EXCEPT:",
+      "choices": [
+        "Repair of lower eyelid retractors",
+        "Mucous membrane graft",
+        "Horizontal lid shortening procedure",
+        "All of the above",
+        "Full-thickness skin graft"
+      ],
+      "answer": 1,
+      "explanation": "Mucous membrane grafts are used to reconstruct the posterior lamella in cicatricial ENTROPION, not ectropion."
+    },
+    {
+      "id": "bucom2020-oph-038",
+      "origin": "BUCOM 2020",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "Orbital Lesions"],
+      "stem": "All of the following clinical findings at presentation are consistent with optic nerve glioma EXCEPT:",
+      "choices": [
+        "Pain",
+        "Insidious onset",
+        "Slowly progressive visual loss",
+        "Axial proptosis",
+        "Unilateral involvement"
+      ],
+      "answer": 0,
+      "explanation": "Optic nerve glioma is a benign, slowly growing astrocytoma presenting with painless axial proptosis and visual loss."
+    },
+    {
+      "id": "bucom2020-oph-039",
+      "origin": "BUCOM 2020",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "Eyelids"],
+      "stem": "Müller's muscle action offers how much elevation of the upper eyelid?",
+      "choices": [
+        "2 mm",
+        "4 mm",
+        "3 mm",
+        "2 cm",
+        "4 cm"
+      ],
+      "answer": 0,
+      "explanation": "Müller's muscle contributes ~2 mm of upper lid elevation."
+    },
+    {
+      "id": "bucom2020-oph-040",
+      "origin": "BUCOM 2020",
+      "tags": ["Dr. Mustafa Tawfiq", "Optic Nerve"],
+      "stem": "Differential diagnosis of papilledema: which statement is FALSE?",
+      "choices": [
+        "Anterior optic neuropathy",
+        "Central retinal vein occlusion",
+        "Bilateral papillitis",
+        "Congenital disc anomalies as drusen",
+        "Severe hypotension"
+      ],
+      "answer": 4,
+      "explanation": "Accelerated HYPERTENSION (not hypotension) causes optic disc swelling mimicking papilledema."
+    },
+    {
+      "id": "bucom2020-oph-041",
+      "origin": "BUCOM 2020",
+      "tags": ["Dr. Mustafa Tawfiq", "Glaucoma"],
+      "stem": "The best first-line surgical treatment of congenital glaucoma is:",
+      "choices": [
+        "Pilocarpine eye drops",
+        "Peripheral iridectomy",
+        "Goniotomy",
+        "Trabeculectomy",
+        "Beta-adrenergic blocker eye drops"
+      ],
+      "answer": 2,
+      "explanation": "Goniotomy is the classic first-line surgery for congenital glaucoma when the cornea is clear."
+    },
+    {
+      "id": "bucom2020-oph-042",
+      "origin": "BUCOM 2020",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "Orbit (Anatomy, TED & Cellulitis)"],
+      "stem": "The most common cause of unilateral proptosis in children is:",
+      "choices": [
+        "Trauma",
+        "Orbital cellulitis",
+        "Rhabdomyosarcoma",
+        "Thyroid ophthalmopathy",
+        "Acute leukemia"
+      ],
+      "answer": 1,
+      "explanation": "Orbital cellulitis (most commonly secondary to ethmoidal sinusitis) is the commonest cause of unilateral proptosis in children."
+    },
+    {
+      "id": "bucom2020-oph-043",
+      "origin": "BUCOM 2020",
+      "tags": ["Dr. Mustafa Tawfiq", "Retina"],
+      "stem": "Preproliferative diabetic retinopathy includes all of the following EXCEPT:",
+      "choices": [
+        "Large areas of dark blot hemorrhage",
+        "Arteriolar narrowing",
+        "Cotton-wool spots",
+        "Retinal exudates",
+        "Neovascularization of the retina"
+      ],
+      "answer": 4,
+      "explanation": "Neovascularization defines PROLIFERATIVE diabetic retinopathy, not preproliferative."
+    },
+    {
+      "id": "bucom2020-oph-044",
+      "origin": "BUCOM 2020",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "Refractive Errors"],
+      "stem": "In aphakia, the best correction is by:",
+      "choices": [
+        "LASER correction",
+        "Intraocular lens (IOL) implantation",
+        "Soft contact lens",
+        "Hard contact lens",
+        "High-power convex lens in spectacle"
+      ],
+      "answer": 1,
+      "explanation": "IOL implantation provides the best optical correction for aphakia with zero magnification."
+    },
+    {
+      "id": "bucom2020-oph-045",
+      "origin": "BUCOM 2020",
+      "tags": ["Dr. Mustafa Tawfiq", "Optic Nerve"],
+      "stem": "Causes of optic atrophy include all of the following EXCEPT:",
+      "choices": [
+        "Tobacco–alcohol",
+        "Congenital",
+        "Vitamin deficiency (B1, B6, B12)",
+        "Glaucoma",
+        "Cataract"
+      ],
+      "answer": 4,
+      "explanation": "Cataract affects the crystalline lens and does not cause optic nerve atrophy."
+    },
+    {
+      "id": "bucom2020-oph-046",
+      "origin": "BUCOM 2020",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "Orbital Lesions"],
+      "stem": "Benign mixed tumor (pleomorphic adenoma) of the lacrimal gland: true statements include all of the following EXCEPT:",
+      "choices": [
+        "May cause bony erosion",
+        "The treatment of choice is complete surgical removal",
+        "It is well encapsulated",
+        "Slowly progressive",
+        "Most common epithelial tumor of the lacrimal gland"
+      ],
+      "answer": 0,
+      "explanation": "Pleomorphic adenoma causes smooth indentation of the bone, whereas bony EROSION suggests lacrimal gland carcinoma."
+    },
+    {
+      "id": "bucom2020-oph-047",
+      "origin": "BUCOM 2020",
+      "tags": ["Dr. Mustafa Tawfiq", "Retina"],
+      "stem": "Main uses of laser photocoagulation include all of the following EXCEPT:",
+      "choices": [
+        "Cyclodestructive procedure",
+        "Diabetic retinopathy",
+        "In treatment of POAG",
+        "Treatment of refractive errors",
+        "Prophylaxis in rhegmatogenous retinal detachment for peripheral retinal holes and breaks"
+      ],
+      "answer": 3,
+      "explanation": "Refractive errors are treated with excimer laser photoablation (PRK/LASIK), not thermal laser photocoagulation."
+    },
+    {
+      "id": "bucom2020-oph-048",
+      "origin": "BUCOM 2020",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "The Uvea"],
+      "stem": "The earliest feature of anterior uveitis is:",
+      "choices": [
+        "Aqueous flare",
+        "Keratic precipitates",
+        "Iris cyst",
+        "Hypopyon",
+        "Posterior synechiae"
+      ],
+      "answer": 0,
+      "explanation": "Aqueous flare and cells are the earliest slit-lamp signs of acute anterior uveitis."
+    },
+    {
+      "id": "bucom2020-oph-049",
+      "origin": "BUCOM 2020",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "Ocular & Orbital Trauma"],
+      "stem": "Regarding eyeball trauma, the FALSE statement is:",
+      "choices": [
+        "Open injury with a full-thickness wound",
+        "Hyphema may occur",
+        "Contusion is a closed injury with ocular damage at the site of impact and/or a distant site",
+        "Rupture globe is a partial-thickness wound caused by blunt trauma where the globe gives way at a weak point",
+        "Closed injury due to blunt trauma has intact cornea and sclera with intraocular damage"
+      ],
+      "answer": 3,
+      "explanation": "A ruptured globe is a FULL-thickness wound (not partial-thickness)."
+    },
+    {
+      "id": "bucom2020-oph-050",
+      "origin": "BUCOM 2020",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "The Uvea"],
+      "stem": "The commonest cause of posterior uveitis in the adult population in the following list is:",
+      "choices": [
+        "Idiopathic posterior uveitis",
+        "Toxoplasmosis",
+        "Behçet's disease",
+        "Toxocariasis",
+        "SLE"
+      ],
+      "answer": 1,
+      "explanation": "Toxoplasmosis is the commonest infectious cause of posterior uveitis in adults."
+    },
+    {
+      "id": "bucom2020-oph-051",
+      "origin": "BUCOM 2020",
+      "tags": ["Dr. Mustafa Tawfiq", "Squint"],
+      "stem": "In concomitant (non-paralytic) squint, the FALSE statement is:",
+      "choices": [
+        "Can be corrected by a surgical procedure",
+        "Amblyopia usually occurs",
+        "It can be alternating: each eye fixes and deviates alternately",
+        "It can be uniocular: same eye deviates all the time",
+        "Angle of squint is the same in all directions"
+      ],
+      "answer": 1,
+      "explanation": "Amblyopia does NOT usually occur in alternating squints."
+    },
+    {
+      "id": "bucom2020-oph-052",
+      "origin": "BUCOM 2020",
+      "tags": ["Dr. Mustafa Tawfiq", "Lens And Cataract"],
+      "stem": "Regarding Marfan syndrome, all of the following are true EXCEPT:",
+      "choices": [
+        "Keratoconus",
+        "It is autosomal recessive",
+        "High-arched palate",
+        "Myopia",
+        "Ectopia lentis (lens dislocated upwards)"
+      ],
+      "answer": 1,
+      "explanation": "Marfan syndrome is an autosomal DOMINANT condition."
+    },
+    {
+      "id": "bucom2020-oph-053",
+      "origin": "BUCOM 2020",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "The Uvea"],
+      "stem": "The most common cause of permanent decreased visual acuity in intermediate uveitis (pars planitis) is:",
+      "choices": [
+        "Keratopathy",
+        "Retinal detachment",
+        "Glaucoma",
+        "Amblyopia",
+        "Maculopathy (cystoid macular edema)"
+      ],
+      "answer": 4,
+      "explanation": "Chronic cystoid macular edema (maculopathy) is the leading cause of permanent visual loss in intermediate uveitis."
+    },
+    {
+      "id": "bucom2020-oph-054",
+      "origin": "BUCOM 2020",
+      "tags": ["Dr. Mustafa Tawfiq", "Lacrimal Drainage System"],
+      "stem": "Epiphora following 7th cranial nerve (facial) palsy is primarily due to:",
+      "choices": [
+        "Lateral lower eyelid entropion",
+        "Brow ptosis",
+        "Incomplete closure of the eyelids",
+        "All of the above",
+        "Failure of the lacrimal pump system"
+      ],
+      "answer": 4,
+      "explanation": "Orbicularis oculi paralysis impairs the active lacrimal pump mechanism and causes paralytic ectropion, leading to epiphora."
+    },
+    {
+      "id": "bucom2020-oph-055",
+      "origin": "BUCOM 2020",
+      "tags": ["Dr. Mustafa Tawfiq", "Retina"],
+      "stem": "A diabetic patient complains of difficulty in far and near sight. Glasses are prescribed but vision does not improve beyond 6/12. The most important next step is:",
+      "choices": [
+        "Electro-oculogram",
+        "Electroretinogram",
+        "CT scan",
+        "Examination of the fundus",
+        "Ultrasonography"
+      ],
+      "answer": 3,
+      "explanation": "Dilated fundus examination is essential to rule out diabetic maculopathy or retinopathy."
+    },
+    {
+      "id": "bucom2020-oph-056",
+      "origin": "BUCOM 2020",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "Eyelids"],
+      "stem": "The primary abnormality seen in simple congenital ptosis is in the:",
+      "choices": [
+        "Ciliary ganglia",
+        "Oculomotor nucleus",
+        "Levator aponeurosis",
+        "Supranuclear control of eyelid function",
+        "Levator muscle"
+      ],
+      "answer": 4,
+      "explanation": "Simple congenital ptosis is a myogenic dystrophy of the levator palpebrae superioris muscle itself."
+    },
+    {
+      "id": "bucom2020-oph-057",
+      "origin": "BUCOM 2020",
+      "tags": ["Dr. Mustafa Tawfiq", "Retina"],
+      "stem": "Retinal photocoagulation may be indicated in all of the following EXCEPT:",
+      "choices": [
+        "Diabetic maculopathy",
+        "Retinal hard exudates (isolated)",
+        "Rubeosis iridis",
+        "New vessels elsewhere in retina (NVE)",
+        "Ischemic retinal areas"
+      ],
+      "answer": 1,
+      "explanation": "Laser targets leaking microaneurysms or ischemic retina, not isolated hard exudates."
+    },
+    {
+      "id": "bucom2020-oph-058",
+      "origin": "BUCOM 2020",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "Orbital Lesions"],
+      "stem": "Rhabdomyosarcoma (embryonal sarcoma): all true EXCEPT:",
+      "choices": [
+        "Surgery alone yields a poor cure rate",
+        "May produce rapid proptosis",
+        "Most common primary orbital malignancy of childhood",
+        "Typically presents at birth",
+        "It is of many types"
+      ],
+      "answer": 3,
+      "explanation": "Rhabdomyosarcoma typically presents around age 7 years (90% under 16), not at birth."
+    },
+    {
+      "id": "bucom2020-oph-059",
+      "origin": "BUCOM 2020",
+      "tags": ["Dr. Mustafa Tawfiq", "Lens And Cataract"],
+      "stem": "Early post-operative complications of cataract surgery: the FALSE one is:",
+      "choices": [
+        "Iris prolapse",
+        "Opacification of the posterior capsule (PCO)",
+        "Striate keratopathy",
+        "Shallow anterior chamber",
+        "Wound leakage"
+      ],
+      "answer": 1,
+      "explanation": "PCO is a LATE complication occurring months to years after cataract surgery."
+    },
+    {
+      "id": "bucom2020-oph-060",
+      "origin": "BUCOM 2020",
+      "tags": ["Dr. Mustafa Tawfiq", "Glaucoma"],
+      "stem": "Primary open-angle glaucoma (POAG) is characterized by all of the following EXCEPT:",
+      "choices": [
+        "Abnormal gonioscopy (i.e., the angle is narrow)",
+        "Glaucomatous optic nerve damage",
+        "IOP > 21 mmHg",
+        "Visual field loss typical of glaucoma"
+      ],
+      "answer": 0,
+      "explanation": "POAG is defined by an open, normal-appearing anterior chamber angle on gonioscopy."
+    },
+    {
+      "id": "bucom2020-oph-061",
+      "origin": "BUCOM 2020",
+      "tags": ["Dr. Mustafa Tawfiq", "Glaucoma"],
+      "stem": "Indications for surgical treatment of primary open-angle glaucoma (POAG) include:",
+      "choices": [
+        "Failure of medical treatment",
+        "Unavailability of the drugs or their expensiveness",
+        "Poor compliance",
+        "All of the above"
+      ],
+      "answer": 3,
+      "explanation": "All three are recognized indications for surgical intervention in POAG."
+    },
+    {
+      "id": "bucom2020-oph-062",
+      "origin": "BUCOM 2020",
+      "tags": ["Dr. Mustafa Tawfiq", "Glaucoma"],
+      "stem": "Secondary glaucoma can be caused by:",
+      "choices": [
+        "Hyphema",
+        "Corticosteroids",
+        "Uveitis",
+        "All of the above"
+      ],
+      "answer": 3,
+      "explanation": "Hyphema, prolonged corticosteroids, and uveitis are all classic causes of secondary glaucoma."
+    },
+    {
+      "id": "bucom2020-oph-063",
+      "origin": "BUCOM 2020",
+      "tags": ["Dr. Mustafa Tawfiq", "Lens And Cataract"],
+      "stem": "Cataract is defined as:",
+      "choices": [
+        "Opacity of the cornea",
+        "Absence of the human crystalline lens",
+        "Abnormal position of the lens",
+        "None of the above"
+      ],
+      "answer": 3,
+      "explanation": "Cataract is an opacification of the crystalline lens itself (not the cornea, absence/aphakia, or dislocation/ectopia lentis)."
+    },
+    {
+      "id": "bucom2020-oph-064",
+      "origin": "BUCOM 2020",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "Orbit (Anatomy, TED & Cellulitis)"],
+      "stem": "Regarding dysthyroid ophthalmopathy, the FALSE statement is:",
+      "choices": [
+        "Presents with restrictive ocular myopathy",
+        "It may affect subjects with normal thyroid function tests",
+        "Presents with lid retraction from parasympathetic overactivity",
+        "Triggered by an autoimmune process"
+      ],
+      "answer": 2,
+      "explanation": "Lid retraction in TED is caused by SYMPATHETIC overactivity of Müller's muscle (and fibrotic contracture), not parasympathetic overactivity."
+    },
+    {
+      "id": "bucom2020-oph-065",
+      "origin": "BUCOM 2020",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "The Uvea"],
+      "stem": "Regarding the uvea and uveitis, which statement is TRUE?",
+      "choices": [
+        "Ankylosing spondylitis is never a cause of iritis",
+        "It is the innermost vascular coat of the eye",
+        "Acute uveitis has a sudden onset and duration more than 1 month",
+        "Anterior uveitis is divided into iritis and iridocyclitis"
+      ],
+      "answer": 3,
+      "explanation": "Anterior uveitis is subdivided into iritis and iridocyclitis."
+    },
+    {
+      "id": "bucom2020-oph-066",
+      "origin": "BUCOM 2020",
+      "tags": ["Dr. Mustafa Tawfiq", "Lens And Cataract"],
+      "stem": "Which of the following is a recognized cause of congenital cataract?",
+      "choices": [
+        "Hypertension",
+        "Rubella",
+        "Leukemia",
+        "Thyrotoxicosis"
+      ],
+      "answer": 1,
+      "explanation": "Congenital rubella infection is a classic cause of congenital cataract."
+    },
+    {
+      "id": "bucom2020-oph-067",
+      "origin": "BUCOM 2020",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "The Uvea"],
+      "stem": "Regarding posterior uveitis, which statement is TRUE?",
+      "choices": [
+        "The term refers to retinitis, choroiditis, and retinal vasculitis",
+        "Retinal toxoplasmosis is a typical example of anterior uveitis",
+        "Complications may include primary open-angle glaucoma",
+        "Posterior uveitis is never associated with concomitant anterior uveitis"
+      ],
+      "answer": 0,
+      "explanation": "Posterior uveitis encompasses retinitis, choroiditis, and retinal vasculitis posterior to the equator."
+    },
+    {
+      "id": "bucom2020-oph-068",
+      "origin": "BUCOM 2020",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "Orbit (Anatomy, TED & Cellulitis)"],
+      "stem": "Orbital cellulitis may result from:",
+      "choices": [
+        "Hematogenous spread",
+        "Spread of local infection (lid cellulitis, dacryocystitis, or dental abscess)",
+        "Sinus-related infection (usually ethmoidal sinusitis)",
+        "All of the above"
+      ],
+      "answer": 3,
+      "explanation": "All three pathways can lead to bacterial orbital cellulitis."
+    },
+    {
+      "id": "bucom2020-oph-069",
+      "origin": "BUCOM 2020 (T/F)",
+      "tags": ["Dr. Mustafa Tawfiq", "Cornea"],
+      "stem": "True or False: Untreated Pseudomonas conjunctivitis/keratitis may lead to endophthalmitis.",
+      "choices": ["True", "False"],
+      "answer": 0,
+      "explanation": "Pseudomonas causes rapid ulcerative keratitis that can perforate and progress to endophthalmitis."
+    },
+    {
+      "id": "bucom2020-oph-070",
+      "origin": "BUCOM 2020 (T/F)",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "The Uvea"],
+      "stem": "True or False: The vitreous is the main site of inflammation in intermediate uveitis.",
+      "choices": ["True", "False"],
+      "answer": 0,
+      "explanation": "Intermediate uveitis predominantly involves the pars plana and anterior vitreous (vitritis)."
+    },
+    {
+      "id": "bucom2020-oph-071",
+      "origin": "BUCOM 2020 (T/F)",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "Ocular & Orbital Trauma"],
+      "stem": "True or False: In trauma, retrobulbar hemorrhage results in proptosis.",
+      "choices": ["True", "False"],
+      "answer": 0,
+      "explanation": "Blood behind the globe pushes the eye forward, producing acute proptosis."
+    },
+    {
+      "id": "bucom2020-oph-072",
+      "origin": "BUCOM 2020 (T/F)",
+      "tags": ["Dr. Mustafa Tawfiq", "Glaucoma"],
+      "stem": "True or False: Aqueous humor is secreted by an active process from the pigmented ciliary epithelium.",
+      "choices": ["True", "False"],
+      "answer": 1,
+      "explanation": "85% of aqueous humor is actively secreted by the NON-pigmented ciliary epithelium."
+    },
+    {
+      "id": "bucom2020-oph-073",
+      "origin": "BUCOM 2020 (T/F)",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "Refractive Errors"],
+      "stem": "True or False: Carbon dioxide (CO2) laser is used in refractive surgery.",
+      "choices": ["True", "False"],
+      "answer": 1,
+      "explanation": "Refractive surgery uses the EXCIMER laser, not the CO2 laser."
+    },
+    {
+      "id": "bucom2020-oph-074",
+      "origin": "BUCOM 2020 (T/F)",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "Eyelids"],
+      "stem": "True or False: The eyelid can be divided into an anterior lamella (skin and muscle) and a posterior lamella (tarsus and conjunctiva).",
+      "choices": ["True", "False"],
+      "answer": 0,
+      "explanation": "This two-lamella division is standard in eyelid surgery."
+    },
+    {
+      "id": "bucom2020-oph-075",
+      "origin": "BUCOM 2020 (T/F)",
+      "tags": ["Dr. Mustafa Tawfiq", "Cornea"],
+      "stem": "True or False: Myopia caused by keratoconus can be treated with LASIK.",
+      "choices": ["True", "False"],
+      "answer": 1,
+      "explanation": "LASIK is contraindicated in keratoconus."
+    },
+    {
+      "id": "bucom2020-oph-076",
+      "origin": "BUCOM 2020 (T/F)",
+      "tags": ["Dr. Mustafa Tawfiq", "Conjunctiva"],
+      "stem": "True or False: Constant blinking may be a presenting symptom in vernal keratoconjunctivitis.",
+      "choices": ["True", "False"],
+      "answer": 0,
+      "explanation": "Itching, photophobia, and frequent blinking/rubbing are typical in VKC."
+    },
+    {
+      "id": "bucom2020-oph-077",
+      "origin": "BUCOM 2020 (T/F)",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "The Uvea"],
+      "stem": "True or False: TB causes chronic granulomatous uveitis.",
+      "choices": ["True", "False"],
+      "answer": 0,
+      "explanation": "Tuberculosis is a classic cause of chronic granulomatous uveitis."
+    },
+    {
+      "id": "bucom2020-oph-078",
+      "origin": "BUCOM 2020 (T/F)",
+      "tags": ["Dr. Mustafa Tawfiq", "Cornea"],
+      "stem": "True or False: Fungi are a common cause of keratitis after trauma with organic material such as wood.",
+      "choices": ["True", "False"],
+      "answer": 0,
+      "explanation": "Vegetable/organic trauma is the classic risk factor for fungal keratitis."
+    },
+    {
+      "id": "bucom2020-oph-079",
+      "origin": "BUCOM 2020 (T/F)",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "Ocular & Orbital Trauma"],
+      "stem": "True or False: Trauma may cause raised or decreased intraocular pressure.",
+      "choices": ["True", "False"],
+      "answer": 0,
+      "explanation": "Trauma can cause hypotony (ciliary shock/rupture) or high IOP (hyphema/angle recession)."
+    },
+    {
+      "id": "bucom2020-oph-080",
+      "origin": "BUCOM 2020 (T/F)",
+      "tags": ["Dr. Mustafa Tawfiq", "Glaucoma"],
+      "stem": "True or False: Myopic patients have a high risk for developing closed-angle glaucoma.",
+      "choices": ["True", "False"],
+      "answer": 1,
+      "explanation": "HYPERMETROPIC patients are at risk for closed-angle glaucoma; myopes are at higher risk for POAG."
+    },
+    {
+      "id": "bucom2020-oph-081",
+      "origin": "BUCOM 2020 (T/F)",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "Ocular & Orbital Trauma"],
+      "stem": "True or False: Trauma may cause miosis or mydriasis.",
+      "choices": ["True", "False"],
+      "answer": 0,
+      "explanation": "Trauma can cause transient miosis or traumatic mydriasis."
+    },
+    {
+      "id": "bucom2020-oph-082",
+      "origin": "BUCOM 2020 (T/F)",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "Orbit (Anatomy, TED & Cellulitis)"],
+      "stem": "True or False: Pseudo-enophthalmos can be caused by ptosis.",
+      "choices": ["True", "False"],
+      "answer": 1,
+      "explanation": "Pseudo-enophthalmos is caused by microphthalmos or phthisis bulbi."
+    },
+    {
+      "id": "bucom2020-oph-083",
+      "origin": "BUCOM 2020 (T/F)",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "Eyelids"],
+      "stem": "True or False: Entropion means inward (toward globe) misdirection of eyelashes alone.",
+      "choices": ["True", "False"],
+      "answer": 1,
+      "explanation": "Entropion is inward rolling of the lid MARGIN; isolated lash misdirection is trichiasis."
+    },
+    {
+      "id": "bucom2020-oph-084",
+      "origin": "BUCOM 2020 (T/F)",
+      "tags": ["Dr. Mustafa Tawfiq", "Glaucoma"],
+      "stem": "True or False: Optic disc cupping is reversible when intraocular pressure is normalized.",
+      "choices": ["True", "False"],
+      "answer": 1,
+      "explanation": "Glaucomatous optic nerve fiber loss and cupping in adults are irreversible."
+    },
+    {
+      "id": "bucom2020-oph-085",
+      "origin": "BUCOM 2020 (T/F)",
+      "tags": ["Dr. Mustafa Tawfiq", "Squint"],
+      "stem": "True or False: Inferior oblique overaction can be associated with infantile esotropia.",
+      "choices": ["True", "False"],
+      "answer": 0,
+      "explanation": "Inferior oblique overaction commonly develops in infantile esotropia."
+    },
+    {
+      "id": "bucom2020-oph-086",
+      "origin": "BUCOM 2020 (T/F)",
+      "tags": ["Dr. Mustafa Tawfiq", "Sclera"],
+      "stem": "True or False: Direct invasion of herpes zoster virus commonly causes episcleritis.",
+      "choices": ["True", "False"],
+      "answer": 1,
+      "explanation": "Episcleritis is usually idiopathic/self-limiting, not commonly caused by direct HZV invasion."
+    },
+    {
+      "id": "bucom2020-oph-087",
+      "origin": "BUCOM 2020 (T/F)",
+      "tags": ["Dr. Mustafa Tawfiq", "Glaucoma"],
+      "stem": "True or False: Optic cup/disc ratios are normally 0.1–0.3.",
+      "choices": ["True", "False"],
+      "answer": 0,
+      "explanation": "Normal C/D ratio is typically up to 0.3 and symmetrical."
+    },
+    {
+      "id": "bucom2020-oph-088",
+      "origin": "BUCOM 2020 (T/F)",
+      "tags": ["Dr. Mustafa Tawfiq", "Conjunctiva"],
+      "stem": "True or False: Conjunctiva consists of non-keratinized stratified squamous/cuboidal epithelium.",
+      "choices": ["True", "False"],
+      "answer": 0,
+      "explanation": "The conjunctival epithelium is non-keratinizing stratified epithelium with goblet cells."
+    },
+    {
+      "id": "bucom2020-oph-089",
+      "origin": "BUCOM 2020 (Matching)",
+      "tags": ["Dr. Mustafa Tawfiq", "Introduction to Ophthalmology"],
+      "stem": "Match the ocular anatomy term: Which term describes the structures that collect, transmit, and focus light onto the retina?",
+      "choices": ["Media", "Foveola", "Optic disc", "Normal eye balance", "Coats"],
+      "answer": 0,
+      "explanation": "The ocular media (cornea, aqueous, lens, vitreous) transmit and refract light."
+    },
+    {
+      "id": "bucom2020-oph-090",
+      "origin": "BUCOM 2020 (Matching)",
+      "tags": ["Dr. Mustafa Tawfiq", "Retina"],
+      "stem": "Match the ocular anatomy term: A central pit in the fovea is the:",
+      "choices": ["Media", "Foveola", "Optic disc", "Normal eye balance", "Coats"],
+      "answer": 1,
+      "explanation": "The foveola is the central 0.35 mm floor/pit of the fovea."
+    },
+    {
+      "id": "bucom2020-oph-091",
+      "origin": "BUCOM 2020 (Matching)",
+      "tags": ["Dr. Mustafa Tawfiq", "Optic Nerve"],
+      "stem": "Match the ocular anatomy term: A circular area in the fundus representing the starting point of the optic nerve is the:",
+      "choices": ["Media", "Foveola", "Optic disc", "Normal eye balance", "Coats"],
+      "answer": 2,
+      "explanation": "The optic disc is where retinal ganglion cell axons exit the globe."
+    },
+    {
+      "id": "bucom2020-oph-092",
+      "origin": "BUCOM 2020 (Matching)",
+      "tags": ["Dr. Mustafa Tawfiq", "Squint"],
+      "stem": "Match the ocular anatomy term: When visual axes of the 2 eyes direct to the object of fixation, this is called:",
+      "choices": ["Media", "Foveola", "Optic disc", "Normal eye balance", "Coats"],
+      "answer": 3,
+      "explanation": "Normal eye balance (orthophoria) aligns both visual axes on the target."
+    },
+    {
+      "id": "bucom2020-oph-093",
+      "origin": "BUCOM 2020 (Matching)",
+      "tags": ["Dr. Mustafa Tawfiq", "Introduction to Ophthalmology"],
+      "stem": "Match the ocular anatomy term: The layers covering the eye are termed the:",
+      "choices": ["Media", "Foveola", "Optic disc", "Normal eye balance", "Coats"],
+      "answer": 4,
+      "explanation": "The eyeball wall is formed by three coats (fibrous, vascular, neural)."
+    },
+    {
+      "id": "bucom2020-oph-094",
+      "origin": "BUCOM 2020 (Matching)",
+      "tags": ["Dr. Mustafa Tawfiq", "Introduction to Ophthalmology"],
+      "stem": "Match the ocular structure to its function: Which constitutes the first neuron of the visual pathway?",
+      "choices": ["Inner retina", "Aqueous humor", "Cornea", "Vitreous", "Tear film"],
+      "answer": 0,
+      "explanation": "The inner retina houses the bipolar cells (first-order neurons)."
+    },
+    {
+      "id": "bucom2020-oph-095",
+      "origin": "BUCOM 2020 (Matching)",
+      "tags": ["Dr. Mustafa Tawfiq", "Introduction to Ophthalmology"],
+      "stem": "Match the ocular structure to its function: Which supports metabolism of the lens and cornea?",
+      "choices": ["Inner retina", "Aqueous humor", "Cornea", "Vitreous", "Ciliary body"],
+      "answer": 1,
+      "explanation": "Aqueous humor nourishes the avascular cornea and lens."
+    },
+    {
+      "id": "bucom2020-oph-096",
+      "origin": "BUCOM 2020 (Matching)",
+      "tags": ["Dr. Mustafa Tawfiq", "Cornea"],
+      "stem": "Match the ocular structure to its function: Which provides the majority of refraction?",
+      "choices": ["Inner retina", "Aqueous humor", "Cornea", "Vitreous", "Tear film"],
+      "answer": 2,
+      "explanation": "The cornea provides ~2/3 of the eye's refractive power."
+    },
+    {
+      "id": "bucom2020-oph-097",
+      "origin": "BUCOM 2020 (Matching)",
+      "tags": ["Dr. Mustafa Tawfiq", "Introduction to Ophthalmology"],
+      "stem": "Match the ocular structure to its function: Which plays a structural role?",
+      "choices": ["Inner retina", "Aqueous humor", "Cornea", "Vitreous", "Ciliary body"],
+      "answer": 3,
+      "explanation": "The vitreous maintains the shape and volume of the posterior segment."
+    },
+    {
+      "id": "bucom2020-oph-098",
+      "origin": "BUCOM 2020 (Matching)",
+      "tags": ["Dr. Mustafa Tawfiq", "Lacrimal Drainage System"],
+      "stem": "Match the ocular structure to its function: Which provides lubrication?",
+      "choices": ["Inner retina", "Aqueous humor", "Cornea", "Vitreous", "Tear film"],
+      "answer": 4,
+      "explanation": "The tear film lubricates and protects the ocular surface."
+    },
+    {
+      "id": "bucom2020-oph-099",
+      "origin": "BUCOM 2020 (Matching)",
+      "tags": ["Dr. Mustafa Tawfiq", "Introduction to Ophthalmology"],
+      "stem": "Match the ocular structure to its function: Which is responsible for accommodation?",
+      "choices": ["Inner retina", "Aqueous humor", "Cornea", "Vitreous", "Ciliary body"],
+      "answer": 4,
+      "explanation": "Ciliary muscle contraction relaxes zonules to allow lens accommodation."
+    },
+    {
+      "id": "bucom2020-oph-100",
+      "origin": "BUCOM 2020 (Matching)",
+      "tags": ["Dr. Mustafa Tawfiq", "Conjunctiva"],
+      "stem": "Match the conjunctival discharge type: Purulent discharge is characteristic of:",
+      "choices": ["Bacterial infection", "Chlamydial infection", "Keratoconjunctivitis sicca", "Epiphora", "Severe viral or bacterial infection / trauma"],
+      "answer": 0,
+      "explanation": "Bacterial conjunctivitis produces thick purulent discharge."
+    },
+    {
+      "id": "bucom2020-oph-101",
+      "origin": "BUCOM 2020 (Matching)",
+      "tags": ["Dr. Mustafa Tawfiq", "Lacrimal Drainage System"],
+      "stem": "Match the discharge type: Watery overflow is characteristic of:",
+      "choices": ["Bacterial infection", "Chlamydial infection", "Keratoconjunctivitis sicca", "Epiphora", "Severe viral or bacterial infection / trauma"],
+      "answer": 3,
+      "explanation": "Epiphora refers to watery tearing/overflow."
+    },
+    {
+      "id": "bucom2020-oph-102",
+      "origin": "BUCOM 2020 (Matching)",
+      "tags": ["Dr. Mustafa Tawfiq", "Conjunctiva"],
+      "stem": "Match the discharge type: Sanguinous discharge is associated with:",
+      "choices": ["Bacterial infection", "Chlamydial infection", "Keratoconjunctivitis sicca", "Epiphora", "Severe viral or bacterial infection / trauma"],
+      "answer": 4,
+      "explanation": "Sanguinous (blood-stained) discharge indicates severe viral/bacterial infection or trauma."
+    },
+    {
+      "id": "bucom2020-oph-103",
+      "origin": "BUCOM 2020 (Matching)",
+      "tags": ["Dr. Mustafa Tawfiq", "Conjunctiva"],
+      "stem": "Match the discharge type: Mucopurulent discharge is characteristic of:",
+      "choices": ["Bacterial infection", "Chlamydial infection", "Keratoconjunctivitis sicca", "Epiphora", "Severe viral or bacterial infection / trauma"],
+      "answer": 1,
+      "explanation": "Chlamydial inclusion keratoconjunctivitis causes mucopurulent follicular discharge."
+    },
+    {
+      "id": "bucom2020-oph-104",
+      "origin": "BUCOM 2020 (Matching)",
+      "tags": ["Dr. Mustafa Tawfiq", "Lacrimal Drainage System"],
+      "stem": "Match the discharge type: Mucinous discharge is characteristic of:",
+      "choices": ["Bacterial infection", "Chlamydial infection", "Keratoconjunctivitis sicca", "Epiphora", "Severe viral or bacterial infection / trauma"],
+      "answer": 2,
+      "explanation": "Dry eye (keratoconjunctivitis sicca) commonly presents with stringy mucinous discharge."
+    },
+    {
+      "id": "bucom2020-oph-105",
+      "origin": "BUCOM 2020 (Matching)",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "Eyelids"],
+      "stem": "Match the eyelid inflammation: Acute suppurative inflammation of an eyelash follicle is a:",
+      "choices": ["Stye (external hordeolum)", "Seborrhoeic marginal blepharitis", "Internal hordeolum", "Chalazion"],
+      "answer": 0,
+      "explanation": "An external hordeolum (stye) is an acute staphylococcal abscess of a lash follicle and gland of Zeis."
+    },
+    {
+      "id": "bucom2020-oph-106",
+      "origin": "BUCOM 2020 (Matching)",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "Eyelids"],
+      "stem": "Match the eyelid inflammation: Lid margin inflammation with soft greasy scales is:",
+      "choices": ["Stye (external hordeolum)", "Seborrhoeic marginal blepharitis", "Internal hordeolum", "Chalazion"],
+      "answer": 1,
+      "explanation": "Seborrhoeic blepharitis produces soft, greasy scales."
+    },
+    {
+      "id": "bucom2020-oph-107",
+      "origin": "BUCOM 2020 (Matching)",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "Eyelids"],
+      "stem": "Match the eyelid inflammation: A lid abscess pointing to the conjunctiva is an:",
+      "choices": ["Stye (external hordeolum)", "Seborrhoeic marginal blepharitis", "Internal hordeolum", "Chalazion"],
+      "answer": 2,
+      "explanation": "Internal hordeolum (meibomianitis) is an acute abscess of a Meibomian gland inside the tarsal plate."
+    },
+    {
+      "id": "bucom2020-oph-108",
+      "origin": "BUCOM 2020 (Matching)",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "Eyelids"],
+      "stem": "Match the eyelid inflammation: A gradual localized painless swelling is a:",
+      "choices": ["Stye (external hordeolum)", "Seborrhoeic marginal blepharitis", "Internal hordeolum", "Chalazion"],
+      "answer": 3,
+      "explanation": "A chalazion is a chronic, non-infectious lipogranulomatous cyst of a Meibomian gland."
+    }
+  ]
+}

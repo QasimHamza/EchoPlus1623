@@ -1,0 +1,615 @@
+{
+  "id": "self-assessment-ophthalmology-batch-1",
+  "subject": "ophthalmology",
+  "subtopic": "Self-Assessment — Ain Shams (Batch 1)",
+  "title": "Ophthalmology Self-Assessment — Batch 1",
+  "description": "Self-assessment MCQs from Ain Shams University Spotlight on Ophthalmology (mcq1 opthalmology.pdf): Eyelid, Lacrimal System, Conjunctiva, Cornea, and Uveal Tract.",
+  "tags": ["Self-Assessment", "Ophthalmology", "Batch 1"],
+  "version": "2.0.0",
+  "updatedAt": "2026-12-30T22:57:00Z",
+  "questions": [
+    {
+      "id": "sa-oph-001",
+      "origin": "Self-Assessment (Ain Shams — Eyelid)",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "Eyelids"],
+      "stem": "A 60-year-old patient suffers from excessive watering of the left eye, the lower punctum is easily seen and the bulbar conjunctiva is congested. The proper treatment is:",
+      "choices": ["Antibiotic eye drops", "Decongestant eye drops", "Surgery of the lacrimal sac", "Surgery of the lid"],
+      "answer": 3,
+      "explanation": "A visibly everted lower punctum with congested conjunctiva indicates ectropion, requiring surgical correction of the lid."
+    },
+    {
+      "id": "sa-oph-002",
+      "origin": "Self-Assessment (Ain Shams — Eyelid)",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "Eyelids"],
+      "stem": "The most common association with scaly blepharitis is:",
+      "choices": ["Local hypersensitivity", "Uncorrected error of refraction", "Seborrhoeic dermatitis", "Bacterial infection"],
+      "answer": 2,
+      "explanation": "Anterior chronic scaly (seborrhoeic) blepharitis is classically associated with seborrhoeic dermatitis."
+    },
+    {
+      "id": "sa-oph-003",
+      "origin": "Self-Assessment (Ain Shams — Eyelid)",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "Eyelids"],
+      "stem": "Which is true about cicatricial ectropion?",
+      "choices": ["It is initiated by a pushing force from behind", "It occurs only in the lower lid", "It may result from burns of the face", "It is initiated by disinsertion of the lower lid retractors"],
+      "answer": 2,
+      "explanation": "Cicatricial ectropion results from scarring and shortening of the anterior lamella (skin), such as after facial burns."
+    },
+    {
+      "id": "sa-oph-004",
+      "origin": "Self-Assessment (Ain Shams — Eyelid)",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "Eyelids"],
+      "stem": "The commonest cause of bilateral ptosis is:",
+      "choices": ["Sympathetic paralysis", "3rd nerve palsy", "Congenital", "Mechanical"],
+      "answer": 2,
+      "explanation": "Congenital ptosis is the most common cause of bilateral ptosis."
+    },
+    {
+      "id": "sa-oph-005",
+      "origin": "Self-Assessment (Ain Shams — Eyelid)",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "Eyelids"],
+      "stem": "Cicatricial ectropion of the lower lid due to extensive scarring of the skin is best treated by:",
+      "choices": ["Horizontal lid shortening", "Skin grafting", "Z-plasty procedure", "Lateral tarsorrhaphy"],
+      "answer": 1,
+      "explanation": "Extensive skin scarring requires full-thickness skin grafting to replace the shortened anterior lamella."
+    },
+    {
+      "id": "sa-oph-006",
+      "origin": "Self-Assessment (Ain Shams — Eyelid)",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "Eyelids"],
+      "stem": "A 60-year-old man suffers from recurrent painful swellings in the lid margin. We advise him to check:",
+      "choices": ["Blood culture", "Conjunctival smear", "Bacteriologic urine analysis", "Blood sugar level"],
+      "answer": 3,
+      "explanation": "Recurrent styes (external hordeola) warrant screening for underlying diabetes mellitus."
+    },
+    {
+      "id": "sa-oph-007",
+      "origin": "Self-Assessment (Ain Shams — Eyelid)",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "Eyelids"],
+      "stem": "A 70-year-old patient suffers from excessive watering of his eyes; the lower puncti and posterior margins of both lower lids are well seen without touch. We expect to find also:",
+      "choices": ["Weak orbicularis oculi", "Scar of skin of lids", "Adenoma of tarsus", "Deviation of angle of mouth"],
+      "answer": 0,
+      "explanation": "Involutional (senile) ectropion is associated with atrophy/weakness of the orbicularis oculi and tarsal plate."
+    },
+    {
+      "id": "sa-oph-008",
+      "origin": "Self-Assessment (Ain Shams — Eyelid)",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "Eyelids"],
+      "stem": "A patient has upper lid trichiasis with history of chronic eye irritation. The most common cause is:",
+      "choices": ["Stye", "Trachoma", "Infected chalazion", "Spring catarrh"],
+      "answer": 1,
+      "explanation": "Trachoma causes subconjunctival fibrosis leading to cicatricial entropion and trichiasis."
+    },
+    {
+      "id": "sa-oph-009",
+      "origin": "Self-Assessment (Ain Shams — Eyelid)",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "Eyelids"],
+      "stem": "A patient complains of foreign body sensation and watering of the eyes. On examination, the upper eyelid margin could not be seen (entropion). The most serious complication is:",
+      "choices": ["Corneal ulcer", "Chronic conjunctivitis", "Chronic blepharitis", "Chronic uveitis"],
+      "answer": 0,
+      "explanation": "Continuous lash rubbing against the cornea in entropion risks corneal abrasion, ulceration, and secondary infection."
+    },
+    {
+      "id": "sa-oph-010",
+      "origin": "Self-Assessment (Ain Shams — Eyelid)",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "Eyelids"],
+      "stem": "Severe congenital ptosis with no levator function can be treated by:",
+      "choices": ["Levator resection from skin side", "Levator resection from conjunctival side", "Fascia lata sling operation", "Fasanella-Servat operation"],
+      "answer": 2,
+      "explanation": "Absent/poor levator function requires frontalis brow suspension (fascia lata sling operation)."
+    },
+    {
+      "id": "sa-oph-011",
+      "origin": "Self-Assessment (Ain Shams — Eyelid)",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "Eyelids"],
+      "stem": "Paralytic ectropion occurs in:",
+      "choices": ["Third nerve paralysis", "Trigeminal nerve paralysis", "Facial nerve paralysis", "Trochlear nerve paralysis"],
+      "answer": 2,
+      "explanation": "Facial nerve (CN VII) palsy weakens the orbicularis oculi, causing paralytic ectropion."
+    },
+    {
+      "id": "sa-oph-012",
+      "origin": "Self-Assessment (Ain Shams — Eyelid)",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "Eyelids"],
+      "stem": "The choice of the type of operation for congenital ptosis depends on:",
+      "choices": ["The degree of ptosis", "Bilaterality of the condition", "The function of the levator muscle", "The presence of brow elevation"],
+      "answer": 2,
+      "explanation": "Surgical selection in congenital ptosis depends primarily on levator palpebrae superioris function."
+    },
+    {
+      "id": "sa-oph-013",
+      "origin": "Self-Assessment (Ain Shams — Eyelid)",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "Eyelids"],
+      "stem": "Chalazion is:",
+      "choices": ["Acute suppurative inflammation of the Meibomian glands", "Chronic granulomatous inflammation of the Meibomian glands", "Retention cyst of the Meibomian glands", "Neoplasm of the Meibomian glands"],
+      "answer": 1,
+      "explanation": "A chalazion is a chronic non-infectious lipogranulomatous inflammation of a blocked Meibomian gland."
+    },
+    {
+      "id": "sa-oph-014",
+      "origin": "Self-Assessment (Ain Shams — Lacrimal)",
+      "tags": ["Dr. Mustafa Tawfiq", "Lacrimal Drainage System"],
+      "stem": "Tear film break-up time (TBUT) measures:",
+      "choices": ["Tear film production", "Tear film distribution", "Tear film volume", "Tear film stability"],
+      "answer": 3,
+      "explanation": "TBUT evaluates tear film stability."
+    },
+    {
+      "id": "sa-oph-015",
+      "origin": "Self-Assessment (Ain Shams — Lacrimal)",
+      "tags": ["Dr. Mustafa Tawfiq", "Lacrimal Drainage System"],
+      "stem": "An infant aged 6 months has recurrent attacks of watering and discharge of one eye. The best line of treatment is:",
+      "choices": ["Topical antibiotic and steroids", "Topical and systemic antibiotics", "Topical antibiotics and massage", "Dacryocystorhinostomy"],
+      "answer": 2,
+      "explanation": "Conservative lacrimal sac massage and topical antibiotics are first-line in infants under 1 year."
+    },
+    {
+      "id": "sa-oph-016",
+      "origin": "Self-Assessment (Ain Shams — Lacrimal)",
+      "tags": ["Dr. Mustafa Tawfiq", "Lacrimal Drainage System"],
+      "stem": "A 40-year-old patient has epiphora. On lacrimal irrigation from the lower punctum, saline regurgitates from the upper punctum. The best treatment is:",
+      "choices": ["Dacryocystorhinostomy", "Dacryocystectomy", "Antibiotics", "Probing"],
+      "answer": 0,
+      "explanation": "Regurgitation from the opposite punctum indicates nasolacrimal duct obstruction, treated definitively by DCR in adults."
+    },
+    {
+      "id": "sa-oph-017",
+      "origin": "Self-Assessment (Ain Shams — Lacrimal)",
+      "tags": ["Dr. Mustafa Tawfiq", "Lacrimal Drainage System"],
+      "stem": "A newly born infant has epiphora of his right eye; mucopus comes from the lower punctum on pressure over the right lacrimal sac. The best treatment is antibiotics and:",
+      "choices": ["Dacryocystorhinostomy", "Dacryocystectomy", "Probing", "Massage"],
+      "answer": 3,
+      "explanation": "Congenital NLDO in a newborn is treated initially with lacrimal sac massage and topical antibiotics."
+    },
+    {
+      "id": "sa-oph-018",
+      "origin": "Self-Assessment (Ain Shams — Lacrimal)",
+      "tags": ["Dr. Mustafa Tawfiq", "Lacrimal Drainage System"],
+      "stem": "Chronic dacryocystitis increases the risk of:",
+      "choices": ["Phlyctenular conjunctivitis", "Vernal conjunctivitis", "Pneumococcal corneal ulcer", "Dendritic corneal ulcer"],
+      "answer": 2,
+      "explanation": "Stagnant infected tears in chronic dacryocystitis predispose to pneumococcal corneal ulceration."
+    },
+    {
+      "id": "sa-oph-019",
+      "origin": "Self-Assessment (Ain Shams — Lacrimal)",
+      "tags": ["Dr. Mustafa Tawfiq", "Lacrimal Drainage System"],
+      "stem": "A 30-year-old patient complains of watering of the eye and recurrent conjunctivitis; pressure over the medial canthal ligament produces regurgitation. The FIRST treatment is:",
+      "choices": ["Systemic and local antibiotics", "Probing of the nasolacrimal duct", "Dacryocystectomy", "Dacryocystorhinostomy"],
+      "answer": 0,
+      "explanation": "Initial control of active infection with antibiotics precedes definitive DCR surgery."
+    },
+    {
+      "id": "sa-oph-020",
+      "origin": "Self-Assessment (Ain Shams — Lacrimal)",
+      "tags": ["Dr. Mustafa Tawfiq", "Lacrimal Drainage System"],
+      "stem": "To diagnose dry eye, the following are useful EXCEPT:",
+      "choices": ["Schirmer test", "Fluorescein break-up time", "Rose Bengal stain", "Methylene blue stain"],
+      "answer": 3,
+      "explanation": "Methylene blue stain is not a diagnostic test for dry eye."
+    },
+    {
+      "id": "sa-oph-021",
+      "origin": "Self-Assessment (Ain Shams — Lacrimal)",
+      "tags": ["Dr. Mustafa Tawfiq", "Lacrimal Drainage System"],
+      "stem": "Acute dacryocystitis is treated by:",
+      "choices": ["Dacryocystectomy", "Dacryocystorhinostomy", "Probing of lacrimal sac", "Antibiotic and hot fomentation"],
+      "answer": 3,
+      "explanation": "Acute dacryocystitis is treated medically with systemic antibiotics and warm compresses."
+    },
+    {
+      "id": "sa-oph-022",
+      "origin": "Self-Assessment (Ain Shams — Lacrimal)",
+      "tags": ["Dr. Mustafa Tawfiq", "Lacrimal Drainage System"],
+      "stem": "Chronic dacryocystitis may cause all of the following EXCEPT:",
+      "choices": ["Recurrent conjunctivitis", "Recurrent dendritic ulcer", "Corneal ulcer with hypopyon", "Post-operative endophthalmitis"],
+      "answer": 1,
+      "explanation": "Dendritic ulcer is caused by herpes simplex virus, not chronic dacryocystitis."
+    },
+    {
+      "id": "sa-oph-023",
+      "origin": "Self-Assessment (Ain Shams — Lacrimal)",
+      "tags": ["Dr. Mustafa Tawfiq", "Lacrimal Drainage System"],
+      "stem": "The aqueous layer of the tear film:",
+      "choices": ["Minimizes the rate of evaporation of tears", "Supplies oxygen and nutrients to the cornea", "Fills irregularities of the corneal epithelium", "Lies in direct contact with the corneal epithelium"],
+      "answer": 1,
+      "explanation": "The aqueous layer supplies oxygen and nutrients to the avascular cornea (lipid minimizes evaporation; mucin contacts the epithelium)."
+    },
+    {
+      "id": "sa-oph-024",
+      "origin": "Self-Assessment (Ain Shams — Conjunctiva)",
+      "tags": ["Dr. Mustafa Tawfiq", "Conjunctiva"],
+      "stem": "A 12-year-old boy receiving long-term treatment for spring catarrh develops defective vision in both eyes. The likely cause is:",
+      "choices": ["Posterior subcapsular cataract", "Retinopathy of prematurity", "Optic neuritis", "Vitreous hemorrhage"],
+      "answer": 0,
+      "explanation": "Long-term topical corticosteroid therapy in VKC causes posterior subcapsular cataract."
+    },
+    {
+      "id": "sa-oph-025",
+      "origin": "Self-Assessment (Ain Shams — Conjunctiva)",
+      "tags": ["Dr. Mustafa Tawfiq", "Conjunctiva"],
+      "stem": "The safest long-term effective therapy for a patient complaining of recurrent itching, mucoid discharge, photophobia, and conjunctival injection is:",
+      "choices": ["Antihistaminic eye drops", "Dexamethasone eye drops", "Antibiotics eye drops", "Boric acid lotion"],
+      "answer": 0,
+      "explanation": "Antihistamines and mast cell stabilizers are safe for long-term management of allergic conjunctivitis."
+    },
+    {
+      "id": "sa-oph-026",
+      "origin": "Self-Assessment (Ain Shams — Conjunctiva)",
+      "tags": ["Dr. Mustafa Tawfiq", "Conjunctiva"],
+      "stem": "A young child with fever and sore throat develops lacrimation, lower palpebral follicles, and tender pre-auricular lymph nodes. The most probable diagnosis is:",
+      "choices": ["Trachoma", "Staphylococcal conjunctivitis", "Adenoviral conjunctivitis", "Phlyctenular conjunctivitis"],
+      "answer": 2,
+      "explanation": "Classic presentation of adenoviral pharyngoconjunctival fever."
+    },
+    {
+      "id": "sa-oph-027",
+      "origin": "Self-Assessment (Ain Shams — Conjunctiva)",
+      "tags": ["Dr. Mustafa Tawfiq", "Conjunctiva"],
+      "stem": "A 10-year-old boy complains of itching; examination shows mucoid nodules with smooth rounded surface on the limbus and white ropy discharge. He most probably suffers from:",
+      "choices": ["Phlyctenular conjunctivitis", "Mucopurulent conjunctivitis", "Bulbar spring catarrh", "Purulent conjunctivitis"],
+      "answer": 2,
+      "explanation": "Characteristic presentation of bulbar vernal keratoconjunctivitis (spring catarrh)."
+    },
+    {
+      "id": "sa-oph-028",
+      "origin": "Self-Assessment (Ain Shams — Conjunctiva)",
+      "tags": ["Dr. Mustafa Tawfiq", "Conjunctiva"],
+      "stem": "In viral epidemic keratoconjunctivitis characteristically there is:",
+      "choices": ["Copious purulent discharge", "Copious mucopurulent discharge", "Excessive watery lacrimation", "Mucoid ropy white discharge"],
+      "answer": 2,
+      "explanation": "Viral conjunctivitis presents with excessive watery discharge/lacrimation."
+    },
+    {
+      "id": "sa-oph-029",
+      "origin": "Self-Assessment (Ain Shams — Conjunctiva)",
+      "tags": ["Dr. Mustafa Tawfiq", "Conjunctiva"],
+      "stem": "A 10-year-old boy has recurrent attacks of itching, watery discharge, mild photophobia, healthy cornea, and gelatinous papillae. The safest treatment is:",
+      "choices": ["Local steroids", "Systemic steroids", "Local antibiotics", "Local decongestants"],
+      "answer": 3,
+      "explanation": "Avoid long-term steroids when safer decongestants/antihistamines/mast cell stabilizers suffice."
+    },
+    {
+      "id": "sa-oph-030",
+      "origin": "Self-Assessment (Ain Shams — Conjunctiva)",
+      "tags": ["Dr. Mustafa Tawfiq", "Conjunctiva"],
+      "stem": "Corneal Herbert's rosettes are found in:",
+      "choices": ["Mucopurulent conjunctivitis", "Phlyctenular keratoconjunctivitis", "Active trachoma", "Spring catarrh"],
+      "answer": 2,
+      "explanation": "Herbert's rosettes/pits at the limbus are characteristic of active/scarring trachoma."
+    },
+    {
+      "id": "sa-oph-031",
+      "origin": "Self-Assessment (Ain Shams — Conjunctiva)",
+      "tags": ["Dr. Mustafa Tawfiq", "Conjunctiva"],
+      "stem": "A 5-year-old child presents with red eye and discharge. The most serious complication (corneal ulceration) can be excluded by:",
+      "choices": ["Examining the aqueous for flare", "Staining the cornea with fluorescein", "Measuring ocular tension", "Doing smear and culture"],
+      "answer": 1,
+      "explanation": "Fluorescein staining readily detects or excludes corneal epithelial defects/ulceration."
+    },
+    {
+      "id": "sa-oph-032",
+      "origin": "Self-Assessment (Ain Shams — Conjunctiva)",
+      "tags": ["Dr. Mustafa Tawfiq", "Conjunctiva"],
+      "stem": "Trantas spots are noticed in cases of:",
+      "choices": ["Active trachoma", "Bulbar spring catarrh", "Corneal phlycten", "Vitamin A deficiency"],
+      "answer": 1,
+      "explanation": "Horner-Trantas spots are characteristic of bulbar vernal keratoconjunctivitis."
+    },
+    {
+      "id": "sa-oph-033",
+      "origin": "Self-Assessment (Ain Shams — Conjunctiva)",
+      "tags": ["Dr. Mustafa Tawfiq", "Conjunctiva"],
+      "stem": "Watery discharge of the eye is typically seen in cases of:",
+      "choices": ["Gonococcal conjunctivitis", "Trachomatous conjunctivitis", "Viral conjunctivitis", "Diphtheritic conjunctivitis"],
+      "answer": 2,
+      "explanation": "Viral conjunctivitis classically produces a watery discharge."
+    },
+    {
+      "id": "sa-oph-034",
+      "origin": "Self-Assessment (Ain Shams — Conjunctiva)",
+      "tags": ["Dr. Mustafa Tawfiq", "Conjunctiva"],
+      "stem": "Follicular conjunctival reaction is seen in all of the following conditions EXCEPT:",
+      "choices": ["Viral infection", "Chlamydial infection", "Hypersensitivity to topical medications", "Simple bacterial conjunctivitis"],
+      "answer": 3,
+      "explanation": "Simple bacterial conjunctivitis causes a papillary, not follicular, reaction."
+    },
+    {
+      "id": "sa-oph-035",
+      "origin": "Self-Assessment (Ain Shams — Conjunctiva)",
+      "tags": ["Dr. Mustafa Tawfiq", "Conjunctiva"],
+      "stem": "All of the following complications can occur after trachomatous conjunctivitis EXCEPT:",
+      "choices": ["Mild ptosis", "Xerosis", "Cicatricial ectropion", "Corneal pannus"],
+      "answer": 2,
+      "explanation": "Trachoma causes cicatricial ENTROPION (not ectropion) due to posterior lamellar conjunctival scarring."
+    },
+    {
+      "id": "sa-oph-036",
+      "origin": "Self-Assessment (Ain Shams — Cornea)",
+      "tags": ["Dr. Mustafa Tawfiq", "Cornea"],
+      "stem": "A debilitated patient with watering right eye, photophobia, severe headache, central discoid corneal opacity, hypopyon, and high IOP should receive, in addition to antibiotics:",
+      "choices": ["Miotics and acetazolamide", "Atropine and acetazolamide", "Atropine and local steroids", "Miotics and local steroids"],
+      "answer": 1,
+      "explanation": "Cycloplegics (atropine) relieve ciliary spasm and prevent synechiae, while acetazolamide lowers IOP. Steroids and miotics are avoided."
+    },
+    {
+      "id": "sa-oph-037",
+      "origin": "Self-Assessment (Ain Shams — Cornea)",
+      "tags": ["Dr. Mustafa Tawfiq", "Cornea"],
+      "stem": "In early hypopyon corneal ulcer, the anterior chamber contains:",
+      "choices": ["Pus cells and microorganisms", "Pus cells and high protein content (sterile)", "Red blood cells", "Eosinophils"],
+      "answer": 1,
+      "explanation": "The early hypopyon in a bacterial corneal ulcer is typically sterile, consisting of neutrophils and fibrin/protein."
+    },
+    {
+      "id": "sa-oph-038",
+      "origin": "Self-Assessment (Ain Shams — Cornea)",
+      "tags": ["Dr. Mustafa Tawfiq", "Cornea"],
+      "stem": "In herpes zoster ophthalmicus, which finding indicates a high possibility of corneal affection?",
+      "choices": ["Copious conjunctival discharge", "Massive edema of the eyelids", "Eruption on the tip of the nose (Hutchinson's sign)", "Severe periocular pain"],
+      "answer": 2,
+      "explanation": "Hutchinson's sign reflects nasociliary nerve involvement and predicts high ocular/corneal risk."
+    },
+    {
+      "id": "sa-oph-039",
+      "origin": "Self-Assessment (Ain Shams — Cornea)",
+      "tags": ["Dr. Mustafa Tawfiq", "Cornea"],
+      "stem": "A farmer sustains vegetable trauma and develops feathery-edged corneal infiltration worsening despite broad-spectrum antibiotics. The most appropriate next step is:",
+      "choices": ["Culture and sensitivity for specific antibiotic", "Culture for virus", "Culture for fungus", "Culture for Acanthamoeba"],
+      "answer": 2,
+      "explanation": "Organic trauma unresponsive to antibacterial therapy strongly suggests fungal keratitis."
+    },
+    {
+      "id": "sa-oph-040",
+      "origin": "Self-Assessment (Ain Shams — Cornea)",
+      "tags": ["Dr. Mustafa Tawfiq", "Cornea"],
+      "stem": "An 18-year-old female complains of gradual drop of vision in one eye improved by hard contact lens. The most accurate diagnostic method is:",
+      "choices": ["Tonometry", "Fundoscopy", "Corneal topography", "Perimetry"],
+      "answer": 2,
+      "explanation": "Corneal topography is the gold standard for diagnosing keratoconus."
+    },
+    {
+      "id": "sa-oph-041",
+      "origin": "Self-Assessment (Ain Shams — Cornea)",
+      "tags": ["Dr. Mustafa Tawfiq", "Cornea"],
+      "stem": "Fifth cranial nerve palsy could cause:",
+      "choices": ["Ptosis", "Proptosis", "Neurotrophic keratitis", "Lagophthalmos"],
+      "answer": 2,
+      "explanation": "Trigeminal sensory loss leads to neurotrophic keratitis."
+    },
+    {
+      "id": "sa-oph-042",
+      "origin": "Self-Assessment (Ain Shams — Cornea)",
+      "tags": ["Dr. Mustafa Tawfiq", "Cornea"],
+      "stem": "Corneal perforation is an expected complication of:",
+      "choices": ["Fascicular ulcer", "Dendritic ulcer", "Hypopyon ulcer", "Trachomatous ulcer"],
+      "answer": 2,
+      "explanation": "Deep bacterial/hypopyon corneal ulcers can rapidly progress to descemetocele and perforation."
+    },
+    {
+      "id": "sa-oph-043",
+      "origin": "Self-Assessment (Ain Shams — Cornea)",
+      "tags": ["Dr. Mustafa Tawfiq", "Cornea"],
+      "stem": "Local steroids are contraindicated in bacterial corneal ulcer for fear of:",
+      "choices": ["Secondary glaucoma", "Cortical cataract", "Corneal perforation", "Secondary viral infection"],
+      "answer": 2,
+      "explanation": "Topical steroids suppress immunity and collagen repair, risking corneal perforation."
+    },
+    {
+      "id": "sa-oph-044",
+      "origin": "Self-Assessment (Ain Shams — Cornea)",
+      "tags": ["Dr. Mustafa Tawfiq", "Cornea"],
+      "stem": "Examination of one eye shows dense central corneal opacity with an iris strand attached to its back (adherent leucoma). The original disease was:",
+      "choices": ["Trachomatous ulcer", "Dendritic ulcer", "Hypopyon ulcer", "Phlyctenular ulcer"],
+      "answer": 2,
+      "explanation": "A perforated hypopyon ulcer heals as an adherent leucoma with incarcerated iris."
+    },
+    {
+      "id": "sa-oph-045",
+      "origin": "Self-Assessment (Ain Shams — Cornea)",
+      "tags": ["Dr. Mustafa Tawfiq", "Cornea"],
+      "stem": "A patient with recurrent branching linear corneal ulcer (dendritic ulcer) is best treated locally with:",
+      "choices": ["Atropine + garamycin", "Atropine + acycloguanosine (acyclovir)", "Cortisone + acycloguanosine", "Cortisone + garamycin"],
+      "answer": 1,
+      "explanation": "Topical antiviral (acyclovir) plus cycloplegic (atropine); steroids are contraindicated in epithelial HSV."
+    },
+    {
+      "id": "sa-oph-046",
+      "origin": "Self-Assessment (Ain Shams — Cornea)",
+      "tags": ["Dr. Mustafa Tawfiq", "Cornea"],
+      "stem": "An early case of keratoconus with clear central cornea is best treated optically by:",
+      "choices": ["Penetrating keratoplasty", "Lamellar keratoplasty", "Hard contact lenses", "Soft contact lenses"],
+      "answer": 2,
+      "explanation": "Rigid gas-permeable (hard) contact lenses mask irregular astigmatism in early keratoconus."
+    },
+    {
+      "id": "sa-oph-047",
+      "origin": "Self-Assessment (Ain Shams — Cornea)",
+      "tags": ["Dr. Mustafa Tawfiq", "Cornea"],
+      "stem": "The sure diagnostic sign of corneal ulcer is:",
+      "choices": ["Ciliary injection", "Blepharospasm", "Miosis", "Positive fluorescein test"],
+      "answer": 3,
+      "explanation": "Positive fluorescein staining directly confirms a corneal epithelial defect/ulcer."
+    },
+    {
+      "id": "sa-oph-048",
+      "origin": "Self-Assessment (Ain Shams — Cornea)",
+      "tags": ["Dr. Mustafa Tawfiq", "Cornea"],
+      "stem": "The effective treatment of dendritic ulcer of the cornea is:",
+      "choices": ["Surface anesthesia", "Local corticosteroids", "Systemic corticosteroids", "Acyclovir ointment"],
+      "answer": 3,
+      "explanation": "Topical acyclovir 3% eye ointment is the standard treatment for HSV dendritic ulcer."
+    },
+    {
+      "id": "sa-oph-049",
+      "origin": "Self-Assessment (Ain Shams — Cornea)",
+      "tags": ["Dr. Mustafa Tawfiq", "Cornea"],
+      "stem": "Herpes simplex keratitis is characterized by:",
+      "choices": ["Presence of pus in the anterior chamber", "No tendency to recurrence", "Corneal hypoesthesia", "Tendency to perforation"],
+      "answer": 2,
+      "explanation": "Reduced corneal sensation (hypoesthesia) is a classic feature of HSV keratitis."
+    },
+    {
+      "id": "sa-oph-050",
+      "origin": "Self-Assessment (Ain Shams — Cornea)",
+      "tags": ["Dr. Mustafa Tawfiq", "Cornea"],
+      "stem": "A farmer had eye trauma by a tree branch followed by stromal infiltration. Etiological diagnosis is reached by:",
+      "choices": ["Fluorescein staining", "Tonometry", "Corneal biopsy / scraping", "Corneal topography"],
+      "answer": 2,
+      "explanation": "Deep fungal/stromal infections require corneal scraping or biopsy for microscopy and culture."
+    },
+    {
+      "id": "sa-oph-051",
+      "origin": "Self-Assessment (Ain Shams — Cornea)",
+      "tags": ["Dr. Mustafa Tawfiq", "Cornea"],
+      "stem": "Bacteria that can attack an intact normal corneal epithelium include:",
+      "choices": ["Neisseria gonorrhoeae", "Staphylococcus epidermidis", "Moraxella lacunata", "Staphylococcus aureus"],
+      "answer": 0,
+      "explanation": "Neisseria gonorrhoeae can penetrate an intact corneal epithelium."
+    },
+    {
+      "id": "sa-oph-052",
+      "origin": "Self-Assessment (Ain Shams — Cornea)",
+      "tags": ["Dr. Mustafa Tawfiq", "Cornea"],
+      "stem": "Advanced keratoconus is LEAST likely to be corrected by:",
+      "choices": ["Hard contact lens", "Rigid gas-permeable contact lens", "Spectacles", "Keratoplasty"],
+      "answer": 2,
+      "explanation": "Spectacles cannot correct the severe irregular astigmatism of advanced keratoconus."
+    },
+    {
+      "id": "sa-oph-053",
+      "origin": "Self-Assessment (Ain Shams — Uveal Tract)",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "The Uvea"],
+      "stem": "A patient with repeated attacks of disturbed vision, photophobia, pain, redness, and tender globe is expected to have:",
+      "choices": ["Opaque lens", "Fleshy pterygium", "Irregular pupil", "Papilledema"],
+      "answer": 2,
+      "explanation": "Recurrent anterior uveitis forms posterior synechiae resulting in an irregular pupil."
+    },
+    {
+      "id": "sa-oph-054",
+      "origin": "Self-Assessment (Ain Shams — Uveal Tract)",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "The Uvea"],
+      "stem": "Secondary glaucoma due to an acute attack of iridocyclitis can be managed by all of the following EXCEPT:",
+      "choices": ["Corticosteroids", "Beta-blockers", "Carbonic anhydrase inhibitors", "Miotics"],
+      "answer": 3,
+      "explanation": "Miotics worsen ciliary spasm and posterior synechiae in uveitic glaucoma."
+    },
+    {
+      "id": "sa-oph-055",
+      "origin": "Self-Assessment (Ain Shams — Uveal Tract)",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "The Uvea"],
+      "stem": "A 6-year-old child presents with soft tension, yellow reflex, and pigmented KPs. Most likely diagnosis is:",
+      "choices": ["Buphthalmos", "Retinoblastoma", "Old standing uveitis", "Congenital cataract"],
+      "answer": 2,
+      "explanation": "Old pigmented KPs and hypotony indicate chronic/old-standing uveitis."
+    },
+    {
+      "id": "sa-oph-056",
+      "origin": "Self-Assessment (Ain Shams — Uveal Tract)",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "The Uvea"],
+      "stem": "The best treatment for a 20-year-old man with recurrent ocular pain, ciliary injection, blurred vision, lacrimation, and a healthy cornea is:",
+      "choices": ["Cidamex and pilocarpine", "Cortisone and atropine", "Antibiotics and decongestants", "Antibiotics and pilocarpine"],
+      "answer": 1,
+      "explanation": "Acute anterior uveitis is treated with topical corticosteroids and cycloplegic/mydriatic (atropine)."
+    },
+    {
+      "id": "sa-oph-057",
+      "origin": "Self-Assessment (Ain Shams — Uveal Tract)",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "The Uvea"],
+      "stem": "A 30-year-old male presents with defective vision, ciliary injection, photophobia, recurrent oral and genital ulcers (Behçet's), and negative fluorescein stain. Best local treatment is:",
+      "choices": ["Miotics and dehydrating measures", "Local atropine and antibiotics", "Local atropine and steroids", "Local atropine only"],
+      "answer": 2,
+      "explanation": "Uveitis associated with Behçet's disease is treated locally with atropine and steroids."
+    },
+    {
+      "id": "sa-oph-058",
+      "origin": "Self-Assessment (Ain Shams — Uveal Tract)",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "The Uvea"],
+      "stem": "The first line of local treatment for a patient with red eye, KPs, and high ocular tension is:",
+      "choices": ["Steroids + Diamox + paracentesis", "Steroids + Diamox + miotics", "Steroids + Diamox + mydriatics", "Steroids + miotics + antibiotics"],
+      "answer": 2,
+      "explanation": "Uveitic glaucoma is managed with steroids, aqueous suppressants (Diamox), and mydriatics."
+    },
+    {
+      "id": "sa-oph-059",
+      "origin": "Self-Assessment (Ain Shams — Uveal Tract)",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "The Uvea"],
+      "stem": "A patient with chronic iridocyclitis complains of recent blurring of vision. The most important sign to diagnose recurrence is:",
+      "choices": ["Complicated cataract", "Keratic precipitates", "Aqueous flare and cells", "Posterior synechiae"],
+      "answer": 2,
+      "explanation": "Aqueous flare and cells confirm active recurrent inflammation."
+    },
+    {
+      "id": "sa-oph-060",
+      "origin": "Self-Assessment (Ain Shams — Uveal Tract)",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "The Uvea"],
+      "stem": "A patient with iridocyclitis usually complains of:",
+      "choices": ["Night blindness", "Defective vision", "Uniocular diplopia", "Mucopurulent discharge"],
+      "answer": 1,
+      "explanation": "Pain, redness, photophobia, lacrimation, and blurred/defective vision are classic."
+    },
+    {
+      "id": "sa-oph-061",
+      "origin": "Self-Assessment (Ain Shams — Uveal Tract)",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "Pupils"],
+      "stem": "Which of the following causes a constricted pupil (miosis)?",
+      "choices": ["Adie's tonic pupil", "Argyll Robertson pupil", "Third nerve palsy", "Atropine poisoning"],
+      "answer": 1,
+      "explanation": "Argyll Robertson pupil is small and irregular with light-near dissociation."
+    },
+    {
+      "id": "sa-oph-062",
+      "origin": "Self-Assessment (Ain Shams — Uveal Tract)",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "The Uvea"],
+      "stem": "Atropine sulfate in acute iridocyclitis is helpful in all of the following EXCEPT:",
+      "choices": ["Prevent anterior synechiae", "Prevent posterior synechiae", "Relieve pain", "Rest of the eye"],
+      "answer": 0,
+      "explanation": "Atropine pulls the iris away from the lens to prevent posterior synechiae, relieves ciliary spasm/pain, and rests the eye."
+    },
+    {
+      "id": "sa-oph-063",
+      "origin": "Self-Assessment (Ain Shams — Uveal Tract)",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "The Uvea"],
+      "stem": "Defective vision in acute iridocyclitis is caused by all of the following EXCEPT:",
+      "choices": ["Corneal edema", "Cyclitic membrane", "Toxic maculopathy", "Flare and cells"],
+      "answer": 1,
+      "explanation": "A cyclitic membrane is a late chronic complication, not an acute cause of blurred vision."
+    },
+    {
+      "id": "sa-oph-064",
+      "origin": "Self-Assessment (Ain Shams — Uveal Tract)",
+      "tags": ["Dr. Mustafa Tawfiq", "Glaucoma"],
+      "stem": "Aqueous humor is secreted by:",
+      "choices": ["Circulus iridis", "Ciliary muscle", "Ciliary processes", "Iris crypts"],
+      "answer": 2,
+      "explanation": "Aqueous humor is secreted by the ciliary processes of the pars plicata."
+    },
+    {
+      "id": "sa-oph-065",
+      "origin": "Self-Assessment (Ain Shams — Uveal Tract)",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "The Uvea"],
+      "stem": "The differential diagnosis of acute iridocyclitis includes all of the following EXCEPT:",
+      "choices": ["Corneal ulcer", "Open-angle glaucoma", "Acute conjunctivitis", "Angle-closure glaucoma"],
+      "answer": 1,
+      "explanation": "POAG presents as a white, painless eye and is not in the differential diagnosis of acute red eye/iridocyclitis."
+    },
+    {
+      "id": "sa-oph-066",
+      "origin": "Self-Assessment (Ain Shams — Uveal Tract)",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "Pupils"],
+      "stem": "All of the following are true about Argyll Robertson pupil EXCEPT:",
+      "choices": ["It is a small irregular pupil", "It is usually bilateral", "Neurosyphilis can cause it", "It does not react to light nor to near reflex"],
+      "answer": 3,
+      "explanation": "Argyll Robertson pupil does NOT react to light, but it DOES constrict to the near reflex (light-near dissociation)."
+    },
+    {
+      "id": "sa-oph-067",
+      "origin": "Self-Assessment (Ain Shams — Uveal Tract)",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "The Uvea"],
+      "stem": "All of the following are types of uveitis EXCEPT:",
+      "choices": ["Panophthalmitis", "Phacoanaphylaxis", "Sympathetic ophthalmitis", "Choroidal sclerosis"],
+      "answer": 3,
+      "explanation": "Choroidal sclerosis is a degenerative condition, not an inflammatory uveitis."
+    }
+  ]
+}

@@ -1,0 +1,488 @@
+{
+  "id": "self-assessment-ophthalmology-batch-3",
+  "subject": "ophthalmology",
+  "subtopic": "Self-Assessment — Dr. Mustafa Abou El-Oyoun (Batch 3)",
+  "title": "Ophthalmology Self-Assessment — Batch 3 (Course-Relevant)",
+  "description": "Course-relevant, deduplicated extraction from كتاب_كان_د_مصطفى_ابو_العيون_يجيب.pdf mapped strictly to Dr. Mustafa Tawfiq and Dr. Ziyad Kamil Al-Jenabi lecture tags.",
+  "tags": ["Self-Assessment", "Ophthalmology", "Batch 3"],
+  "version": "1.0.0",
+  "updatedAt": "2026-12-30T22:56:00Z",
+  "questions": [
+    {
+      "id": "sa-oph-135",
+      "origin": "Self-Assessment (Abou El-Oyoun — Cornea)",
+      "tags": ["Dr. Mustafa Tawfiq", "Cornea"],
+      "stem": "The treatment of photo-ophthalmia (UV keratitis) is:",
+      "choices": [
+        "Atropine alone",
+        "Topical steroids",
+        "Dark glasses only",
+        "Lubricants/patching and reassurance"
+      ],
+      "answer": 3,
+      "explanation": "Photo-ophthalmia (superficial punctate erosions from UV exposure) is self-limiting and treated with lubricants, patching for 1 day, and reassurance."
+    },
+    {
+      "id": "sa-oph-136",
+      "origin": "Self-Assessment (Abou El-Oyoun — Cornea)",
+      "tags": ["Dr. Mustafa Tawfiq", "Cornea"],
+      "stem": "The color of fluorescein staining in a corneal ulcer under cobalt-blue light is:",
+      "choices": [
+        "Yellow",
+        "Blue",
+        "Green",
+        "Royal blue"
+      ],
+      "answer": 2,
+      "explanation": "Fluorescein stains de-epithelialized corneal ulcers bright green under cobalt-blue illumination."
+    },
+    {
+      "id": "sa-oph-137",
+      "origin": "Self-Assessment (Abou El-Oyoun — Conjunctiva)",
+      "tags": ["Dr. Mustafa Tawfiq", "Conjunctiva"],
+      "stem": "A recurrent bilateral conjunctivitis occurring in hot weather in young boys with burning, itching, lacrimation, and large flat-topped cobblestone papillae on the upper palpebral conjunctiva is:",
+      "choices": [
+        "Trachoma",
+        "Phlyctenular conjunctivitis",
+        "Mucopurulent conjunctivitis",
+        "Vernal keratoconjunctivitis"
+      ],
+      "answer": 3,
+      "explanation": "Giant cobblestone papillae on the upper tarsal plate in young boys with seasonal itching are classic for vernal keratoconjunctivitis (spring catarrh)."
+    },
+    {
+      "id": "sa-oph-138",
+      "origin": "Self-Assessment (Abou El-Oyoun — Cornea)",
+      "tags": ["Dr. Mustafa Tawfiq", "Cornea"],
+      "stem": "Which of the following organisms can penetrate an intact corneal epithelium?",
+      "choices": [
+        "Streptococcus pyogenes",
+        "Staphylococcus aureus",
+        "Pseudomonas aeruginosa",
+        "Corynebacterium diphtheriae"
+      ],
+      "answer": 3,
+      "explanation": "Neisseria gonorrhoeae, Corynebacterium diphtheriae, Listeria, and Haemophilus influenzae can penetrate an intact corneal epithelium."
+    },
+    {
+      "id": "sa-oph-139",
+      "origin": "Self-Assessment (Abou El-Oyoun — Conjunctiva)",
+      "tags": ["Dr. Mustafa Tawfiq", "Conjunctiva"],
+      "stem": "An 18-year-old female contact lens wearer for 2 years complains of bilateral redness, lacrimation, and foreign body sensation. Visual acuity is 6/6 with a negative fluorescein test. The expected diagnosis is:",
+      "choices": [
+        "Acute anterior uveitis",
+        "Giant papillary conjunctivitis (GPC)",
+        "Bacterial corneal ulcer",
+        "Acute congestive glaucoma"
+      ],
+      "answer": 1,
+      "explanation": "Contact lens wear with irritation, redness, and a negative fluorescein stain points to allergic giant papillary conjunctivitis (GPC)."
+    },
+    {
+      "id": "sa-oph-140",
+      "origin": "Self-Assessment (Abou El-Oyoun — Conjunctiva)",
+      "tags": ["Dr. Mustafa Tawfiq", "Conjunctiva"],
+      "stem": "Halberstaedter-Prowazek inclusion bodies in trachoma are:",
+      "choices": [
+        "Intranuclear",
+        "Intracytoplasmic",
+        "Both intranuclear and intracytoplasmic",
+        "Extracellular"
+      ],
+      "answer": 1,
+      "explanation": "Chlamydia trachomatis is an obligate intracellular organism forming characteristic intracytoplasmic inclusion bodies on Giemsa stain."
+    },
+    {
+      "id": "sa-oph-141",
+      "origin": "Self-Assessment (Abou El-Oyoun — Cornea)",
+      "tags": ["Dr. Mustafa Tawfiq", "Cornea"],
+      "stem": "Which of the following is NOT a source of nutrients to the avascular cornea?",
+      "choices": [
+        "Air (tear film oxygen)",
+        "Aqueous humor",
+        "Perilimbal capillaries",
+        "Vitreous humor"
+      ],
+      "answer": 3,
+      "explanation": "The cornea receives oxygen from air/tear film and solid nutrients by diffusion from aqueous humor and perilimbal capillaries—not from the vitreous."
+    },
+    {
+      "id": "sa-oph-142",
+      "origin": "Self-Assessment (Abou El-Oyoun — Conjunctiva)",
+      "tags": ["Dr. Mustafa Tawfiq", "Conjunctiva"],
+      "stem": "In vernal catarrh (vernal keratoconjunctivitis), the characteristic inflammatory cells are:",
+      "choices": [
+        "Macrophages",
+        "Eosinophils",
+        "Neutrophils",
+        "Epithelioid cells"
+      ],
+      "answer": 1,
+      "explanation": "VKC is an IgE-mediated allergic condition characterized by eosinophils."
+    },
+    {
+      "id": "sa-oph-143",
+      "origin": "Self-Assessment (Abou El-Oyoun — Cornea)",
+      "tags": ["Dr. Mustafa Tawfiq", "Cornea"],
+      "stem": "Most of the thickness of the cornea is formed by the:",
+      "choices": [
+        "Epithelial layer",
+        "Stroma (substantia propria)",
+        "Descemet's membrane",
+        "Endothelium"
+      ],
+      "answer": 1,
+      "explanation": "The corneal stroma (substantia propria) accounts for approximately 90% of total corneal thickness."
+    },
+    {
+      "id": "sa-oph-144",
+      "origin": "Self-Assessment (Abou El-Oyoun — Cornea)",
+      "tags": ["Dr. Mustafa Tawfiq", "Cornea"],
+      "stem": "A 30-year-old male presents with pain, photophobia, and redness 5 days after an eye injury with a leaf. The most likely pathology is:",
+      "choices": [
+        "Anterior uveitis",
+        "Simple conjunctivitis",
+        "Fungal corneal ulcer",
+        "Corneal laceration"
+      ],
+      "answer": 2,
+      "explanation": "Corneal trauma from vegetable/organic matter (leaf, wood, corn) strongly predisposes to fungal keratitis."
+    },
+    {
+      "id": "sa-oph-145",
+      "origin": "Self-Assessment (Abou El-Oyoun — Eyelids)",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "Eyelids"],
+      "stem": "Lagophthalmos (incomplete eyelid closure) occurs as a result of paralysis of the:",
+      "choices": [
+        "6th cranial nerve",
+        "5th cranial nerve",
+        "Levator palpebrae superioris",
+        "7th cranial nerve (facial)"
+      ],
+      "answer": 3,
+      "explanation": "Facial nerve (CN VII) palsy paralyzes the orbicularis oculi, preventing complete eyelid closure (lagophthalmos)."
+    },
+    {
+      "id": "sa-oph-146",
+      "origin": "Self-Assessment (Abou El-Oyoun — Lacrimal)",
+      "tags": ["Dr. Mustafa Tawfiq", "Lacrimal Drainage System"],
+      "stem": "In a 3-month-old infant with watering and regurgitation of mucopus on pressure over the lacrimal sac, the most appropriate initial management is:",
+      "choices": [
+        "Dacryocystorhinostomy",
+        "Immediate probing",
+        "Probing with syringing",
+        "Lacrimal sac massage with topical antibiotics"
+      ],
+      "answer": 3,
+      "explanation": "Most congenital nasolacrimal duct obstructions resolve spontaneously within the first year; initial management is massage and topical antibiotics."
+    },
+    {
+      "id": "sa-oph-147",
+      "origin": "Self-Assessment (Abou El-Oyoun — Orbit)",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "Orbit (Anatomy, TED & Cellulitis)"],
+      "stem": "Evisceration is defined as:",
+      "choices": [
+        "Excision of the entire eyeball",
+        "Removal of all intraocular contents while leaving the sclera intact",
+        "Photocoagulation of the retina",
+        "Removal of all orbital contents including bone/periosteum"
+      ],
+      "answer": 1,
+      "explanation": "Evisceration removes the internal contents of the globe (including uveal tissue) while preserving the scleral shell. Enucleation removes the entire globe; exenteration removes orbital contents."
+    },
+    {
+      "id": "sa-oph-148",
+      "origin": "Self-Assessment (Abou El-Oyoun — Uvea)",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "The Uvea"],
+      "stem": "All of the following are parts of the uveal tract EXCEPT:",
+      "choices": [
+        "Pars plicata",
+        "Pars plana",
+        "Choroid",
+        "Schwalbe's line"
+      ],
+      "answer": 3,
+      "explanation": "Schwalbe's line is the peripheral termination of Descemet's membrane at the anterior chamber angle, not part of the uvea."
+    },
+    {
+      "id": "sa-oph-149",
+      "origin": "Self-Assessment (Abou El-Oyoun — Uvea)",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "Pupils"],
+      "stem": "A Marcus Gunn pupil (relative afferent pupillary defect) indicates disease of the:",
+      "choices": [
+        "Lens",
+        "Sclera",
+        "Cornea",
+        "Optic nerve (or severe retinal disease)"
+      ],
+      "answer": 3,
+      "explanation": "RAPD (Marcus Gunn pupil) is caused by an incomplete optic nerve lesion or severe retinal disease—never by a dense cataract."
+    },
+    {
+      "id": "sa-oph-150",
+      "origin": "Self-Assessment (Abou El-Oyoun — Uvea)",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "The Uvea"],
+      "stem": "During accommodation, all of the following changes occur EXCEPT:",
+      "choices": [
+        "Pupil contracts (miosis)",
+        "Anterior chamber shallows slightly",
+        "Lens becomes thinner",
+        "Anterior surface of the lens becomes more convex"
+      ],
+      "answer": 2,
+      "explanation": "Ciliary muscle contraction relaxes zonules so the elastic lens becomes thicker and more globular/convex—not thinner."
+    },
+    {
+      "id": "sa-oph-151",
+      "origin": "Self-Assessment (Abou El-Oyoun — Uvea)",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "Ocular & Orbital Trauma"],
+      "stem": "Iridodialysis is defined as:",
+      "choices": [
+        "Dehiscence/tearing of the iris root from the ciliary body",
+        "A congenital coloboma",
+        "Tremulousness of the iris (iridodonesis)",
+        "Complete absence of the iris"
+      ],
+      "answer": 0,
+      "explanation": "Iridodialysis is separation of the iris from the ciliary body at its root, classically producing a D-shaped pupil."
+    },
+    {
+      "id": "sa-oph-152",
+      "origin": "Self-Assessment (Abou El-Oyoun — Lens)",
+      "tags": ["Dr. Mustafa Tawfiq", "Lens And Cataract"],
+      "stem": "The exact anatomical site where a modern intraocular lens (IOL) is commonly implanted is the:",
+      "choices": [
+        "Capsular ligament",
+        "Anterior chamber angle",
+        "Corneal stroma",
+        "Capsular bag"
+      ],
+      "answer": 3,
+      "explanation": "During phacoemulsification/ECCE, the IOL is implanted inside the remaining lens capsular bag."
+    },
+    {
+      "id": "sa-oph-153",
+      "origin": "Self-Assessment (Abou El-Oyoun — Lens)",
+      "tags": ["Dr. Mustafa Tawfiq", "Lens And Cataract"],
+      "stem": "The earliest visual rehabilitation after cataract surgery occurs with:",
+      "choices": [
+        "Phacoemulsification",
+        "ICCE + IOL",
+        "ECCE + IOL",
+        "ICCE alone"
+      ],
+      "answer": 0,
+      "explanation": "Sutureless small-incision phacoemulsification induces minimal astigmatism and allows the fastest visual recovery."
+    },
+    {
+      "id": "sa-oph-154",
+      "origin": "Self-Assessment (Abou El-Oyoun — Glaucoma)",
+      "tags": ["Dr. Mustafa Tawfiq", "Glaucoma"],
+      "stem": "In chronic simple (primary open-angle) glaucoma, the earliest visual field defect is typically:",
+      "choices": [
+        "Tubular vision",
+        "Baring of the blind spot / paracentral scotoma",
+        "Complete fixation loss",
+        "Bitemporal hemianopia"
+      ],
+      "answer": 1,
+      "explanation": "Early glaucomatous central field defects include baring of the blind spot, paracentral scotomas, and Seidel's scotoma."
+    },
+    {
+      "id": "sa-oph-155",
+      "origin": "Self-Assessment (Abou El-Oyoun — Glaucoma)",
+      "tags": ["Dr. Mustafa Tawfiq", "Glaucoma"],
+      "stem": "All of the following anatomical features predispose to primary angle-closure glaucoma EXCEPT:",
+      "choices": [
+        "Small cornea",
+        "Deep anterior chamber",
+        "Shallow anterior chamber",
+        "Short axial length (hypermetropia)"
+      ],
+      "answer": 1,
+      "explanation": "PACG is associated with a shallow anterior chamber, narrow angle, large lens, and short axial length (hypermetropia)."
+    },
+    {
+      "id": "sa-oph-156",
+      "origin": "Self-Assessment (Abou El-Oyoun — Retina)",
+      "tags": ["Dr. Mustafa Tawfiq", "Retina"],
+      "stem": "The classic triad of retinitis pigmentosa includes all of the following EXCEPT:",
+      "choices": [
+        "Waxy optic disc pallor",
+        "Attenuation of retinal arterioles",
+        "Macular hypopigmentation",
+        "Peripheral bone-spicule pigmentation"
+      ],
+      "answer": 2,
+      "explanation": "The classic RP triad is bone-spicule pigmentation, arteriolar attenuation, and waxy disc pallor."
+    },
+    {
+      "id": "sa-oph-157",
+      "origin": "Self-Assessment (Abou El-Oyoun — Retina)",
+      "tags": ["Dr. Mustafa Tawfiq", "Retina"],
+      "stem": "The most common primary intraocular malignancy in adults is:",
+      "choices": [
+        "Retinoblastoma",
+        "Choroidal melanoma",
+        "Squamous cell carcinoma of conjunctiva",
+        "Iris nevus"
+      ],
+      "answer": 1,
+      "explanation": "Choroidal melanoma is the commonest primary intraocular malignancy in adults (accounting for ~90% of uveal melanomas)."
+    },
+    {
+      "id": "sa-oph-158",
+      "origin": "Self-Assessment (Abou El-Oyoun — Retina)",
+      "tags": ["Dr. Mustafa Tawfiq", "Retina"],
+      "stem": "Night blindness (nyctalopia) is caused primarily by dysfunction/dystrophy of:",
+      "choices": [
+        "Central retinal vein",
+        "Retinal rods",
+        "Retinal cones",
+        "Optic nerve sheath"
+      ],
+      "answer": 1,
+      "explanation": "Rods mediate scotopic (night) vision; rod dystrophies like retinitis pigmentosa present with night blindness."
+    },
+    {
+      "id": "sa-oph-159",
+      "origin": "Self-Assessment (Abou El-Oyoun — Retina)",
+      "tags": ["Dr. Mustafa Tawfiq", "Retina"],
+      "stem": "Commotio retinae is classically seen following:",
+      "choices": [
+        "Blunt concussion injury",
+        "Papilledema",
+        "Central retinal vein thrombosis",
+        "Central retinal artery thrombosis"
+      ],
+      "answer": 0,
+      "explanation": "Commotio retinae is ischemic cloudy swelling of the sensory retina secondary to blunt ocular trauma."
+    },
+    {
+      "id": "sa-oph-160",
+      "origin": "Self-Assessment (Abou El-Oyoun — Retina)",
+      "tags": ["Dr. Mustafa Tawfiq", "Retina"],
+      "stem": "The commonest lesion causing visual loss in diabetic retinopathy is:",
+      "choices": [
+        "Diabetic macular edema (maculopathy)",
+        "Isolated peripheral microaneurysm",
+        "Single dot hemorrhage",
+        "Arteriovenous nicking"
+      ],
+      "answer": 0,
+      "explanation": "Macular edema (diabetic maculopathy) is the most common cause of reduced central vision in diabetic retinopathy."
+    },
+    {
+      "id": "sa-oph-161",
+      "origin": "Self-Assessment (Abou El-Oyoun — Optic Nerve)",
+      "tags": ["Dr. Mustafa Tawfiq", "Optic Nerve"],
+      "stem": "The approximate vertical diameter of the intraocular optic nerve head (optic disc) is:",
+      "choices": [
+        "1 mm",
+        "1.5 mm",
+        "2 mm",
+        "3 mm"
+      ],
+      "answer": 1,
+      "explanation": "The optic disc measures approximately 1.5 mm in vertical diameter."
+    },
+    {
+      "id": "sa-oph-162",
+      "origin": "Self-Assessment (Abou El-Oyoun — Optic Nerve)",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "Ocular & Orbital Trauma"],
+      "stem": "Two weeks after a penetrating injury to the left eye, a boy develops bilateral pain, photophobia, and watering in the uninjured right eye. The most probable diagnosis is:",
+      "choices": [
+        "Endophthalmitis",
+        "Optic neuritis",
+        "Simple conjunctivitis",
+        "Sympathetic ophthalmitis"
+      ],
+      "answer": 3,
+      "explanation": "Sympathetic ophthalmitis is a rare bilateral granulomatous panuveitis following penetrating ocular trauma (especially with uveal prolapse)."
+    },
+    {
+      "id": "sa-oph-163",
+      "origin": "Self-Assessment (Abou El-Oyoun — Neuro-ophthalmology)",
+      "tags": ["Dr. Mustafa Tawfiq", "Optic Nerve"],
+      "stem": "Optic nerve axons emerge from which retinal cell layer?",
+      "choices": [
+        "Ganglion cells",
+        "Rods and cones",
+        "Amacrine cells",
+        "Inner nuclear layer"
+      ],
+      "answer": 0,
+      "explanation": "The optic nerve consists of ~1.2 million axons originating from the retinal ganglion cells."
+    },
+    {
+      "id": "sa-oph-164",
+      "origin": "Self-Assessment (Abou El-Oyoun — Neuro-ophthalmology)",
+      "tags": ["Dr. Ziyad Kamil Al-Jenabi", "Pupils"],
+      "stem": "Which of the following pupils is classically dilated?",
+      "choices": [
+        "Pupil in Horner's syndrome",
+        "Adie's tonic pupil",
+        "Argyll Robertson pupil",
+        "Pupil in acute anterior uveitis"
+      ],
+      "answer": 1,
+      "explanation": "Adie's tonic pupil presents as a large, regular, dilated pupil with sluggish light reflex and vermiform movements."
+    },
+    {
+      "id": "sa-oph-165",
+      "origin": "Self-Assessment (Abou El-Oyoun — Strabismus)",
+      "tags": ["Dr. Mustafa Tawfiq", "Squint"],
+      "stem": "The action of the superior rectus muscle is:",
+      "choices": [
+        "Elevation, intorsion, abduction",
+        "Elevation, intorsion, adduction",
+        "Elevation, extorsion, adduction",
+        "Elevation, extorsion, abduction"
+      ],
+      "answer": 1,
+      "explanation": "Superior rectus elevates, intorts, and adducts the eye."
+    },
+    {
+      "id": "sa-oph-166",
+      "origin": "Self-Assessment (Abou El-Oyoun — Strabismus)",
+      "tags": ["Dr. Mustafa Tawfiq", "Squint"],
+      "stem": "In concomitant (non-paralytic) squint, the relationship between primary and secondary deviation is:",
+      "choices": [
+        "Primary deviation > Secondary deviation",
+        "Primary deviation < Secondary deviation",
+        "Primary deviation = Secondary deviation",
+        "Varies unpredictably"
+      ],
+      "answer": 2,
+      "explanation": "In concomitant squint, the angle of deviation is equal regardless of which eye fixates or direction of gaze."
+    },
+    {
+      "id": "sa-oph-167",
+      "origin": "Self-Assessment (Abou El-Oyoun — Strabismus)",
+      "tags": ["Dr. Mustafa Tawfiq", "Squint"],
+      "stem": "The most effective treatment for strabismic amblyopia during the sensitive period is:",
+      "choices": [
+        "Orthoptic exercises alone",
+        "Occlusion (patching) of the normal eye",
+        "Strabismus surgery alone",
+        "Waiting until after age 10 years"
+      ],
+      "answer": 1,
+      "explanation": "Occlusion (patching) of the fellow normal eye is the most effective treatment to stimulate visual maturation in the amblyopic eye."
+    },
+    {
+      "id": "sa-oph-168",
+      "origin": "Self-Assessment (Abou El-Oyoun — Anterior Chamber)",
+      "tags": ["Dr. Mustafa Tawfiq", "Glaucoma"],
+      "stem": "The angle of the anterior chamber is directly examined using:",
+      "choices": [
+        "Indirect ophthalmoscopy",
+        "Gonioscopy",
+        "Retinoscopy",
+        "Amblyoscope"
+      ],
+      "answer": 1,
+      "explanation": "Gonioscopy uses a special goniolens at the slit lamp to visualize anterior chamber angle structures."
+    }
+  ]
+}
