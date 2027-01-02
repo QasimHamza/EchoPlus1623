@@ -1532,6 +1532,55 @@
       color: var(--accent-red-text);
       font-weight: 600;
     }
+
+    /* Wrong Questions Tracker — Subject Accordions */
+    .mistake-acc-stack { display: flex; flex-direction: column; gap: 12px; margin-top: 16px; }
+    .mistake-acc {
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      background: var(--bg-card);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+    }
+    .mistake-acc-header {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 15px 18px;
+      background: transparent;
+      border: none;
+      color: var(--text-primary);
+      cursor: pointer;
+      text-align: left;
+      transition: background-color 0.14s ease;
+    }
+    .mistake-acc-header:hover { background: var(--bg-subtle); }
+    .mistake-acc-left { display: flex; align-items: center; gap: 12px; min-width: 0; }
+    .mistake-acc-title { font-size: 15px; font-weight: 700; }
+    .mistake-acc-right { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
+    .mistake-count-pill {
+      font-size: 12px; font-weight: 700; padding: 3px 10px; border-radius: var(--radius-pill);
+      background: var(--accent-red-soft); color: var(--accent-red-text); border: 1px solid var(--accent-red-border);
+    }
+    .mistake-acc-chevron { font-size: 13px; color: var(--text-muted); transition: transform 0.16s ease; }
+    .mistake-acc.open .mistake-acc-chevron { transform: rotate(180deg); }
+    .mistake-acc-body {
+      display: none;
+      padding: 14px 18px 18px;
+      border-top: 1px solid var(--border-light);
+      background: var(--bg-page);
+      flex-direction: column;
+      gap: 10px;
+    }
+    .mistake-acc.open .mistake-acc-body { display: flex; }
+    .mistake-item-card { padding: 14px 16px; display: flex; flex-direction: column; gap: 8px; }
+    .mistake-item-stem { font-size: 14px; line-height: 1.5; color: var(--text-primary); }
+    .mistake-choice-row { font-size: 12.5px; color: var(--text-secondary); display: flex; flex-wrap: wrap; gap: 10px; }
+    .mistake-wrong-txt { color: var(--accent-red-text); font-weight: 600; }
+    .mistake-ok-txt { color: var(--accent-mint-text); font-weight: 600; }
+    .mistake-acc-footer { display: flex; justify-content: flex-end; padding-top: 6px; }
   </style>
 </head>
 <body>
@@ -1637,8 +1686,8 @@
           Flagged & Bookmarks
         </button>
         <button class="nav-item" data-view="mocks" onclick="navigateTo('mocks')">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
-          Mock Exams
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="15" y1="9" x2="9" y2="15"/><line x1="9" y1="9" x2="15" y2="15"/></svg>
+          Wrong Questions
         </button>
       </nav>
 
@@ -3444,6 +3493,10 @@
       if (!set) return;
       if (set.has(lowerKey)) set.delete(lowerKey);
       else set.add(lowerKey);
+
+      if (category === "professors") {
+        pruneOrphanedTopicSelections(activeSession.allQuestions || activeSession.questions || [], sel);
+      }
       applySessionFilter(activeSession.filter || "all", true);
     }
 
@@ -4479,35 +4532,179 @@
       navigateTo("player");
     }
 
-    function renderMocksView() {
-      return `
-        <div class="page-header">
-          <div><h2 class="page-title">Mock Exams</h2><p class="page-subtitle">Generate a live mock exam pulling MCQs across all your JSON files in parallel.</p></div>
-          <button class="btn btn-primary" onclick="openCustomSessionModal()">+ Configure Mock Exam</button>
-        </div>
-        <div class="card empty-state" style="margin-top:20px;">
-          <h3 style="color:var(--text-primary);margin-bottom:6px;">Cross-Subject Mixed MCQ Mock</h3>
-          <p style="max-width:460px;margin:0 auto 16px;">Shuffles MCQs across your subject banks in Exam Mode (answers revealed when you click Submit Exam).</p>
-          <button class="btn btn-primary" onclick="launchQuickMock()">Start Mixed Mock Exam Now →</button>
-        </div>`;
+    let mistakeAccOpen = {};        // { [subjectId]: boolean }
+    let mistakesLoadState = "idle"; // "idle" | "loading" | "done"
+
+    function toggleMistakeAccordion(subjectId) {
+      mistakeAccOpen[subjectId] = !mistakeAccOpen[subjectId];
+      const el = document.querySelector(`[data-mistake-acc="${CSS.escape(subjectId)}"]`);
+      if (el) el.classList.toggle("open", Boolean(mistakeAccOpen[subjectId]));
     }
 
-    async function launchQuickMock() {
-      showToast("Loading MCQ banks...");
-      const banks = await fetchBanksParallel(MANIFEST.banks.map(b => b.id));
+    async function ensureMistakeBanksLoaded() {
+      const summary = getIncorrectBankSummary();
+      const missing = summary.bankIds.filter(id => !BANK_CACHE[id]);
+      if (!missing.length) {
+        mistakesLoadState = "done";
+        return;
+      }
+      mistakesLoadState = "loading";
+      await fetchBanksParallel(missing);
+      mistakesLoadState = "done";
+      if (currentRoute.view === "mocks") renderCurrentView();
+    }
+
+    async function launchSubjectMistakesReview(subjectId) {
+      const banks = (MANIFEST?.banks || []).filter(b => b.subject === subjectId);
+      const targetIds = banks.filter(b => {
+        const qMap = appState.checked[b.subject]?.[b.id];
+        return qMap && Object.values(qMap).some(t => Array.isArray(t) && t[1] === 0);
+      }).map(b => b.id);
+
+      if (!targetIds.length) {
+        showToast("No wrong questions left in this subject!");
+        return;
+      }
+
+      const loaded = await fetchBanksParallel(targetIds);
       const qs = [];
-      banks.forEach(bank => {
-        (bank.questions || []).filter(isValidMcq).forEach(q => qs.push({
-          ...q, bankId: bank.id, subject: bank.subject,
-          bankTags: Array.isArray(bank.tags) ? bank.tags : [],
-          displayTags: getQuestionTags(q, bank.tags)
-        }));
+      loaded.forEach(bank => {
+        (bank.questions || []).filter(isValidMcq).forEach(q => {
+          const entry = getCheckedEntry(bank.subject, bank.id, q.id);
+          if (entry && entry[1] === 0) {
+            qs.push({
+              ...q,
+              bankId: bank.id,
+              subject: bank.subject,
+              bankTags: Array.isArray(bank.tags) ? bank.tags : [],
+              displayTags: getQuestionTags(q, bank.tags)
+            });
+          }
+        });
       });
+
       const uniqueQs = deduplicateQuestions(qs);
-      if (!uniqueQs.length) { showToast("No MCQs available yet."); return; }
+      if (!uniqueQs.length) { showToast("No matching wrong questions found."); return; }
       uniqueQs.sort(() => Math.random() - 0.5);
-      activeSession = { title: "Mixed Mock Exam", mode: "exam", filter: "all", tagFilter: "all", allQuestions: uniqueQs, questions: uniqueQs, idx: 0, chunk: 0, submitted: false };
-      navigateTo("player");
+
+      activeSession = {
+        title: `${getSubjectMeta(subjectId).name} · Wrong Questions (${uniqueQs.length})`,
+        subjectId,
+        subtopicName: "Wrong Questions",
+        mode: "tutor",
+        filter: "all",
+        tagSelection: createEmptyTagSelection(),
+        tagSearch: "",
+        allQuestions: uniqueQs,
+        questions: uniqueQs,
+        idx: 0,
+        chunk: 0,
+        submitted: false
+      };
+      navigateTo("player", subjectId);
+    }
+
+    function renderMocksView() {
+      const summary = getIncorrectBankSummary();
+      if (summary.count > 0 && mistakesLoadState === "idle") {
+        setTimeout(() => ensureMistakeBanksLoaded(), 0);
+      }
+
+      if (!summary.count) {
+        return `
+          <div class="page-header">
+            <div>
+              <h2 class="page-title">Wrong Questions Tracker</h2>
+              <p class="page-subtitle">0 wrong questions across all subjects.</p>
+            </div>
+          </div>
+          <div class="card empty-state" style="margin-top:20px;">
+            <h3 style="color:var(--text-primary);margin-bottom:6px;">No wrong questions right now</h3>
+            <p>Any MCQ you answer incorrectly will appear here grouped by subject so you can review and repeat them.</p>
+          </div>`;
+      }
+
+      const letters = ["A", "B", "C", "D", "E", "F"];
+      const activeIds = getActiveSubjectIds();
+      const accordionsHtml = activeIds.map(subjectId => {
+        const banks = (MANIFEST?.banks || []).filter(b => b.subject === subjectId);
+        const wrongItems = [];
+
+        banks.forEach(b => {
+          const qMap = appState.checked[subjectId]?.[b.id];
+          if (!qMap) return;
+          const cached = BANK_CACHE[b.id];
+          Object.entries(qMap).forEach(([qId, tuple]) => {
+            if (!Array.isArray(tuple) || tuple[1] !== 0) return;
+            const qObj = cached && Array.isArray(cached.questions)
+              ? cached.questions.find(q => q.id === qId)
+              : null;
+            wrongItems.push({ qId, bank: b, qObj, chosenIdx: tuple[0] });
+          });
+        });
+
+        if (!wrongItems.length) return "";
+        const meta = getSubjectMeta(subjectId);
+        const isOpen = Boolean(mistakeAccOpen[subjectId]);
+
+        const itemsHtml = wrongItems.map(({ qId, bank, qObj, chosenIdx }) => {
+          const stemText = qObj ? qObj.stem : (mistakesLoadState === "loading" ? "Loading question..." : `Question ID: ${qId}`);
+          const yourAns = qObj && qObj.choices?.[chosenIdx] != null
+            ? `${letters[chosenIdx] || chosenIdx + 1}. ${qObj.choices[chosenIdx]}`
+            : `Choice ${letters[chosenIdx] || chosenIdx + 1}`;
+          const rightAns = qObj && qObj.choices?.[qObj.answer] != null
+            ? `${letters[qObj.answer] || qObj.answer + 1}. ${qObj.choices[qObj.answer]}`
+            : "";
+
+          return `
+            <div class="card mistake-item-card">
+              <div class="mistake-item-stem">${escapeHtml(stemText)}</div>
+              <div class="mistake-choice-row">
+                <span class="mistake-wrong-txt">Your pick: ${escapeHtml(yourAns)}</span>
+                ${rightAns ? `<span class="mistake-ok-txt">Correct: ${escapeHtml(rightAns)}</span>` : ""}
+              </div>
+              <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
+                <span class="tag-pill">${escapeHtml(bank.subtopic || bank.title)}</span>
+                <button type="button" class="btn btn-secondary btn-xs" data-start-bank="${escapeHtml(bank.id)}">Open Bank →</button>
+              </div>
+            </div>`;
+        }).join("");
+
+        return `
+          <section class="mistake-acc ${isOpen ? "open" : ""}" data-mistake-acc="${escapeHtml(subjectId)}">
+            <button type="button" class="mistake-acc-header" onclick="toggleMistakeAccordion('${escapeHtml(subjectId)}')">
+              <span class="mistake-acc-left">
+                <span class="subject-icon-box" style="width:36px;height:36px;--subj-bg:${meta.iconBg};--subj-color:${meta.iconColor};--subj-bg-dark:${meta.darkBg};--subj-color-dark:${meta.darkColor};">${meta.iconSvg}</span>
+                <span class="mistake-acc-title">${escapeHtml(meta.name)}</span>
+              </span>
+              <span class="mistake-acc-right">
+                <span class="mistake-count-pill">${wrongItems.length} wrong</span>
+                <span class="mistake-acc-chevron">▾</span>
+              </span>
+            </button>
+            <div class="mistake-acc-body">
+              ${itemsHtml}
+              <div class="mistake-acc-footer">
+                <button type="button" class="btn btn-danger btn-sm" onclick="launchSubjectMistakesReview('${escapeHtml(subjectId)}')">
+                  Repeat Wrong in ${escapeHtml(meta.name)} (${wrongItems.length}) →
+                </button>
+              </div>
+            </div>
+          </section>`;
+      }).join("");
+
+      return `
+        <div class="page-header">
+          <div>
+            <h2 class="page-title">Wrong Questions Tracker</h2>
+            <p class="page-subtitle"><strong>${summary.count}</strong> wrong question${summary.count === 1 ? "" : "s"} grouped strictly by subject.</p>
+          </div>
+          <button type="button" class="btn btn-danger" onclick="launchMistakesReview()">Repeat All Wrong (${summary.count}) →</button>
+        </div>
+        <div class="mistake-acc-stack">${accordionsHtml}</div>
+        <div style="margin-top:20px;display:flex;justify-content:flex-end;">
+          <button type="button" class="btn btn-primary" onclick="launchMistakesReview()">Repeat All Wrong (${summary.count}) →</button>
+        </div>`;
     }
 
     function renderSettingsView() {
@@ -5143,6 +5340,7 @@
       const origMap = new Map();
       const profMap = new Map();
       const sysMap = new Map();
+      const profTopicsMap = new Map(); // profKey -> Set<sysKey | lecKey>
 
       (questions || []).forEach(q => {
         const c = classifyQuestionTags(q, q.bankTags);
@@ -5152,19 +5350,24 @@
           origMap.get(k).count++;
         });
         c.professors.forEach(p => {
-          const k = p.toLowerCase();
-          if (!profMap.has(k)) profMap.set(k, { key: k, label: p, count: 0 });
-          profMap.get(k).count++;
+          const pk = p.toLowerCase();
+          if (!profMap.has(pk)) profMap.set(pk, { key: pk, label: p, count: 0 });
+          profMap.get(pk).count++;
+          if (!profTopicsMap.has(pk)) profTopicsMap.set(pk, new Set());
         });
         c.systems.forEach(sys => {
           const sk = sys.name.toLowerCase();
           if (!sysMap.has(sk)) sysMap.set(sk, { key: sk, label: sys.name, count: 0, lecMap: new Map() });
           const node = sysMap.get(sk);
           node.count++;
+
+          c.professors.forEach(p => profTopicsMap.get(p.toLowerCase()).add(sk));
+
           sys.lectures.forEach(lec => {
             const lk = lec.toLowerCase();
             if (!node.lecMap.has(lk)) node.lecMap.set(lk, { key: lk, label: lec, count: 0 });
             node.lecMap.get(lk).count++;
+            c.professors.forEach(p => profTopicsMap.get(p.toLowerCase()).add(lk));
           });
         });
       });
@@ -5180,7 +5383,38 @@
       })).sort(sortByCount);
 
       const totalTags = origins.length + professors.length + systems.reduce((s, n) => s + 1 + n.lectures.length, 0);
-      return { origins, professors, systems, totalTags };
+      return { origins, professors, systems, profTopicsMap, totalTags };
+    }
+
+    function getFilteredSystemsForProfessors(tree, sel) {
+      if (!sel || !sel.professors || sel.professors.size === 0) return tree.systems;
+      const allowed = new Set();
+      sel.professors.forEach(pk => {
+        const linked = tree.profTopicsMap?.get(pk);
+        if (linked) linked.forEach(k => allowed.add(k));
+      });
+      return tree.systems
+        .map(sys => {
+          const filteredLecs = sys.lectures.filter(l => allowed.has(l.key));
+          if (allowed.has(sys.key) || filteredLecs.length > 0) {
+            return { ...sys, lectures: filteredLecs };
+          }
+          return null;
+        })
+        .filter(Boolean);
+    }
+
+    function pruneOrphanedTopicSelections(questions, sel) {
+      if (!sel || !sel.topics || sel.topics.size === 0 || !sel.professors || sel.professors.size === 0) return;
+      const tree = buildStructuredTagTree(questions);
+      const allowed = new Set();
+      sel.professors.forEach(pk => {
+        const linked = tree.profTopicsMap?.get(pk);
+        if (linked) linked.forEach(k => allowed.add(k));
+      });
+      for (const t of [...sel.topics]) {
+        if (!allowed.has(t)) sel.topics.delete(t);
+      }
     }
 
     function collectSubjectQuestionsFromCache(banks) {
@@ -5297,13 +5531,19 @@
           </div>`;
       };
 
+      const filteredSystems = getFilteredSystemsForProfessors(tree, sel);
+      const isFilteredByProf = sel.professors && sel.professors.size > 0;
+      const sysHeaderTitle = isFilteredByProf
+        ? "Lectures (Filtered by Professor)"
+        : "Subject / System &amp; Lectures";
+
       const sysAccId = scopeKey + ":systems";
       const topicSelCount = sel.topics.size;
-      const sysSearchHit = q && tree.systems.some(s => s.key.includes(q) || s.lectures.some(l => l.key.includes(q)));
+      const sysSearchHit = q && filteredSystems.some(s => s.key.includes(q) || s.lectures.some(l => l.key.includes(q)));
       const sysGroupOpen = Boolean(tagAccordionOpen[sysAccId] || sysSearchHit);
 
-      const sysBodyHtml = tree.systems.length
-        ? `<div class="tag-sys-list">${tree.systems.map(sys => {
+      const sysBodyHtml = filteredSystems.length
+        ? `<div class="tag-sys-list">${filteredSystems.map(sys => {
             const sysId = scopeKey + ":" + sys.key;
             const isSysAct = sel.topics.has(sys.key);
             const lecMatch = q && sys.lectures.some(l => l.key.includes(q));
@@ -5338,9 +5578,9 @@
       const systemsGroupHtml = `
         <div class="tag-acc-group ${sysGroupOpen ? "open" : ""}" data-acc-id="${sysAccId}">
           <button type="button" class="tag-acc-header" onclick="toggleTagAccordion('${scopeKey}', 'systems')">
-            <span class="tag-acc-header-left"><span class="tag-acc-title">Subject / System &amp; Lectures</span></span>
+            <span class="tag-acc-header-left"><span class="tag-acc-title">${sysHeaderTitle}</span></span>
             <span class="tag-acc-header-right">
-              <span class="tag-acc-badge ${topicSelCount ? "has-sel" : ""}">${topicSelCount ? `${topicSelCount} selected` : tree.systems.length}</span>
+              <span class="tag-acc-badge ${topicSelCount ? "has-sel" : ""}">${topicSelCount ? `${topicSelCount} selected` : filteredSystems.length}</span>
               <span class="tag-acc-chevron">▾</span>
             </span>
           </button>
@@ -5392,6 +5632,11 @@
       if (!set) return;
       if (set.has(lowerKey)) set.delete(lowerKey);
       else set.add(lowerKey);
+
+      if (category === "professors") {
+        const banks = MANIFEST.banks.filter(b => b.subject === subjectId);
+        pruneOrphanedTopicSelections(collectSubjectQuestionsFromCache(banks), sel);
+      }
       renderCurrentView();
     }
 
